@@ -246,14 +246,24 @@ export const sections: Section[] = [
     path: '/ai-ml',
     description: 'ML, deep learning, RAG, agents and LLM production.',
     icon: PsychologyOutlined,
-    pages: manifest.promptEngineering.map((n) => ({
-      title: n.title,
-      path: `/ai-ml/prompt-engineering/${n.slug}`,
-      description: n.tier === 'MAP' ? 'Concept map, reading order and how the notes connect.' : `${n.tier} · ${n.relevance ?? 'Senior'} level.`,
-      group: 'Prompt engineering',
-      subgroup: numbered(n.section, n.sectionTitle),
-      order: n.order,
-    })),
+    pages: [
+      ...manifest.llmProduction.map((n) => ({
+        title: n.title,
+        path: `/ai-ml/llm-production/${n.slug}`,
+        description: n.tier === 'MAP' ? 'Concept map, reading order and how the notes connect.' : `${n.tier} · ${n.relevance ?? 'Senior'} level.`,
+        group: 'LLM production',
+        subgroup: numbered(n.section, n.sectionTitle),
+        order: n.order,
+      })),
+      ...manifest.promptEngineering.map((n) => ({
+        title: n.title,
+        path: `/ai-ml/prompt-engineering/${n.slug}`,
+        description: n.tier === 'MAP' ? 'Concept map, reading order and how the notes connect.' : `${n.tier} · ${n.relevance ?? 'Senior'} level.`,
+        group: 'Prompt engineering',
+        subgroup: numbered(n.section, n.sectionTitle),
+        order: n.order,
+      })),
+    ],
   },
   {
     id: 'ai-coding',
@@ -400,6 +410,13 @@ export const searchIndex: SearchItem[] = [
     secondary: `Python · ${n.sectionTitle} · ${n.tier}`,
     path: `/python/${n.slug}`,
     group: 'Python',
+  })),
+  ...manifest.llmProduction.map((n) => ({
+    key: `llm:${n.slug}`,
+    label: n.title,
+    secondary: `LLM production · ${n.sectionTitle} · ${n.tier}`,
+    path: `/ai-ml/llm-production/${n.slug}`,
+    group: 'LLM production',
   })),
   ...manifest.promptEngineering.map((n) => ({
     key: `prompt:${n.slug}`,

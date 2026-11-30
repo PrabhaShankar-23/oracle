@@ -7361,6 +7361,783 @@
       "sectionTitle": "Production prompt systems"
     }
   ],
+  "llmProduction": [
+    {
+      "slug": "foundations-architecture-map",
+      "title": "Chapter map: Foundations & architecture",
+      "tier": "MAP",
+      "section": "01-foundations-architecture",
+      "sectionTitle": "Foundations & architecture"
+    },
+    {
+      "slug": "llm",
+      "order": "01",
+      "title": "What Is an LLM — One Next-Token Prediction, Run in a Loop, at a Size That Prices Every Token",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "01-foundations-architecture",
+      "sectionTitle": "Foundations & architecture"
+    },
+    {
+      "slug": "transformer-recap",
+      "order": "02",
+      "title": "Transformer Recap — A Pointer to DL's Architecture Notes",
+      "tier": "BREADTH",
+      "relevance": "Senior",
+      "section": "01-foundations-architecture",
+      "sectionTitle": "Foundations & architecture"
+    },
+    {
+      "slug": "self-attention-deep-dive",
+      "order": "04",
+      "title": "Self-Attention — A Pointer to DL's Self-Attention Note",
+      "tier": "BREADTH",
+      "relevance": "Senior",
+      "section": "01-foundations-architecture",
+      "sectionTitle": "Foundations & architecture"
+    },
+    {
+      "slug": "tokenization-in-practice",
+      "order": "05",
+      "title": "Tokenization in Practice — The Frozen Merge List Every Cost, Limit and Chat Turn Is Counted In",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "01-foundations-architecture",
+      "sectionTitle": "Foundations & architecture"
+    },
+    {
+      "slug": "residual-stream",
+      "order": "06",
+      "title": "The Residual Stream — Where Interpretability Reads, and Steering Writes",
+      "tier": "BREADTH",
+      "relevance": "Senior",
+      "section": "01-foundations-architecture",
+      "sectionTitle": "Foundations & architecture"
+    },
+    {
+      "slug": "scaling-emergence-model-families-map",
+      "title": "Chapter map: Scaling, emergence & model families",
+      "tier": "MAP",
+      "section": "02-scaling-emergence-model-families",
+      "sectionTitle": "Scaling, emergence & model families"
+    },
+    {
+      "slug": "scaling-laws-emergence",
+      "order": "01",
+      "title": "Scaling Laws & Emergence — Plan a Run in FLOPs, Then Size the Model for the Tokens It Will Serve",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "02-scaling-emergence-model-families",
+      "sectionTitle": "Scaling, emergence & model families"
+    },
+    {
+      "slug": "moe-for-llms",
+      "order": "02",
+      "title": "MoE for LLMs — Memory Like the Total, Compute Like the Active, Bandwidth Somewhere Between",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "02-scaling-emergence-model-families",
+      "sectionTitle": "Scaling, emergence & model families"
+    },
+    {
+      "slug": "model-landscape",
+      "order": "03",
+      "title": "Model Landscape — How to Read a Model Listing Before You Pick One",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "02-scaling-emergence-model-families",
+      "sectionTitle": "Scaling, emergence & model families"
+    },
+    {
+      "slug": "multimodal-llms",
+      "order": "04",
+      "title": "Multimodal LLMs — An Image Becomes Tokens, and Tokens Are Billed",
+      "tier": "BREADTH",
+      "relevance": "Senior",
+      "section": "02-scaling-emergence-model-families",
+      "sectionTitle": "Scaling, emergence & model families"
+    },
+    {
+      "slug": "pretraining-map",
+      "title": "Chapter map: Pretraining",
+      "tier": "MAP",
+      "section": "03-pretraining",
+      "sectionTitle": "Pretraining"
+    },
+    {
+      "slug": "pretraining-objective-perplexity",
+      "order": "01",
+      "title": "Pretraining Objective & Perplexity — One Loss, Three Units, and Why Only One Compares Across Tokenizers",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "03-pretraining",
+      "sectionTitle": "Pretraining"
+    },
+    {
+      "slug": "data-pipeline-mixtures",
+      "order": "02",
+      "title": "Pretraining Data Pipeline & Mixtures — Most of the Web Is Thrown Away, and What's Kept Decides the Model",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "03-pretraining",
+      "sectionTitle": "Pretraining"
+    },
+    {
+      "slug": "training-run-engineering",
+      "order": "03",
+      "title": "Training-Run Engineering — A Weeks-Long Job That Fails Every Few Hours",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "03-pretraining",
+      "sectionTitle": "Pretraining"
+    },
+    {
+      "slug": "post-training-alignment-map",
+      "title": "Chapter map: Post-training & alignment",
+      "tier": "MAP",
+      "section": "04-post-training-alignment",
+      "sectionTitle": "Post-training & alignment"
+    },
+    {
+      "slug": "the-post-training-stack-overview",
+      "order": "01",
+      "title": "The Post-Training Stack — From a Base Model to an Assistant",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "04-post-training-alignment",
+      "sectionTitle": "Post-training & alignment"
+    },
+    {
+      "slug": "sft",
+      "order": "02",
+      "title": "Supervised Fine-Tuning — Instruction Tuning, Loss Masking, and Why Curation Beats Volume",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "04-post-training-alignment",
+      "sectionTitle": "Post-training & alignment"
+    },
+    {
+      "slug": "rlhf-and-why-it-is-unstable-and-expensive",
+      "order": "03",
+      "title": "RLHF — Reward Model, PPO and the KL Leash, and Why It Is Unstable and Expensive",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "04-post-training-alignment",
+      "sectionTitle": "Post-training & alignment"
+    },
+    {
+      "slug": "dpo",
+      "order": "04",
+      "title": "Direct Preference Optimization — Preference Tuning as a Classification Loss",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "04-post-training-alignment",
+      "sectionTitle": "Post-training & alignment"
+    },
+    {
+      "slug": "preference-optimization-variants",
+      "order": "05",
+      "title": "Preference-Optimization Variants — IPO, KTO, ORPO, SimPO and What Each Fixes in DPO",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "04-post-training-alignment",
+      "sectionTitle": "Post-training & alignment"
+    },
+    {
+      "slug": "rlaif-and-constitutional-ai",
+      "order": "06",
+      "title": "RLAIF and Constitutional AI — Preference Labels from a Model Following Written Principles",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "04-post-training-alignment",
+      "sectionTitle": "Post-training & alignment"
+    },
+    {
+      "slug": "reasoning-post-training",
+      "order": "07",
+      "title": "Reasoning Post-Training — RL on Verifiable Rewards, GRPO and the R1 Recipe",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "04-post-training-alignment",
+      "sectionTitle": "Post-training & alignment"
+    },
+    {
+      "slug": "reward-hacking-and-specification-gaming",
+      "order": "08",
+      "title": "Reward Hacking and Specification Gaming — When the Optimiser Finds the Proxy's Gaps",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "04-post-training-alignment",
+      "sectionTitle": "Post-training & alignment"
+    },
+    {
+      "slug": "alignment-concepts",
+      "order": "09",
+      "title": "Alignment Concepts — Helpful, Honest, Harmless; Sycophancy; Refusal and Over-Refusal",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "04-post-training-alignment",
+      "sectionTitle": "Post-training & alignment"
+    },
+    {
+      "slug": "catastrophic-forgetting-during-fine-tuning",
+      "order": "10",
+      "title": "Catastrophic Forgetting During Fine-Tuning — Why New Skills Cost Old Ones, and How to Limit It",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "04-post-training-alignment",
+      "sectionTitle": "Post-training & alignment"
+    },
+    {
+      "slug": "parameter-efficient-fine-tuning-map",
+      "title": "Chapter map: Parameter-efficient fine-tuning",
+      "tier": "MAP",
+      "section": "05-parameter-efficient-fine-tuning",
+      "sectionTitle": "Parameter-efficient fine-tuning"
+    },
+    {
+      "slug": "full-fine-tuning-vs-peft",
+      "order": "01",
+      "title": "Full Fine-Tuning vs PEFT — What You Train, What It Costs, When Each Is Justified",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "05-parameter-efficient-fine-tuning",
+      "sectionTitle": "Parameter-efficient fine-tuning"
+    },
+    {
+      "slug": "lora",
+      "order": "02",
+      "title": "LoRA — Low-Rank Adapters: the Update, the Knobs, and the Merge",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "05-parameter-efficient-fine-tuning",
+      "sectionTitle": "Parameter-efficient fine-tuning"
+    },
+    {
+      "slug": "qlora",
+      "order": "03",
+      "title": "QLoRA — LoRA on a 4-bit Base: NF4, Double Quantisation, Paged Optimisers",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "05-parameter-efficient-fine-tuning",
+      "sectionTitle": "Parameter-efficient fine-tuning"
+    },
+    {
+      "slug": "lora-serving",
+      "order": "04",
+      "title": "LoRA Serving — Merged Models vs Many Adapters on One Base",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "05-parameter-efficient-fine-tuning",
+      "sectionTitle": "Parameter-efficient fine-tuning"
+    },
+    {
+      "slug": "other-peft",
+      "order": "05",
+      "title": "Other PEFT — Prompt and Prefix Tuning, (IA)³, Bottleneck Adapters, DoRA",
+      "tier": "BREADTH",
+      "relevance": "Senior",
+      "section": "05-parameter-efficient-fine-tuning",
+      "sectionTitle": "Parameter-efficient fine-tuning"
+    },
+    {
+      "slug": "continued-pretraining-vs-instruction-tuning-vs-preference-tuning",
+      "order": "06",
+      "title": "Continued Pretraining vs Instruction Tuning vs Preference Tuning — Which Kind of Tuning for Which Gap",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "05-parameter-efficient-fine-tuning",
+      "sectionTitle": "Parameter-efficient fine-tuning"
+    },
+    {
+      "slug": "inference-decoding-map",
+      "title": "Chapter map: Inference & decoding",
+      "tier": "MAP",
+      "section": "06-inference-decoding",
+      "sectionTitle": "Inference & decoding"
+    },
+    {
+      "slug": "decoding-sampling",
+      "order": "01",
+      "title": "Decoding & Sampling — How a Logit Vector Becomes the Next Token",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "06-inference-decoding",
+      "sectionTitle": "Inference & decoding"
+    },
+    {
+      "slug": "structured-constrained-decoding",
+      "order": "02",
+      "title": "Structured & Constrained Decoding — Masking Every Token the Grammar Forbids",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "06-inference-decoding",
+      "sectionTitle": "Inference & decoding"
+    },
+    {
+      "slug": "logprobs",
+      "order": "03",
+      "title": "Logprobs — The Free Confidence Signal, and Why It Isn't Calibrated",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "06-inference-decoding",
+      "sectionTitle": "Inference & decoding"
+    },
+    {
+      "slug": "efficient-inference-serving-core-map",
+      "title": "Chapter map: Efficient inference & serving",
+      "tier": "MAP",
+      "section": "07-efficient-inference-serving-core",
+      "sectionTitle": "Efficient inference & serving"
+    },
+    {
+      "slug": "latency-metrics",
+      "order": "01",
+      "title": "LLM Latency Metrics — TTFT, TPOT, ITL, End-to-End and Their Tails",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "07-efficient-inference-serving-core",
+      "sectionTitle": "Efficient inference & serving"
+    },
+    {
+      "slug": "advanced-scheduling",
+      "order": "02",
+      "title": "Advanced Scheduling — Disaggregating Prefill and Decode onto Separate GPUs",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "07-efficient-inference-serving-core",
+      "sectionTitle": "Efficient inference & serving"
+    },
+    {
+      "slug": "capacity-throughput-math",
+      "order": "03",
+      "title": "Capacity & Throughput Math — Memory Budget, Tokens per Second, Cost per Token",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "07-efficient-inference-serving-core",
+      "sectionTitle": "Efficient inference & serving"
+    },
+    {
+      "slug": "autoscaling-llm-workloads",
+      "order": "04",
+      "title": "Autoscaling LLM Workloads — Server Signals, Cold Starts, Asymmetric Policies",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "07-efficient-inference-serving-core",
+      "sectionTitle": "Efficient inference & serving"
+    },
+    {
+      "slug": "long-context-memory-map",
+      "title": "Chapter map: Long context & memory",
+      "tier": "MAP",
+      "section": "08-long-context-memory",
+      "sectionTitle": "Long context & memory"
+    },
+    {
+      "slug": "context-extension",
+      "order": "01",
+      "title": "Context Extension — Remap Positions Into the Trained Range, Then Pay for It in Short-Context Quality",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "08-long-context-memory",
+      "sectionTitle": "Long context & memory"
+    },
+    {
+      "slug": "context-utilization",
+      "order": "02",
+      "title": "Context Utilization — Advertised Length vs Effective Length, and How Benchmarks Tell Them Apart",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "08-long-context-memory",
+      "sectionTitle": "Long context & memory"
+    },
+    {
+      "slug": "mamba-ssms-linear-attention",
+      "order": "03",
+      "title": "Mamba, SSMs and Linear Attention — A Fixed-Size State Instead of a Growing Cache",
+      "tier": "BREADTH",
+      "relevance": "Senior",
+      "section": "08-long-context-memory",
+      "sectionTitle": "Long context & memory"
+    },
+    {
+      "slug": "kv-cache-offloading-retrieval-augmented-context",
+      "order": "04",
+      "title": "KV Cache Offloading — When the Context Outgrows GPU Memory, Move the Cache, Not the Model",
+      "tier": "BREADTH",
+      "relevance": "Senior",
+      "section": "08-long-context-memory",
+      "sectionTitle": "Long context & memory"
+    },
+    {
+      "slug": "prompting-in-context-learning-map",
+      "title": "Chapter map: Prompting & in-context learning",
+      "tier": "MAP",
+      "section": "09-prompting-in-context-learning",
+      "sectionTitle": "Prompting & in-context learning"
+    },
+    {
+      "slug": "in-context-learning",
+      "order": "01",
+      "title": "In-Context Learning — Why a Frozen Model Learns a Task from Its Prompt",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "09-prompting-in-context-learning",
+      "sectionTitle": "Prompting & in-context learning"
+    },
+    {
+      "slug": "prompt-engineering",
+      "order": "02",
+      "title": "Prompt Engineering — A Pointer to the Prompt-Engineering Pillar",
+      "tier": "BREADTH",
+      "relevance": "Senior",
+      "section": "09-prompting-in-context-learning",
+      "sectionTitle": "Prompting & in-context learning"
+    },
+    {
+      "slug": "chain-of-thought",
+      "order": "03",
+      "title": "Chain-of-Thought — A Pointer to Prompt-Engineering's CoT Notes",
+      "tier": "BREADTH",
+      "relevance": "Senior",
+      "section": "09-prompting-in-context-learning",
+      "sectionTitle": "Prompting & in-context learning"
+    },
+    {
+      "slug": "self-consistency-least-to-most-decomposition",
+      "order": "04",
+      "title": "Self-Consistency, Least-to-Most & Decomposition — A Pointer to Prompt-Engineering",
+      "tier": "BREADTH",
+      "relevance": "Senior",
+      "section": "09-prompting-in-context-learning",
+      "sectionTitle": "Prompting & in-context learning"
+    },
+    {
+      "slug": "reasoning-models-test-time-compute",
+      "order": "05",
+      "title": "Reasoning Models & Test-Time Compute — Buying Accuracy With Output Tokens Instead of Parameters",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "09-prompting-in-context-learning",
+      "sectionTitle": "Prompting & in-context learning"
+    },
+    {
+      "slug": "prompt-versioning-management",
+      "order": "06",
+      "title": "Prompt Versioning & Management — A Pointer to Prompt Ops",
+      "tier": "BREADTH",
+      "relevance": "Senior",
+      "section": "09-prompting-in-context-learning",
+      "sectionTitle": "Prompting & in-context learning"
+    },
+    {
+      "slug": "evaluation-map",
+      "title": "Chapter map: Evaluation",
+      "tier": "MAP",
+      "section": "10-evaluation",
+      "sectionTitle": "Evaluation"
+    },
+    {
+      "slug": "why-llm-eval-is-hard",
+      "order": "01",
+      "title": "Why LLM Evaluation Is Hard — Open Outputs, Noisy Scores, Moving Targets",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "10-evaluation",
+      "sectionTitle": "Evaluation"
+    },
+    {
+      "slug": "benchmark-landscape",
+      "order": "02",
+      "title": "Benchmark Landscape — What Each Public Benchmark Measures, Saturation and Contamination",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "10-evaluation",
+      "sectionTitle": "Evaluation"
+    },
+    {
+      "slug": "llm-as-a-judge",
+      "order": "03",
+      "title": "LLM-as-a-Judge — A Scalable Grader That Must Be Validated Like an Instrument",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "10-evaluation",
+      "sectionTitle": "Evaluation"
+    },
+    {
+      "slug": "human-eval",
+      "order": "04",
+      "title": "Human Eval — Pairwise Preference, Arena Rankings and Rater Agreement",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "10-evaluation",
+      "sectionTitle": "Evaluation"
+    },
+    {
+      "slug": "task-specific-metrics",
+      "order": "05",
+      "title": "Task-Specific Metrics — Exact Match, Overlap Scores and pass@k",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "10-evaluation",
+      "sectionTitle": "Evaluation"
+    },
+    {
+      "slug": "production-eval",
+      "order": "06",
+      "title": "Production Eval — Offline Suites, Canaries, A/B Tests and Live Quality Monitoring",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "10-evaluation",
+      "sectionTitle": "Evaluation"
+    },
+    {
+      "slug": "evaluating-reasoning-factuality-instruction-following-separately",
+      "order": "07",
+      "title": "Evaluating Reasoning, Factuality and Instruction-Following Separately",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "10-evaluation",
+      "sectionTitle": "Evaluation"
+    },
+    {
+      "slug": "calibration-uncertainty",
+      "order": "08",
+      "title": "Calibration and Uncertainty — Does the Model's Confidence Mean Anything?",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "10-evaluation",
+      "sectionTitle": "Evaluation"
+    },
+    {
+      "slug": "red-teaming-adversarial-evaluation",
+      "order": "09",
+      "title": "Red-Teaming and Adversarial Evaluation — Finding the Failures Users Won't Report",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "10-evaluation",
+      "sectionTitle": "Evaluation"
+    },
+    {
+      "slug": "hallucination-safety-guardrails-map",
+      "title": "Chapter map: Hallucination, safety & guardrails",
+      "tier": "MAP",
+      "section": "11-hallucination-safety-guardrails",
+      "sectionTitle": "Hallucination, safety & guardrails"
+    },
+    {
+      "slug": "hallucination-causes-factuality-vs-faithfulness",
+      "order": "01",
+      "title": "Hallucination — Fluent Claims the Model Can't Back, and Which Reference They Break",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "11-hallucination-safety-guardrails",
+      "sectionTitle": "Hallucination, safety & guardrails"
+    },
+    {
+      "slug": "model-side-mitigations",
+      "order": "02",
+      "title": "Model-Side Hallucination Mitigations — Abstain, Resample, Verify, or Decode Differently",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "11-hallucination-safety-guardrails",
+      "sectionTitle": "Hallucination, safety & guardrails"
+    },
+    {
+      "slug": "guardrails",
+      "order": "03",
+      "title": "Guardrails — Checks You Own on What Goes Into the Model and What Comes Out",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "11-hallucination-safety-guardrails",
+      "sectionTitle": "Hallucination, safety & guardrails"
+    },
+    {
+      "slug": "prompt-injection-indirect-injection",
+      "order": "04",
+      "title": "Prompt Injection — Why the Model Can't Tell Your Instructions From Someone Else's Text",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "11-hallucination-safety-guardrails",
+      "sectionTitle": "Hallucination, safety & guardrails"
+    },
+    {
+      "slug": "jailbreaks-defenses",
+      "order": "05",
+      "title": "Jailbreaks — Why Safety Training Gives Way, and What Holds When It Does",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "11-hallucination-safety-guardrails",
+      "sectionTitle": "Hallucination, safety & guardrails"
+    },
+    {
+      "slug": "content-moderation-pipelines-policy-enforcement",
+      "order": "06",
+      "title": "Content Moderation Pipelines — Two Thresholds, a Review Band, and a Loop That Retunes Them",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "11-hallucination-safety-guardrails",
+      "sectionTitle": "Hallucination, safety & guardrails"
+    },
+    {
+      "slug": "privacy-memorization-pii-extraction-data-governance",
+      "order": "07",
+      "title": "Privacy — What the Weights Memorise, What Your Logs Keep, and Where Each Is Controlled",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "11-hallucination-safety-guardrails",
+      "sectionTitle": "Hallucination, safety & guardrails"
+    },
+    {
+      "slug": "llmops-production-systems-architect-lens-map",
+      "title": "Chapter map: LLMOps & production systems",
+      "tier": "MAP",
+      "section": "12-llmops-production-systems-architect-lens",
+      "sectionTitle": "LLMOps & production systems"
+    },
+    {
+      "slug": "llm-application-architecture",
+      "order": "01",
+      "title": "LLM Application Architecture — One Gateway, the Cheapest Check First, a Next Step for Every Failure",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "12-llmops-production-systems-architect-lens",
+      "sectionTitle": "LLMOps & production systems"
+    },
+    {
+      "slug": "model-routing",
+      "order": "02",
+      "title": "Model Routing — Guess the Difficulty Before the Call, or Check the Answer After It",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "12-llmops-production-systems-architect-lens",
+      "sectionTitle": "LLMOps & production systems"
+    },
+    {
+      "slug": "cost-optimization",
+      "order": "03",
+      "title": "LLM Cost Optimisation — Attribute the Bill First, Then Pull the Lever on the Biggest Share",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "12-llmops-production-systems-architect-lens",
+      "sectionTitle": "LLMOps & production systems"
+    },
+    {
+      "slug": "observability",
+      "order": "04",
+      "title": "LLM Observability — One Span per Call, Three Kinds of Signal, and Sampling That Keeps the Failures",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "12-llmops-production-systems-architect-lens",
+      "sectionTitle": "LLMOps & production systems"
+    },
+    {
+      "slug": "rate-limiting-quota-api-level-multi-tenancy",
+      "order": "05",
+      "title": "Rate Limiting & Quotas — Your Tenants Share the Provider's Token Bucket",
+      "tier": "BREADTH",
+      "relevance": "Senior",
+      "section": "12-llmops-production-systems-architect-lens",
+      "sectionTitle": "LLMOps & production systems"
+    },
+    {
+      "slug": "self-hosted-vs-api-build-vs-buy",
+      "order": "06",
+      "title": "Self-Hosted vs API — The GPU Is the Small Part; Utilisation and People Decide",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "12-llmops-production-systems-architect-lens",
+      "sectionTitle": "LLMOps & production systems"
+    },
+    {
+      "slug": "versioning-rollout",
+      "order": "07",
+      "title": "Versioning & Rollout — Pin the Model Like a Dependency, Then Earn Each Traffic Step",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "12-llmops-production-systems-architect-lens",
+      "sectionTitle": "LLMOps & production systems"
+    },
+    {
+      "slug": "failure-modes-resilience",
+      "order": "08",
+      "title": "Failure Modes & Resilience — Fail Fast on a Sick Provider, Retry Inside a Budget, Fail Over to a Model You Evaluated",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "12-llmops-production-systems-architect-lens",
+      "sectionTitle": "LLMOps & production systems"
+    },
+    {
+      "slug": "evals-practice-map",
+      "title": "Chapter map: Evals practice",
+      "tier": "MAP",
+      "section": "13-evals-practice",
+      "sectionTitle": "Evals practice"
+    },
+    {
+      "slug": "eval-driven-development-eddops",
+      "order": "01",
+      "title": "Eval-Driven Development and EDDOps — Write the Eval First, Keep It Alive in Production",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "13-evals-practice",
+      "sectionTitle": "Evals practice"
+    },
+    {
+      "slug": "reliability-metrics-passk-vs-passk",
+      "order": "02",
+      "title": "Reliability Metrics — pass@k vs pass^k",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "13-evals-practice",
+      "sectionTitle": "Evals practice"
+    },
+    {
+      "slug": "statistical-rigor-in-evals-error-bars-paired-tests",
+      "order": "03",
+      "title": "Statistical Rigour in Evals — Error Bars, Paired Tests, Clusters and Multiple Comparisons",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "13-evals-practice",
+      "sectionTitle": "Evals practice"
+    },
+    {
+      "slug": "cost-latency-token-budget-as-eval-axes",
+      "order": "04",
+      "title": "Cost, Latency and Token Budget as Eval Axes",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "13-evals-practice",
+      "sectionTitle": "Evals practice"
+    },
+    {
+      "slug": "evals-in-ci-gating-thresholds-flaky-evals",
+      "order": "05",
+      "title": "Evals in CI — Gate Tiers, Thresholds and Flaky Evals",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "13-evals-practice",
+      "sectionTitle": "Evals practice"
+    },
+    {
+      "slug": "harness-engineering-agent-model-harness",
+      "order": "06",
+      "title": "Harness Engineering — Agent = Model + Harness, and Evals as Its Sensors",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "13-evals-practice",
+      "sectionTitle": "Evals practice"
+    },
+    {
+      "slug": "agent-trajectory-evals-scope-stub",
+      "order": "07",
+      "title": "Agent and Trajectory Evals — Pointer to the Agentic Pillar",
+      "tier": "BREADTH",
+      "relevance": "Senior",
+      "section": "13-evals-practice",
+      "sectionTitle": "Evals practice"
+    }
+  ],
   "python": [
     {
       "slug": "data-model-object-semantics-map",

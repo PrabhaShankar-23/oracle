@@ -251,6 +251,7 @@ export type Manifest = {
   voice: (NoteSummary & { category?: string })[]
   python: NoteSummary[]
   promptEngineering: NoteSummary[]
+  llmProduction: NoteSummary[]
 }
 
 /** The row a note contributes to the manifest: enough for nav, search and the page header. */
@@ -508,6 +509,13 @@ export type PythonChapter = {
 
 /** One prompt-engineering note: the same series shape, from `05-AI-ML/08-Prompt-engineering`. */
 export type PromptChapter = {
+  id: string
+  title: string
+  notes: AgenticDecision[]
+}
+
+/** One LLM-production note: the same series shape, from `05-AI-ML/05-LLM-Production`. */
+export type LlmChapter = {
   id: string
   title: string
   notes: AgenticDecision[]

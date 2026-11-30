@@ -1857,6 +1857,38 @@ const ingestPrompt = () =>
     strictRefs: true,
   })
 
+/* ---------------- LLM production (05-AI-ML/05-LLM-Production) ---------------- */
+
+const LLM_DIR = '05-AI-ML/05-LLM-Production'
+const LLM_ROUTE = '/ai-ml/llm-production'
+const LLM_CHAPTERS = {
+  '01-Foundations & Architecture': 'Foundations & architecture',
+  '02-Scaling-Emergence& Model Families': 'Scaling, emergence & model families',
+  '03-Pretraining': 'Pretraining',
+  '04-Post-Training& Alignment': 'Post-training & alignment',
+  '05-Parameter-Efficient fine-tuning': 'Parameter-efficient fine-tuning',
+  '06-Inference & Decoding': 'Inference & decoding',
+  '07-Efficient Inference & Serving (core)': 'Efficient inference & serving',
+  '08-Long Context & Memory': 'Long context & memory',
+  '09-Prompting & In-context Learning': 'Prompting & in-context learning',
+  '10-Evaluation': 'Evaluation',
+  '11-Hallucination, Safety & Guardrails': 'Hallucination, safety & guardrails',
+  '12-LLMops & Production Systems (architect lens)': 'LLMOps & production systems',
+  '13-Evals-Practice': 'Evals practice',
+}
+
+const ingestLlm = () =>
+  ingestNoteSeries({
+    dir: LLM_DIR,
+    chapters: LLM_CHAPTERS,
+    route: LLM_ROUTE,
+    header: 'AI Topic',
+    prefix: 'llm',
+    mapHeader: 'Chapter Map',
+    chapterId: slugify,
+    strictRefs: true,
+  })
+
 async function ingestAgenticDecisions() {
   const { readdir } = await import('node:fs/promises')
   const parsed = []
@@ -1940,7 +1972,7 @@ async function ingestAgenticDecisions() {
 
 /* ---------------- Manifest (nav + search, kept small for the main bundle) ---------------- */
 
-async function writeManifest(dsa, caseStudies, webrtc, utils, aiSystems, gameDay, agentic, networking, voice, python, prompt, practice, aiCoding, pythonDocs, lld, sdDocs) {
+async function writeManifest(dsa, caseStudies, webrtc, utils, aiSystems, gameDay, agentic, networking, voice, python, prompt, llm, practice, aiCoding, pythonDocs, lld, sdDocs) {
   const practiceProblems = practice.families.flatMap((f) => f.groups.flatMap((g) => g.problems))
   await write('manifest.json', {
     dsaPractice: { total: practiceProblems.length, l1: practiceProblems.filter((p) => p.l1).length },
@@ -2015,6 +2047,17 @@ async function writeManifest(dsa, caseStudies, webrtc, utils, aiSystems, gameDay
         sectionTitle: ch.title,
       })),
     ),
+    llmProduction: llm.flatMap((ch) =>
+      ch.notes.map((n) => ({
+        slug: n.slug,
+        order: n.order,
+        title: n.title,
+        tier: n.tier,
+        relevance: n.relevance,
+        section: ch.id,
+        sectionTitle: ch.title,
+      })),
+    ),
     python: python.flatMap((ch) =>
       ch.notes.map((n) => ({
         slug: n.slug,
@@ -2073,6 +2116,7 @@ const networking = await ingestNetworking()
 const voice = await ingestVoice()
 const python = await ingestPython()
 const prompt = await ingestPrompt()
+const llm = await ingestLlm()
 const dsa = await ingestColdRecall()
 await writeManifest(
   dsa,
@@ -2086,6 +2130,7 @@ await writeManifest(
   voice,
   python,
   prompt,
+  llm,
   await ingestPractice(dsa),
   await ingestAiCodingDocs(),
   await ingestPythonDocs(),
