@@ -4,17 +4,16 @@ import Button from '@mui/material/Button'
 import Chip from '@mui/material/Chip'
 import Drawer from '@mui/material/Drawer'
 import Stack from '@mui/material/Stack'
-import useMediaQuery from '@mui/material/useMediaQuery'
-import { useTheme } from '@mui/material/styles'
 import { useEffect, useState } from 'react'
 import { useLocation, useParams } from 'react-router'
 import type { AgenticDecision, DecisionTier, NoteSummary } from '../../content/types'
-import { HEADER_HEIGHT, READING_MAX_WIDTH } from '../../theme/theme'
+import { HEADER_HEIGHT } from '../../theme/theme'
 import NotFoundPage from '../../pages/NotFoundPage'
 import HtmlContent from './HtmlContent'
 import PageContainer from './PageContainer'
 import PageHeader from './PageHeader'
 import TableOfContents from './TableOfContents'
+import { useTocRail } from '../../hooks/useTocRail'
 
 const TIER_COLOR: Record<DecisionTier, 'error' | 'warning' | 'success' | 'info'> = {
   CORE: 'error',
@@ -46,8 +45,7 @@ type Props = {
 export default function NotePage({ index, chunks, chunkKey, crumbs, relevanceLabel }: Props) {
   const { slug = '' } = useParams()
   const { pathname } = useLocation()
-  const theme = useTheme()
-  const desktop = useMediaQuery(theme.breakpoints.up('lg'))
+  const { measure: tocMeasure, rail: tocRail, columns: tocColumns, gap: tocGap } = useTocRail()
   // Keyed by slug so navigating between notes drops the previous payload during render,
   // rather than flashing the old note while the next chunk loads.
   const [loaded, setLoaded] = useState<{ slug: string; note: AgenticDecision | null }>({ slug: '', note: null })
@@ -90,7 +88,7 @@ export default function NotePage({ index, chunks, chunkKey, crumbs, relevanceLab
           <Chip size="small" label={summary.tier} color={TIER_COLOR[summary.tier]} />
           {summary.relevance && <Chip size="small" variant="outlined" label={`${summary.relevance} ${relevanceLabel}`} />}
           {note?.created && <Chip size="small" variant="outlined" label={note.created} />}
-          {!desktop && hasToc && (
+          {!tocRail && hasToc && (
             <Button size="small" variant="outlined" startIcon={<TocIcon />} onClick={() => setTocOpen(true)} sx={{ minHeight: 44 }}>
               Contents
             </Button>
@@ -99,16 +97,17 @@ export default function NotePage({ index, chunks, chunkKey, crumbs, relevanceLab
       </PageHeader>
 
       <Box
+        ref={tocMeasure}
         sx={{
           display: 'grid',
-          gridTemplateColumns: { xs: 'minmax(0, 1fr)', lg: `minmax(0, ${READING_MAX_WIDTH}px) 280px` },
-          gap: 6,
+          gridTemplateColumns: tocColumns,
+          gap: tocGap,
           justifyContent: 'space-between',
         }}
       >
         <Box sx={{ minWidth: 0 }}>{note && <HtmlContent html={note.html} />}</Box>
 
-        {desktop && hasToc && (
+        {tocRail && hasToc && (
           <Box
             component="aside"
             sx={{
@@ -124,7 +123,7 @@ export default function NotePage({ index, chunks, chunkKey, crumbs, relevanceLab
         )}
       </Box>
 
-      {!desktop && note && (
+      {!tocRail && note && (
         <Drawer
           anchor="right"
           open={tocOpen}

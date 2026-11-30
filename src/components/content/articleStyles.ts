@@ -1,5 +1,6 @@
 import type { SxProps, Theme } from '@mui/material/styles'
 import { FONT_MONO } from '../../theme/theme'
+import { htmlTableStyles } from './tableStyles'
 
 /** Typography and component styles for vault HTML, expressed in theme tokens. */
 export const articleStyles: SxProps<Theme> = (t) => {
@@ -114,34 +115,8 @@ export const articleStyles: SxProps<Theme> = (t) => {
     '& .hljs-title, & .hljs-title.function_, & .hljs-title.class_': { color: v.warning.main },
     '& .hljs-meta, & .hljs-attr, & .hljs-variable': { color: v.secondary.main },
 
-    // Tables — scroll horizontally inside their wrapper on narrow screens
-    '& .table-scroll': {
-      my: 2.5,
-      overflowX: 'auto',
-      borderRadius: 1,
-      border: `1px solid ${v.surface.outlineVariant}`,
-      WebkitOverflowScrolling: 'touch',
-    },
-    '& table': {
-      width: '100%',
-      borderCollapse: 'collapse',
-      fontSize: '0.875rem',
-      lineHeight: 1.5,
-    },
-    '& th': {
-      textAlign: 'left',
-      fontWeight: 600,
-      backgroundColor: v.surface.container,
-      whiteSpace: 'nowrap',
-    },
-    '& th, & td': {
-      px: 1.5,
-      py: 1,
-      verticalAlign: 'top',
-      borderBottom: `1px solid ${v.surface.outlineVariant}`,
-      minWidth: { xs: 140, sm: 'auto' },
-    },
-    '& tr:last-child td': { borderBottom: 0 },
+    // Tables — one look site-wide (tableStyles.ts); scroll sideways inside their wrapper on narrow screens
+    ...htmlTableStyles(t),
 
     // Recall tables: optional practice mode
     '&.hide-recall .recall-tbl td:last-child': {

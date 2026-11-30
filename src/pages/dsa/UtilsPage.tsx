@@ -15,8 +15,6 @@ import TextField from '@mui/material/TextField'
 import ToggleButton from '@mui/material/ToggleButton'
 import ToggleButtonGroup from '@mui/material/ToggleButtonGroup'
 import Typography from '@mui/material/Typography'
-import useMediaQuery from '@mui/material/useMediaQuery'
-import { useTheme } from '@mui/material/styles'
 import { memo, useDeferredValue, useEffect, useMemo, useState, type MouseEvent } from 'react'
 import { useLocation, useNavigate } from 'react-router'
 import HtmlContent from '../../components/content/HtmlContent'
@@ -26,6 +24,7 @@ import TableOfContents from '../../components/content/TableOfContents'
 import type { UtilsHelper, UtilsLang, UtilsToolkit } from '../../content/types'
 import { codeBlockHtml } from '../../lib/codeHtml'
 import { FONT_MONO, HEADER_HEIGHT, READING_MAX_WIDTH } from '../../theme/theme'
+import { useTocRail } from '../../hooks/useTocRail'
 
 const LANGS: Record<UtilsLang, { label: string; path: string }> = {
   python: { label: 'Python', path: '/dsa/python-utils' },
@@ -38,8 +37,7 @@ type Props = { toolkit: UtilsToolkit }
 
 /** A DSA helper toolkit (py_dsa_utils / JavaDsaUtils): syntax sheet, imports and helper snippets with a filter. */
 export default function UtilsPage({ toolkit }: Props) {
-  const theme = useTheme()
-  const desktop = useMediaQuery(theme.breakpoints.up('lg'))
+  const { measure: tocMeasure, rail: tocRail, columns: tocColumns, gap: tocGap } = useTocRail()
   const navigate = useNavigate()
   const { hash } = useLocation()
   const [query, setQuery] = useState('')
@@ -150,7 +148,7 @@ export default function UtilsPage({ toolkit }: Props) {
           />
           <Stack direction="row" spacing={1} sx={{ alignItems: 'center', justifyContent: 'space-between', flexShrink: 0 }}>
             <Chip label={`${shown} / ${total} helpers`} size="small" color={term ? 'primary' : 'default'} />
-            {!desktop && (
+            {!tocRail && (
               <Button variant="outlined" startIcon={<TocIcon />} onClick={() => setTocOpen(true)}>
                 Contents
               </Button>
@@ -160,10 +158,11 @@ export default function UtilsPage({ toolkit }: Props) {
       </Paper>
 
       <Box
+        ref={tocMeasure}
         sx={{
           display: 'grid',
-          gridTemplateColumns: { xs: 'minmax(0, 1fr)', lg: `minmax(0, ${READING_MAX_WIDTH}px) 280px` },
-          gap: 6,
+          gridTemplateColumns: tocColumns,
+          gap: tocGap,
           justifyContent: 'space-between',
         }}
       >
@@ -235,7 +234,7 @@ export default function UtilsPage({ toolkit }: Props) {
           ))}
         </Box>
 
-        {desktop && (
+        {tocRail && (
           <Box
             component="aside"
             sx={{
@@ -251,7 +250,7 @@ export default function UtilsPage({ toolkit }: Props) {
         )}
       </Box>
 
-      {!desktop && (
+      {!tocRail && (
         <Drawer
           anchor="right"
           open={tocOpen}

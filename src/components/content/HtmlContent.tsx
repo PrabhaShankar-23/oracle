@@ -30,11 +30,20 @@ function HtmlContent({ html, hideRecallAnswers = false, sx }: Props) {
     if (!root) return
 
     root.querySelectorAll('table').forEach((table) => {
+      // Header cells name their column for screen readers.
+      table.querySelectorAll('thead th').forEach((th) => th.setAttribute('scope', 'col'))
       if (table.parentElement?.classList.contains('table-scroll')) return
       const wrap = document.createElement('div')
       wrap.className = 'table-scroll'
       table.replaceWith(wrap)
       wrap.appendChild(table)
+      // A table wider than its column scrolls: make that region reachable and named for keyboard users.
+      if (wrap.scrollWidth > wrap.clientWidth + 1) {
+        wrap.tabIndex = 0
+        wrap.setAttribute('role', 'region')
+        const head = [...table.querySelectorAll('thead th')].map((th) => th.textContent?.trim()).filter(Boolean)
+        wrap.setAttribute('aria-label', head.length ? `Table: ${head.join(', ')}` : 'Table')
+      }
     })
 
     root.querySelectorAll('pre').forEach((pre) => {

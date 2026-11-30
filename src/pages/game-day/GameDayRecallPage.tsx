@@ -12,8 +12,6 @@ import Drawer from '@mui/material/Drawer'
 import Paper from '@mui/material/Paper'
 import Stack from '@mui/material/Stack'
 import Typography from '@mui/material/Typography'
-import useMediaQuery from '@mui/material/useMediaQuery'
-import { useTheme } from '@mui/material/styles'
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { useParams } from 'react-router'
 import HtmlContent from '../../components/content/HtmlContent'
@@ -22,9 +20,10 @@ import PageHeader from '../../components/content/PageHeader'
 import TableOfContents from '../../components/content/TableOfContents'
 import { manifest } from '../../content/sections'
 import type { GameDayMark, GameDayQuestion, GameDayTopic } from '../../content/types'
-import { HEADER_HEIGHT, READING_MAX_WIDTH } from '../../theme/theme'
+import { HEADER_HEIGHT } from '../../theme/theme'
 import NotFoundPage from '../NotFoundPage'
 import ModelAnswer from './ModelAnswer'
+import { useTocRail } from '../../hooks/useTocRail'
 
 // Vite turns this into one lazy chunk per topic, so a page loads only its own questions.
 const TOPICS = import.meta.glob<{ default: GameDayTopic }>('../../content/generated/game-day-*.json')
@@ -45,8 +44,7 @@ const MARK_ICON: Record<GameDayMark, ReactElement> = {
 
 export default function GameDayRecallPage() {
   const { slug = '' } = useParams()
-  const theme = useTheme()
-  const desktop = useMediaQuery(theme.breakpoints.up('lg'))
+  const { measure: tocMeasure, rail: tocRail, columns: tocColumns, gap: tocGap } = useTocRail()
   const [topic, setTopic] = useState<GameDayTopic | null>(null)
   const [tocOpen, setTocOpen] = useState(false)
   const [allOpen, setAllOpen] = useState<boolean | null>(null)
@@ -112,7 +110,7 @@ export default function GameDayRecallPage() {
         >
           {allOpen ? 'Collapse all' : 'Expand all'}
         </Button>
-        {!desktop && (
+        {!tocRail && (
           <Button size="small" variant="outlined" startIcon={<TocIcon />} onClick={() => setTocOpen(true)} sx={{ minHeight: 44 }}>
             Bands
           </Button>
@@ -120,10 +118,11 @@ export default function GameDayRecallPage() {
       </Stack>
 
       <Box
+        ref={tocMeasure}
         sx={{
           display: 'grid',
-          gridTemplateColumns: { xs: 'minmax(0, 1fr)', lg: `minmax(0, ${READING_MAX_WIDTH}px) 280px` },
-          gap: 6,
+          gridTemplateColumns: tocColumns,
+          gap: tocGap,
           justifyContent: 'space-between',
         }}
       >
@@ -147,7 +146,7 @@ export default function GameDayRecallPage() {
           ))}
         </Box>
 
-        {desktop && (
+        {tocRail && (
           <Box
             component="aside"
             sx={{
@@ -163,7 +162,7 @@ export default function GameDayRecallPage() {
         )}
       </Box>
 
-      {!desktop && (
+      {!tocRail && (
         <Drawer
           anchor="right"
           open={tocOpen}

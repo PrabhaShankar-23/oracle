@@ -2,15 +2,14 @@ import TocIcon from '@mui/icons-material/Toc'
 import Box from '@mui/material/Box'
 import Button from '@mui/material/Button'
 import Drawer from '@mui/material/Drawer'
-import useMediaQuery from '@mui/material/useMediaQuery'
-import { useTheme } from '@mui/material/styles'
 import { useState, type ReactNode, type Ref } from 'react'
 import type { Heading, VaultDoc } from '../../content/types'
-import { HEADER_HEIGHT, READING_MAX_WIDTH } from '../../theme/theme'
+import { HEADER_HEIGHT } from '../../theme/theme'
 import HtmlContent from './HtmlContent'
 import PageContainer from './PageContainer'
 import PageHeader from './PageHeader'
 import TableOfContents from './TableOfContents'
+import { useTocRail } from '../../hooks/useTocRail'
 
 type Props = {
   crumbs: { label: string; to?: string }[]
@@ -28,14 +27,13 @@ type Props = {
 
 /** A vault prose note as an article: meta box, body, and a contents rail (a drawer below `lg`). */
 export default function VaultDocArticle({ crumbs, title, subtitle, headings, doc, toolbar, bodyRef }: Props) {
-  const theme = useTheme()
-  const desktop = useMediaQuery(theme.breakpoints.up('lg'))
+  const { measure: tocMeasure, rail: tocRail, columns: tocColumns, gap: tocGap } = useTocRail()
   const [tocOpen, setTocOpen] = useState(false)
 
   return (
     <PageContainer>
       <PageHeader crumbs={crumbs} title={title} subtitle={subtitle}>
-        {!desktop && headings.length > 1 && (
+        {!tocRail && headings.length > 1 && (
           <Button variant="outlined" startIcon={<TocIcon />} onClick={() => setTocOpen(true)} sx={{ minHeight: 44 }}>
             Contents
           </Button>
@@ -43,10 +41,11 @@ export default function VaultDocArticle({ crumbs, title, subtitle, headings, doc
       </PageHeader>
 
       <Box
+        ref={tocMeasure}
         sx={{
           display: 'grid',
-          gridTemplateColumns: { xs: 'minmax(0, 1fr)', lg: `minmax(0, ${READING_MAX_WIDTH}px) 280px` },
-          gap: 6,
+          gridTemplateColumns: tocColumns,
+          gap: tocGap,
           justifyContent: 'space-between',
         }}
       >
@@ -76,7 +75,7 @@ export default function VaultDocArticle({ crumbs, title, subtitle, headings, doc
           </Box>
         </Box>
 
-        {desktop && headings.length > 1 && (
+        {tocRail && headings.length > 1 && (
           <Box
             component="aside"
             sx={{
@@ -92,7 +91,7 @@ export default function VaultDocArticle({ crumbs, title, subtitle, headings, doc
         )}
       </Box>
 
-      {!desktop && (
+      {!tocRail && (
         <Drawer
           anchor="right"
           open={tocOpen}

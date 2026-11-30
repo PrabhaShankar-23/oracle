@@ -4,8 +4,6 @@ import Button from '@mui/material/Button'
 import Drawer from '@mui/material/Drawer'
 import Stack from '@mui/material/Stack'
 import Typography from '@mui/material/Typography'
-import useMediaQuery from '@mui/material/useMediaQuery'
-import { useTheme } from '@mui/material/styles'
 import { useState } from 'react'
 import { useParams } from 'react-router'
 import HtmlContent from '../../components/content/HtmlContent'
@@ -16,6 +14,7 @@ import data from '../../content/generated/ai-systems.json'
 import type { AiSystems } from '../../content/types'
 import { HEADER_HEIGHT, READING_MAX_WIDTH } from '../../theme/theme'
 import NotFoundPage from '../NotFoundPage'
+import { useTocRail } from '../../hooks/useTocRail'
 
 const { docs } = data as AiSystems
 
@@ -24,8 +23,7 @@ const Html = ({ html }: { html: string }) => <span dangerouslySetInnerHTML={{ __
 /** A vault Markdown note from 01-System Design/06-ai-systems. */
 export default function AiSystemsPage() {
   const { slug } = useParams()
-  const theme = useTheme()
-  const desktop = useMediaQuery(theme.breakpoints.up('lg'))
+  const { measure: tocMeasure, rail: tocRail, columns: tocColumns, gap: tocGap } = useTocRail()
   const [tocOpen, setTocOpen] = useState(false)
 
   const doc = docs.find((d) => d.slug === slug)
@@ -53,17 +51,18 @@ export default function AiSystemsPage() {
         </Stack>
       </PageHeader>
 
-      {!desktop && (
+      {!tocRail && (
         <Button variant="outlined" startIcon={<TocIcon />} onClick={() => setTocOpen(true)} sx={{ mb: 2 }}>
           Contents
         </Button>
       )}
 
       <Box
+        ref={tocMeasure}
         sx={{
           display: 'grid',
-          gridTemplateColumns: { xs: 'minmax(0, 1fr)', lg: `minmax(0, ${READING_MAX_WIDTH}px) 280px` },
-          gap: 6,
+          gridTemplateColumns: tocColumns,
+          gap: tocGap,
           justifyContent: 'space-between',
         }}
       >
@@ -71,7 +70,7 @@ export default function AiSystemsPage() {
           <HtmlContent html={doc.html} />
         </Box>
 
-        {desktop && (
+        {tocRail && (
           <Box
             component="aside"
             sx={{
@@ -87,7 +86,7 @@ export default function AiSystemsPage() {
         )}
       </Box>
 
-      {!desktop && (
+      {!tocRail && (
         <Drawer
           anchor="right"
           open={tocOpen}

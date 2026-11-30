@@ -52,8 +52,13 @@ const TAG_COLOR: Record<GameDayFollowUpTag, 'primary' | 'warning' | 'secondary' 
 
 const Html = ({ html }: { html: string }) => <span dangerouslySetInnerHTML={{ __html: html }} />
 
+// Answers are read end to end (600–1,800 words): a touch above body2, with looser leading.
 const bodySx: SxProps<Theme> = {
   typography: 'body2',
+  fontSize: '0.9375rem',
+  lineHeight: 1.65,
+  '& p': { my: 1.25 },
+  '& li': { my: 0.375 },
   '& > :first-of-type': { mt: 0 },
   '& > :last-child': { mb: 0 },
   '& ul, & ol': { pl: 2.5 },
@@ -246,11 +251,15 @@ function AnswerBody({ answer: a }: { answer: GameDayModelAnswer }) {
       </Stack>
 
       <SectionHeading icon={<QuizOutlined />}>Follow-ups they'll fire</SectionHeading>
-      <Stack spacing={2}>
-        {a.followUps.map((f) => (
-          <Box component="section" key={f.number} sx={{ minWidth: 0 }}>
+      <Stack spacing={2.5}>
+        {a.followUps.map((f, i) => (
+          <Box
+            component="section"
+            key={f.number}
+            sx={(t) => ({ minWidth: 0, ...(i > 0 && { pt: 2.5, borderTop: `1px solid ${t.vars.palette.divider}` }) })}
+          >
             <Stack direction="row" spacing={1} useFlexGap sx={{ alignItems: 'flex-start', mb: 0.5 }}>
-              <Typography component="h5" variant="body2" sx={{ fontWeight: 700, flex: 1, minWidth: 0, overflowWrap: 'anywhere' }}>
+              <Typography component="h5" variant="subtitle1" sx={{ fontWeight: 700, lineHeight: 1.4, flex: 1, minWidth: 0, overflowWrap: 'anywhere' }}>
                 F{f.number} · <Html html={f.question} />
               </Typography>
               <Chip

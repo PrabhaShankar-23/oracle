@@ -12,8 +12,6 @@ import MenuItem from '@mui/material/MenuItem'
 import Select from '@mui/material/Select'
 import Stack from '@mui/material/Stack'
 import Switch from '@mui/material/Switch'
-import useMediaQuery from '@mui/material/useMediaQuery'
-import { useTheme } from '@mui/material/styles'
 import { useState } from 'react'
 import { Link, useNavigate, useParams } from 'react-router'
 import HtmlContent from '../../components/content/HtmlContent'
@@ -23,16 +21,16 @@ import TableOfContents from '../../components/content/TableOfContents'
 import data from '../../content/generated/case-studies.json'
 import { shortTitle } from '../../content/titles'
 import type { CaseStudies } from '../../content/types'
-import { HEADER_HEIGHT, READING_MAX_WIDTH } from '../../theme/theme'
+import { HEADER_HEIGHT } from '../../theme/theme'
 import NotFoundPage from '../NotFoundPage'
+import { useTocRail } from '../../hooks/useTocRail'
 
 const { studies } = data as CaseStudies
 
 export default function CaseStudyPage() {
   const { slug } = useParams()
   const navigate = useNavigate()
-  const theme = useTheme()
-  const desktop = useMediaQuery(theme.breakpoints.up('lg'))
+  const { measure: tocMeasure, rail: tocRail, columns: tocColumns, gap: tocGap } = useTocRail()
   const [tocOpen, setTocOpen] = useState(false)
   const [hideAnswers, setHideAnswers] = useState(false)
 
@@ -94,7 +92,7 @@ export default function CaseStudyPage() {
           ) : (
             <span />
           )}
-          {!desktop && (
+          {!tocRail && (
             <Button variant="outlined" startIcon={<TocIcon />} onClick={() => setTocOpen(true)}>
               Contents
             </Button>
@@ -102,7 +100,7 @@ export default function CaseStudyPage() {
         </Stack>
       </Stack>
 
-      <Box sx={{ display: 'grid', gridTemplateColumns: { xs: 'minmax(0, 1fr)', lg: `minmax(0, ${READING_MAX_WIDTH}px) 280px` }, gap: 6, justifyContent: 'space-between' }}>
+      <Box ref={tocMeasure} sx={{ display: 'grid', gridTemplateColumns: tocColumns, gap: tocGap, justifyContent: 'space-between' }}>
         <Box component="article" sx={{ minWidth: 0 }}>
           <HtmlContent html={study.html} hideRecallAnswers={hideAnswers} />
 
@@ -122,14 +120,14 @@ export default function CaseStudyPage() {
           </Stack>
         </Box>
 
-        {desktop && (
+        {tocRail && (
           <Box component="aside" sx={{ position: 'sticky', top: HEADER_HEIGHT + 16, alignSelf: 'start', maxHeight: `calc(100dvh - ${HEADER_HEIGHT + 32}px)`, overflowY: 'auto' }}>
             <TableOfContents headings={study.headings} />
           </Box>
         )}
       </Box>
 
-      {!desktop && (
+      {!tocRail && (
         <Drawer
           anchor="right"
           open={tocOpen}

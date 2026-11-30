@@ -21,7 +21,7 @@ export default function TableOfContents({ headings, onNavigate }: Props) {
 
   return (
     <nav aria-label="On this page">
-      <Typography variant="overline" color="text.secondary" sx={{ px: 2, display: 'block' }}>
+      <Typography variant="overline" color="text.secondary" sx={{ px: 1.5, display: 'block', lineHeight: 2 }}>
         On this page
       </Typography>
       <List dense disablePadding>
@@ -33,11 +33,12 @@ export default function TableOfContents({ headings, onNavigate }: Props) {
               navigate({ hash: h.id }, { replace: true })
               onNavigate?.()
             }}
-            sx={{ minHeight: 36, py: 0.25, pl: h.level === 3 ? 4 : 2, borderRadius: 1 }}
+            sx={{ minHeight: 30, py: 0.5, pl: h.level === 3 ? 3 : 1.5, pr: 1, borderRadius: 1 }}
           >
             <ListItemText
               primary={clean(h.text)}
-              slotProps={{ primary: { variant: 'body2', sx: { fontSize: h.level === 3 ? '0.8125rem' : undefined } } }}
+              sx={{ my: 0 }}
+              slotProps={{ primary: { variant: 'body2', sx: { fontSize: h.level === 3 ? '0.78rem' : '0.8125rem', lineHeight: 1.4 } } }}
             />
           </ListItemButton>
         ))}

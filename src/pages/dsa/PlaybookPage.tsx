@@ -10,10 +10,10 @@ import Grid from '@mui/material/Grid'
 import Paper from '@mui/material/Paper'
 import Stack from '@mui/material/Stack'
 import Typography from '@mui/material/Typography'
-import useMediaQuery from '@mui/material/useMediaQuery'
-import { useTheme, type Theme } from '@mui/material/styles'
+import { type Theme } from '@mui/material/styles'
 import { Fragment, useMemo, useState } from 'react'
 import { Link as RouterLink } from 'react-router'
+import DataTable from '../../components/content/DataTable'
 import HtmlContent from '../../components/content/HtmlContent'
 import PageContainer from '../../components/content/PageContainer'
 import PageHeader from '../../components/content/PageHeader'
@@ -22,6 +22,7 @@ import { playbook } from '../../content/playbook'
 import type { PlaybookBlock, PlaybookTone } from '../../content/types'
 import { codeBlockHtml } from '../../lib/codeHtml'
 import { FONT_MONO, HEADER_HEIGHT, READING_MAX_WIDTH } from '../../theme/theme'
+import { useTocRail } from '../../hooks/useTocRail'
 
 /** The accent colour for a tone. Containers are avoided so light/dark contrast stays safe. */
 const toneColor = (t: Theme, tone: PlaybookTone) =>
@@ -79,8 +80,7 @@ function BlockTitle({ text }: { text?: string }) {
  * rendered from the hand-written blocks in `src/content/playbook.ts`.
  */
 export default function PlaybookPage() {
-  const theme = useTheme()
-  const desktop = useMediaQuery(theme.breakpoints.up('lg'))
+  const { measure: tocMeasure, rail: tocRail, columns: tocColumns, gap: tocGap } = useTocRail()
   const [tocOpen, setTocOpen] = useState(false)
 
   const headings = useMemo(() => playbook.sections.map((s) => ({ id: s.id, text: s.title, level: 2 })), [])
@@ -98,7 +98,7 @@ export default function PlaybookPage() {
               <Rich text={p} />
             </Typography>
           ))}
-          {!desktop && (
+          {!tocRail && (
             <Box>
               <Button variant="outlined" startIcon={<TocIcon />} onClick={() => setTocOpen(true)} sx={{ mt: 1 }}>
                 Contents
@@ -109,10 +109,11 @@ export default function PlaybookPage() {
       </PageHeader>
 
       <Box
+        ref={tocMeasure}
         sx={{
           display: 'grid',
-          gridTemplateColumns: { xs: 'minmax(0, 1fr)', lg: `minmax(0, ${READING_MAX_WIDTH}px) 280px` },
-          gap: 6,
+          gridTemplateColumns: tocColumns,
+          gap: tocGap,
           justifyContent: 'space-between',
         }}
       >
@@ -153,7 +154,7 @@ export default function PlaybookPage() {
           ))}
         </Box>
 
-        {desktop && (
+        {tocRail && (
           <Box
             component="aside"
             sx={{
@@ -169,7 +170,7 @@ export default function PlaybookPage() {
         )}
       </Box>
 
-      {!desktop && (
+      {!tocRail && (
         <Drawer
           anchor="right"
           open={tocOpen}
@@ -285,63 +286,15 @@ function ChecklistBlock({ block: b }: { block: Of<'checklist'> }) {
 }
 
 function TableBlock({ block: b }: { block: Of<'table'> }) {
-  const mono = new Set(b.mono ?? [])
   return (
     <Box>
       <BlockTitle text={b.title} />
-      <Paper variant="outlined" sx={{ overflowX: 'auto' }}>
-        <Box component="table" sx={{ width: '100%', minWidth: b.columns.length > 2 ? 520 : 320, borderCollapse: 'collapse' }}>
-          <thead>
-            <Box
-              component="tr"
-              sx={(t) => ({ backgroundColor: t.vars.palette.surface.containerHigh })}
-            >
-              {b.columns.map((c) => (
-                <Box
-                  key={c}
-                  component="th"
-                  scope="col"
-                  sx={(t) => ({
-                    textAlign: 'left',
-                    px: 2,
-                    py: 1.25,
-                    typography: 'subtitle2',
-                    color: t.vars.palette.text.secondary,
-                    borderBottom: `1px solid ${t.vars.palette.divider}`,
-                  })}
-                >
-                  {c}
-                </Box>
-              ))}
-            </Box>
-          </thead>
-          <tbody>
-            {b.rows.map((row) => (
-              <Box component="tr" key={row.join('|')}>
-                {row.map((cell, i) => (
-                  <Box
-                    key={i}
-                    component="td"
-                    sx={(t) => ({
-                      px: 2,
-                      py: 1.25,
-                      verticalAlign: 'top',
-                      borderBottom: `1px solid ${t.vars.palette.divider}`,
-                      'tr:last-of-type &': { borderBottom: 0 },
-                      typography: 'body2',
-                      overflowWrap: 'anywhere',
-                      ...(i === 0 && { fontWeight: 600 }),
-                      ...(mono.has(i) && { fontFamily: FONT_MONO, fontSize: '0.8125rem' }),
-                    })}
-                  >
-                    <Rich text={cell} />
-                  </Box>
-                ))}
-              </Box>
-            ))}
-          </tbody>
-        </Box>
-      </Paper>
+      <DataTable
+        label={b.title}
+        columns={b.columns}
+        rows={b.rows.map((row) => row.map((cell, i) => <Rich key={i} text={cell} />))}
+        mono={b.mono}
+      />
       {b.note && <Note text={b.note} />}
     </Box>
   )
