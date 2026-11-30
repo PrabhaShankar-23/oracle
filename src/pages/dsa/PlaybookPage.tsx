@@ -293,6 +293,7 @@ function TableBlock({ block: b }: { block: Of<'table'> }) {
         label={b.title}
         columns={b.columns}
         rows={b.rows.map((row) => row.map((cell, i) => <Rich key={i} text={cell} />))}
+        cellText={b.rows}
         mono={b.mono}
       />
       {b.note && <Note text={b.note} />}

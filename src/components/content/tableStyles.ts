@@ -15,15 +15,14 @@ import type { Theme } from '@mui/material/styles'
  */
 export function tableStyles(t: Theme) {
   const v = t.vars.palette
-  const mix = (color: string, pct: number, base = 'transparent') => `color-mix(in srgb, ${color} ${pct}%, ${base})`
 
   return {
     wrapper: {
       my: 2.5,
       overflowX: 'auto',
       borderRadius: '8px',
-      border: `1px solid ${v.surface.outlineVariant}`,
-      backgroundColor: v.surface.containerLowest,
+      border: `1px solid ${v.table.border}`,
+      backgroundColor: v.table.rowBg,
       WebkitOverflowScrolling: 'touch',
       // A wrapper that scrolls is focusable (see HtmlContent), so keyboard users can scroll it.
       '&:focus-visible': { outline: `2px solid ${v.primary.main}`, outlineOffset: 2 },
@@ -43,7 +42,7 @@ export function tableStyles(t: Theme) {
         fontSize: '0.8125rem',
         lineHeight: 1.5,
         color: v.text.secondary,
-        borderTop: `1px solid ${v.surface.outlineVariant}`,
+        borderTop: `1px solid ${v.table.border}`,
       },
     },
     th: {
@@ -51,23 +50,38 @@ export function tableStyles(t: Theme) {
       fontWeight: 600,
       fontSize: '0.8125rem',
       letterSpacing: '0.01em',
-      color: v.text.primary,
-      backgroundColor: mix(v.primary.main, 10, v.surface.containerHigh),
-      borderBottom: `2px solid ${mix(v.primary.main, 45, v.surface.outlineVariant)}`,
+      color: v.table.headerText,
+      backgroundColor: v.table.headerBg,
+      borderBottom: `2px solid ${v.table.headerRule}`,
       verticalAlign: 'bottom',
     },
     cell: {
       px: 1.75,
       py: 1.125,
       verticalAlign: 'top',
-      minWidth: { xs: 120, sm: 'auto' },
+      // Articles set `overflow-wrap: anywhere` so long URLs can't overflow; inside a table that
+      // also lets a column shrink below its longest word ("definiti/on"). `break-word` still
+      // breaks a word that can't fit, but never counts it when sizing the column.
+      overflowWrap: 'break-word',
+      wordBreak: 'normal',
+      hyphens: 'manual',
     },
     td: {
-      borderBottom: `1px solid ${mix(v.surface.outlineVariant, 60)}`,
+      borderBottom: `1px solid ${v.table.border}`,
     },
     firstCol: { fontWeight: 500 },
-    zebra: { backgroundColor: mix(v.text.primary, 4) },
-    hover: { backgroundColor: mix(v.primary.main, 9) },
+    /** Column fits: what `ColumnDef.fit` and the HTML auto-fit (HtmlContent) apply per column. */
+    fit: {
+      /** Short values ("CORE", "15 ms", "honest"): one line, column as wide as its longest value. */
+      content: { whiteSpace: 'nowrap' },
+      /** Row labels of a few words ("4 · The avoidable floor"): wrap at words, never below this. */
+      label: { minWidth: '10.5rem', maxWidth: '18rem' },
+      /** Prose: takes what's left. */
+      fill: { width: 'auto' },
+    },
+    numeric: { textAlign: 'right' as const },
+    zebra: { backgroundColor: v.table.stripeBg },
+    hover: { backgroundColor: v.table.hoverBg },
   }
 }
 
@@ -86,6 +100,10 @@ export function htmlTableStyles(t: Theme) {
     '& tbody tr:hover': s.hover,
     '& tbody tr:last-child td': { borderBottom: 0 },
     '& th code, & td code': { fontSize: '0.8125em', whiteSpace: 'nowrap' },
+    // Column fits, set per column by HtmlContent from the cells' text.
+    '& .tc-content': s.fit.content,
+    '& .tc-label': s.fit.label,
+    '& .tc-num': s.numeric,
     '& td > :first-of-type': { mt: 0 },
     '& td > :last-child': { mb: 0 },
   }

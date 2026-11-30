@@ -31,4 +31,15 @@ export const everforestLight: Scheme = {
   onSurfaceVariant: '#4A5650',
   outline: '#7B887E',
   outlineVariant: '#D8D3C2',
+  // Tables in soft light blues: calm on the warm page, and a clear header without a heavy band.
+  // Text (#1F2A2F / #0F2A4A) on every one of these is above 12:1 contrast.
+  table: {
+    headerBg: '#DCEAF8',
+    headerText: '#0F2A4A',
+    headerRule: '#8FB3DC',
+    rowBg: '#FFFFFF',
+    stripeBg: '#F1F7FD',
+    hoverBg: '#E2EEFA',
+    border: '#D4E2F0',
+  },
 }

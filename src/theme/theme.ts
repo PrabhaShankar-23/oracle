@@ -11,7 +11,7 @@
 import { githubDimmed } from './schemes/githubDimmed'
 import { deepforestDark } from './schemes/deepforestDark'
 import { everforestLight } from './schemes/everforestLight'
-import type { Scheme } from './schemes/types'
+import type { Scheme, TableTokens } from './schemes/types'
 import '@fontsource-variable/roboto-flex'
 import '@fontsource-variable/roboto-mono'
 import type {} from '@mui/material/themeCssVarsAugmentation'
@@ -63,11 +63,13 @@ declare module '@mui/material/styles' {
   interface Palette {
     surface: SurfaceRoles
     container: ContainerRoles
+    table: TableTokens
     tertiary: Palette['primary']
   }
   interface PaletteOptions {
     surface?: SurfaceRoles
     container?: ContainerRoles
+    table?: TableTokens
     tertiary?: PaletteOptions['primary']
   }
 }
@@ -189,6 +191,21 @@ export const mermaidThemeVariables = (scheme: SchemeName) => {
   }
 }
 
+/** Table colours for a scheme: its own `table` values, else tints derived from its roles. */
+function tableRoles(s: Scheme): TableTokens {
+  const mix = (color: string, pct: number, base: string) => `color-mix(in srgb, ${color} ${pct}%, ${base})`
+  return {
+    headerBg: mix(s.primary, 10, s.surfaceContainerHigh),
+    headerText: s.onSurface,
+    headerRule: mix(s.primary, 45, s.outlineVariant),
+    rowBg: s.surfaceContainerLowest,
+    stripeBg: mix(s.onSurface, 4, s.surfaceContainerLowest),
+    hoverBg: mix(s.primary, 9, s.surfaceContainerLowest),
+    border: s.outlineVariant,
+    ...s.table,
+  }
+}
+
 function palette(s: Scheme, mode: 'light' | 'dark') {
   return {
     mode,
@@ -212,6 +229,7 @@ function palette(s: Scheme, mode: 'light' | 'dark') {
       onVariant: s.onSurfaceVariant,
       outlineVariant: s.outlineVariant,
     },
+    table: tableRoles(s),
     container: {
       primary: s.primaryContainer,
       onPrimary: s.onPrimaryContainer,

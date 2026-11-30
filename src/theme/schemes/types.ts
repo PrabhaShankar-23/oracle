@@ -29,4 +29,23 @@ export type Scheme = {
   onSurfaceVariant: string
   outline: string
   outlineVariant: string
+  /** Table colours. Any left out are derived from the roles above (theme.ts `tableRoles`). */
+  table?: Partial<TableTokens>
+}
+
+/** Colours every table on the site reads (tableStyles.ts), so a scheme can give tables their own tint. */
+export type TableTokens = {
+  /** Header band and its text. */
+  headerBg: string
+  headerText: string
+  /** The firm rule under the header. */
+  headerRule: string
+  /** Odd rows (and the wrapper). */
+  rowBg: string
+  /** Even rows. */
+  stripeBg: string
+  /** Row under the pointer. */
+  hoverBg: string
+  /** Lines between rows and round the table. */
+  border: string
 }

@@ -7,6 +7,7 @@ import { renderChartsWithin } from '../../lib/chart'
 import { renderMermaidWithin } from '../../lib/mermaid'
 import { useActiveScheme } from '../../hooks/useResolvedMode'
 import { articleStyles } from './articleStyles'
+import { fitColumns } from './fitColumns'
 
 type Props = {
   html: string
@@ -32,6 +33,7 @@ function HtmlContent({ html, hideRecallAnswers = false, sx }: Props) {
     root.querySelectorAll('table').forEach((table) => {
       // Header cells name their column for screen readers.
       table.querySelectorAll('thead th').forEach((th) => th.setAttribute('scope', 'col'))
+      fitColumns(table)
       if (table.parentElement?.classList.contains('table-scroll')) return
       const wrap = document.createElement('div')
       wrap.className = 'table-scroll'
