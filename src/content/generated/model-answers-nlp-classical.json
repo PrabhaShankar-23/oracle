@@ -90,8 +90,7 @@
         "label": "Tokenization & Normalization",
         "target": "06-NLP-Classical/02-Preprocessing/00-Tokenization & Normalization"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Frame the axis&lt;br/&gt;speed and recall against&lt;br/&gt;correctness\"]):::step\n        N2(\"2 · Where stemming&lt;br/&gt;wins&lt;br/&gt;search indexes nobody&lt;br/&gt;reads\"):::ask\n        N3(\"3 · Where&lt;br/&gt;lemmatization wins&lt;br/&gt;output that people read\"):::ask\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4(\"4 · The deciding&lt;br/&gt;question&lt;br/&gt;does anyone read the&lt;br/&gt;output\"):::ask\n        N5([\"5 · What I'd pick in&lt;br/&gt;2026&lt;br/&gt;neither in the neural&lt;br/&gt;path\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "nlp-classical-q2": {
     "type": "mechanism",
@@ -188,8 +187,7 @@
         "label": "tokenization where it bites",
         "target": "model-answers/04-LLM-FOUNDATIONS/05-tokenization-where-it-bites"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · The one-line claim&lt;br/&gt;subwords interpolate&lt;br/&gt;words and characters\"]):::step\n        N2[\"2 · How each one&lt;br/&gt;builds&lt;br/&gt;merge by count, merge by&lt;br/&gt;gain, prune\"]:::step\n        N3[\"3 · Prove it&lt;br/&gt;four BPE merges on a toy&lt;br/&gt;corpus\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · What it costs or&lt;br/&gt;breaks&lt;br/&gt;the corpus decides what&lt;br/&gt;is cheap\"]:::bad\n        N5([\"5 · So what for the&lt;br/&gt;system&lt;br/&gt;the tokenizer is part of&lt;br/&gt;the model\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "nlp-classical-q3": {
     "type": "diagnose",
@@ -293,8 +291,7 @@
         "label": "Stemming vs Lemmatization",
         "target": "06-NLP-Classical/02-Preprocessing/01-Stemming vs Lemmatization"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Name it&lt;br/&gt;a sparse-feature habit&lt;br/&gt;on a neural model\"]):::step\n        N2[\"2 · What each step&lt;br/&gt;destroys&lt;br/&gt;case, negation and known&lt;br/&gt;tokens\"]:::step\n        N3(\"3 · Confirm with&lt;br/&gt;evidence&lt;br/&gt;two opposite sentences&lt;br/&gt;collapse\"):::ask\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Fix by experiment&lt;br/&gt;one change at a time\"]:::step\n        N5(\"5 · Validate&lt;br/&gt;slices, not only the&lt;br/&gt;aggregate\"):::ask\n        N6([\"6 · Productionise&lt;br/&gt;one function for train&lt;br/&gt;and serve\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "nlp-classical-q4": {
     "type": "mechanism",
@@ -391,8 +388,7 @@
         "label": "BM25 (Formula, k1 b, Baseline to Beat)",
         "target": "06-NLP-Classical/11-Information-Retrieval-Search/01-BM25 (Formula, k1-b, Baseline to Beat)"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · The one-line claim&lt;br/&gt;frequent here, rare&lt;br/&gt;elsewhere\"]):::step\n        N2[\"2 · How it works&lt;br/&gt;a count times a rarity&lt;br/&gt;score\"]:::calc\n        N3[\"3 · Prove it&lt;br/&gt;three documents, three&lt;br/&gt;kinds of word\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · What it costs or&lt;br/&gt;breaks&lt;br/&gt;no meaning, no&lt;br/&gt;saturation\"]:::bad\n        N5([\"5 · So what for the&lt;br/&gt;system&lt;br/&gt;the baseline and the&lt;br/&gt;keyword arm\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "nlp-classical-q5": {
     "type": "trade-off",
@@ -485,8 +481,7 @@
         "label": "Text Pipelines at Scale (Dedup MinHash LSH, PII)",
         "target": "06-NLP-Classical/13-Production-Multilingual-NLP/02-Text Pipelines at Scale (Dedup MinHash-LSH, PII)"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Frame the axis&lt;br/&gt;what each measure&lt;br/&gt;ignores\"]):::step\n        N2(\"2 · Where cosine wins&lt;br/&gt;same topic, different&lt;br/&gt;length\"):::ask\n        N3(\"3 · Where Jaccard wins&lt;br/&gt;sets and near-duplicates\"):::ask\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4(\"4 · Where Euclidean&lt;br/&gt;fits&lt;br/&gt;only when magnitude&lt;br/&gt;means something\"):::ask\n        N5([\"5 · The deciding&lt;br/&gt;question&lt;br/&gt;what should be ignored\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "nlp-classical-q6": {
     "type": "mechanism",
@@ -583,8 +578,7 @@
         "label": "GloVe & FastText",
         "target": "06-NLP-Classical/04-Embeddings/02-GloVe & FastText"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · The one-line claim&lt;br/&gt;vectors from predicting&lt;br/&gt;context\"]):::step\n        N2[\"2 · How it works&lt;br/&gt;real pairs up, sampled&lt;br/&gt;pairs down\"]:::calc\n        N3[\"3 · Prove it&lt;br/&gt;the three-quarters&lt;br/&gt;power, computed\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · What it costs or&lt;br/&gt;breaks&lt;br/&gt;one vector per word\"]:::bad\n        N5([\"5 · So what for the&lt;br/&gt;system&lt;br/&gt;the recipe survived\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "nlp-classical-q7": {
     "type": "mechanism",
@@ -681,8 +675,7 @@
         "label": "Evaluating Embeddings",
         "target": "06-NLP-Classical/04-Embeddings/03-Evaluating Embeddings"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · The one-line claim&lt;br/&gt;the objective never&lt;br/&gt;asked for similarity\"]):::step\n        N2[\"2 · Why averaging&lt;br/&gt;fails&lt;br/&gt;a shared direction&lt;br/&gt;dominates\"]:::bad\n        N3[\"3 · Prove it&lt;br/&gt;remove the common part&lt;br/&gt;and pairs separate\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · What fixed it&lt;br/&gt;train two towers on&lt;br/&gt;pairs\"]:::step\n        N5([\"5 · So what for the&lt;br/&gt;system&lt;br/&gt;bi-encoder to retrieve,&lt;br/&gt;cross-encoder to rerank\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "nlp-classical-q8": {
     "type": "mechanism",
@@ -779,8 +772,7 @@
         "label": "Perplexity",
         "target": "06-NLP-Classical/05-Language-Modeling/02-Perplexity"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · The one-line claim&lt;br/&gt;zero counts break the&lt;br/&gt;model\"]):::step\n        N2[\"2 · How it works&lt;br/&gt;take from the seen, give&lt;br/&gt;to the unseen\"]:::calc\n        N3[\"3 · Prove it&lt;br/&gt;add-one fixes the zero&lt;br/&gt;and overpays\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · What it costs or&lt;br/&gt;breaks&lt;br/&gt;frequency is the wrong&lt;br/&gt;backoff signal\"]:::bad\n        N5([\"5 · So what for the&lt;br/&gt;system&lt;br/&gt;where n-grams still run\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "nlp-classical-q9": {
     "type": "mechanism",
@@ -877,8 +869,7 @@
         "label": "self attention qkv",
         "target": "model-answers/04-LLM-FOUNDATIONS/01-self-attention-qkv"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · The one-line claim&lt;br/&gt;one vector can't hold a&lt;br/&gt;sentence\"]):::step\n        N2[\"2 · How it works&lt;br/&gt;score, softmax, weighted&lt;br/&gt;sum\"]:::calc\n        N3[\"3 · Prove it&lt;br/&gt;weights for one output&lt;br/&gt;word\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · What it costs or&lt;br/&gt;breaks&lt;br/&gt;still recurrent, still&lt;br/&gt;sequential\"]:::bad\n        N5([\"5 · So what for the&lt;br/&gt;system&lt;br/&gt;keep attention, drop&lt;br/&gt;recurrence\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "nlp-classical-q10": {
     "type": "trade-off",
@@ -975,8 +966,7 @@
         "label": "Viterbi Algorithm",
         "target": "06-NLP-Classical/07-Sequence-Labeling/01-Viterbi Algorithm"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Frame the axis&lt;br/&gt;independent tags against&lt;br/&gt;a scored sequence\"]):::step\n        N2(\"2 · Where the CRF wins&lt;br/&gt;small data and strict&lt;br/&gt;tag grammar\"):::ask\n        N3(\"3 · Where softmax is&lt;br/&gt;enough&lt;br/&gt;strong encoder, plenty&lt;br/&gt;of labels\"):::ask\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4(\"4 · The deciding&lt;br/&gt;question&lt;br/&gt;data, strictness, span&lt;br/&gt;length\"):::ask\n        N5([\"5 · What I'd pick in&lt;br/&gt;2026&lt;br/&gt;softmax plus constrained&lt;br/&gt;decoding\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "nlp-classical-q11": {
     "type": "mechanism",
@@ -1069,8 +1059,7 @@
         "label": "POS Tagging & HMMs",
         "target": "06-NLP-Classical/07-Sequence-Labeling/00-POS Tagging & HMMs"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · The one-line claim&lt;br/&gt;the best path, not the&lt;br/&gt;best tags\"]):::step\n        N2[\"2 · How it works&lt;br/&gt;one best path per state&lt;br/&gt;per step\"]:::calc\n        N3[\"3 · Prove it&lt;br/&gt;the trellis for three&lt;br/&gt;words\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · What it costs or&lt;br/&gt;breaks&lt;br/&gt;n·K² under a first-order&lt;br/&gt;assumption\"]:::bad\n        N5([\"5 · So what for the&lt;br/&gt;system&lt;br/&gt;where it still runs\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "nlp-classical-q12": {
     "type": "design",
@@ -1174,8 +1163,7 @@
         "label": "Semantic Tasks (WSD, SRL, Coreference)",
         "target": "06-NLP-Classical/08-Syntax-Semantics/01-Semantic Tasks (WSD, SRL, Coreference)"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Clarify&lt;br/&gt;which thing, and how are&lt;br/&gt;two things related\"]):::ask\n        N2[\"2 · Constraints and&lt;br/&gt;numbers&lt;br/&gt;precision first\"]:::calc\n        N3[\"3 · Baseline design&lt;br/&gt;mentions, links,&lt;br/&gt;relations, gate\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Deep-dive the hard&lt;br/&gt;part&lt;br/&gt;linking is retrieve then&lt;br/&gt;disambiguate\"]:::step\n        N5[\"5 · Failure modes&lt;br/&gt;errors multiply down the&lt;br/&gt;pipeline\"]:::bad\n        N6([\"6 · Evolve&lt;br/&gt;LLM relations, classical&lt;br/&gt;linking\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "nlp-classical-q13": {
     "type": "trade-off",
@@ -1268,8 +1256,7 @@
         "label": "Generation Metrics (BLEU, ROUGE, BERTScore)",
         "target": "06-NLP-Classical/12-Evaluation-Metrics/00-Generation Metrics (BLEU, ROUGE, BERTScore)"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Frame the axis&lt;br/&gt;select sentences or&lt;br/&gt;write new ones\"]):::step\n        N2(\"2 · Where extractive&lt;br/&gt;wins&lt;br/&gt;it can only quote\"):::ask\n        N3(\"3 · Where abstractive&lt;br/&gt;wins&lt;br/&gt;fluent, compressed, and&lt;br/&gt;able to drift\"):::ask\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4(\"4 · The deciding&lt;br/&gt;question&lt;br/&gt;what does one wrong&lt;br/&gt;sentence cost\"):::ask\n        N5([\"5 · What I'd ship for&lt;br/&gt;legal&lt;br/&gt;quotes first, cited&lt;br/&gt;prose second\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "nlp-classical-q14": {
     "type": "trade-off",
@@ -1366,8 +1353,7 @@
         "label": "Classical NLP vs LLM API (Cost Latency Quality Framework)",
         "target": "06-NLP-Classical/14-System-Architecture-Lens/03-Classical NLP vs LLM API (Cost-Latency-Quality Framework)"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Frame the axis&lt;br/&gt;three rungs of cost and&lt;br/&gt;nuance\"]):::step\n        N2(\"2 · Where a lexicon&lt;br/&gt;wins&lt;br/&gt;no labels, and where it&lt;br/&gt;breaks\"):::ask\n        N3(\"3 · Where a small&lt;br/&gt;classifier wins&lt;br/&gt;domain meaning at volume\"):::ask\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4(\"4 · Where the LLM&lt;br/&gt;earns it&lt;br/&gt;the uncertain tail only\"):::ask\n        N5([\"5 · What aspect-based&lt;br/&gt;adds&lt;br/&gt;a table instead of a&lt;br/&gt;number\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "nlp-classical-q15": {
     "type": "trade-off",
@@ -1460,8 +1446,7 @@
         "label": "Choosing Topics & Pitfalls (Coherence, BERTopic)",
         "target": "06-NLP-Classical/10-Topic-Modeling/01-Choosing Topics & Pitfalls (Coherence, BERTopic)"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Frame the axis&lt;br/&gt;word mixtures or&lt;br/&gt;document clusters\"]):::step\n        N2(\"2 · Where LDA wins&lt;br/&gt;long documents and&lt;br/&gt;mixtures\"):::ask\n        N3(\"3 · Where embedding&lt;br/&gt;clustering wins&lt;br/&gt;short text\"):::ask\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4(\"4 · The deciding&lt;br/&gt;question&lt;br/&gt;length and mixture\"):::ask\n        N5([\"5 · What I'd reach for&lt;br/&gt;now&lt;br/&gt;embeddings, then&lt;br/&gt;validate\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "nlp-classical-q16": {
     "type": "mechanism",
@@ -1558,8 +1543,7 @@
         "label": "Sparse vs Dense vs Hybrid Retrieval (RRF)",
         "target": "06-NLP-Classical/11-Information-Retrieval-Search/03-Sparse vs Dense vs Hybrid Retrieval (RRF)"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · The one-line claim&lt;br/&gt;TF-IDF with saturation&lt;br/&gt;and length\"]):::step\n        N2[\"2 · How it works&lt;br/&gt;the formula, term by&lt;br/&gt;term\"]:::calc\n        N3[\"3 · Prove it&lt;br/&gt;saturation and length,&lt;br/&gt;computed\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · What it costs or&lt;br/&gt;breaks&lt;br/&gt;it only matches words\"]:::bad\n        N5([\"5 · So what for the&lt;br/&gt;system&lt;br/&gt;baseline and keyword arm\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "nlp-classical-q17": {
     "type": "diagnose",
@@ -1663,8 +1647,7 @@
         "label": "Subword Tokenization (BPE, WordPiece, Unigram)",
         "target": "06-NLP-Classical/02-Preprocessing/03-Subword Tokenization (BPE, WordPiece, Unigram)"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Name it&lt;br/&gt;identifiers have no&lt;br/&gt;meaning to embed\"]):::step\n        N2(\"2 · Rule out the fakes&lt;br/&gt;plumbing before model\"):::ask\n        N3(\"3 · Confirm with&lt;br/&gt;evidence&lt;br/&gt;exact search still&lt;br/&gt;misses\"):::ask\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Fix by experiment&lt;br/&gt;add a sparse arm, then a&lt;br/&gt;router\"]:::step\n        N5(\"5 · Validate&lt;br/&gt;one recall number per&lt;br/&gt;query type\"):::ask\n        N6([\"6 · Productionise&lt;br/&gt;field, rule and release&lt;br/&gt;gate\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "nlp-classical-q18": {
     "type": "trade-off",
@@ -1757,8 +1740,7 @@
         "label": "Error Analysis & Significance (Slicing, Bootstrap)",
         "target": "06-NLP-Classical/12-Evaluation-Metrics/02-Error Analysis & Significance (Slicing, Bootstrap)"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Frame the axis&lt;br/&gt;who consumes the ranking\"]):::step\n        N2(\"2 · Where MRR fits&lt;br/&gt;one right answer\"):::ask\n        N3(\"3 · Where MAP and NDCG&lt;br/&gt;fit&lt;br/&gt;many results, ordered\"):::ask\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4(\"4 · Where recall@k&lt;br/&gt;fits&lt;br/&gt;the candidate stage\"):::ask\n        N5([\"5 · The deciding&lt;br/&gt;question&lt;br/&gt;are the labels complete\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "nlp-classical-q19": {
     "type": "mechanism",
@@ -1855,8 +1837,7 @@
         "label": "Design a Search & Autocomplete System (Indexing, Ranking Layers, Latency)",
         "target": "06-NLP-Classical/14-System-Architecture-Lens/01-Design a Search & Autocomplete System (Indexing, Ranking Layers, Latency)"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · The one-line claim&lt;br/&gt;one model, many signals\"]):::step\n        N2[\"2 · How the three&lt;br/&gt;differ&lt;br/&gt;document, pair or list\"]:::step\n        N3[\"3 · Prove it&lt;br/&gt;a swap at the top is&lt;br/&gt;worth thirty times more\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · What it costs or&lt;br/&gt;breaks&lt;br/&gt;biased labels and&lt;br/&gt;feature skew\"]:::bad\n        N5([\"5 · So what for the&lt;br/&gt;system&lt;br/&gt;the middle of the funnel\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "nlp-classical-q20": {
     "type": "trade-off",
@@ -1949,8 +1930,7 @@
         "label": "Task Metrics Roundup & Human Eval",
         "target": "06-NLP-Classical/12-Evaluation-Metrics/01-Task Metrics Roundup & Human Eval"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Frame the axis&lt;br/&gt;all three are similarity&lt;br/&gt;to a reference\"]):::step\n        N2[\"2 · What BLEU measures&lt;br/&gt;n-gram precision with a&lt;br/&gt;length penalty\"]:::calc\n        N3[\"3 · What ROUGE&lt;br/&gt;measures&lt;br/&gt;how much of the&lt;br/&gt;reference is covered\"]:::calc\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · What BERTScore&lt;br/&gt;measures&lt;br/&gt;soft matches by&lt;br/&gt;embedding\"]:::calc\n        N5([\"5 · Why none gates&lt;br/&gt;alone&lt;br/&gt;resemblance is not&lt;br/&gt;correctness\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "nlp-classical-q21": {
     "type": "diagnose",
@@ -2050,8 +2030,7 @@
         "label": "Task Metrics Roundup & Human Eval",
         "target": "06-NLP-Classical/12-Evaluation-Metrics/01-Task Metrics Roundup & Human Eval"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Name it&lt;br/&gt;the average is hiding a&lt;br/&gt;slice\"]):::step\n        N2(\"2 · Rule out the fakes&lt;br/&gt;is the gain real at all\"):::ask\n        N3(\"3 · Confirm with&lt;br/&gt;evidence&lt;br/&gt;read, categorise, slice\"):::ask\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Fix by experiment&lt;br/&gt;largest slice first\"]:::step\n        N5(\"5 · Validate&lt;br/&gt;no slice may drop\"):::ask\n        N6([\"6 · Productionise&lt;br/&gt;slices become the&lt;br/&gt;regression suite\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "nlp-classical-q22": {
     "type": "design",
@@ -2155,8 +2134,7 @@
         "label": "Text Classification",
         "target": "06-NLP-Classical/09-Applied-Tasks/00-Text Classification"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Clarify&lt;br/&gt;and lock the test set&lt;br/&gt;first\"]):::ask\n        N2[\"2 · Baseline first&lt;br/&gt;an hour before any&lt;br/&gt;cleverness\"]:::step\n        N3[\"3 · Augment the labels&lt;br/&gt;same label, new wording\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Weak supervision&lt;br/&gt;many noisy voters\"]:::step\n        N5[\"5 · Failure modes&lt;br/&gt;how each one lies\"]:::bad\n        N6([\"6 · What I'd ship&lt;br/&gt;LLM-labelled pool, small&lt;br/&gt;model, active learning\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "nlp-classical-q23": {
     "type": "diagnose",
@@ -2256,8 +2234,7 @@
         "label": "Tokenization & Normalization",
         "target": "06-NLP-Classical/02-Preprocessing/00-Tokenization & Normalization"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Name it&lt;br/&gt;input shift, not a model&lt;br/&gt;bug\"]):::step\n        N2[\"2 · What breaks where&lt;br/&gt;stage by stage\"]:::bad\n        N3(\"3 · Confirm with&lt;br/&gt;evidence&lt;br/&gt;the same text is not the&lt;br/&gt;same bytes\"):::ask\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Fix by experiment&lt;br/&gt;cheapest first\"]:::step\n        N5(\"5 · Validate&lt;br/&gt;two slices, both must&lt;br/&gt;hold\"):::ask\n        N6([\"6 · Productionise&lt;br/&gt;tag, monitor, keep&lt;br/&gt;labelling\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "nlp-classical-q24": {
     "type": "design",
@@ -2357,8 +2334,7 @@
         "label": "Document Similarity (Cosine vs Jaccard)",
         "target": "06-NLP-Classical/03-Representation/03-Document Similarity (Cosine vs Jaccard)"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Clarify&lt;br/&gt;three duplicate kinds,&lt;br/&gt;two PII kinds\"]):::ask\n        N2[\"2 · Constraints and&lt;br/&gt;numbers&lt;br/&gt;pairwise is impossible\"]:::calc\n        N3[\"3 · Baseline design&lt;br/&gt;tiers from cheap to&lt;br/&gt;costly\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Deep-dive the hard&lt;br/&gt;part&lt;br/&gt;MinHash signatures, LSH&lt;br/&gt;bands\"]:::step\n        N5[\"5 · Failure modes&lt;br/&gt;boilerplate, short text,&lt;br/&gt;PII misses\"]:::bad\n        N6([\"6 · Evolve&lt;br/&gt;incremental, then&lt;br/&gt;semantic\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "nlp-classical-q25": {
     "type": "design",
@@ -2462,8 +2438,7 @@
         "label": "Corpora & Annotation",
         "target": "06-NLP-Classical/01-Foundations/04-Corpora & Annotation"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Clarify&lt;br/&gt;the taxonomy is the&lt;br/&gt;first design decision\"]):::ask\n        N2[\"2 · Constraints and&lt;br/&gt;numbers&lt;br/&gt;a labelling budget\"]:::calc\n        N3[\"3 · Baseline design&lt;br/&gt;from zero labels to a&lt;br/&gt;served model\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Deep-dive the hard&lt;br/&gt;part&lt;br/&gt;where each label goes\"]:::step\n        N5[\"5 · Failure modes&lt;br/&gt;mostly not the model\"]:::bad\n        N6([\"6 · Evolve&lt;br/&gt;the retraining loop\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "nlp-classical-q26": {
     "type": "design",
@@ -2567,8 +2542,7 @@
         "label": "Learning to Rank (Pointwise, Pairwise, Listwise)",
         "target": "06-NLP-Classical/11-Information-Retrieval-Search/04-Learning to Rank (Pointwise, Pairwise, Listwise)"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Clarify&lt;br/&gt;two systems, two budgets\"]):::ask\n        N2[\"2 · Constraints and&lt;br/&gt;numbers&lt;br/&gt;milliseconds per stage\"]:::calc\n        N3[\"3 · Baseline design&lt;br/&gt;index path and query&lt;br/&gt;path\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Deep-dive the hard&lt;br/&gt;part&lt;br/&gt;autocomplete is a lookup\"]:::step\n        N5[\"5 · Failure modes&lt;br/&gt;zero results and stale&lt;br/&gt;data\"]:::bad\n        N6([\"6 · Evolve&lt;br/&gt;query understanding,&lt;br/&gt;then personalisation\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "nlp-classical-q27": {
     "type": "design",
@@ -2668,8 +2642,7 @@
         "label": "Text Similarity, Paraphrase & Moderation",
         "target": "06-NLP-Classical/09-Applied-Tasks/05-Text Similarity, Paraphrase & Moderation"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Clarify&lt;br/&gt;the cost of each error,&lt;br/&gt;per category\"]):::ask\n        N2[\"2 · Constraints and&lt;br/&gt;numbers&lt;br/&gt;the review queue\"]:::calc\n        N3[\"3 · Baseline design&lt;br/&gt;a cascade with two&lt;br/&gt;thresholds\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Deep-dive the hard&lt;br/&gt;part&lt;br/&gt;the threshold is a&lt;br/&gt;policy dial\"]:::step\n        N5[\"5 · Failure modes&lt;br/&gt;adversaries, context and&lt;br/&gt;bias\"]:::bad\n        N6([\"6 · Evolve&lt;br/&gt;decisions become labels\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "nlp-classical-q28": {
     "type": "trade-off",
@@ -2762,8 +2735,7 @@
         "label": "Text Classification",
         "target": "06-NLP-Classical/09-Applied-Tasks/00-Text Classification"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Frame the axis&lt;br/&gt;three questions, in&lt;br/&gt;order\"]):::step\n        N2(\"2 · Where classical&lt;br/&gt;wins&lt;br/&gt;closed tasks at volume\"):::ask\n        N3(\"3 · Where the LLM wins&lt;br/&gt;open tasks, no labels,&lt;br/&gt;changing definitions\"):::ask\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4(\"4 · The deciding&lt;br/&gt;question&lt;br/&gt;the measured gap against&lt;br/&gt;its cost\"):::ask\n        N5([\"5 · What I'd pick here&lt;br/&gt;a cascade that shifts&lt;br/&gt;over time\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "nlp-classical-q29": {
     "type": "design",
@@ -2863,8 +2835,7 @@
         "label": "Evaluating Embeddings",
         "target": "06-NLP-Classical/04-Embeddings/03-Evaluating Embeddings"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Clarify&lt;br/&gt;size, churn, latency,&lt;br/&gt;ownership\"]):::ask\n        N2[\"2 · Constraints and&lt;br/&gt;numbers&lt;br/&gt;memory decides the index\"]:::calc\n        N3[\"3 · Baseline design&lt;br/&gt;service, index, golden&lt;br/&gt;set\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Deep-dive the hard&lt;br/&gt;part&lt;br/&gt;changing the model&lt;br/&gt;without downtime\"]:::step\n        N5[\"5 · Failure modes&lt;br/&gt;silent, not loud\"]:::bad\n        N6([\"6 · Evolve&lt;br/&gt;monitoring for drift\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "nlp-classical-q30": {
     "type": "concept",
@@ -2957,8 +2928,7 @@
         "label": "Sparse vs Dense vs Hybrid Retrieval (RRF)",
         "target": "06-NLP-Classical/11-Information-Retrieval-Search/03-Sparse vs Dense vs Hybrid Retrieval (RRF)"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · The three families&lt;br/&gt;two choices, four cells\"]):::step\n        N2[\"2 · How extractive&lt;br/&gt;works&lt;br/&gt;pick a start and an end\"]:::step\n        N3[\"3 · The open-domain&lt;br/&gt;step&lt;br/&gt;find the passage first\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · What RAG kept&lt;br/&gt;the same pipeline, a&lt;br/&gt;different reader\"]:::step\n        N5([\"5 · Where it still&lt;br/&gt;breaks&lt;br/&gt;retrieval misses and&lt;br/&gt;unsupported text\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "nlp-classical-q31": {
     "type": "concept",
@@ -3055,8 +3025,7 @@
         "label": "Decoding Strategies",
         "target": "06-NLP-Classical/06-Sequence-Models/04-Decoding Strategies"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · The SMT recipe&lt;br/&gt;a pipeline of separate&lt;br/&gt;models\"]):::step\n        N2[\"2 · What NMT changed&lt;br/&gt;one network, one loss\"]:::step\n        N3[\"3 · Prove it&lt;br/&gt;greedy against beam on&lt;br/&gt;two steps\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Lessons that&lt;br/&gt;generalised&lt;br/&gt;five that outlived&lt;br/&gt;translation\"]:::step\n        N5([\"5 · Where it still&lt;br/&gt;breaks&lt;br/&gt;fluent and wrong\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "nlp-classical-q32": {
     "type": "concept",
@@ -3153,8 +3122,7 @@
         "label": "Static to Contextual (ELMo)",
         "target": "06-NLP-Classical/04-Embeddings/05-Static to Contextual (ELMo)"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Count tables&lt;br/&gt;killed by sparsity\"]):::step\n        N2[\"2 · Fixed-window&lt;br/&gt;networks&lt;br/&gt;killed by the window\"]:::step\n        N3[\"3 · Recurrent networks&lt;br/&gt;killed by vanishing&lt;br/&gt;gradients\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · LSTMs&lt;br/&gt;killed by sequential&lt;br/&gt;compute\"]:::step\n        N5([\"5 · Attention&lt;br/&gt;every position one hop&lt;br/&gt;away\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "nlp-classical-q33": {
     "type": "trade-off",
@@ -3251,8 +3219,7 @@
         "label": "Library Landscape (NLTK vs spaCy vs HF)",
         "target": "06-NLP-Classical/02-Preprocessing/04-Library Landscape (NLTK vs spaCy vs HF)"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Frame the axis&lt;br/&gt;phrases against head-&lt;br/&gt;word links\"]):::step\n        N2(\"2 · Where constituency&lt;br/&gt;fits&lt;br/&gt;when the phrase is the&lt;br/&gt;unit\"):::ask\n        N3(\"3 · Where dependency&lt;br/&gt;fits&lt;br/&gt;who did what to whom\"):::ask\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Who uses parses&lt;br/&gt;now&lt;br/&gt;fewer, more specific&lt;br/&gt;consumers\"]:::step\n        N5([\"5 · What I'd pick in&lt;br/&gt;2026&lt;br/&gt;a dependency parse, only&lt;br/&gt;when needed\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "nlp-classical-q34": {
     "type": "concept",
@@ -3349,8 +3316,7 @@
         "label": "Static to Contextual (ELMo)",
         "target": "06-NLP-Classical/04-Embeddings/05-Static to Contextual (ELMo)"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Three tasks&lt;br/&gt;defined&lt;br/&gt;one sentence, three&lt;br/&gt;analyses\"]):::step\n        N2[\"2 · What LLMs absorbed&lt;br/&gt;senses and implicit&lt;br/&gt;roles\"]:::step\n        N3[\"3 · What still stands&lt;br/&gt;long-range reference and&lt;br/&gt;explicit structure\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Where it breaks&lt;br/&gt;at chunk boundaries\"]:::bad\n        N5([\"5 · What I'd build&lt;br/&gt;resolve at ingestion,&lt;br/&gt;structure at output\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "nlp-classical-q35": {
     "type": "design",
@@ -3450,8 +3416,7 @@
         "label": "Task Metrics Roundup & Human Eval",
         "target": "06-NLP-Classical/12-Evaluation-Metrics/01-Task Metrics Roundup & Human Eval"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Clarify the task&lt;br/&gt;what one label means\"]):::ask\n        N2[\"2 · Draft the&lt;br/&gt;guidelines&lt;br/&gt;definitions, examples,&lt;br/&gt;edge rules\"]:::step\n        N3[\"3 · Pilot and measure&lt;br/&gt;agreement beyond chance\"]:::calc\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4(\"4 · Scale with checks&lt;br/&gt;gold, overlap,&lt;br/&gt;adjudication\"):::ask\n        N5[\"5 · Failure modes&lt;br/&gt;where labels go bad\"]:::bad\n        N6([\"6 · Keep it alive&lt;br/&gt;versions and a ceiling\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "nlp-classical-q36": {
     "type": "trade-off",
@@ -3544,8 +3509,7 @@
         "label": "Tokenization & Normalization",
         "target": "06-NLP-Classical/02-Preprocessing/00-Tokenization & Normalization"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Frame the axis&lt;br/&gt;teach, process, model\"]):::step\n        N2(\"2 · Where NLTK fits&lt;br/&gt;learning and small&lt;br/&gt;utilities\"):::ask\n        N3(\"3 · Where spaCy fits&lt;br/&gt;the processing layer\"):::ask\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4(\"4 · Where Hugging Face&lt;br/&gt;fits&lt;br/&gt;the model layer\"):::ask\n        N5([\"5 · What I'd pick here&lt;br/&gt;one library per layer\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "nlp-classical-q37": {
     "type": "trade-off",
@@ -3642,8 +3606,7 @@
         "label": "Text Classification",
         "target": "06-NLP-Classical/09-Applied-Tasks/00-Text Classification"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Frame the axis&lt;br/&gt;word choice or word&lt;br/&gt;order\"]):::step\n        N2(\"2 · Where bag-of-words&lt;br/&gt;wins&lt;br/&gt;when the words are the&lt;br/&gt;signal\"):::ask\n        N3(\"3 · Where it loses&lt;br/&gt;order, paraphrase and&lt;br/&gt;short text\"):::ask\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4(\"4 · The deciding&lt;br/&gt;question&lt;br/&gt;could you label it from&lt;br/&gt;shuffled words\"):::ask\n        N5([\"5 · What I'd pick here&lt;br/&gt;baseline first, keep it&lt;br/&gt;if the gap is small\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "nlp-classical-q38": {
     "type": "mechanism",
@@ -3740,8 +3703,7 @@
         "label": "Machine Translation (SMT to NMT)",
         "target": "06-NLP-Classical/09-Applied-Tasks/04-Machine Translation (SMT to NMT)"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · The one-line claim&lt;br/&gt;which word produced this&lt;br/&gt;string\"]):::step\n        N2[\"2 · How it works&lt;br/&gt;prior times channel\"]:::calc\n        N3[\"3 · Prove it&lt;br/&gt;'teh' scored against&lt;br/&gt;four candidates\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · What it costs or&lt;br/&gt;breaks&lt;br/&gt;real words and proper&lt;br/&gt;names\"]:::bad\n        N5([\"5 · So what for the&lt;br/&gt;system&lt;br/&gt;and the same pattern&lt;br/&gt;elsewhere\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "nlp-classical-q39": {
     "type": "trade-off",
@@ -3838,8 +3800,7 @@
         "label": "Embedding Infra & Monitoring (Versioning, ANN Serving, Drift)",
         "target": "06-NLP-Classical/14-System-Architecture-Lens/04-Embedding Infra & Monitoring (Versioning, ANN Serving, Drift)"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Frame the axis&lt;br/&gt;the vectors alone, or&lt;br/&gt;inside the task\"]):::step\n        N2[\"2 · What intrinsic&lt;br/&gt;tells you&lt;br/&gt;general competence, for&lt;br/&gt;a shortlist\"]:::step\n        N3[\"3 · What extrinsic&lt;br/&gt;tells you&lt;br/&gt;the decision table\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · The traps&lt;br/&gt;why a good score doesn't&lt;br/&gt;transfer\"]:::bad\n        N5([\"5 · How I'd decide&lt;br/&gt;smallest model within&lt;br/&gt;noise of the best\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "nlp-classical-q40": {
     "type": "design",
@@ -3943,8 +3904,7 @@
         "label": "Text Pipelines at Scale (Dedup MinHash LSH, PII)",
         "target": "06-NLP-Classical/13-Production-Multilingual-NLP/02-Text Pipelines at Scale (Dedup MinHash-LSH, PII)"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Clarify&lt;br/&gt;what 'same' means, and&lt;br/&gt;what a match triggers\"]):::ask\n        N2[\"2 · Constraints and&lt;br/&gt;numbers&lt;br/&gt;all pairs is impossible\"]:::calc\n        N3[\"3 · Baseline design&lt;br/&gt;retrieve, verify, decide\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Deep-dive the hard&lt;br/&gt;part&lt;br/&gt;close in space,&lt;br/&gt;different in meaning\"]:::step\n        N5[\"5 · Failure modes&lt;br/&gt;small differences and&lt;br/&gt;chains\"]:::bad\n        N6([\"6 · Evolve&lt;br/&gt;where it earns money\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "nlp-classical-q41": {
     "type": "mechanism",
@@ -4041,8 +4001,7 @@
         "label": "viterbi",
         "target": "model-answers/17-NLP-CLASSICAL/11-viterbi"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · The one-line claim&lt;br/&gt;a story of how tagged&lt;br/&gt;text is produced\"]):::step\n        N2[\"2 · How it works&lt;br/&gt;two assumptions, one&lt;br/&gt;product\"]:::calc\n        N3[\"3 · Prove it&lt;br/&gt;the joint probability of&lt;br/&gt;three taggings\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · What it costs or&lt;br/&gt;breaks&lt;br/&gt;it can't look at&lt;br/&gt;features\"]:::bad\n        N5([\"5 · So what for the&lt;br/&gt;system&lt;br/&gt;model the decision, not&lt;br/&gt;the text\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "nlp-classical-q42": {
     "type": "concept",
@@ -4135,8 +4094,7 @@
         "label": "Text as Sequences",
         "target": "06-NLP-Classical/06-Sequence-Models/00-Text as Sequences"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · What they did well&lt;br/&gt;fast phrase detectors\"]):::step\n        N2[\"2 · How it works&lt;br/&gt;slide a filter, keep the&lt;br/&gt;maximum\"]:::calc\n        N3(\"3 · Why transformers&lt;br/&gt;won&lt;br/&gt;window size and lost&lt;br/&gt;order\"):::ask\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · What survived&lt;br/&gt;convolutions at the&lt;br/&gt;edges\"]:::step\n        N5([\"5 · Where I'd still&lt;br/&gt;use one&lt;br/&gt;tight budgets, local&lt;br/&gt;signal\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "nlp-classical-q43": {
     "type": "concept",
@@ -4233,8 +4191,7 @@
         "label": "What is NLP",
         "target": "06-NLP-Classical/01-Foundations/00-What is NLP"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · The levels&lt;br/&gt;from word form to&lt;br/&gt;meaning in context\"]):::step\n        N2[\"2 · One sentence&lt;br/&gt;through them&lt;br/&gt;the same words at each&lt;br/&gt;level\"]:::step\n        N3[\"3 · The task families&lt;br/&gt;group by output shape\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4(\"4 · Where ambiguity&lt;br/&gt;lives&lt;br/&gt;every level has its own\"):::ask\n        N5([\"5 · How I use the map&lt;br/&gt;two questions for any&lt;br/&gt;new task\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "nlp-classical-q44": {
     "type": "concept",
@@ -4327,8 +4284,7 @@
         "label": "What is NLP",
         "target": "06-NLP-Classical/01-Foundations/00-What is NLP"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · The rules era&lt;br/&gt;precise, explainable,&lt;br/&gt;brittle\"]):::step\n        N2[\"2 · The statistical&lt;br/&gt;era&lt;br/&gt;learn from data, measure&lt;br/&gt;honestly\"]:::step\n        N3[\"3 · The neural era&lt;br/&gt;learn the features too\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · What each handed&lt;br/&gt;on&lt;br/&gt;the inheritance\"]:::step\n        N5([\"5 · What it means&lt;br/&gt;today&lt;br/&gt;three layers in one&lt;br/&gt;system\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "nlp-classical-q45": {
     "type": "defend",
@@ -4429,7 +4385,6 @@
         "label": "classical nlp vs llm framework",
         "target": "model-answers/17-NLP-CLASSICAL/28-classical-nlp-vs-llm-framework"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · State the claim&lt;br/&gt;cheaper, more accurate,&lt;br/&gt;debuggable\"]):::step\n        N2[\"2 · Leverage on cost&lt;br/&gt;the cheap tool for the&lt;br/&gt;bulk\"]:::bad\n        N3[\"3 · Leverage on&lt;br/&gt;retrieval&lt;br/&gt;RAG is an IR system\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Leverage on&lt;br/&gt;evaluation&lt;br/&gt;the discipline that&lt;br/&gt;ships features\"]:::step\n        N5([\"5 · My evidence&lt;br/&gt;three stories to have&lt;br/&gt;ready\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   }
 }

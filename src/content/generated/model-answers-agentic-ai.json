@@ -98,8 +98,7 @@
         "label": "agent loop",
         "target": "model-answers/06-AGENTIC-AI/03-agent-loop"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Plain definition&lt;br/&gt;the model chooses the&lt;br/&gt;next step\"]):::step\n        N2[\"2 · The line that&lt;br/&gt;matters&lt;br/&gt;autonomy is a dial\"]:::step\n        N3[\"3 · What it costs&lt;br/&gt;predictability\"]:::bad\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · How I've used it&lt;br/&gt;rules where I can, model&lt;br/&gt;where I must\"]:::step\n        N5([\"5 · Adjacent concept&lt;br/&gt;autonomy levels for&lt;br/&gt;governance\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "agentic-ai-q2": {
     "type": "trade-off",
@@ -198,8 +197,7 @@
         "label": "coding agents",
         "target": "model-answers/06-AGENTIC-AI/36-coding-agents"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · The decision rule&lt;br/&gt;four questions\"]):::step\n        N2[\"2 · The agent's real&lt;br/&gt;cost&lt;br/&gt;variance and compounding\"]:::bad\n        N3[\"3 · The workflow's&lt;br/&gt;real cost&lt;br/&gt;rigidity\"]:::bad\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · The tell&lt;br/&gt;the same path every&lt;br/&gt;time\"]:::step\n        N5([\"5 · What I'd pick&lt;br/&gt;workflow first, earn&lt;br/&gt;autonomy per step\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "agentic-ai-q3": {
     "type": "mechanism",
@@ -304,8 +302,7 @@
         "label": "function call round trip",
         "target": "model-answers/06-AGENTIC-AI/26-function-call-round-trip"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · The one-line claim&lt;br/&gt;reason, act, observe,&lt;br/&gt;under budgets\"]):::step\n        N2[\"2 · How it works&lt;br/&gt;the runtime executes,&lt;br/&gt;the model asks\"]:::calc\n        N3[\"3 · Prove it&lt;br/&gt;a bounded loop in 14&lt;br/&gt;lines\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · What it costs or&lt;br/&gt;breaks&lt;br/&gt;accumulation and four&lt;br/&gt;failures\"]:::bad\n        N5([\"5 · So what for the&lt;br/&gt;system&lt;br/&gt;design the exits first\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "agentic-ai-q4": {
     "type": "concept",
@@ -396,8 +393,7 @@
         "label": "harness or model",
         "target": "model-answers/06-AGENTIC-AI/47-harness-or-model"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Plain definition&lt;br/&gt;six boxes around the&lt;br/&gt;model\"]):::step\n        N2[\"2 · The line that&lt;br/&gt;matters&lt;br/&gt;each box prevents a&lt;br/&gt;failure\"]:::step\n        N3[\"3 · What it costs&lt;br/&gt;the scaffolding is most&lt;br/&gt;of the work\"]:::bad\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · How I've used it&lt;br/&gt;the same boxes in my&lt;br/&gt;interviewer\"]:::step\n        N5([\"5 · Adjacent concept&lt;br/&gt;the harness, as&lt;br/&gt;services\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "agentic-ai-q5": {
     "type": "trade-off",
@@ -492,8 +488,7 @@
         "label": "cot tot got",
         "target": "model-answers/06-AGENTIC-AI/45-cot-tot-got"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · The decision rule&lt;br/&gt;how predictable is the&lt;br/&gt;environment\"]):::step\n        N2[\"2 · ReAct's real cost&lt;br/&gt;a big call per step\"]:::bad\n        N3[\"3 · Planning's real&lt;br/&gt;cost&lt;br/&gt;brittleness\"]:::bad\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · The tell&lt;br/&gt;where the trajectory&lt;br/&gt;diverged\"]:::step\n        N5([\"5 · What I'd pick&lt;br/&gt;a hybrid, and a better&lt;br/&gt;decomposition\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "agentic-ai-q6": {
     "type": "design",
@@ -599,8 +594,7 @@
         "label": "tool descriptions are prompts",
         "target": "model-answers/19-PROMPT-ENGINEERING/13-tool-descriptions-are-prompts"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Clarify&lt;br/&gt;the intention, the&lt;br/&gt;caller, the blast radius\"]):::ask\n        N2[\"2 · Constraints and&lt;br/&gt;numbers&lt;br/&gt;every tool costs context\"]:::calc\n        N3[\"3 · Baseline design&lt;br/&gt;task-shaped, typed,&lt;br/&gt;narrow\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Deep-dive&lt;br/&gt;outputs and errors are&lt;br/&gt;prompts too\"]:::step\n        N5[\"5 · Failure modes&lt;br/&gt;overlap, flags, ambient&lt;br/&gt;power\"]:::bad\n        N6([\"6 · Evolve&lt;br/&gt;measure tool selection\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "agentic-ai-q7": {
     "type": "diagnose",
@@ -698,8 +692,7 @@
         "label": "good tool design",
         "target": "model-answers/06-AGENTIC-AI/06-good-tool-design"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Symptom&lt;br/&gt;wrong tools, ignored&lt;br/&gt;tools\"]):::step\n        N2[\"2 · Hypotheses&lt;br/&gt;choice set, overlap,&lt;br/&gt;descriptions\"]:::step\n        N3[\"3 · Evidence&lt;br/&gt;selection accuracy, by&lt;br/&gt;tool and by count\"]:::calc\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Root cause&lt;br/&gt;endpoint-shaped design\"]:::step\n        N5[\"5 · Fix&lt;br/&gt;consolidate, retrieve,&lt;br/&gt;route\"]:::step\n        N6([\"6 · Prevent&lt;br/&gt;a registry with owners&lt;br/&gt;and evals\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "agentic-ai-q8": {
     "type": "diagnose",
@@ -797,8 +790,7 @@
         "label": "pod restarts mid run",
         "target": "model-answers/06-AGENTIC-AI/13-pod-restarts-mid-run"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Symptom&lt;br/&gt;an error observation in&lt;br/&gt;the loop\"]):::step\n        N2[\"2 · Hypotheses&lt;br/&gt;transient, invalid,&lt;br/&gt;permanent\"]:::step\n        N3[\"3 · Evidence&lt;br/&gt;error rate by tool and&lt;br/&gt;class\"]:::calc\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Root cause&lt;br/&gt;side effects aren't&lt;br/&gt;transactional\"]:::step\n        N5[\"5 · Fix&lt;br/&gt;idempotent side effects,&lt;br/&gt;bounded retries\"]:::step\n        N6([\"6 · Prevent&lt;br/&gt;breakers and honest&lt;br/&gt;outputs\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "agentic-ai-q9": {
     "type": "diagnose",
@@ -904,8 +896,7 @@
         "label": "debug from the trace",
         "target": "model-answers/06-AGENTIC-AI/52-debug-from-the-trace"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Symptom&lt;br/&gt;runaway steps, cost or&lt;br/&gt;repetition\"]):::step\n        N2[\"2 · Hypotheses&lt;br/&gt;four reasons agents loop\"]:::step\n        N3[\"3 · Evidence&lt;br/&gt;read the first&lt;br/&gt;divergence\"]:::calc\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Root cause&lt;br/&gt;no stop signal the model&lt;br/&gt;can't ignore\"]:::step\n        N5[\"5 · Fix&lt;br/&gt;caps, detection, finish,&lt;br/&gt;partial output\"]:::step\n        N6([\"6 · Prevent&lt;br/&gt;budgets as product&lt;br/&gt;policy\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "agentic-ai-q10": {
     "type": "trade-off",
@@ -996,8 +987,7 @@
         "label": "code judge or human",
         "target": "model-answers/06-AGENTIC-AI/51-code-judge-or-human"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · The decision rule&lt;br/&gt;is there an external&lt;br/&gt;signal\"]):::step\n        N2[\"2 · Reflection's real&lt;br/&gt;cost&lt;br/&gt;a full call per round\"]:::bad\n        N3[\"3 · No reflection's&lt;br/&gt;real cost&lt;br/&gt;missed cheap wins\"]:::bad\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · The tell&lt;br/&gt;what changed between&lt;br/&gt;attempts\"]:::step\n        N5([\"5 · What I'd pick&lt;br/&gt;verifier first, one&lt;br/&gt;bounded retry\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "agentic-ai-q11": {
     "type": "design",
@@ -1099,8 +1089,7 @@
         "label": "context engineering rot",
         "target": "model-answers/06-AGENTIC-AI/12-context-engineering-rot"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Clarify&lt;br/&gt;horizon, users,&lt;br/&gt;sensitivity\"]):::ask\n        N2[\"2 · Constraints and&lt;br/&gt;numbers&lt;br/&gt;the window is a budget\"]:::calc\n        N3[\"3 · Baseline design&lt;br/&gt;three layers, different&lt;br/&gt;stores\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Deep-dive&lt;br/&gt;the write policy\"]:::step\n        N5[\"5 · Failure modes&lt;br/&gt;noise, staleness,&lt;br/&gt;leakage\"]:::bad\n        N6([\"6 · Evolve&lt;br/&gt;measure whether memory&lt;br/&gt;helps\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "agentic-ai-q12": {
     "type": "mechanism",
@@ -1195,8 +1184,7 @@
         "label": "long running agent drifts",
         "target": "model-answers/06-AGENTIC-AI/48-long-running-agent-drifts"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · The one-line claim&lt;br/&gt;a budget rebuilt every&lt;br/&gt;step\"]):::step\n        N2[\"2 · How it works&lt;br/&gt;competing occupants,&lt;br/&gt;positional effects\"]:::calc\n        N3[\"3 · Prove it&lt;br/&gt;what append-everything&lt;br/&gt;costs\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · What it costs or&lt;br/&gt;breaks&lt;br/&gt;rot, cost and latency\"]:::bad\n        N5([\"5 · So what for the&lt;br/&gt;system&lt;br/&gt;compaction and isolation\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "agentic-ai-q13": {
     "type": "predict",
@@ -1291,8 +1279,7 @@
         "label": "tool call fails",
         "target": "model-answers/06-AGENTIC-AI/08-tool-call-fails"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Predict it out&lt;br/&gt;loud&lt;br/&gt;depends on where state&lt;br/&gt;lives\"]):::step\n        N2[\"2 · Trace the&lt;br/&gt;mechanism&lt;br/&gt;a crash between action&lt;br/&gt;and checkpoint\"]:::calc\n        N3[\"3 · The rule that&lt;br/&gt;decides it&lt;br/&gt;idempotency closes the&lt;br/&gt;gap\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Variants that flip&lt;br/&gt;it&lt;br/&gt;pauses, deploys, long&lt;br/&gt;waits\"]:::step\n        N5([\"5 · The production&lt;br/&gt;version&lt;br/&gt;runs are durable&lt;br/&gt;workflows\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "agentic-ai-q14": {
     "type": "trade-off",
@@ -1387,8 +1374,7 @@
         "label": "agents undo each other",
         "target": "model-answers/06-AGENTIC-AI/44-agents-undo-each-other"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · The decision rule&lt;br/&gt;split on clean&lt;br/&gt;information boundaries\"]):::step\n        N2[\"2 · Multi-agent's real&lt;br/&gt;cost&lt;br/&gt;compounding and tokens\"]:::bad\n        N3[\"3 · Single agent's&lt;br/&gt;real cost&lt;br/&gt;one crowded context\"]:::bad\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · The tell&lt;br/&gt;the interface between&lt;br/&gt;agents\"]:::step\n        N5([\"5 · What I'd pick&lt;br/&gt;single first, parallel&lt;br/&gt;workers when real\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "agentic-ai-q15": {
     "type": "trade-off",
@@ -1483,8 +1469,7 @@
         "label": "multi agent worse",
         "target": "model-answers/06-AGENTIC-AI/14-multi-agent-worse"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · The decision rule&lt;br/&gt;task structure picks the&lt;br/&gt;shape\"]):::step\n        N2[\"2 · Orchestrator's&lt;br/&gt;real cost&lt;br/&gt;a bottleneck of&lt;br/&gt;judgement\"]:::bad\n        N3[\"3 · Handoff's real&lt;br/&gt;cost&lt;br/&gt;emergent control flow\"]:::bad\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · The tell&lt;br/&gt;can you draw it and page&lt;br/&gt;someone\"]:::step\n        N5([\"5 · What I'd pick&lt;br/&gt;orchestrator by default\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "agentic-ai-q16": {
     "type": "design",
@@ -1590,8 +1575,7 @@
         "label": "pod restarts mid run",
         "target": "model-answers/06-AGENTIC-AI/13-pod-restarts-mid-run"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Clarify&lt;br/&gt;actions, approvers,&lt;br/&gt;response time\"]):::ask\n        N2[\"2 · Constraints and&lt;br/&gt;numbers&lt;br/&gt;approval load decides&lt;br/&gt;quality\"]:::calc\n        N3[\"3 · Baseline design&lt;br/&gt;risk tiers\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Deep-dive&lt;br/&gt;a durable interrupt, and&lt;br/&gt;what the approver sees\"]:::step\n        N5[\"5 · Failure modes&lt;br/&gt;fatigue, timeouts,&lt;br/&gt;bypass\"]:::bad\n        N6([\"6 · Evolve&lt;br/&gt;earn autonomy with data\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "agentic-ai-q17": {
     "type": "threat",
@@ -1690,8 +1674,7 @@
         "label": "autonomy levels",
         "target": "model-answers/06-AGENTIC-AI/43-autonomy-levels"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · The asset and the&lt;br/&gt;attacker&lt;br/&gt;more power than the task&lt;br/&gt;needs\"]):::step\n        N2[\"2 · The attack path&lt;br/&gt;a trigger meets&lt;br/&gt;capability\"]:::step\n        N3(\"3 · Why the model&lt;br/&gt;can't be the control&lt;br/&gt;prompts are advisory\"):::ask\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Layered controls&lt;br/&gt;permissions in the tool&lt;br/&gt;layer\"]:::step\n        N5([\"5 · Residual risk and&lt;br/&gt;what I monitor&lt;br/&gt;harm inside the allowed&lt;br/&gt;scope\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "agentic-ai-q18": {
     "type": "threat",
@@ -1790,8 +1773,7 @@
         "label": "document says ignore instructions",
         "target": "model-answers/19-PROMPT-ENGINEERING/32-document-says-ignore-instructions"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · The asset and the&lt;br/&gt;attacker&lt;br/&gt;anyone who can place&lt;br/&gt;text\"]):::step\n        N2[\"2 · The attack path&lt;br/&gt;read, obey, act\"]:::step\n        N3(\"3 · Why the model&lt;br/&gt;can't be the control&lt;br/&gt;one channel for data and&lt;br/&gt;instructions\"):::ask\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Layered controls&lt;br/&gt;break a leg of the&lt;br/&gt;trifecta\"]:::step\n        N5([\"5 · Residual risk and&lt;br/&gt;what I monitor&lt;br/&gt;subtle manipulation\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "agentic-ai-q19": {
     "type": "threat",
@@ -1886,8 +1868,7 @@
         "label": "harness for a coding agent",
         "target": "model-answers/06-AGENTIC-AI/56-harness-for-a-coding-agent"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · The asset and the&lt;br/&gt;attacker&lt;br/&gt;infrastructure and&lt;br/&gt;secrets\"]):::step\n        N2[\"2 · The attack path&lt;br/&gt;hostile code with&lt;br/&gt;ambient power\"]:::step\n        N3(\"3 · Why the model&lt;br/&gt;can't be the control&lt;br/&gt;it wrote the code\"):::ask\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Layered controls&lt;br/&gt;the sandbox&lt;br/&gt;specification\"]:::step\n        N5([\"5 · Residual risk and&lt;br/&gt;what I monitor&lt;br/&gt;escapes and misuse&lt;br/&gt;within limits\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "agentic-ai-q20": {
     "type": "design",
@@ -1997,8 +1978,7 @@
         "label": "code judge or human",
         "target": "model-answers/06-AGENTIC-AI/51-code-judge-or-human"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Clarify&lt;br/&gt;what counts as success,&lt;br/&gt;per journey\"]):::ask\n        N2[\"2 · Constraints and&lt;br/&gt;numbers&lt;br/&gt;evals are expensive\"]:::calc\n        N3[\"3 · Baseline design&lt;br/&gt;four layers\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Deep-dive&lt;br/&gt;pass@k against pass^k\"]:::step\n        N5[\"5 · Failure modes&lt;br/&gt;judges, leakage, stale&lt;br/&gt;sets\"]:::bad\n        N6([\"6 · Evolve&lt;br/&gt;the flywheel\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "agentic-ai-q21": {
     "type": "diagnose",
@@ -2104,8 +2084,7 @@
         "label": "offline passes production drops",
         "target": "model-answers/06-AGENTIC-AI/55-offline-passes-production-drops"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Symptom&lt;br/&gt;great demo, poor pilot\"]):::step\n        N2[\"2 · Hypotheses&lt;br/&gt;compounding, shift or&lt;br/&gt;missing scaffolding\"]:::step\n        N3[\"3 · Evidence&lt;br/&gt;success by length, and&lt;br/&gt;re-runs\"]:::calc\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Root cause&lt;br/&gt;long stochastic chains,&lt;br/&gt;no checkpoints\"]:::step\n        N5[\"5 · Fix&lt;br/&gt;shorten, verify,&lt;br/&gt;checkpoint, contain\"]:::step\n        N6([\"6 · Prevent&lt;br/&gt;a target per journey,&lt;br/&gt;measured from traces\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "agentic-ai-q22": {
     "type": "mechanism",
@@ -2204,8 +2183,7 @@
         "label": "context engineering rot",
         "target": "model-answers/06-AGENTIC-AI/12-context-engineering-rot"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · The one-line claim&lt;br/&gt;cost per task,&lt;br/&gt;superlinear in steps\"]):::step\n        N2[\"2 · How it works&lt;br/&gt;every step re-sends the&lt;br/&gt;history\"]:::calc\n        N3[\"3 · Prove it&lt;br/&gt;the accumulation&lt;br/&gt;arithmetic\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · What it costs or&lt;br/&gt;breaks&lt;br/&gt;the tail and silent&lt;br/&gt;drift\"]:::bad\n        N5([\"5 · So what for the&lt;br/&gt;system&lt;br/&gt;budgets are runtime code\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "agentic-ai-q23": {
     "type": "diagnose",
@@ -2307,8 +2285,7 @@
         "label": "cost to run",
         "target": "model-answers/06-AGENTIC-AI/22-cost-to-run"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Symptom&lt;br/&gt;40 seconds and a spinner\"]):::step\n        N2[\"2 · Hypotheses&lt;br/&gt;steps, serial tools,&lt;br/&gt;prefill, a slow tool\"]:::step\n        N3[\"3 · Evidence&lt;br/&gt;the latency waterfall\"]:::calc\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Root cause&lt;br/&gt;sequential round trips\"]:::step\n        N5[\"5 · Fix&lt;br/&gt;steps, then terms,&lt;br/&gt;then perception\"]:::step\n        N6([\"6 · Prevent&lt;br/&gt;a latency target per&lt;br/&gt;journey\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "agentic-ai-q24": {
     "type": "design",
@@ -2418,8 +2395,7 @@
         "label": "versioning rollout",
         "target": "model-answers/06-AGENTIC-AI/34-versioning-rollout"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Clarify&lt;br/&gt;task, autonomy, actions,&lt;br/&gt;reversibility\"]):::ask\n        N2[\"2 · Constraints and&lt;br/&gt;numbers&lt;br/&gt;volume, steps, latency,&lt;br/&gt;cost\"]:::calc\n        N3[\"3 · Baseline design&lt;br/&gt;durable runs behind a&lt;br/&gt;queue\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Deep-dive&lt;br/&gt;checkpoints, tools and&lt;br/&gt;the control plane\"]:::step\n        N5[\"5 · Failure modes&lt;br/&gt;what fails and what the&lt;br/&gt;user sees\"]:::bad\n        N6([\"6 · Evolve&lt;br/&gt;multi-tenancy and the&lt;br/&gt;eval flywheel\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "agentic-ai-q25": {
     "type": "story",
@@ -2524,8 +2500,7 @@
         "target": "06-Multi-Agent Systems/07-Debate and Critique Patterns"
       }
     ],
-    "warning": "Built on <strong>S1 · VhAIre</strong> in <span class=\"vault-ref\" title=\"16-PROJECT-STORIES\">PROJECT-STORIES</span> and the Utkarsh prototype. The architecture and prototype measurements come from the ADRs and goldens; VhAIre production numbers are <code>&lt;fill&gt;</code>. Don&#39;t invent them in the room.",
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · The decision it&lt;br/&gt;served&lt;br/&gt;a hiring decision\"]):::step\n        N2[\"2 · The constraint&lt;br/&gt;sub-second turns, an&lt;br/&gt;untrusted speaker\"]:::calc\n        N3[\"3 · Options weighed&lt;br/&gt;one call per turn&lt;br/&gt;against a tiered graph\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · What I built&lt;br/&gt;three tiers\"]:::step\n        N5[\"5 · What broke&lt;br/&gt;re-run turns, lost&lt;br/&gt;writes, misheard terms\"]:::step\n        N6([\"6 · The number&lt;br/&gt;goldens now, production&lt;br/&gt;to fill\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    "warning": "Built on <strong>S1 · VhAIre</strong> in <span class=\"vault-ref\" title=\"16-PROJECT-STORIES\">PROJECT-STORIES</span> and the Utkarsh prototype. The architecture and prototype measurements come from the ADRs and goldens; VhAIre production numbers are <code>&lt;fill&gt;</code>. Don&#39;t invent them in the room."
   },
   "agentic-ai-q26": {
     "type": "mechanism",
@@ -2620,8 +2595,7 @@
         "label": "agent loop",
         "target": "model-answers/06-AGENTIC-AI/03-agent-loop"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · The one-line claim&lt;br/&gt;the model asks, the&lt;br/&gt;runtime acts\"]):::step\n        N2[\"2 · How it works&lt;br/&gt;two model calls around&lt;br/&gt;one execution\"]:::calc\n        N3[\"3 · Prove it&lt;br/&gt;an annotated wire trace\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · What it costs or&lt;br/&gt;breaks&lt;br/&gt;malformed calls,&lt;br/&gt;invented tools\"]:::bad\n        N5([\"5 · So what for the&lt;br/&gt;system&lt;br/&gt;schemas and errors are&lt;br/&gt;prompts\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "agentic-ai-q27": {
     "type": "trade-off",
@@ -2716,8 +2690,7 @@
         "label": "cost to run",
         "target": "model-answers/06-AGENTIC-AI/22-cost-to-run"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · The decision rule&lt;br/&gt;composition against per-&lt;br/&gt;action control\"]):::step\n        N2[\"2 · Option A's real&lt;br/&gt;cost&lt;br/&gt;round trips and context\"]:::bad\n        N3[\"3 · Option B's real&lt;br/&gt;cost&lt;br/&gt;a sandbox and coarser&lt;br/&gt;control\"]:::bad\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · The tell&lt;br/&gt;the verbs in the task\"]:::step\n        N5([\"5 · What I'd pick&lt;br/&gt;a hybrid\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "agentic-ai-q28": {
     "type": "mechanism",
@@ -2812,8 +2785,7 @@
         "label": "pod restarts mid run",
         "target": "model-answers/06-AGENTIC-AI/13-pod-restarts-mid-run"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · The one-line claim&lt;br/&gt;an explicit graph over&lt;br/&gt;checkpointed state\"]):::step\n        N2[\"2 · How it works&lt;br/&gt;update, merge,&lt;br/&gt;checkpoint, route\"]:::calc\n        N3[\"3 · Prove it&lt;br/&gt;what a re-run does under&lt;br/&gt;each reducer\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · What it costs or&lt;br/&gt;breaks&lt;br/&gt;ceremony and lock-in\"]:::bad\n        N5([\"5 · So what for the&lt;br/&gt;system&lt;br/&gt;use it for durability&lt;br/&gt;and control\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "agentic-ai-q29": {
     "type": "trade-off",
@@ -2912,8 +2884,7 @@
         "label": "build vs buy",
         "target": "model-answers/06-AGENTIC-AI/35-build-vs-buy"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · The decision rule&lt;br/&gt;do you need durability,&lt;br/&gt;interrupts, streaming\"]):::step\n        N2[\"2 · Option A's real&lt;br/&gt;cost&lt;br/&gt;you rebuild durability\"]:::bad\n        N3[\"3 · Option B's real&lt;br/&gt;cost&lt;br/&gt;the tax, and where lock-&lt;br/&gt;in lives\"]:::bad\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · The tell&lt;br/&gt;how long runs live, and&lt;br/&gt;who resumes them\"]:::step\n        N5([\"5 · What I'd pick&lt;br/&gt;rent orchestration,&lt;br/&gt;own assets\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "agentic-ai-q30": {
     "type": "trade-off",
@@ -3004,8 +2975,7 @@
         "label": "Agentic RAG — Retrieval as an Agent Controlled Tool",
         "target": "08-Agentic RAG & Knowledge/01-Agentic RAG — Retrieval as an Agent-Controlled Tool"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · The decision rule&lt;br/&gt;single-hop against&lt;br/&gt;compound questions\"]):::step\n        N2[\"2 · Option A's real&lt;br/&gt;cost&lt;br/&gt;no recovery\"]:::bad\n        N3[\"3 · Option B's real&lt;br/&gt;cost&lt;br/&gt;calls, latency, loops\"]:::bad\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · The tell&lt;br/&gt;what failed retrievals&lt;br/&gt;look like\"]:::step\n        N5([\"5 · What I'd pick&lt;br/&gt;a router in front of&lt;br/&gt;both\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "agentic-ai-q31": {
     "type": "trade-off",
@@ -3100,8 +3070,7 @@
         "label": "text to sql agent",
         "target": "model-answers/06-AGENTIC-AI/38-text-to-sql-agent"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · The decision rule&lt;br/&gt;similarity against&lt;br/&gt;relationships\"]):::step\n        N2[\"2 · Option A's real&lt;br/&gt;cost&lt;br/&gt;implicit relationships\"]:::bad\n        N3[\"3 · Option B's real&lt;br/&gt;cost&lt;br/&gt;building it and keeping&lt;br/&gt;it true\"]:::bad\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · The tell&lt;br/&gt;the share of multi-hop&lt;br/&gt;questions\"]:::step\n        N5([\"5 · What I'd pick&lt;br/&gt;vector entry, graph&lt;br/&gt;traversal as tools\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "agentic-ai-q32": {
     "type": "design",
@@ -3207,8 +3176,7 @@
         "label": "alerts and trace storage",
         "target": "model-answers/06-AGENTIC-AI/53-alerts-and-trace-storage"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Clarify&lt;br/&gt;the questions traces&lt;br/&gt;must answer\"]):::ask\n        N2[\"2 · Constraints and&lt;br/&gt;numbers&lt;br/&gt;volume and privacy\"]:::calc\n        N3[\"3 · Baseline design&lt;br/&gt;a span tree per run\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Deep-dive&lt;br/&gt;what to alert on\"]:::step\n        N5[\"5 · Failure modes&lt;br/&gt;blind spots\"]:::bad\n        N6([\"6 · Evolve&lt;br/&gt;traces into evals\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "agentic-ai-q33": {
     "type": "threat",
@@ -3307,8 +3275,7 @@
         "label": "indirect prompt injection",
         "target": "model-answers/06-AGENTIC-AI/18-indirect-prompt-injection"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · The asset and the&lt;br/&gt;attacker&lt;br/&gt;users, data, actions,&lt;br/&gt;reputation\"]):::step\n        N2[\"2 · The attack path&lt;br/&gt;around each rail\"]:::step\n        N3(\"3 · Why the model&lt;br/&gt;can't be the control&lt;br/&gt;rails are probabilistic&lt;br/&gt;too\"):::ask\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Layered controls&lt;br/&gt;four checkpoints\"]:::step\n        N5([\"5 · Residual risk and&lt;br/&gt;what I monitor&lt;br/&gt;bypasses and false&lt;br/&gt;positives\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "agentic-ai-q34": {
     "type": "design",
@@ -3410,8 +3377,7 @@
         "label": "decouple prompt releases",
         "target": "model-answers/19-PROMPT-ENGINEERING/25-decouple-prompt-releases"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Clarify&lt;br/&gt;what counts as a change\"]):::ask\n        N2[\"2 · Constraints and&lt;br/&gt;numbers&lt;br/&gt;evals cost time and&lt;br/&gt;money\"]:::calc\n        N3[\"3 · Baseline design&lt;br/&gt;the bundle manifest\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Deep-dive&lt;br/&gt;gate, shadow, canary,&lt;br/&gt;ramp\"]:::step\n        N5[\"5 · Failure modes&lt;br/&gt;drift, mixed versions,&lt;br/&gt;unpinned providers\"]:::bad\n        N6([\"6 · Evolve&lt;br/&gt;tenant flags and&lt;br/&gt;automatic rollback\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "agentic-ai-q35": {
     "type": "trade-off",
@@ -3506,8 +3472,7 @@
         "label": "beyond the llm",
         "target": "model-answers/06-AGENTIC-AI/04-beyond-the-llm"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · The decision rule&lt;br/&gt;commodity against&lt;br/&gt;compounding\"]):::step\n        N2[\"2 · Option A's real&lt;br/&gt;cost&lt;br/&gt;build: time and upkeep\"]:::bad\n        N3[\"3 · Option B's real&lt;br/&gt;cost&lt;br/&gt;buy: lock-in where it&lt;br/&gt;hurts\"]:::bad\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · The tell&lt;br/&gt;the one-week exit test\"]:::step\n        N5([\"5 · What I'd pick&lt;br/&gt;rent the bottom, own the&lt;br/&gt;middle\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "agentic-ai-q36": {
     "type": "concept",
@@ -3602,8 +3567,7 @@
         "label": "benchmark scores mislead",
         "target": "model-answers/06-AGENTIC-AI/54-benchmark-scores-mislead"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Plain definition&lt;br/&gt;a repo-aware edit, run,&lt;br/&gt;test loop\"]):::step\n        N2[\"2 · The line that&lt;br/&gt;matters&lt;br/&gt;the domain ships a&lt;br/&gt;verifier\"]:::step\n        N3[\"3 · What it costs&lt;br/&gt;tokens, and tests as the&lt;br/&gt;bottleneck\"]:::bad\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · How I've used it&lt;br/&gt;the checklist as an&lt;br/&gt;assessment tool\"]:::step\n        N5([\"5 · Adjacent concept&lt;br/&gt;verifiable outcomes\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "agentic-ai-q37": {
     "type": "design",
@@ -3705,8 +3669,7 @@
         "label": "where the human goes",
         "target": "model-answers/06-AGENTIC-AI/16-where-the-human-goes"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Clarify&lt;br/&gt;intents, volumes,&lt;br/&gt;actions, policies\"]):::ask\n        N2[\"2 · Constraints and&lt;br/&gt;numbers&lt;br/&gt;metrics that can't be&lt;br/&gt;gamed together\"]:::calc\n        N3[\"3 · Baseline design&lt;br/&gt;router, grounded agent,&lt;br/&gt;tiered tools\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Deep-dive&lt;br/&gt;three boundaries and the&lt;br/&gt;handoff\"]:::step\n        N5[\"5 · Failure modes&lt;br/&gt;wrong answers and&lt;br/&gt;trapped customers\"]:::bad\n        N6([\"6 · Evolve&lt;br/&gt;expand per intent\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "agentic-ai-q38": {
     "type": "design",
@@ -3808,8 +3771,7 @@
         "label": "evaluate an agent",
         "target": "model-answers/06-AGENTIC-AI/20-evaluate-an-agent"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Clarify&lt;br/&gt;users, questions, data&lt;br/&gt;and its owners\"]):::ask\n        N2[\"2 · Constraints and&lt;br/&gt;numbers&lt;br/&gt;warehouse cost and&lt;br/&gt;latency\"]:::calc\n        N3[\"3 · Baseline design&lt;br/&gt;the semantic layer first\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Deep-dive&lt;br/&gt;ambiguity and&lt;br/&gt;verification\"]:::step\n        N5[\"5 · Failure modes&lt;br/&gt;plausible wrong answers\"]:::bad\n        N6([\"6 · Evolve&lt;br/&gt;grow the semantic layer&lt;br/&gt;from questions\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "agentic-ai-q39": {
     "type": "design",
@@ -3911,8 +3873,7 @@
         "label": "forty second spinner",
         "target": "model-answers/06-AGENTIC-AI/23-forty-second-spinner"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Clarify&lt;br/&gt;channel, languages,&lt;br/&gt;actions\"]):::ask\n        N2[\"2 · Constraints and&lt;br/&gt;numbers&lt;br/&gt;the turn budget\"]:::calc\n        N3[\"3 · Baseline design&lt;br/&gt;a streaming cascade\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Deep-dive&lt;br/&gt;barge-in and slow tools\"]:::step\n        N5[\"5 · Failure modes&lt;br/&gt;mishearing, talk-over,&lt;br/&gt;vendor outage\"]:::bad\n        N6([\"6 · Evolve&lt;br/&gt;speech-native models&lt;br/&gt;where control allows\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "agentic-ai-q40": {
     "type": "design",
@@ -4018,8 +3979,7 @@
         "label": "indirect prompt injection",
         "target": "model-answers/06-AGENTIC-AI/18-indirect-prompt-injection"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Clarify&lt;br/&gt;depth, sources, audience\"]):::ask\n        N2[\"2 · Constraints and&lt;br/&gt;numbers&lt;br/&gt;a budget per report\"]:::calc\n        N3[\"3 · Baseline design&lt;br/&gt;orchestrator, workers,&lt;br/&gt;cited synthesis\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Deep-dive&lt;br/&gt;compression and&lt;br/&gt;citations\"]:::step\n        N5[\"5 · Failure modes&lt;br/&gt;cost, poisoned sources,&lt;br/&gt;shallow coverage\"]:::bad\n        N6([\"6 · Evolve&lt;br/&gt;reuse and evaluation\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "agentic-ai-q41": {
     "type": "concept",
@@ -4118,8 +4078,7 @@
         "label": "framework or not",
         "target": "model-answers/06-AGENTIC-AI/29-framework-or-not"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Plain definition&lt;br/&gt;two layers\"]):::step\n        N2[\"2 · The line that&lt;br/&gt;matters&lt;br/&gt;cycles and durable state\"]:::step\n        N3[\"3 · What it costs&lt;br/&gt;layers and churn\"]:::bad\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · How I've used it&lt;br/&gt;graphs outside, chains&lt;br/&gt;inside\"]:::step\n        N5([\"5 · Adjacent concept&lt;br/&gt;durable execution\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "agentic-ai-q42": {
     "type": "mechanism",
@@ -4214,8 +4173,7 @@
         "label": "json mode schema or repair",
         "target": "model-answers/19-PROMPT-ENGINEERING/17-json-mode-schema-or-repair"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · The one-line claim&lt;br/&gt;shape by construction,&lt;br/&gt;truth by checks\"]):::step\n        N2[\"2 · How it works&lt;br/&gt;the ladder\"]:::calc\n        N3[\"3 · Prove it&lt;br/&gt;validate and repair\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · What it costs or&lt;br/&gt;breaks&lt;br/&gt;truncation,&lt;br/&gt;valid-but-wrong\"]:::bad\n        N5([\"5 · So what for the&lt;br/&gt;system&lt;br/&gt;schemas are monitored&lt;br/&gt;contracts\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "agentic-ai-q43": {
     "type": "design",
@@ -4321,8 +4279,7 @@
         "label": "excessive agency",
         "target": "model-answers/06-AGENTIC-AI/17-excessive-agency"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Clarify&lt;br/&gt;what the committee&lt;br/&gt;decides\"]):::ask\n        N2[\"2 · Constraints and&lt;br/&gt;numbers&lt;br/&gt;evidence thresholds\"]:::calc\n        N3[\"3 · Baseline design&lt;br/&gt;the ladder, per action&lt;br/&gt;class\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Deep-dive&lt;br/&gt;promotion and demotion\"]:::step\n        N5[\"5 · Failure modes&lt;br/&gt;drift and rubber-&lt;br/&gt;stamping\"]:::bad\n        N6([\"6 · Evolve&lt;br/&gt;policy as code\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "agentic-ai-q44": {
     "type": "diagnose",
@@ -4424,8 +4381,7 @@
         "label": "multi agent worse",
         "target": "model-answers/06-AGENTIC-AI/14-multi-agent-worse"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Symptom&lt;br/&gt;records flip back and&lt;br/&gt;forth\"]):::step\n        N2[\"2 · Hypotheses&lt;br/&gt;a race, conflicting&lt;br/&gt;goals, or a loop\"]:::step\n        N3[\"3 · Evidence&lt;br/&gt;the trace timeline\"]:::calc\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Root cause&lt;br/&gt;unsynchronised writers&lt;br/&gt;on shared state\"]:::step\n        N5[\"5 · Fix&lt;br/&gt;ownership, versions,&lt;br/&gt;leases\"]:::step\n        N6([\"6 · Prevent&lt;br/&gt;design ownership up&lt;br/&gt;front\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "agentic-ai-q45": {
     "type": "trade-off",
@@ -4524,8 +4480,7 @@
         "label": "self critique",
         "target": "model-answers/06-AGENTIC-AI/10-self-critique"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · The decision rule&lt;br/&gt;is there an external&lt;br/&gt;verifier\"]):::step\n        N2[\"2 · Option A's real&lt;br/&gt;cost&lt;br/&gt;external structure is N×&lt;br/&gt;calls\"]:::bad\n        N3[\"3 · Option B's real&lt;br/&gt;cost&lt;br/&gt;internal reasoning:&lt;br/&gt;latency and opacity\"]:::bad\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · The tell&lt;br/&gt;can a candidate be&lt;br/&gt;scored without the model\"]:::step\n        N5([\"5 · What I'd pick&lt;br/&gt;reasoning models,&lt;br/&gt;verified best-of-N\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "agentic-ai-q46": {
     "type": "concept",
@@ -4624,8 +4579,7 @@
         "label": "autonomy levels",
         "target": "model-answers/06-AGENTIC-AI/43-autonomy-levels"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Plain definition&lt;br/&gt;a model directing its&lt;br/&gt;own steps\"]):::step\n        N2[\"2 · The line that&lt;br/&gt;matters&lt;br/&gt;real, hard, hype\"]:::step\n        N3[\"3 · What it costs&lt;br/&gt;the harness is the&lt;br/&gt;investment\"]:::bad\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · How I've used it&lt;br/&gt;bounded tiers, rules on&lt;br/&gt;the decision path\"]:::step\n        N5([\"5 · Adjacent concept&lt;br/&gt;autonomy earned per&lt;br/&gt;action class\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "agentic-ai-q47": {
     "type": "concept",
@@ -4727,8 +4681,7 @@
         "label": "beyond the llm",
         "target": "model-answers/06-AGENTIC-AI/04-beyond-the-llm"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Plain definition&lt;br/&gt;a model plus everything&lt;br/&gt;around it\"]):::step\n        N2[\"2 · The line that&lt;br/&gt;matters&lt;br/&gt;diagnose the failing&lt;br/&gt;half\"]:::step\n        N3[\"3 · What it costs&lt;br/&gt;every component is an&lt;br/&gt;assumption\"]:::bad\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · How I've used it&lt;br/&gt;a runtime harness and an&lt;br/&gt;eval harness\"]:::step\n        N5([\"5 · Adjacent concept&lt;br/&gt;context engineering and&lt;br/&gt;the verifier\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "agentic-ai-q48": {
     "type": "diagnose",
@@ -4841,8 +4794,7 @@
         "label": "pod restarts mid run",
         "target": "model-answers/06-AGENTIC-AI/13-pod-restarts-mid-run"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Symptom&lt;br/&gt;busy, confident and off-&lt;br/&gt;goal\"]):::step\n        N2[\"2 · Hypotheses&lt;br/&gt;four ways continuity&lt;br/&gt;breaks\"]:::step\n        N3[\"3 · Evidence&lt;br/&gt;read the trace at the&lt;br/&gt;drift point\"]:::calc\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Root cause&lt;br/&gt;nothing outside the&lt;br/&gt;model held the goal\"]:::step\n        N5[\"5 · Fix&lt;br/&gt;external state, an&lt;br/&gt;independent check\"]:::step\n        N6([\"6 · Prevent&lt;br/&gt;budgets, checkpoints, a&lt;br/&gt;long-horizon eval\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "agentic-ai-q49": {
     "type": "trade-off",
@@ -4944,8 +4896,7 @@
         "label": "model upgrade regressed prompts",
         "target": "model-answers/19-PROMPT-ENGINEERING/28-model-upgrade-regressed-prompts"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · The decision rule&lt;br/&gt;re-test what each piece&lt;br/&gt;assumes\"]):::step\n        N2[\"2 · What I remove&lt;br/&gt;compensations for old&lt;br/&gt;weaknesses\"]:::step\n        N3[\"3 · What I keep&lt;br/&gt;controls that are about&lt;br/&gt;trust\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · The tell&lt;br/&gt;an ablation on the&lt;br/&gt;regression suite\"]:::step\n        N5([\"5 · What I'd do&lt;br/&gt;pin, compare, ablate,&lt;br/&gt;canary\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "agentic-ai-q50": {
     "type": "design",
@@ -5062,8 +5013,7 @@
         "label": "evaluate an agent",
         "target": "model-answers/06-AGENTIC-AI/20-evaluate-an-agent"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Clarify&lt;br/&gt;what success is, in the&lt;br/&gt;environment\"]):::ask\n        N2[\"2 · Constraints and&lt;br/&gt;numbers&lt;br/&gt;small, real, repeated\"]:::calc\n        N3[\"3 · Baseline design&lt;br/&gt;tasks, trials, graders,&lt;br/&gt;transcripts\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Deep-dive&lt;br/&gt;graders, and reading&lt;br/&gt;transcripts\"]:::step\n        N5[\"5 · Failure modes&lt;br/&gt;what makes a suite lie\"]:::bad\n        N6([\"6 · Evolve&lt;br/&gt;two suites and a&lt;br/&gt;flywheel\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "agentic-ai-q51": {
     "type": "trade-off",
@@ -5169,8 +5119,7 @@
         "label": "assertions or llm judge",
         "target": "model-answers/19-PROMPT-ENGINEERING/22-assertions-or-llm-judge"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · The decision rule&lt;br/&gt;the cheapest grader that&lt;br/&gt;can check it\"]):::step\n        N2[\"2 · What code graders&lt;br/&gt;cost&lt;br/&gt;brittleness\"]:::bad\n        N3[\"3 · What judges cost&lt;br/&gt;a model with its own&lt;br/&gt;errors\"]:::bad\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · The tell&lt;br/&gt;agreement with people,&lt;br/&gt;measured\"]:::step\n        N5([\"5 · What I'd pick&lt;br/&gt;a stack, with the judge&lt;br/&gt;last\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "agentic-ai-q52": {
     "type": "diagnose",
@@ -5287,8 +5236,7 @@
         "label": "tool call fails",
         "target": "model-answers/06-AGENTIC-AI/08-tool-call-fails"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Symptom&lt;br/&gt;contain, then state it&lt;br/&gt;exactly\"]):::step\n        N2[\"2 · Hypotheses&lt;br/&gt;what could have changed\"]:::step\n        N3[\"3 · Evidence&lt;br/&gt;the span tree, and a&lt;br/&gt;good run to compare\"]:::calc\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Root cause&lt;br/&gt;the first divergent step\"]:::step\n        N5[\"5 · Fix&lt;br/&gt;in the layer that&lt;br/&gt;failed, proven by replay\"]:::step\n        N6([\"6 · Prevent&lt;br/&gt;a regression case and an&lt;br/&gt;alert\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "agentic-ai-q53": {
     "type": "design",
@@ -5401,8 +5349,7 @@
         "label": "agent observability",
         "target": "model-answers/06-AGENTIC-AI/32-agent-observability"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Clarify&lt;br/&gt;blast radius and data&lt;br/&gt;sensitivity\"]):::ask\n        N2[\"2 · Constraints and&lt;br/&gt;numbers&lt;br/&gt;full capture is&lt;br/&gt;terabytes\"]:::calc\n        N3[\"3 · Baseline design&lt;br/&gt;two tiers and four alert&lt;br/&gt;groups\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Deep-dive&lt;br/&gt;the alerts a normal&lt;br/&gt;service doesn't have\"]:::step\n        N5[\"5 · Failure modes&lt;br/&gt;noise, blind sampling,&lt;br/&gt;leaks\"]:::bad\n        N6([\"6 · Evolve&lt;br/&gt;traces feed the evals\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "agentic-ai-q54": {
     "type": "concept",
@@ -5508,8 +5455,7 @@
         "label": "coding agents",
         "target": "model-answers/06-AGENTIC-AI/36-coding-agents"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Plain definition&lt;br/&gt;real issues, graded by&lt;br/&gt;tests\"]):::step\n        N2[\"2 · The line that&lt;br/&gt;matters&lt;br/&gt;a score belongs to model&lt;br/&gt;+ harness + tasks\"]:::step\n        N3[\"3 · What it costs&lt;br/&gt;five ways the score&lt;br/&gt;misleads\"]:::bad\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · How I've used it&lt;br/&gt;shortlist publicly,&lt;br/&gt;decide privately\"]:::step\n        N5([\"5 · Adjacent concept&lt;br/&gt;consistency, and&lt;br/&gt;Goodhart\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "agentic-ai-q55": {
     "type": "diagnose",
@@ -5626,8 +5572,7 @@
         "label": "build the first eval suite",
         "target": "model-answers/06-AGENTIC-AI/50-build-the-first-eval-suite"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Symptom&lt;br/&gt;two measurements&lt;br/&gt;disagree\"]):::step\n        N2[\"2 · Hypotheses&lt;br/&gt;the suite, the world, or&lt;br/&gt;the ground under both\"]:::step\n        N3[\"3 · Evidence&lt;br/&gt;grade production&lt;br/&gt;traces offline\"]:::calc\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Root cause&lt;br/&gt;usually a stale or&lt;br/&gt;lenient suite\"]:::step\n        N5[\"5 · Fix&lt;br/&gt;the eval first, then the&lt;br/&gt;agent\"]:::step\n        N6([\"6 · Prevent&lt;br/&gt;keep the suite tied to&lt;br/&gt;production\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "agentic-ai-q56": {
     "type": "design",
@@ -5744,8 +5689,7 @@
         "label": "long running agent drifts",
         "target": "model-answers/06-AGENTIC-AI/48-long-running-agent-drifts"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Clarify&lt;br/&gt;task shape, autonomy,&lt;br/&gt;test quality\"]):::ask\n        N2[\"2 · Constraints and&lt;br/&gt;numbers&lt;br/&gt;context, cost, review\"]:::calc\n        N3[\"3 · Baseline design&lt;br/&gt;guides before, sensors&lt;br/&gt;after\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Deep-dive&lt;br/&gt;make the feedback fast&lt;br/&gt;and legible\"]:::step\n        N5[\"5 · Failure modes&lt;br/&gt;where coding agents go&lt;br/&gt;wrong\"]:::bad\n        N6([\"6 · Evolve&lt;br/&gt;review comments become&lt;br/&gt;rules\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "agentic-ai-q57": {
     "type": "threat",
@@ -5847,8 +5791,7 @@
         "label": "rate limiting multi tenant",
         "target": "model-answers/08-LLM-SERVING-INFERENCE/28-rate-limiting-multi-tenant"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph L1[\"WHAT · WHY\"]\n        direction LR\n        N1[\"1 · What&lt;br/&gt;budget is authorisation\"]:::in\n        N2[\"2 · Why&lt;br/&gt;agent loops spend fast\"]:::in\n        N1 --&gt; N2\n    end\n    subgraph L2[\"HOW\"]\n        direction LR\n        N3[\"3 · Actors&lt;br/&gt;human, CI, agent tokens\"]:::step\n        N4[\"4 · Gate&lt;br/&gt;$/hour checked per call\"]:::step\n        N5[\"5 · Anomaly&lt;br/&gt;velocity vs baseline\"]:::step\n        N3 --&gt; N4 --&gt; N5\n    end\n    subgraph L2b[\" \"]\n        direction LR\n        N6[\"6 · Lifecycle&lt;br/&gt;expiry, kill switch\"]:::step\n    end\n    subgraph L3[\"WATCH · CLOSE\"]\n        direction LR\n        N7[\"7 · Watch&lt;br/&gt;spend like logins\"]:::bad\n        NC([\"Close&lt;br/&gt;loss capped by design\"]):::ok\n        N7 --&gt; NC\n    end\n    L1 --&gt; L2 --&gt; L2b --&gt; L3\n    classDef in fill:#D1D5DB,stroke:#9CA3AF,color:#000\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n</div></figure>"
+    ]
   },
   "agentic-ai-q58": {
     "type": "trade-off",
@@ -5946,8 +5889,7 @@
         "label": "Model choice for agents",
         "target": "03-Agentic-AI/11-Production Agentic Systems (architect lens)/11-Model choice for agents"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph L1[\"WHAT · WHY\"]\n        direction LR\n        N1[\"1 · What&lt;br/&gt;gates vs generation\"]:::in\n        N2[\"2 · Why&lt;br/&gt;many small decisions\"]:::in\n        N1 --&gt; N2\n    end\n    subgraph L2[\"HOW\"]\n        direction LR\n        N3[\"3 · Decision model&lt;br/&gt;probabilities, one call\"]:::step\n        N4[\"4 · Thresholds&lt;br/&gt;bands in code\"]:::step\n        N5[\"5 · LLM&lt;br/&gt;plan, args, replies\"]:::step\n        N3 --&gt; N4 --&gt; N5\n    end\n    subgraph L3[\"WATCH · CLOSE\"]\n        direction LR\n        N6[\"6 · Watch&lt;br/&gt;labelled set per version\"]:::bad\n        NC([\"Close&lt;br/&gt;split by step\"]):::ok\n        N6 --&gt; NC\n    end\n    L1 --&gt; L2 --&gt; L3\n    classDef in fill:#D1D5DB,stroke:#9CA3AF,color:#000\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n</div></figure>"
+    ]
   },
   "agentic-ai-q59": {
     "type": "query",
@@ -6052,7 +5994,6 @@
         "label": "langgraph state machine",
         "target": "model-answers/06-AGENTIC-AI/28-langgraph-state-machine"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph L1[\"WHAT · WHY\"]\n        direction LR\n        N1[\"1 · What&lt;br/&gt;map-reduce graph\"]:::in\n        N2[\"2 · Why&lt;br/&gt;too big for one call\"]:::in\n        N1 --&gt; N2\n    end\n    subgraph L2[\"HOW\"]\n        direction LR\n        N3[\"3 · State&lt;br/&gt;reducer on summaries\"]:::step\n        N4[\"4 · Fan-out&lt;br/&gt;Send per chunk\"]:::step\n        N5[\"5 · Stop&lt;br/&gt;check, shrink, END\"]:::step\n        N3 --&gt; N4 --&gt; N5\n    end\n    subgraph L3[\"WATCH · CLOSE\"]\n        direction LR\n        N6[\"6 · Watch&lt;br/&gt;fake model, assert state\"]:::bad\n        NC([\"Close&lt;br/&gt;a bounded workflow\"]):::ok\n        N6 --&gt; NC\n    end\n    L1 --&gt; L2 --&gt; L3\n    classDef in fill:#D1D5DB,stroke:#9CA3AF,color:#000\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n</div></figure>"
+    ]
   }
 }

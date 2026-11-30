@@ -3,7 +3,6 @@ import Chip from '@mui/material/Chip'
 import Stack from '@mui/material/Stack'
 import Typography from '@mui/material/Typography'
 import BlockOutlined from '@mui/icons-material/BlockOutlined'
-import MapOutlined from '@mui/icons-material/MapOutlined'
 import MicNoneOutlined from '@mui/icons-material/MicNoneOutlined'
 import QuizOutlined from '@mui/icons-material/QuizOutlined'
 import RecordVoiceOverOutlined from '@mui/icons-material/RecordVoiceOverOutlined'
@@ -211,13 +210,6 @@ function AnswerBody({ answer: a }: { answer: GameDayModelAnswer }) {
         <WarningAmberOutlined sx={iconSx} />
         <b>The trap:</b> <Html html={a.trap} />
       </Typography>
-
-      {a.map && (
-        <>
-          <SectionHeading icon={<MapOutlined />}>Answer map</SectionHeading>
-          <HtmlContent html={a.map} sx={bodySx} />
-        </>
-      )}
 
       <SectionHeading icon={<RecordVoiceOverOutlined />}>The spoken answer{a.speakTime ? ` (${a.speakTime})` : ''}</SectionHeading>
       <Box

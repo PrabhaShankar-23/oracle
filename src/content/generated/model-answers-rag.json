@@ -105,8 +105,7 @@
         "label": "Naive RAG pipeline",
         "target": "04-RAG/01-foundations/02-Naive RAG pipeline"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph L1[\"WHAT · WHY\"]\n        direction LR\n        N1[\"1 · What&lt;br/&gt;two pipelines\"]:::in\n        N2[\"2 · Why&lt;br/&gt;different SLAs\"]:::in\n        N1 --&gt; N2\n    end\n    subgraph L2[\"HOW\"]\n        direction LR\n        N3[\"3 · Offline&lt;br/&gt;parse → embed\"]:::step\n        IX[(\"index&lt;br/&gt;vector + BM25\")]:::calc\n        N4[\"4 · Retrieve&lt;br/&gt;ACL inside search\"]:::step\n        N5[\"5 · Generate&lt;br/&gt;cite or abstain\"]:::step\n        N3 --&gt; IX --&gt; N4 --&gt; N5\n    end\n    subgraph L3[\"WATCH · CLOSE\"]\n        direction LR\n        N6[\"6 · Seam&lt;br/&gt;versioned contract\"]:::bad\n        N7[\"7 · Eval&lt;br/&gt;golden set + tracing\"]:::ask\n        N8([\"Close&lt;br/&gt;measured additions\"]):::ok\n        N6 --&gt; N7 --&gt; N8\n    end\n    L1 --&gt; L2 --&gt; L3\n    classDef in fill:#D1D5DB,stroke:#9CA3AF,color:#000\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n</div></figure>"
+    ]
   },
   "rag-q2": {
     "type": "trade-off",
@@ -203,8 +202,7 @@
         "label": "fine tune rag or prompt",
         "target": "model-answers/04-LLM-FOUNDATIONS/24-fine-tune-rag-or-prompt"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph L1[\"WHAT · WHY\"]\n        direction LR\n        N1[\"1 · What&lt;br/&gt;what goes in?\"]:::in\n        N2[\"2 · Why&lt;br/&gt;update, cite, filter\"]:::in\n        N1 --&gt; N2\n    end\n    subgraph L2[\"HOW\"]\n        direction LR\n        N3[\"3 · RAG&lt;br/&gt;knowledge → index\"]:::step\n        N4[\"4 · Fine-tune&lt;br/&gt;behaviour → LoRA\"]:::step\n        N5[\"5 · Long context&lt;br/&gt;one doc → prompt\"]:::step\n        N3 --&gt; N4 --&gt; N5\n    end\n    subgraph L3[\"WATCH · CLOSE\"]\n        direction LR\n        N6[\"6 · Cost&lt;br/&gt;three cost shapes\"]:::calc\n        N7[\"7 · Facts&lt;br/&gt;no facts in weights\"]:::bad\n        NC([\"Close&lt;br/&gt;RAG first\"]):::ok\n        N6 --&gt; N7 --&gt; NC\n    end\n    L1 --&gt; L2 --&gt; L3\n    classDef in fill:#D1D5DB,stroke:#9CA3AF,color:#000\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n</div></figure>"
+    ]
   },
   "rag-q3": {
     "type": "trade-off",
@@ -301,8 +299,7 @@
         "label": "Provider Prompt Caching × RAG",
         "target": "04-RAG/12-Production RAG Systems (arch lens)/05-Provider Prompt Caching × RAG"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph L1[\"WHAT · WHY\"]\n        direction LR\n        N1[\"1 · What&lt;br/&gt;partly — concede it\"]:::in\n        N2[\"2 · Why&lt;br/&gt;cost, latency, quality\"]:::in\n        N1 --&gt; N2\n    end\n    subgraph L2[\"HOW\"]\n        direction LR\n        N3[\"3 · Decide&lt;br/&gt;fits, stable, open?\"]:::ask\n        N4[\"4 · Combine&lt;br/&gt;retrieve, then reason\"]:::step\n        N3 --&gt; N4\n    end\n    subgraph L3[\"WATCH · CLOSE\"]\n        direction LR\n        N5[\"5 · Scale&lt;br/&gt;corpus won't fit\"]:::bad\n        NC([\"Close&lt;br/&gt;threshold moved\"]):::ok\n        N5 --&gt; NC\n    end\n    L1 --&gt; L2 --&gt; L3\n    classDef in fill:#D1D5DB,stroke:#9CA3AF,color:#000\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n</div></figure>"
+    ]
   },
   "rag-q4": {
     "type": "trade-off",
@@ -399,8 +396,7 @@
         "label": "Metadata Filtering & the ANN Filter Problem",
         "target": "04-RAG/05-Vector Stores & Indexing (architect core)/09-Metadata Filtering & the ANN-Filter Problem"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph L1[\"WHAT · WHY\"]\n        direction LR\n        N1[\"1 · What&lt;br/&gt;pgvector first\"]:::in\n        N2[\"2 · Why&lt;br/&gt;one consistent system\"]:::in\n        N1 --&gt; N2\n    end\n    subgraph L2[\"HOW\"]\n        direction LR\n        N3[\"3 · Memory&lt;br/&gt;HNSW wants RAM\"]:::step\n        N4[\"4 · Filters&lt;br/&gt;selective filters\"]:::step\n        N5[\"5 · Scale&lt;br/&gt;shard, rebuild, QPS\"]:::step\n        N3 --&gt; N4 --&gt; N5\n    end\n    subgraph L3[\"WATCH · CLOSE\"]\n        direction LR\n        N6[\"6 · Consistency&lt;br/&gt;second boundary\"]:::bad\n        NC([\"Close&lt;br/&gt;measure, then move\"]):::ok\n        N6 --&gt; NC\n    end\n    L1 --&gt; L2 --&gt; L3\n    classDef in fill:#D1D5DB,stroke:#9CA3AF,color:#000\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n</div></figure>"
+    ]
   },
   "rag-q5": {
     "type": "concept",
@@ -497,8 +493,7 @@
         "label": "Choosing an Embedding Model",
         "target": "04-RAG/04-Embeddings/03-Choosing an Embedding Model"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph L1[\"WHAT · WHY\"]\n        direction LR\n        N1[\"1 · What&lt;br/&gt;short need, long answer\"]:::in\n        N2[\"2 · Why&lt;br/&gt;questions ≠ answers\"]:::in\n        N1 --&gt; N2\n    end\n    subgraph L2[\"HOW\"]\n        direction LR\n        N3[\"3 · Training&lt;br/&gt;query–passage pairs\"]:::step\n        N4[\"4 · Client&lt;br/&gt;prefix in the client\"]:::step\n        N3 --&gt; N4\n    end\n    subgraph L3[\"WATCH · CLOSE\"]\n        direction LR\n        N5[\"5 · Silent&lt;br/&gt;silent recall loss\"]:::bad\n        NC([\"Close&lt;br/&gt;measure on our data\"]):::ok\n        N5 --&gt; NC\n    end\n    L1 --&gt; L2 --&gt; L3\n    classDef in fill:#D1D5DB,stroke:#9CA3AF,color:#000\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n</div></figure>"
+    ]
   },
   "rag-q6": {
     "type": "diagnose",
@@ -595,8 +590,7 @@
         "label": "Observability & Tracing — Per Stage Latency, Retrieval Logs & Failure Attribution",
         "target": "04-RAG/12-Production RAG Systems (arch lens)/12-Observability & Tracing — Per-Stage Latency, Retrieval Logs & Failure Attribution"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph L1[\"WHAT · WHY\"]\n        direction LR\n        N1[\"1 · What&lt;br/&gt;name the stage\"]:::in\n        N2[\"2 · Why&lt;br/&gt;rule out the fakes\"]:::in\n        N1 --&gt; N2\n    end\n    subgraph L2[\"HOW\"]\n        direction LR\n        N3[\"3 · Ingest&lt;br/&gt;parse, chunk\"]:::step\n        N4[\"4 · Retrieve&lt;br/&gt;recall vs precision\"]:::step\n        N5[\"5 · Generate&lt;br/&gt;buried, ignored, uncited\"]:::step\n        N3 --&gt; N4 --&gt; N5\n    end\n    subgraph L3[\"WATCH · CLOSE\"]\n        direction LR\n        N6[\"6 · Evidence&lt;br/&gt;recall@k + triad\"]:::ask\n        NC([\"Close&lt;br/&gt;fix one stage\"]):::ok\n        N6 --&gt; NC\n    end\n    L1 --&gt; L2 --&gt; L3\n    classDef in fill:#D1D5DB,stroke:#9CA3AF,color:#000\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n</div></figure>"
+    ]
   },
   "rag-q7": {
     "type": "mechanism",
@@ -693,8 +687,7 @@
         "label": "Index Sizing & Capacity Planning",
         "target": "04-RAG/05-Vector Stores & Indexing (architect core)/10-Index Sizing & Capacity Planning"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph L1[\"WHAT · WHY\"]\n        direction LR\n        N1[\"1 · What&lt;br/&gt;layered neighbour graph\"]:::in\n        N2[\"2 · Why&lt;br/&gt;skip the full scan\"]:::in\n        N1 --&gt; N2\n    end\n    subgraph L2[\"HOW\"]\n        direction LR\n        N3[\"3 · Descend&lt;br/&gt;greedy, top down\"]:::step\n        N4[\"4 · Bottom&lt;br/&gt;efSearch candidates\"]:::step\n        N5[\"5 · Dials&lt;br/&gt;M · efC · efSearch\"]:::calc\n        N3 --&gt; N4 --&gt; N5\n    end\n    subgraph L3[\"WATCH · CLOSE\"]\n        direction LR\n        N6[\"6 · Approximate&lt;br/&gt;local optimum\"]:::bad\n        N7[\"7 · Memory&lt;br/&gt;RAM, soft deletes\"]:::bad\n        NC([\"Close&lt;br/&gt;tune to recall target\"]):::ok\n        N6 --&gt; N7 --&gt; NC\n    end\n    L1 --&gt; L2 --&gt; L3\n    classDef in fill:#D1D5DB,stroke:#9CA3AF,color:#000\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n</div></figure>"
+    ]
   },
   "rag-q8": {
     "type": "trade-off",
@@ -791,8 +784,7 @@
         "label": "ScaNN & DiskANN",
         "target": "04-RAG/05-Vector Stores & Indexing (architect core)/07-ScaNN & DiskANN"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph L1[\"WHAT · WHY\"]\n        direction LR\n        N1[\"1 · What&lt;br/&gt;pick by memory, churn\"]:::in\n        N2[\"2 · Why&lt;br/&gt;RAM is the limit\"]:::in\n        N1 --&gt; N2\n    end\n    subgraph L2[\"HOW\"]\n        direction LR\n        N3[\"3 · HNSW&lt;br/&gt;graph, best recall\"]:::step\n        N4[\"4 · IVF&lt;br/&gt;k-means cells, nprobe\"]:::step\n        N5[\"5 · IVF-PQ&lt;br/&gt;1-byte codes\"]:::calc\n        N3 --&gt; N4 --&gt; N5\n    end\n    subgraph L2b[\" \"]\n        direction LR\n        N6[\"6 · Disk&lt;br/&gt;DiskANN on SSD\"]:::step\n    end\n    subgraph L3[\"WATCH · CLOSE\"]\n        direction LR\n        N7[\"7 · Recall&lt;br/&gt;measure vs exact\"]:::ask\n        NC([\"Close&lt;br/&gt;fits → HNSW\"]):::ok\n        N7 --&gt; NC\n    end\n    L1 --&gt; L2 --&gt; L2b --&gt; L3\n    classDef in fill:#D1D5DB,stroke:#9CA3AF,color:#000\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n</div></figure>"
+    ]
   },
   "rag-q9": {
     "type": "trade-off",
@@ -889,8 +881,7 @@
         "label": "Dense Retrieval — Bi Encoder Semantic Search",
         "target": "04-RAG/06-Retrieval/01-Dense Retrieval — Bi-Encoder Semantic Search"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph L1[\"WHAT · WHY\"]\n        direction LR\n        N1[\"1 · What&lt;br/&gt;many → rerank few\"]:::in\n        N2[\"2 · Why&lt;br/&gt;fast vs accurate\"]:::in\n        N1 --&gt; N2\n    end\n    subgraph L2[\"HOW\"]\n        direction LR\n        N3[\"3 · Bi-encoder&lt;br/&gt;precomputed vectors\"]:::step\n        N4[\"4 · Cross-encoder&lt;br/&gt;query + doc together\"]:::step\n        N5[\"5 · Pipeline&lt;br/&gt;top 50 → top 5\"]:::step\n        N3 --&gt; N4 --&gt; N5\n    end\n    subgraph L3[\"WATCH · CLOSE\"]\n        direction LR\n        N6[\"6 · Bi-encoder&lt;br/&gt;nuance compressed away\"]:::bad\n        N7[\"7 · Cost&lt;br/&gt;rerank pays back\"]:::calc\n        NC([\"Close&lt;br/&gt;ColBERT in between\"]):::ok\n        N6 --&gt; N7 --&gt; NC\n    end\n    L1 --&gt; L2 --&gt; L3\n    classDef in fill:#D1D5DB,stroke:#9CA3AF,color:#000\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n</div></figure>"
+    ]
   },
   "rag-q10": {
     "type": "trade-off",
@@ -987,8 +978,7 @@
         "label": "Sparse Retrieval — BM25 & TF IDF",
         "target": "04-RAG/06-Retrieval/02-Sparse Retrieval — BM25 & TF-IDF"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph L1[\"WHAT · WHY\"]\n        direction LR\n        N1[\"1 · What&lt;br/&gt;RRF by default\"]:::in\n        N2[\"2 · Why&lt;br/&gt;scores don't compare\"]:::in\n        N1 --&gt; N2\n    end\n    subgraph L2[\"HOW\"]\n        direction LR\n        N3[\"3 · Fuse&lt;br/&gt;sum of 1 / (k + rank)\"]:::calc\n        N4[\"4 · Effect&lt;br/&gt;both lists agree\"]:::step\n        N3 --&gt; N4\n    end\n    subgraph L3[\"WATCH · CLOSE\"]\n        direction LR\n        N5[\"5 · Blend&lt;br/&gt;labels + upkeep\"]:::ask\n        NC([\"Close&lt;br/&gt;measure hybrid\"]):::ok\n        N5 --&gt; NC\n    end\n    L1 --&gt; L2 --&gt; L3\n    classDef in fill:#D1D5DB,stroke:#9CA3AF,color:#000\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n</div></figure>"
+    ]
   },
   "rag-q11": {
     "type": "mechanism",
@@ -1085,8 +1075,7 @@
         "label": "Provider Prompt Caching × RAG",
         "target": "04-RAG/12-Production RAG Systems (arch lens)/05-Provider Prompt Caching × RAG"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph L1[\"WHAT · WHY\"]\n        direction LR\n        N1[\"1 · What&lt;br/&gt;restore lost context\"]:::in\n        N2[\"2 · Why&lt;br/&gt;which company? which Q?\"]:::in\n        N1 --&gt; N2\n    end\n    subgraph L2[\"HOW\"]\n        direction LR\n        N3[\"3 · Contextual&lt;br/&gt;LLM blurb prepended\"]:::step\n        N4[\"4 · Late&lt;br/&gt;pool after full pass\"]:::step\n        N3 --&gt; N4\n    end\n    subgraph L3[\"WATCH · CLOSE\"]\n        direction LR\n        N5[\"5 · Cost&lt;br/&gt;LLM call per chunk\"]:::calc\n        N6[\"6 · Evidence&lt;br/&gt;lost-subject failures\"]:::ask\n        NC([\"Close&lt;br/&gt;title + path first\"]):::ok\n        N5 --&gt; N6 --&gt; NC\n    end\n    L1 --&gt; L2 --&gt; L3\n    classDef in fill:#D1D5DB,stroke:#9CA3AF,color:#000\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n</div></figure>"
+    ]
   },
   "rag-q12": {
     "type": "mechanism",
@@ -1183,8 +1172,7 @@
         "label": "Query Rewriting — Clarification, Expansion & Decomposition",
         "target": "04-RAG/07-Query Transformation & Routing/01-Query Rewriting — Clarification, Expansion & Decomposition"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph L1[\"WHAT · WHY\"]\n        direction LR\n        N1[\"1 · What&lt;br/&gt;search with fake answer\"]:::in\n        N2[\"2 · Why&lt;br/&gt;query ≠ passage\"]:::in\n        N1 --&gt; N2\n    end\n    subgraph L2[\"HOW\"]\n        direction LR\n        N3[\"3 · Generate&lt;br/&gt;LLM writes a guess\"]:::step\n        N4[\"4 · Retrieve&lt;br/&gt;phrasing, not facts\"]:::step\n        N3 --&gt; N4\n    end\n    subgraph L3[\"WATCH · CLOSE\"]\n        direction LR\n        N5[\"5 · Cost&lt;br/&gt;extra call, drift\"]:::bad\n        NC([\"Close&lt;br/&gt;route where it helps\"]):::ok\n        N5 --&gt; NC\n    end\n    L1 --&gt; L2 --&gt; L3\n    classDef in fill:#D1D5DB,stroke:#9CA3AF,color:#000\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n</div></figure>"
+    ]
   },
   "rag-q13": {
     "type": "mechanism",
@@ -1277,8 +1265,7 @@
         "label": "Deduplication & Redundancy Removal",
         "target": "04-RAG/08-Reranking & Post-Retrieval/08-Deduplication & Redundancy Removal"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph L1[\"WHAT · WHY\"]\n        direction LR\n        N1[\"1 · What&lt;br/&gt;relevance − redundancy\"]:::in\n        N2[\"2 · Why&lt;br/&gt;five slots, one fact\"]:::in\n        N1 --&gt; N2\n    end\n    subgraph L2[\"HOW\"]\n        direction LR\n        N3[\"3 · Score&lt;br/&gt;λ·rel − (1−λ)·sim\"]:::calc\n        N4[\"4 · Λ&lt;br/&gt;1 = pure relevance\"]:::step\n        N3 --&gt; N4\n    end\n    subgraph L3[\"WATCH · CLOSE\"]\n        direction LR\n        N5[\"5 · Limits&lt;br/&gt;λ too low, no precision\"]:::bad\n        NC([\"Close&lt;br/&gt;dedupe first\"]):::ok\n        N5 --&gt; NC\n    end\n    L1 --&gt; L2 --&gt; L3\n    classDef in fill:#D1D5DB,stroke:#9CA3AF,color:#000\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n</div></figure>"
+    ]
   },
   "rag-q14": {
     "type": "mechanism",
@@ -1375,8 +1362,7 @@
         "label": "Document Structure Aware Chunking",
         "target": "04-RAG/03-Chunking/04-Document-Structure-Aware Chunking"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph L1[\"WHAT · WHY\"]\n        direction LR\n        N1[\"1 · What&lt;br/&gt;match small, send big\"]:::in\n        N2[\"2 · Why&lt;br/&gt;precise vs complete\"]:::in\n        N1 --&gt; N2\n    end\n    subgraph L2[\"HOW\"]\n        direction LR\n        N3[\"3 · Index&lt;br/&gt;children → parent\"]:::step\n        N4[\"4 · Variants&lt;br/&gt;window, section, summary\"]:::step\n        N3 --&gt; N4\n    end\n    subgraph L3[\"WATCH · CLOSE\"]\n        direction LR\n        N5[\"5 · Cost&lt;br/&gt;dedupe, cap parents\"]:::bad\n        NC([\"Close&lt;br/&gt;rerank the parent\"]):::ok\n        N5 --&gt; NC\n    end\n    L1 --&gt; L2 --&gt; L3\n    classDef in fill:#D1D5DB,stroke:#9CA3AF,color:#000\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n</div></figure>"
+    ]
   },
   "rag-q15": {
     "type": "mechanism",
@@ -1469,8 +1455,7 @@
         "label": "ColBERT & Late Interaction Reranking",
         "target": "04-RAG/08-Reranking & Post-Retrieval/03-ColBERT & Late-Interaction Reranking"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph L1[\"WHAT · WHY\"]\n        direction LR\n        N1[\"1 · What&lt;br/&gt;between bi and cross\"]:::in\n        N2[\"2 · Why&lt;br/&gt;precision, precomputed\"]:::in\n        N1 --&gt; N2\n    end\n    subgraph L2[\"HOW\"]\n        direction LR\n        N3[\"3 · Encode&lt;br/&gt;one vector per token\"]:::step\n        N4[\"4 · MaxSim&lt;br/&gt;max per query token, sum\"]:::calc\n        N3 --&gt; N4\n    end\n    subgraph L3[\"WATCH · CLOSE\"]\n        direction LR\n        N5[\"5 · Storage&lt;br/&gt;200 tokens → 200 vectors\"]:::bad\n        NC([\"Close&lt;br/&gt;best as a reranker\"]):::ok\n        N5 --&gt; NC\n    end\n    L1 --&gt; L2 --&gt; L3\n    classDef in fill:#D1D5DB,stroke:#9CA3AF,color:#000\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n</div></figure>"
+    ]
   },
   "rag-q16": {
     "type": "trade-off",
@@ -1567,8 +1552,7 @@
         "label": "Parent Document Small to Big Retrieval",
         "target": "04-RAG/03-Chunking/09-Parent-Document Small-to-Big Retrieval"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph L1[\"WHAT · WHY\"]\n        direction LR\n        N1[\"1 · What&lt;br/&gt;documents first\"]:::in\n        N2[\"2 · Why&lt;br/&gt;precision vs context\"]:::in\n        N1 --&gt; N2\n    end\n    subgraph L2[\"HOW\"]\n        direction LR\n        N3[\"3 · Structure&lt;br/&gt;split on headings\"]:::step\n        N4[\"4 · Small-to-big&lt;br/&gt;match small, send big\"]:::step\n        N5[\"5 · Tune&lt;br/&gt;2–3 sizes on golden set\"]:::step\n        N3 --&gt; N4 --&gt; N5\n    end\n    subgraph L3[\"WATCH · CLOSE\"]\n        direction LR\n        N6[\"6 · Too small&lt;br/&gt;answer split apart\"]:::bad\n        N7[\"7 · Too big&lt;br/&gt;blurry, truncated\"]:::bad\n        NC([\"Close&lt;br/&gt;versioned contract\"]):::ok\n        N6 --&gt; N7 --&gt; NC\n    end\n    L1 --&gt; L2 --&gt; L3\n    classDef in fill:#D1D5DB,stroke:#9CA3AF,color:#000\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n</div></figure>"
+    ]
   },
   "rag-q17": {
     "type": "trade-off",
@@ -1665,8 +1649,7 @@
         "label": "The Retrieve Many Rerank Few Pattern",
         "target": "04-RAG/08-Reranking & Post-Retrieval/05-The Retrieve-Many-Rerank-Few Pattern"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph L1[\"WHAT · WHY\"]\n        direction LR\n        N1[\"1 · What&lt;br/&gt;recall@50 ok, P@5 poor\"]:::in\n        N2[\"2 · Why&lt;br/&gt;only reorders\"]:::in\n        N1 --&gt; N2\n    end\n    subgraph L2[\"HOW\"]\n        direction LR\n        N3[\"3 · Pool&lt;br/&gt;rerank 30, not 100\"]:::calc\n        N4[\"4 · Shrink k&lt;br/&gt;five chunks, not fifteen\"]:::step\n        N3 --&gt; N4\n    end\n    subgraph L3[\"WATCH · CLOSE\"]\n        direction LR\n        N5[\"5 · Not worth it&lt;br/&gt;tight budget, clean set\"]:::bad\n        NC([\"Close&lt;br/&gt;where is gold ranked?\"]):::ok\n        N5 --&gt; NC\n    end\n    L1 --&gt; L2 --&gt; L3\n    classDef in fill:#D1D5DB,stroke:#9CA3AF,color:#000\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n</div></figure>"
+    ]
   },
   "rag-q18": {
     "type": "diagnose",
@@ -1767,8 +1750,7 @@
         "label": "Reordering for Lost in the Middle",
         "target": "04-RAG/08-Reranking & Post-Retrieval/07-Reordering for Lost in the Middle"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph L1[\"WHAT · WHY\"]\n        direction LR\n        N1[\"1 · What&lt;br/&gt;post-retrieval failure\"]:::in\n        N2[\"2 · Why&lt;br/&gt;recall measured right?\"]:::ask\n        N1 --&gt; N2\n    end\n    subgraph L2[\"HOW\"]\n        direction LR\n        N3[\"3 · Ranking&lt;br/&gt;found, ranked 30th\"]:::step\n        N4[\"4 · Assembly&lt;br/&gt;cut, buried, clashing\"]:::step\n        N5[\"5 · Generation&lt;br/&gt;ignored, embellished\"]:::step\n        N3 --&gt; N4 --&gt; N5\n    end\n    subgraph L3[\"WATCH · CLOSE\"]\n        direction LR\n        N6[\"6 · Trace&lt;br/&gt;gold chunk in prompt?\"]:::ask\n        N7[\"7 · Triad&lt;br/&gt;relevance, groundedness\"]:::ask\n        NC([\"Close&lt;br/&gt;fix by stage, re-run\"]):::ok\n        N6 --&gt; N7 --&gt; NC\n    end\n    L1 --&gt; L2 --&gt; L3\n    classDef in fill:#D1D5DB,stroke:#9CA3AF,color:#000\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n</div></figure>"
+    ]
   },
   "rag-q19": {
     "type": "trade-off",
@@ -1865,8 +1847,7 @@
         "label": "Query Routing — Index, Datasource & Tool Selection",
         "target": "04-RAG/07-Query Transformation & Routing/05-Query Routing — Index, Datasource & Tool Selection"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph L1[\"WHAT · WHY\"]\n        direction LR\n        N1[\"1 · What&lt;br/&gt;adaptive, with caps\"]:::in\n        N2[\"2 · Why&lt;br/&gt;one search not enough\"]:::in\n        N1 --&gt; N2\n    end\n    subgraph L2[\"HOW\"]\n        direction LR\n        N3[\"3 · Fixed&lt;br/&gt;retrieve once, in order\"]:::step\n        N4[\"4 · Agentic&lt;br/&gt;retrieval as a tool\"]:::step\n        N5[\"5 · Wins&lt;br/&gt;multi-hop, multi-source\"]:::step\n        N3 --&gt; N4 --&gt; N5\n    end\n    subgraph L3[\"WATCH · CLOSE\"]\n        direction LR\n        N6[\"6 · Cost&lt;br/&gt;variable, hard to eval\"]:::bad\n        NC([\"Close&lt;br/&gt;hops, tokens, timeout\"]):::ok\n        N6 --&gt; NC\n    end\n    L1 --&gt; L2 --&gt; L3\n    classDef in fill:#D1D5DB,stroke:#9CA3AF,color:#000\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n</div></figure>"
+    ]
   },
   "rag-q20": {
     "type": "trade-off",
@@ -1959,8 +1940,7 @@
         "label": "Hybrid GraphRAG — Vector + Graph Traversal",
         "target": "04-RAG/10-Advanced & Modular RAG Patterns/07-Hybrid GraphRAG — Vector + Graph Traversal"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph L1[\"WHAT · WHY\"]\n        direction LR\n        N1[\"1 · What&lt;br/&gt;relations + global Qs\"]:::in\n        N2[\"2 · Why&lt;br/&gt;no chunk holds it\"]:::in\n        N1 --&gt; N2\n    end\n    subgraph L2[\"HOW\"]\n        direction LR\n        N3[\"3 · Extract&lt;br/&gt;LLM → entity graph\"]:::step\n        N4[\"4 · Traverse&lt;br/&gt;find entities, walk\"]:::step\n        N5[\"5 · Communities&lt;br/&gt;summaries, map-reduce\"]:::step\n        N3 --&gt; N4 --&gt; N5\n    end\n    subgraph L3[\"WATCH · CLOSE\"]\n        direction LR\n        N6[\"6 · Cost&lt;br/&gt;extraction, resolution\"]:::bad\n        NC([\"Close&lt;br/&gt;hybrid, scoped\"]):::ok\n        N6 --&gt; NC\n    end\n    L1 --&gt; L2 --&gt; L3\n    classDef in fill:#D1D5DB,stroke:#9CA3AF,color:#000\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n</div></figure>"
+    ]
   },
   "rag-q21": {
     "type": "trade-off",
@@ -2057,8 +2037,7 @@
         "label": "Document Structure Aware Chunking",
         "target": "04-RAG/03-Chunking/04-Document-Structure-Aware Chunking"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph L1[\"WHAT · WHY\"]\n        direction LR\n        N1[\"1 · What&lt;br/&gt;structure first\"]:::in\n        N2[\"2 · Why&lt;br/&gt;author marked topics\"]:::in\n        N1 --&gt; N2\n    end\n    subgraph L2[\"HOW\"]\n        direction LR\n        N3[\"3 · Recursive&lt;br/&gt;paragraph → sentence\"]:::step\n        N4[\"4 · Semantic&lt;br/&gt;split on similarity drop\"]:::step\n        N3 --&gt; N4\n    end\n    subgraph L3[\"WATCH · CLOSE\"]\n        direction LR\n        N5[\"5 · Cost&lt;br/&gt;embed pass, uneven sizes\"]:::bad\n        NC([\"Close&lt;br/&gt;semantic by evidence\"]):::ok\n        N5 --&gt; NC\n    end\n    L1 --&gt; L2 --&gt; L3\n    classDef in fill:#D1D5DB,stroke:#9CA3AF,color:#000\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n</div></figure>"
+    ]
   },
   "rag-q22": {
     "type": "design",
@@ -2166,8 +2145,7 @@
         "label": "Fine Tuning Embeddings on Your Domain",
         "target": "04-RAG/04-Embeddings/10-Fine-Tuning Embeddings on Your Domain"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph L1[\"WHAT · WHY\"]\n        direction LR\n        N1[\"1 · What&lt;br/&gt;my data, not MTEB\"]:::in\n        N2[\"2 · Why&lt;br/&gt;dimension is money\"]:::in\n        N1 --&gt; N2\n    end\n    subgraph L2[\"HOW\"]\n        direction LR\n        N3[\"3 · Golden set&lt;br/&gt;real queries + chunks\"]:::step\n        N4[\"4 · Shortlist&lt;br/&gt;3–5 models, prefixes\"]:::step\n        N5[\"5 · Ops axes&lt;br/&gt;length, hosting, cost\"]:::calc\n        N3 --&gt; N4 --&gt; N5\n    end\n    subgraph L3[\"WATCH · CLOSE\"]\n        direction LR\n        N6[\"6 · Shrink&lt;br/&gt;Matryoshka, int8\"]:::bad\n        N7[\"7 · Failures&lt;br/&gt;truncated, mixed\"]:::bad\n        NC([\"Close&lt;br/&gt;planned migration\"]):::ok\n        N6 --&gt; N7 --&gt; NC\n    end\n    L1 --&gt; L2 --&gt; L3\n    classDef in fill:#D1D5DB,stroke:#9CA3AF,color:#000\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n</div></figure>"
+    ]
   },
   "rag-q23": {
     "type": "trade-off",
@@ -2264,8 +2242,7 @@
         "label": "Dense vs Sparse vs Learned Sparse Embeddings",
         "target": "04-RAG/04-Embeddings/06-Dense vs Sparse vs Learned-Sparse Embeddings"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph L1[\"WHAT · WHY\"]\n        direction LR\n        N1[\"1 · What&lt;br/&gt;not free\"]:::in\n        N2[\"2 · Why&lt;br/&gt;cost without gain\"]:::in\n        N1 --&gt; N2\n    end\n    subgraph L2[\"HOW\"]\n        direction LR\n        N3[\"3 · Mandatory&lt;br/&gt;codes, IDs, citations\"]:::step\n        N4[\"4 · Why BM25&lt;br/&gt;dense blurs strings\"]:::step\n        N3 --&gt; N4\n    end\n    subgraph L3[\"WATCH · CLOSE\"]\n        direction LR\n        N5[\"5 · Measure&lt;br/&gt;recall@k by slice\"]:::ask\n        NC([\"Close&lt;br/&gt;route the slice\"]):::ok\n        N5 --&gt; NC\n    end\n    L1 --&gt; L2 --&gt; L3\n    classDef in fill:#D1D5DB,stroke:#9CA3AF,color:#000\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n</div></figure>"
+    ]
   },
   "rag-q24": {
     "type": "trade-off",
@@ -2366,8 +2343,7 @@
         "label": "Step Back Prompting",
         "target": "04-RAG/07-Query Transformation & Routing/03-Step-Back Prompting"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph L1[\"WHAT · WHY\"]\n        direction LR\n        N1[\"1 · What&lt;br/&gt;what's wrong with it?\"]:::in\n        N2[\"2 · Why&lt;br/&gt;each adds latency\"]:::in\n        N1 --&gt; N2\n    end\n    subgraph L2[\"HOW\"]\n        direction LR\n        N3[\"3 · Rewrite / multi&lt;br/&gt;standalone, paraphrases\"]:::step\n        N4[\"4 · Decompose&lt;br/&gt;one search per part\"]:::step\n        N3 --&gt; N4\n    end\n    subgraph L3[\"WATCH · CLOSE\"]\n        direction LR\n        N5[\"5 · Measure&lt;br/&gt;per type, golden set\"]:::ask\n        NC([\"Close&lt;br/&gt;route by query type\"]):::ok\n        N5 --&gt; NC\n    end\n    L1 --&gt; L2 --&gt; L3\n    classDef in fill:#D1D5DB,stroke:#9CA3AF,color:#000\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n</div></figure>"
+    ]
   },
   "rag-q25": {
     "type": "concept",
@@ -2464,8 +2440,7 @@
         "label": "FLARE — Active Retrieval Mid Generation",
         "target": "04-RAG/10-Advanced & Modular RAG Patterns/02-FLARE — Active Retrieval Mid-Generation"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph L1[\"WHAT · WHY\"]\n        direction LR\n        N1[\"1 · What&lt;br/&gt;conditional retrieval\"]:::in\n        N2[\"2 · Why&lt;br/&gt;fixed retrieval misfires\"]:::in\n        N1 --&gt; N2\n    end\n    subgraph L2[\"HOW\"]\n        direction LR\n        N3[\"3 · Self-RAG&lt;br/&gt;retrieve? supported?\"]:::step\n        N4[\"4 · CRAG&lt;br/&gt;grade, then fall back\"]:::step\n        N5[\"5 · FLARE&lt;br/&gt;low confidence → search\"]:::step\n        N3 --&gt; N4 --&gt; N5\n    end\n    subgraph L3[\"WATCH · CLOSE\"]\n        direction LR\n        N6[\"6 · Cost&lt;br/&gt;special model, latency\"]:::bad\n        NC([\"Close&lt;br/&gt;grader + fallback\"]):::ok\n        N6 --&gt; NC\n    end\n    L1 --&gt; L2 --&gt; L3\n    classDef in fill:#D1D5DB,stroke:#9CA3AF,color:#000\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n</div></figure>"
+    ]
   },
   "rag-q26": {
     "type": "design",
@@ -2569,8 +2544,7 @@
         "label": "The Retrieve Many Rerank Few Pattern",
         "target": "04-RAG/08-Reranking & Post-Retrieval/05-The Retrieve-Many-Rerank-Few Pattern"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph L1[\"WHAT · WHY\"]\n        direction LR\n        N1[\"1 · What&lt;br/&gt;two ks\"]:::in\n        N2[\"2 · Why&lt;br/&gt;recall vs prompt\"]:::in\n        N1 --&gt; N2\n    end\n    subgraph L2[\"HOW\"]\n        direction LR\n        N3[\"3 · Retrieval k&lt;br/&gt;recall plateau\"]:::calc\n        N4[\"4 · Generation k&lt;br/&gt;3–8 after rerank\"]:::step\n        N3 --&gt; N4\n    end\n    subgraph L3[\"WATCH · CLOSE\"]\n        direction LR\n        N5[\"5 · Refine&lt;br/&gt;threshold, token budget\"]:::ask\n        NC([\"Close&lt;br/&gt;re-derive on change\"]):::ok\n        N5 --&gt; NC\n    end\n    L1 --&gt; L2 --&gt; L3\n    classDef in fill:#D1D5DB,stroke:#9CA3AF,color:#000\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n</div></figure>"
+    ]
   },
   "rag-q27": {
     "type": "trade-off",
@@ -2663,8 +2637,7 @@
         "label": "Query Routing — Index, Datasource & Tool Selection",
         "target": "04-RAG/07-Query Transformation & Routing/05-Query Routing — Index, Datasource & Tool Selection"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph L1[\"WHAT · WHY\"]\n        direction LR\n        N1[\"1 · What&lt;br/&gt;compute or describe?\"]:::in\n        N2[\"2 · Why&lt;br/&gt;vectors can't sum\"]:::in\n        N1 --&gt; N2\n    end\n    subgraph L2[\"HOW\"]\n        direction LR\n        N3[\"3 · SQL&lt;br/&gt;aggregate, filter, join\"]:::step\n        N4[\"4 · RAG&lt;br/&gt;text about the data\"]:::step\n        N5[\"5 · Guard SQL&lt;br/&gt;views, read-only, SELECT\"]:::step\n        N3 --&gt; N4 --&gt; N5\n    end\n    subgraph L3[\"WATCH · CLOSE\"]\n        direction LR\n        N6[\"6 · SQL risk&lt;br/&gt;runs but answers wrong\"]:::bad\n        NC([\"Close&lt;br/&gt;router, both paths\"]):::ok\n        N6 --&gt; NC\n    end\n    L1 --&gt; L2 --&gt; L3\n    classDef in fill:#D1D5DB,stroke:#9CA3AF,color:#000\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n</div></figure>"
+    ]
   },
   "rag-q28": {
     "type": "diagnose",
@@ -2761,8 +2734,7 @@
         "label": "Access Control & Security — Per Tenant Retrieval",
         "target": "04-RAG/12-Production RAG Systems (arch lens)/08-Access Control & Security — Per-Tenant Retrieval"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph L1[\"WHAT · WHY\"]\n        direction LR\n        N1[\"1 · What&lt;br/&gt;ANN × filter breaks\"]:::in\n        N2[\"2 · Why&lt;br/&gt;tenant is a sliver\"]:::in\n        N1 --&gt; N2\n    end\n    subgraph L2[\"HOW\"]\n        direction LR\n        N3[\"3 · Post-filter&lt;br/&gt;top 100 → 2 survive\"]:::step\n        N4[\"4 · Pre-filter&lt;br/&gt;graph falls apart\"]:::step\n        N5[\"5 · Filtered ANN&lt;br/&gt;filter during traversal\"]:::step\n        N3 --&gt; N4 --&gt; N5\n    end\n    subgraph L2b[\" \"]\n        direction LR\n        N6[\"6 · Partition&lt;br/&gt;shard per tenant\"]:::step\n    end\n    subgraph L3[\"WATCH · CLOSE\"]\n        direction LR\n        N7[\"7 · Security&lt;br/&gt;filter from identity\"]:::bad\n        NC([\"Close&lt;br/&gt;benchmark by tenant size\"]):::ok\n        N7 --&gt; NC\n    end\n    L1 --&gt; L2 --&gt; L2b --&gt; L3\n    classDef in fill:#D1D5DB,stroke:#9CA3AF,color:#000\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n</div></figure>"
+    ]
   },
   "rag-q29": {
     "type": "design",
@@ -2866,8 +2838,7 @@
         "label": "Embedding Drift & Re embedding Strategy",
         "target": "04-RAG/04-Embeddings/11-Embedding Drift & Re-embedding Strategy"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph L1[\"WHAT · WHY\"]\n        direction LR\n        N1[\"1 · What&lt;br/&gt;two problems\"]:::in\n        N2[\"2 · Why&lt;br/&gt;stale or leaked\"]:::in\n        N1 --&gt; N2\n    end\n    subgraph L2[\"HOW\"]\n        direction LR\n        N3[\"3 · Events&lt;br/&gt;webhooks, CDC, polling\"]:::step\n        N4[\"4 · Upsert&lt;br/&gt;hash, re-embed changed\"]:::step\n        N5[\"5 · Deletes&lt;br/&gt;tombstones, compaction\"]:::step\n        N3 --&gt; N4 --&gt; N5\n    end\n    subgraph L2b[\" \"]\n        direction LR\n        N6[\"6 · Migration&lt;br/&gt;blue-green re-index\"]:::step\n    end\n    subgraph L3[\"WATCH · CLOSE\"]\n        direction LR\n        N7[\"7 · SLA&lt;br/&gt;95% in 5 minutes\"]:::ask\n        NC([\"Close&lt;br/&gt;reconcile for drift\"]):::ok\n        N7 --&gt; NC\n    end\n    L1 --&gt; L2 --&gt; L2b --&gt; L3\n    classDef in fill:#D1D5DB,stroke:#9CA3AF,color:#000\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n</div></figure>"
+    ]
   },
   "rag-q30": {
     "type": "diagnose",
@@ -2964,8 +2935,7 @@
         "label": "Streaming RAG Responses",
         "target": "04-RAG/09-Generation & Augmentation/08-Streaming RAG Responses"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph L1[\"WHAT · WHY\"]\n        direction LR\n        N1[\"1 · What&lt;br/&gt;per-stage spans first\"]:::in\n        N2[\"2 · Why&lt;br/&gt;generation dominates\"]:::in\n        N1 --&gt; N2\n    end\n    subgraph L2[\"HOW\"]\n        direction LR\n        N3[\"3 · Stream&lt;br/&gt;users feel TTFT\"]:::step\n        N4[\"4 · Fewer tokens&lt;br/&gt;15 chunks → 5\"]:::step\n        N5[\"5 · Retrieval&lt;br/&gt;efSearch, filters\"]:::step\n        N3 --&gt; N4 --&gt; N5\n    end\n    subgraph L3[\"WATCH · CLOSE\"]\n        direction LR\n        N6[\"6 · Fakes&lt;br/&gt;retries, cold starts\"]:::ask\n        NC([\"Close&lt;br/&gt;p95 per stage + quality\"]):::ok\n        N6 --&gt; NC\n    end\n    L1 --&gt; L2 --&gt; L3\n    classDef in fill:#D1D5DB,stroke:#9CA3AF,color:#000\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n</div></figure>"
+    ]
   },
   "rag-q31": {
     "type": "design",
@@ -3069,8 +3039,7 @@
         "label": "Incremental Indexing & Re Indexing Strategy",
         "target": "04-RAG/12-Production RAG Systems (arch lens)/07-Incremental Indexing & Re-Indexing Strategy"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph L1[\"WHAT · WHY\"]\n        direction LR\n        N1[\"1 · What&lt;br/&gt;blue-green migration\"]:::in\n        N2[\"2 · Why&lt;br/&gt;incomparable spaces\"]:::in\n        N1 --&gt; N2\n    end\n    subgraph L2[\"HOW\"]\n        direction LR\n        N3[\"3 · Justify&lt;br/&gt;prove the recall gain\"]:::ask\n        N4[\"4 · Build&lt;br/&gt;re-embed from source\"]:::step\n        N5[\"5 · Cut over&lt;br/&gt;shadow, then cut over\"]:::step\n        N3 --&gt; N4 --&gt; N5\n    end\n    subgraph L3[\"WATCH · CLOSE\"]\n        direction LR\n        N6[\"6 · Coupled&lt;br/&gt;dims, reranker, k\"]:::bad\n        N7[\"7 · Versions&lt;br/&gt;version every vector\"]:::bad\n        NC([\"Close&lt;br/&gt;budget the re-embed\"]):::ok\n        N6 --&gt; N7 --&gt; NC\n    end\n    L1 --&gt; L2 --&gt; L3\n    classDef in fill:#D1D5DB,stroke:#9CA3AF,color:#000\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n</div></figure>"
+    ]
   },
   "rag-q32": {
     "type": "diagnose",
@@ -3167,8 +3136,7 @@
         "label": "Caching Layers — Embedding, Retrieval & Semantic Answer Cache",
         "target": "04-RAG/12-Production RAG Systems (arch lens)/04-Caching Layers — Embedding, Retrieval & Semantic Answer Cache"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph L1[\"WHAT · WHY\"]\n        direction LR\n        N1[\"1 · What&lt;br/&gt;four buckets\"]:::in\n        N2[\"2 · Why&lt;br/&gt;generation is biggest\"]:::in\n        N1 --&gt; N2\n    end\n    subgraph L2[\"HOW\"]\n        direction LR\n        N3[\"3 · Fakes&lt;br/&gt;retries, loops, bugs\"]:::ask\n        N4[\"4 · Generation&lt;br/&gt;fewer chunks, caching\"]:::step\n        N5[\"5 · Storage&lt;br/&gt;int8, Matryoshka\"]:::step\n        N3 --&gt; N4 --&gt; N5\n    end\n    subgraph L3[\"WATCH · CLOSE\"]\n        direction LR\n        N6[\"6 · Cache keys&lt;br/&gt;tenant + version\"]:::bad\n        N7[\"7 · Quality&lt;br/&gt;same quality, less cost\"]:::ask\n        NC([\"Close&lt;br/&gt;attribute per tenant\"]):::ok\n        N6 --&gt; N7 --&gt; NC\n    end\n    L1 --&gt; L2 --&gt; L3\n    classDef in fill:#D1D5DB,stroke:#9CA3AF,color:#000\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n</div></figure>"
+    ]
   },
   "rag-q33": {
     "type": "concept",
@@ -3265,8 +3233,7 @@
         "label": "Context Window Budgeting",
         "target": "04-RAG/09-Generation & Augmentation/02-Context Window Budgeting"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph L1[\"WHAT · WHY\"]\n        direction LR\n        N1[\"1 · What&lt;br/&gt;U-shaped use\"]:::in\n        N2[\"2 · Why&lt;br/&gt;more chunks isn't free\"]:::in\n        N1 --&gt; N2\n    end\n    subgraph L2[\"HOW\"]\n        direction LR\n        N3[\"3 · Fewer&lt;br/&gt;fewer, better chunks\"]:::step\n        N4[\"4 · Order&lt;br/&gt;best at start and end\"]:::step\n        N3 --&gt; N4\n    end\n    subgraph L3[\"WATCH · CLOSE\"]\n        direction LR\n        N5[\"5 · Position&lt;br/&gt;gold chunk position test\"]:::ask\n        NC([\"Close&lt;br/&gt;context budgeting\"]):::ok\n        N5 --&gt; NC\n    end\n    L1 --&gt; L2 --&gt; L3\n    classDef in fill:#D1D5DB,stroke:#9CA3AF,color:#000\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n</div></figure>"
+    ]
   },
   "rag-q34": {
     "type": "diagnose",
@@ -3363,8 +3330,7 @@
         "label": "Data Freshness & Sync",
         "target": "04-RAG/02- Ingestion & Parsing/07-Data Freshness & Sync"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph L1[\"WHAT · WHY\"]\n        direction LR\n        N1[\"1 · What&lt;br/&gt;silently picks one\"]:::in\n        N2[\"2 · Why&lt;br/&gt;version, scope, source\"]:::in\n        N1 --&gt; N2\n    end\n    subgraph L2[\"HOW\"]\n        direction LR\n        N3[\"3 · Ingest&lt;br/&gt;supersede, add metadata\"]:::step\n        N4[\"4 · Retrieve&lt;br/&gt;current, authoritative\"]:::step\n        N3 --&gt; N4\n    end\n    subgraph L3[\"WATCH · CLOSE\"]\n        direction LR\n        N5[\"5 · Monitor&lt;br/&gt;two versions together\"]:::ask\n        NC([\"Close&lt;br/&gt;metadata, not prompting\"]):::ok\n        N5 --&gt; NC\n    end\n    L1 --&gt; L2 --&gt; L3\n    classDef in fill:#D1D5DB,stroke:#9CA3AF,color:#000\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n</div></figure>"
+    ]
   },
   "rag-q35": {
     "type": "threat",
@@ -3467,8 +3433,7 @@
         "label": "Metadata Filtering & the ANN Filter Problem",
         "target": "04-RAG/05-Vector Stores & Indexing (architect core)/09-Metadata Filtering & the ANN-Filter Problem"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph L1[\"WHAT · WHY\"]\n        direction LR\n        N1[\"1 · What&lt;br/&gt;isolation model first\"]:::in\n        N2[\"2 · Why&lt;br/&gt;a prompt isn't a control\"]:::in\n        N1 --&gt; N2\n    end\n    subgraph L2[\"HOW\"]\n        direction LR\n        N3[\"3 · Isolation&lt;br/&gt;per-tenant vs shared\"]:::step\n        N4[\"4 · Hybrid&lt;br/&gt;big tenants dedicated\"]:::step\n        N5[\"5 · Filter&lt;br/&gt;from the principal\"]:::step\n        N3 --&gt; N4 --&gt; N5\n    end\n    subgraph L2b[\" \"]\n        direction LR\n        N6[\"6 · ACLs&lt;br/&gt;re-check or bound lag\"]:::step\n        N7[\"7 · Around&lt;br/&gt;caches, logs, evals\"]:::step\n        N6 --&gt; N7\n    end\n    subgraph L3[\"WATCH · CLOSE\"]\n        direction LR\n        N8[\"8 · Canary&lt;br/&gt;A queries B → 0\"]:::ask\n        NC([\"Close&lt;br/&gt;ACL lag, filter bugs\"]):::ok\n        N8 --&gt; NC\n    end\n    L1 --&gt; L2 --&gt; L2b --&gt; L3\n    classDef in fill:#D1D5DB,stroke:#9CA3AF,color:#000\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n</div></figure>"
+    ]
   },
   "rag-q36": {
     "type": "design",
@@ -3576,8 +3541,7 @@
         "label": "LLM as Judge for RAG — Scoring, Biases & Calibration",
         "target": "04-RAG/11-Evaluation (*****)/05-LLM-as-Judge for RAG — Scoring, Biases & Calibration"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph L1[\"WHAT · WHY\"]\n        direction LR\n        N1[\"1 · What&lt;br/&gt;two problems\"]:::in\n        N2[\"2 · Why&lt;br/&gt;otherwise it's opinion\"]:::in\n        N1 --&gt; N2\n    end\n    subgraph L2[\"HOW\"]\n        direction LR\n        N3[\"3 · Golden set&lt;br/&gt;synthetic + human\"]:::step\n        N4[\"4 · Metrics&lt;br/&gt;recall@k, triad\"]:::calc\n        N5[\"5 · CI gate&lt;br/&gt;regressions block\"]:::step\n        N3 --&gt; N4 --&gt; N5\n    end\n    subgraph L3[\"WATCH · CLOSE\"]\n        direction LR\n        N6[\"6 · Judge&lt;br/&gt;calibrated, pinned\"]:::ask\n        N7[\"7 · Paging&lt;br/&gt;leading indicators\"]:::bad\n        NC([\"Close&lt;br/&gt;failures → golden set\"]):::ok\n        N6 --&gt; N7 --&gt; NC\n    end\n    L1 --&gt; L2 --&gt; L3\n    classDef in fill:#D1D5DB,stroke:#9CA3AF,color:#000\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n</div></figure>"
+    ]
   },
   "rag-q37": {
     "type": "threat",
@@ -3674,8 +3638,7 @@
         "label": "PII, Redaction & Data Governance in the Index",
         "target": "04-RAG/12-Production RAG Systems (arch lens)/09-PII, Redaction & Data Governance in the Index"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph L1[\"WHAT · WHY\"]\n        direction LR\n        N1[\"1 · What&lt;br/&gt;indirect injection\"]:::in\n        N2[\"2 · Why&lt;br/&gt;read vs follow\"]:::in\n        N1 --&gt; N2\n    end\n    subgraph L2[\"HOW\"]\n        direction LR\n        N3[\"3 · Blast radius&lt;br/&gt;set by capability\"]:::step\n        N4[\"4 · Not prompting&lt;br/&gt;prompts lower odds only\"]:::step\n        N5[\"5 · Controls&lt;br/&gt;untrusted, scoped tools\"]:::step\n        N3 --&gt; N4 --&gt; N5\n    end\n    subgraph L2b[\" \"]\n        direction LR\n        N6[\"6 · Approve&lt;br/&gt;approval, egress\"]:::step\n    end\n    subgraph L3[\"WATCH · CLOSE\"]\n        direction LR\n        N7[\"7 · Residual&lt;br/&gt;answers steerable\"]:::ask\n        NC([\"Close&lt;br/&gt;capability sets risk\"]):::ok\n        N7 --&gt; NC\n    end\n    L1 --&gt; L2 --&gt; L2b --&gt; L3\n    classDef in fill:#D1D5DB,stroke:#9CA3AF,color:#000\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n</div></figure>"
+    ]
   },
   "rag-q38": {
     "type": "design",
@@ -3779,8 +3742,7 @@
         "label": "Context Window Budgeting",
         "target": "04-RAG/09-Generation & Augmentation/02-Context Window Budgeting"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph L1[\"WHAT · WHY\"]\n        direction LR\n        N1[\"1 · What&lt;br/&gt;contextualise first\"]:::in\n        N2[\"2 · Why&lt;br/&gt;follow-ups lack subjects\"]:::in\n        N1 --&gt; N2\n    end\n    subgraph L2[\"HOW\"]\n        direction LR\n        N3[\"3 · Tiers&lt;br/&gt;turns, summary, facts\"]:::step\n        N4[\"4 · Memory index&lt;br/&gt;second RAG index\"]:::step\n        N5[\"5 · Write policy&lt;br/&gt;what to keep, overwrite\"]:::step\n        N3 --&gt; N4 --&gt; N5\n    end\n    subgraph L2b[\" \"]\n        direction LR\n        N6[\"6 · Budget&lt;br/&gt;token allocation\"]:::calc\n    end\n    subgraph L3[\"WATCH · CLOSE\"]\n        direction LR\n        N7[\"7 · Scope&lt;br/&gt;per user, untrusted\"]:::bad\n        NC([\"Close&lt;br/&gt;follow-up quality\"]):::ok\n        N7 --&gt; NC\n    end\n    L1 --&gt; L2 --&gt; L2b --&gt; L3\n    classDef in fill:#D1D5DB,stroke:#9CA3AF,color:#000\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n</div></figure>"
+    ]
   },
   "rag-q39": {
     "type": "trade-off",
@@ -3873,8 +3835,7 @@
         "label": "RAG maturity curve",
         "target": "04-RAG/01-foundations/06-RAG maturity curve"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph L1[\"WHAT · WHY\"]\n        direction LR\n        N1[\"1 · What&lt;br/&gt;managed to prove\"]:::in\n        N2[\"2 · Why&lt;br/&gt;speed vs control\"]:::in\n        N1 --&gt; N2\n    end\n    subgraph L2[\"HOW\"]\n        direction LR\n        N3[\"3 · Trade&lt;br/&gt;every knob, every pager\"]:::step\n        N4[\"4 · Decide&lt;br/&gt;quality, residency, team\"]:::ask\n        N3 --&gt; N4\n    end\n    subgraph L3[\"WATCH · CLOSE\"]\n        direction LR\n        N5[\"5 · Lock-in&lt;br/&gt;index, chunks, sources\"]:::bad\n        NC([\"Close&lt;br/&gt;switch on plateau\"]):::ok\n        N5 --&gt; NC\n    end\n    L1 --&gt; L2 --&gt; L3\n    classDef in fill:#D1D5DB,stroke:#9CA3AF,color:#000\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n</div></figure>"
+    ]
   },
   "rag-q40": {
     "type": "story",
@@ -3975,8 +3936,7 @@
         "target": "04-RAG/01-foundations/05-RAG failure taxonomy"
       }
     ],
-    "warning": "No retrieval story exists in the vault yet. <span class=\"vault-ref\" title=\"16-PROJECT-STORIES\">PROJECT-STORIES</span> and <span class=\"vault-ref\" title=\"War-Stories\">War-Stories</span> hold no RAG project. This answer is a <strong>scaffold</strong>: the structure, the probes and model phrasings are here, and every fact is a <code>&lt;fill&gt;</code>. Pick one real system where retrieval quality was the variable (a support bot, an internal search, VhAIre&#39;s question bank if it used retrieval) and write the story into <span class=\"vault-ref\" title=\"16-PROJECT-STORIES\">PROJECT-STORIES</span> first.",
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph L1[\"WHAT · WHY\"]\n        direction LR\n        N1[\"1 · What&lt;br/&gt;the decision served\"]:::in\n        N2[\"2 · Why&lt;br/&gt;the constraint\"]:::in\n        N1 --&gt; N2\n    end\n    subgraph L2[\"HOW\"]\n        direction LR\n        N3[\"3 · What broke&lt;br/&gt;measured, not guessed\"]:::step\n        N4[\"4 · Options&lt;br/&gt;rejected the easy fix\"]:::step\n        N5[\"5 · Built&lt;br/&gt;the fix\"]:::step\n        N3 --&gt; N4 --&gt; N5\n    end\n    subgraph L3[\"WATCH · CLOSE\"]\n        direction LR\n        N6[\"6 · Differently&lt;br/&gt;what I'd change\"]:::bad\n        NC([\"Close&lt;br/&gt;before → after\"]):::ok\n        N6 --&gt; NC\n    end\n    L1 --&gt; L2 --&gt; L3\n    classDef in fill:#D1D5DB,stroke:#9CA3AF,color:#000\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n</div></figure>"
+    "warning": "No retrieval story exists in the vault yet. <span class=\"vault-ref\" title=\"16-PROJECT-STORIES\">PROJECT-STORIES</span> and <span class=\"vault-ref\" title=\"War-Stories\">War-Stories</span> hold no RAG project. This answer is a <strong>scaffold</strong>: the structure, the probes and model phrasings are here, and every fact is a <code>&lt;fill&gt;</code>. Pick one real system where retrieval quality was the variable (a support bot, an internal search, VhAIre&#39;s question bank if it used retrieval) and write the story into <span class=\"vault-ref\" title=\"16-PROJECT-STORIES\">PROJECT-STORIES</span> first."
   },
   "rag-q41": {
     "type": "concept",
@@ -4069,8 +4029,7 @@
         "label": "Distance Metrics",
         "target": "04-RAG/05-Vector Stores & Indexing (architect core)/08-Distance Metrics"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph L1[\"WHAT · WHY\"]\n        direction LR\n        N1[\"1 · What&lt;br/&gt;geometry vs judgement\"]:::in\n        N2[\"2 · Why&lt;br/&gt;similar but useless\"]:::in\n        N1 --&gt; N2\n    end\n    subgraph L2[\"HOW\"]\n        direction LR\n        N3[\"3 · Who&lt;br/&gt;reranker reads both\"]:::step\n    end\n    subgraph L3[\"WATCH · CLOSE\"]\n        direction LR\n        N4[\"4 · Thresholds&lt;br/&gt;no raw-cosine cutoff\"]:::bad\n        NC([\"Close&lt;br/&gt;calibrated grader\"]):::ok\n        N4 --&gt; NC\n    end\n    L1 --&gt; L2 --&gt; L3\n    classDef in fill:#D1D5DB,stroke:#9CA3AF,color:#000\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n</div></figure>"
+    ]
   },
   "rag-q42": {
     "type": "predict",
@@ -4163,8 +4122,7 @@
         "label": "Sparse Retrieval — BM25 & TF IDF",
         "target": "04-RAG/06-Retrieval/02-Sparse Retrieval — BM25 & TF-IDF"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph L1[\"WHAT · WHY\"]\n        direction LR\n        N1[\"1 · What&lt;br/&gt;sparse, nominally\"]:::in\n        N2[\"2 · Why&lt;br/&gt;dense is short, full\"]:::in\n        N1 --&gt; N2\n    end\n    subgraph L2[\"HOW\"]\n        direction LR\n        N3[\"3 · Storage&lt;br/&gt;non-zeros only\"]:::step\n    end\n    subgraph L3[\"WATCH · CLOSE\"]\n        direction LR\n        N4[\"4 · SPLADE&lt;br/&gt;learned expansion\"]:::bad\n        NC([\"Close&lt;br/&gt;fuse both\"]):::ok\n        N4 --&gt; NC\n    end\n    L1 --&gt; L2 --&gt; L3\n    classDef in fill:#D1D5DB,stroke:#9CA3AF,color:#000\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n</div></figure>"
+    ]
   },
   "rag-q43": {
     "type": "design",
@@ -4268,8 +4226,7 @@
         "label": "Corrective RAG (CRAG) — Grade & Fallback",
         "target": "04-RAG/10-Advanced & Modular RAG Patterns/03-Corrective RAG (CRAG) — Grade & Fallback"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph L1[\"WHAT · WHY\"]\n        direction LR\n        N1[\"1 · What&lt;br/&gt;abstention is a feature\"]:::in\n        N2[\"2 · Why&lt;br/&gt;weak evidence, wrong\"]:::in\n        N1 --&gt; N2\n    end\n    subgraph L2[\"HOW\"]\n        direction LR\n        N3[\"3 · Evidence&lt;br/&gt;no chunk passes the bar\"]:::step\n        N4[\"4 · Conflict&lt;br/&gt;conflict, out of scope\"]:::step\n        N5[\"5 · Unsupported&lt;br/&gt;every claim cited\"]:::step\n        N3 --&gt; N4 --&gt; N5\n    end\n    subgraph L2b[\" \"]\n        direction LR\n        N6[\"6 · Useful refusal&lt;br/&gt;what it owes the user\"]:::step\n    end\n    subgraph L3[\"WATCH · CLOSE\"]\n        direction LR\n        N7[\"7 · Threshold&lt;br/&gt;over vs under refusal\"]:::ask\n        NC([\"Close&lt;br/&gt;tune on unanswerables\"]):::ok\n        N7 --&gt; NC\n    end\n    L1 --&gt; L2 --&gt; L2b --&gt; L3\n    classDef in fill:#D1D5DB,stroke:#9CA3AF,color:#000\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n</div></figure>"
+    ]
   },
   "rag-q44": {
     "type": "diagnose",
@@ -4370,8 +4327,7 @@
         "label": "Exact vs Approximate Nearest Neighbor",
         "target": "04-RAG/05-Vector Stores & Indexing (architect core)/03-Exact vs Approximate Nearest Neighbor"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph L1[\"WHAT · WHY\"]\n        direction LR\n        N1[\"1 · What&lt;br/&gt;recall 0.2\"]:::in\n        N2[\"2 · Why&lt;br/&gt;fix the cheap cause\"]:::in\n        N1 --&gt; N2\n    end\n    subgraph L2[\"HOW\"]\n        direction LR\n        N3[\"3 · Fakes&lt;br/&gt;filter? ingested?\"]:::ask\n        N4[\"4 · Rank&lt;br/&gt;top 200: where are they?\"]:::step\n        N5[\"5 · Representation&lt;br/&gt;BM25 + RRF\"]:::step\n        N3 --&gt; N4 --&gt; N5\n    end\n    subgraph L2b[\" \"]\n        direction LR\n        N6[\"6 · Query, chunks&lt;br/&gt;rewrite, re-chunk\"]:::step\n    end\n    subgraph L3[\"WATCH · CLOSE\"]\n        direction LR\n        N7[\"7 · Re-measure&lt;br/&gt;recall@k each change\"]:::ask\n        NC([\"Close&lt;br/&gt;recall, then end-to-end\"]):::ok\n        N7 --&gt; NC\n    end\n    L1 --&gt; L2 --&gt; L2b --&gt; L3\n    classDef in fill:#D1D5DB,stroke:#9CA3AF,color:#000\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n</div></figure>"
+    ]
   },
   "rag-q45": {
     "type": "trade-off",
@@ -4468,8 +4424,7 @@
         "label": "Versioning — Embeddings, Index, Chunking & Prompts as a Coupled System",
         "target": "04-RAG/12-Production RAG Systems (arch lens)/13-Versioning — Embeddings, Index, Chunking & Prompts as a Coupled System"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph L1[\"WHAT · WHY\"]\n        direction LR\n        N1[\"1 · What&lt;br/&gt;one decision\"]:::in\n        N2[\"2 · Why&lt;br/&gt;silent truncation\"]:::in\n        N1 --&gt; N2\n    end\n    subgraph L2[\"HOW\"]\n        direction LR\n        N3[\"3 · Documents&lt;br/&gt;natural answer unit\"]:::step\n        N4[\"4 · Grid&lt;br/&gt;models × chunkings\"]:::calc\n        N3 --&gt; N4\n    end\n    subgraph L3[\"WATCH · CLOSE\"]\n        direction LR\n        N5[\"5 · Version&lt;br/&gt;one contract\"]:::bad\n        NC([\"Close&lt;br/&gt;pick the pair\"]):::ok\n        N5 --&gt; NC\n    end\n    L1 --&gt; L2 --&gt; L3\n    classDef in fill:#D1D5DB,stroke:#9CA3AF,color:#000\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n</div></figure>"
+    ]
   },
   "rag-q46": {
     "type": "concept",
@@ -4562,8 +4517,7 @@
         "label": "Hybrid GraphRAG — Vector + Graph Traversal",
         "target": "04-RAG/10-Advanced & Modular RAG Patterns/07-Hybrid GraphRAG — Vector + Graph Traversal"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph L1[\"WHAT · WHY\"]\n        direction LR\n        N1[\"1 · What&lt;br/&gt;four cost places\"]:::in\n        N2[\"2 · Why&lt;br/&gt;errors corrupt traversal\"]:::in\n        N1 --&gt; N2\n    end\n    subgraph L2[\"HOW\"]\n        direction LR\n        N3[\"3 · Extraction&lt;br/&gt;LLM call per chunk\"]:::calc\n        N4[\"4 · Resolution&lt;br/&gt;one Smith, not three\"]:::step\n        N5[\"5 · Schema&lt;br/&gt;open vs fixed ontology\"]:::step\n        N3 --&gt; N4 --&gt; N5\n    end\n    subgraph L3[\"WATCH · CLOSE\"]\n        direction LR\n        N6[\"6 · Updates&lt;br/&gt;not simple appends\"]:::bad\n        NC([\"Close&lt;br/&gt;scope to the questions\"]):::ok\n        N6 --&gt; NC\n    end\n    L1 --&gt; L2 --&gt; L3\n    classDef in fill:#D1D5DB,stroke:#9CA3AF,color:#000\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n</div></figure>"
+    ]
   },
   "rag-q47": {
     "type": "design",
@@ -4671,8 +4625,7 @@
         "label": "Citation & Attribution",
         "target": "04-RAG/09-Generation & Augmentation/03-Citation & Attribution"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph L1[\"WHAT · WHY\"]\n        direction LR\n        N1[\"1 · What&lt;br/&gt;preserve structure\"]:::in\n        N2[\"2 · Why&lt;br/&gt;clause, version, stakes\"]:::in\n        N1 --&gt; N2\n    end\n    subgraph L2[\"HOW\"]\n        direction LR\n        N3[\"3 · Parse&lt;br/&gt;layout + metadata\"]:::step\n        N4[\"4 · Chunk&lt;br/&gt;clause + path\"]:::step\n        N5[\"5 · References&lt;br/&gt;resolve refs\"]:::step\n        N3 --&gt; N4 --&gt; N5\n    end\n    subgraph L2b[\" \"]\n        direction LR\n        N6[\"6 · Retrieve&lt;br/&gt;hybrid + filters\"]:::step\n    end\n    subgraph L3[\"WATCH · CLOSE\"]\n        direction LR\n        N7[\"7 · Exceptions&lt;br/&gt;severed exceptions\"]:::bad\n        NC([\"Close&lt;br/&gt;cite the clause\"]):::ok\n        N7 --&gt; NC\n    end\n    L1 --&gt; L2 --&gt; L2b --&gt; L3\n    classDef in fill:#D1D5DB,stroke:#9CA3AF,color:#000\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n</div></figure>"
+    ]
   },
   "rag-q48": {
     "type": "concept",
@@ -4765,8 +4718,7 @@
         "label": "Parametric vs non parametric knowledge",
         "target": "04-RAG/01-foundations/07-Parametric vs non-parametric knowledge"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph L1[\"WHAT · WHY\"]\n        direction LR\n        N1[\"1 · What&lt;br/&gt;swappable knowledge\"]:::in\n        N2[\"2 · Why&lt;br/&gt;fresh, cited, permitted\"]:::in\n        N1 --&gt; N2\n    end\n    subgraph L2[\"HOW\"]\n        direction LR\n        N3[\"3 · Three&lt;br/&gt;update, cite, filter\"]:::step\n    end\n    subgraph L3[\"WATCH · CLOSE\"]\n        direction LR\n        N4[\"4 · Scale&lt;br/&gt;no window holds it\"]:::bad\n        NC([\"Close&lt;br/&gt;data engineering\"]):::ok\n        N4 --&gt; NC\n    end\n    L1 --&gt; L2 --&gt; L3\n    classDef in fill:#D1D5DB,stroke:#9CA3AF,color:#000\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n</div></figure>"
+    ]
   },
   "rag-q49": {
     "type": "trade-off",
@@ -4863,8 +4815,7 @@
         "label": "Text to SQL & Structured Data RAG",
         "target": "04-RAG/10-Advanced & Modular RAG Patterns/10-Text-to-SQL & Structured-Data RAG"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph L1[\"WHAT · WHY\"]\n        direction LR\n        N1[\"1 · What&lt;br/&gt;does it need lookup?\"]:::in\n        N2[\"2 · Why&lt;br/&gt;RAG must earn its cost\"]:::in\n        N1 --&gt; N2\n    end\n    subgraph L2[\"HOW\"]\n        direction LR\n        N3[\"3 · No knowledge&lt;br/&gt;prompt or fine-tune\"]:::step\n        N4[\"4 · Fits&lt;br/&gt;long context + caching\"]:::step\n        N3 --&gt; N4\n    end\n    subgraph L3[\"WATCH · CLOSE\"]\n        direction LR\n        N5[\"5 · Whole corpus&lt;br/&gt;SQL or map-reduce\"]:::bad\n        NC([\"Close&lt;br/&gt;simplest tool wins\"]):::ok\n        N5 --&gt; NC\n    end\n    L1 --&gt; L2 --&gt; L3\n    classDef in fill:#D1D5DB,stroke:#9CA3AF,color:#000\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n</div></figure>"
+    ]
   },
   "rag-q50": {
     "type": "diagnose",
@@ -4961,8 +4912,7 @@
         "label": "Layout aware & visual parsing",
         "target": "04-RAG/02- Ingestion & Parsing/03-Layout-aware & visual parsing"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph L1[\"WHAT · WHY\"]\n        direction LR\n        N1[\"1 · What&lt;br/&gt;table flattened\"]:::in\n        N2[\"2 · Why&lt;br/&gt;keywords still match\"]:::in\n        N1 --&gt; N2\n    end\n    subgraph L2[\"HOW\"]\n        direction LR\n        N3[\"3 · Symptom&lt;br/&gt;jumbled numbers\"]:::step\n        N4[\"4 · Confirm&lt;br/&gt;read the stored chunk\"]:::ask\n        N5[\"5 · Fix&lt;br/&gt;table → own chunk\"]:::step\n        N3 --&gt; N4 --&gt; N5\n    end\n    subgraph L2b[\" \"]\n        direction LR\n        N6[\"6 · Large tables&lt;br/&gt;split, repeat header\"]:::step\n    end\n    subgraph L3[\"WATCH · CLOSE\"]\n        direction LR\n        N7[\"7 · Fakes&lt;br/&gt;OCR, wrong table\"]:::bad\n        NC([\"Close&lt;br/&gt;table slice in evals\"]):::ok\n        N7 --&gt; NC\n    end\n    L1 --&gt; L2 --&gt; L2b --&gt; L3\n    classDef in fill:#D1D5DB,stroke:#9CA3AF,color:#000\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n</div></figure>"
+    ]
   },
   "rag-q51": {
     "type": "trade-off",
@@ -5059,8 +5009,7 @@
         "label": "Handling multimodal documents",
         "target": "04-RAG/02- Ingestion & Parsing/06-Handling multimodal documents"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph L1[\"WHAT · WHY\"]\n        direction LR\n        N1[\"1 · What&lt;br/&gt;meaning in structure\"]:::in\n        N2[\"2 · Why&lt;br/&gt;downstream needs it\"]:::in\n        N1 --&gt; N2\n    end\n    subgraph L2[\"HOW\"]\n        direction LR\n        N3[\"3 · Plain&lt;br/&gt;single-column prose\"]:::step\n        N4[\"4 · Layout&lt;br/&gt;tables, columns, scans\"]:::step\n        N3 --&gt; N4\n    end\n    subgraph L3[\"WATCH · CLOSE\"]\n        direction LR\n        N5[\"5 · Cost&lt;br/&gt;slower, GPU spend\"]:::bad\n        NC([\"Close&lt;br/&gt;route by document type\"]):::ok\n        N5 --&gt; NC\n    end\n    L1 --&gt; L2 --&gt; L3\n    classDef in fill:#D1D5DB,stroke:#9CA3AF,color:#000\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n</div></figure>"
+    ]
   },
   "rag-q52": {
     "type": "predict",
@@ -5153,8 +5102,7 @@
         "label": "Parent Document Small to Big Retrieval",
         "target": "04-RAG/03-Chunking/09-Parent-Document Small-to-Big Retrieval"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph L1[\"WHAT · WHY\"]\n        direction LR\n        N1[\"1 · What&lt;br/&gt;weak match, huge prompt\"]:::in\n        N2[\"2 · Why&lt;br/&gt;one vector averages all\"]:::in\n        N1 --&gt; N2\n    end\n    subgraph L2[\"HOW\"]\n        direction LR\n        N3[\"3 · Chunks&lt;br/&gt;one meaning per vector\"]:::step\n    end\n    subgraph L3[\"WATCH · CLOSE\"]\n        direction LR\n        N4[\"4 · Whole doc&lt;br/&gt;truncated, lost middle\"]:::bad\n        NC([\"Close&lt;br/&gt;two levels\"]):::ok\n        N4 --&gt; NC\n    end\n    L1 --&gt; L2 --&gt; L3\n    classDef in fill:#D1D5DB,stroke:#9CA3AF,color:#000\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n</div></figure>"
+    ]
   },
   "rag-q53": {
     "type": "mechanism",
@@ -5251,8 +5199,7 @@
         "label": "Fine Tuning Embeddings on Your Domain",
         "target": "04-RAG/04-Embeddings/10-Fine-Tuning Embeddings on Your Domain"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph L1[\"WHAT · WHY\"]\n        direction LR\n        N1[\"1 · What&lt;br/&gt;learned projection\"]:::in\n        N2[\"2 · Why&lt;br/&gt;trained to mean it\"]:::in\n        N1 --&gt; N2\n    end\n    subgraph L2[\"HOW\"]\n        direction LR\n        N3[\"3 · Encode&lt;br/&gt;tokens → pool → unit\"]:::step\n        N4[\"4 · Contrastive&lt;br/&gt;pull pairs, push others\"]:::calc\n        N5[\"5 · Result&lt;br/&gt;direction = topic\"]:::step\n        N3 --&gt; N4 --&gt; N5\n    end\n    subgraph L3[\"WATCH · CLOSE\"]\n        direction LR\n        N6[\"6 · Objective&lt;br/&gt;no universal threshold\"]:::bad\n        N7[\"7 · Related ≠ correct&lt;br/&gt;negation, dates\"]:::bad\n        NC([\"Close&lt;br/&gt;rerankers, filters\"]):::ok\n        N6 --&gt; N7 --&gt; NC\n    end\n    L1 --&gt; L2 --&gt; L3\n    classDef in fill:#D1D5DB,stroke:#9CA3AF,color:#000\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n</div></figure>"
+    ]
   },
   "rag-q54": {
     "type": "design",
@@ -5360,8 +5307,7 @@
         "label": "Index Sizing & Capacity Planning",
         "target": "04-RAG/05-Vector Stores & Indexing (architect core)/10-Index Sizing & Capacity Planning"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph L1[\"WHAT · WHY\"]\n        direction LR\n        N1[\"1 · What&lt;br/&gt;attack each factor\"]:::in\n        N2[\"2 · Why&lt;br/&gt;always-on cost\"]:::calc\n        N1 --&gt; N2\n    end\n    subgraph L2[\"HOW\"]\n        direction LR\n        N3[\"3 · Dimensions&lt;br/&gt;Matryoshka 1,024 → 256\"]:::step\n        N4[\"4 · Bytes&lt;br/&gt;int8 4×, binary 32×\"]:::calc\n        N5[\"5 · Rescore&lt;br/&gt;rescore the shortlist\"]:::step\n        N3 --&gt; N4 --&gt; N5\n    end\n    subgraph L2b[\" \"]\n        direction LR\n        N6[\"6 · Scale, waste&lt;br/&gt;PQ, DiskANN, dedupe\"]:::step\n    end\n    subgraph L3[\"WATCH · CLOSE\"]\n        direction LR\n        N7[\"7 · Unmeasured&lt;br/&gt;no rescoring\"]:::bad\n        NC([\"Close&lt;br/&gt;recall vs float baseline\"]):::ok\n        N7 --&gt; NC\n    end\n    L1 --&gt; L2 --&gt; L2b --&gt; L3\n    classDef in fill:#D1D5DB,stroke:#9CA3AF,color:#000\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n</div></figure>"
+    ]
   },
   "rag-q55": {
     "type": "trade-off",
@@ -5458,8 +5404,7 @@
         "label": "Hybrid Search — Dense + Sparse Fusion",
         "target": "04-RAG/06-Retrieval/03-Hybrid Search — Dense + Sparse Fusion"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph L1[\"WHAT · WHY\"]\n        direction LR\n        N1[\"1 · What&lt;br/&gt;meaning vs exact tokens\"]:::in\n        N2[\"2 · Why&lt;br/&gt;two classes lose\"]:::in\n        N1 --&gt; N2\n    end\n    subgraph L2[\"HOW\"]\n        direction LR\n        N3[\"3 · Identifiers&lt;br/&gt;E4471 ≈ E4472\"]:::step\n        N4[\"4 · Rare terms&lt;br/&gt;new names, jargon\"]:::step\n        N3 --&gt; N4\n    end\n    subgraph L3[\"WATCH · CLOSE\"]\n        direction LR\n        N5[\"5 · Phrases&lt;br/&gt;exact quotes\"]:::bad\n        NC([\"Close&lt;br/&gt;hybrid, route IDs\"]):::ok\n        N5 --&gt; NC\n    end\n    L1 --&gt; L2 --&gt; L3\n    classDef in fill:#D1D5DB,stroke:#9CA3AF,color:#000\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n</div></figure>"
+    ]
   },
   "rag-q56": {
     "type": "design",
@@ -5563,8 +5508,7 @@
         "label": "Web & Search API Retrieval",
         "target": "04-RAG/06-Retrieval/10-Web & Search-API Retrieval"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph L1[\"WHAT · WHY\"]\n        direction LR\n        N1[\"1 · What&lt;br/&gt;send to the right source\"]:::in\n        N2[\"2 · Why&lt;br/&gt;misroute caps quality\"]:::in\n        N1 --&gt; N2\n    end\n    subgraph L2[\"HOW\"]\n        direction LR\n        N3[\"3 · Semantic&lt;br/&gt;examples + threshold\"]:::step\n        N4[\"4 · LLM&lt;br/&gt;escalate when unsure\"]:::step\n        N5[\"5 · Decompose&lt;br/&gt;two sources at once\"]:::step\n        N3 --&gt; N4 --&gt; N5\n    end\n    subgraph L3[\"WATCH · CLOSE\"]\n        direction LR\n        N6[\"6 · Trade&lt;br/&gt;cheap vs smart\"]:::ask\n        N7[\"7 · Guards&lt;br/&gt;web, SQL guarded\"]:::bad\n        NC([\"Close&lt;br/&gt;log every route\"]):::ok\n        N6 --&gt; N7 --&gt; NC\n    end\n    L1 --&gt; L2 --&gt; L3\n    classDef in fill:#D1D5DB,stroke:#9CA3AF,color:#000\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n</div></figure>"
+    ]
   },
   "rag-q57": {
     "type": "design",
@@ -5668,8 +5612,7 @@
         "label": "Structured Output from RAG",
         "target": "04-RAG/09-Generation & Augmentation/07-Structured Output from RAG"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph L1[\"WHAT · WHY\"]\n        direction LR\n        N1[\"1 · What&lt;br/&gt;claim → checked passage\"]:::in\n        N2[\"2 · Why&lt;br/&gt;false authority\"]:::in\n        N1 --&gt; N2\n    end\n    subgraph L2[\"HOW\"]\n        direction LR\n        N3[\"3 · IDs&lt;br/&gt;stable chunk IDs\"]:::step\n        N4[\"4 · Attribution&lt;br/&gt;claims with chunk IDs\"]:::step\n        N5[\"5 · Verify&lt;br/&gt;entailment check\"]:::ask\n        N3 --&gt; N4 --&gt; N5\n    end\n    subgraph L2b[\" \"]\n        direction LR\n        N6[\"6 · UI&lt;br/&gt;open the exact passage\"]:::step\n    end\n    subgraph L3[\"WATCH · CLOSE\"]\n        direction LR\n        N7[\"7 · Failure&lt;br/&gt;cited by topic\"]:::bad\n        NC([\"Close&lt;br/&gt;cite precision, recall\"]):::ok\n        N7 --&gt; NC\n    end\n    L1 --&gt; L2 --&gt; L2b --&gt; L3\n    classDef in fill:#D1D5DB,stroke:#9CA3AF,color:#000\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n</div></figure>"
+    ]
   },
   "rag-q58": {
     "type": "concept",
@@ -5762,8 +5705,7 @@
         "label": "End to End vs Component Level Eval — Isolating Where It Breaks",
         "target": "04-RAG/11-Evaluation (*****)/07-End-to-End vs Component-Level Eval — Isolating Where It Breaks"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph L1[\"WHAT · WHY\"]\n        direction LR\n        N1[\"1 · What&lt;br/&gt;five questions\"]:::in\n        N2[\"2 · Why&lt;br/&gt;each stage, one job\"]:::in\n        N1 --&gt; N2\n    end\n    subgraph L2[\"HOW\"]\n        direction LR\n        N3[\"3 · Recall&lt;br/&gt;in the pool?\"]:::calc\n        N4[\"4 · Precision, hit&lt;br/&gt;junk? at least one?\"]:::calc\n        N5[\"5 · MRR, nDCG&lt;br/&gt;first hit, whole order\"]:::calc\n        N3 --&gt; N4 --&gt; N5\n    end\n    subgraph L3[\"WATCH · CLOSE\"]\n        direction LR\n        N6[\"6 · Blind spots&lt;br/&gt;each misleads alone\"]:::bad\n        NC([\"Close&lt;br/&gt;recall@50, nDCG@10, P@5\"]):::ok\n        N6 --&gt; NC\n    end\n    L1 --&gt; L2 --&gt; L3\n    classDef in fill:#D1D5DB,stroke:#9CA3AF,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n</div></figure>"
+    ]
   },
   "rag-q59": {
     "type": "mechanism",
@@ -5860,8 +5802,7 @@
         "label": "LLM as Judge for RAG — Scoring, Biases & Calibration",
         "target": "04-RAG/11-Evaluation (*****)/05-LLM-as-Judge for RAG — Scoring, Biases & Calibration"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph L1[\"WHAT · WHY\"]\n        direction LR\n        N1[\"1 · What&lt;br/&gt;three edges\"]:::in\n        N2[\"2 · Why&lt;br/&gt;localise the failure\"]:::in\n        N1 --&gt; N2\n    end\n    subgraph L2[\"HOW\"]\n        direction LR\n        N3[\"3 · Context&lt;br/&gt;question → context\"]:::step\n        N4[\"4 · Grounded&lt;br/&gt;context → answer\"]:::step\n        N5[\"5 · Answer&lt;br/&gt;answer → question\"]:::step\n        N3 --&gt; N4 --&gt; N5\n    end\n    subgraph L2b[\" \"]\n        direction LR\n        N6[\"6 · RAGAS&lt;br/&gt;claims ÷ supported\"]:::calc\n    end\n    subgraph L3[\"WATCH · CLOSE\"]\n        direction LR\n        N7[\"7 · Judge&lt;br/&gt;an LLM judging\"]:::bad\n        NC([\"Close&lt;br/&gt;calibrate, pin\"]):::ok\n        N7 --&gt; NC\n    end\n    L1 --&gt; L2 --&gt; L2b --&gt; L3\n    classDef in fill:#D1D5DB,stroke:#9CA3AF,color:#000\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n</div></figure>"
+    ]
   },
   "rag-q60": {
     "type": "diagnose",
@@ -5954,8 +5895,7 @@
         "label": "llm as judge biases",
         "target": "model-answers/04-LLM-FOUNDATIONS/30-llm-as-judge-biases"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph L1[\"WHAT · WHY\"]\n        direction LR\n        N1[\"1 · What&lt;br/&gt;uncalibrated metric\"]:::in\n        N2[\"2 · Why&lt;br/&gt;known biases\"]:::in\n        N1 --&gt; N2\n    end\n    subgraph L2[\"HOW\"]\n        direction LR\n        N3[\"3 · Fakes&lt;br/&gt;blind judge, easy set\"]:::ask\n        N4[\"4 · Calibrate&lt;br/&gt;kappa vs experts\"]:::calc\n        N5[\"5 · Design&lt;br/&gt;rubrics, swap order\"]:::step\n        N3 --&gt; N4 --&gt; N5\n    end\n    subgraph L3[\"WATCH · CLOSE\"]\n        direction LR\n        N6[\"6 · Scope&lt;br/&gt;regressions only\"]:::bad\n        NC([\"Close&lt;br/&gt;gate where it agrees\"]):::ok\n        N6 --&gt; NC\n    end\n    L1 --&gt; L2 --&gt; L3\n    classDef in fill:#D1D5DB,stroke:#9CA3AF,color:#000\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n</div></figure>"
+    ]
   },
   "rag-q61": {
     "type": "design",
@@ -6059,8 +5999,7 @@
         "label": "Statistical Rigor in Evals — Error Bars & Paired Tests",
         "target": "05-LLM-Production/13-Evals-Practice/03-Statistical Rigor in Evals — Error Bars & Paired Tests"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph L1[\"WHAT · WHY\"]\n        direction LR\n        N1[\"1 · What&lt;br/&gt;generate, then curate\"]:::in\n        N2[\"2 · Why&lt;br/&gt;easy sets flatter\"]:::in\n        N1 --&gt; N2\n    end\n    subgraph L2[\"HOW\"]\n        direction LR\n        N3[\"3 · Generate&lt;br/&gt;LLM Qs per chunk\"]:::step\n        N4[\"4 · Vary&lt;br/&gt;varied types\"]:::step\n        N5[\"5 · Curate&lt;br/&gt;experts + real Qs\"]:::step\n        N3 --&gt; N4 --&gt; N5\n    end\n    subgraph L2b[\" \"]\n        direction LR\n        N6[\"6 · Compare&lt;br/&gt;freeze the rest\"]:::step\n    end\n    subgraph L3[\"WATCH · CLOSE\"]\n        direction LR\n        N7[\"7 · Labels&lt;br/&gt;span-level labels\"]:::ask\n        N8[\"8 · Read&lt;br/&gt;recall, then end-to-end\"]:::bad\n        NC([\"Close&lt;br/&gt;paired test, version it\"]):::ok\n        N7 --&gt; N8 --&gt; NC\n    end\n    L1 --&gt; L2 --&gt; L2b --&gt; L3\n    classDef in fill:#D1D5DB,stroke:#9CA3AF,color:#000\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n</div></figure>"
+    ]
   },
   "rag-q62": {
     "type": "diagnose",
@@ -6157,8 +6096,7 @@
         "label": "Observability & Tracing — Per Stage Latency, Retrieval Logs & Failure Attribution",
         "target": "04-RAG/12-Production RAG Systems (arch lens)/12-Observability & Tracing — Per-Stage Latency, Retrieval Logs & Failure Attribution"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph L1[\"WHAT · WHY\"]\n        direction LR\n        N1[\"1 · What&lt;br/&gt;four things drift\"]:::in\n        N2[\"2 · Why&lt;br/&gt;right then, wrong now\"]:::in\n        N1 --&gt; N2\n    end\n    subgraph L2[\"HOW\"]\n        direction LR\n        N3[\"3 · Corpus&lt;br/&gt;formats, stale versions\"]:::step\n        N4[\"4 · Queries, truth&lt;br/&gt;new topics, new facts\"]:::step\n        N5[\"5 · Dependencies&lt;br/&gt;silent model updates\"]:::step\n        N3 --&gt; N4 --&gt; N5\n    end\n    subgraph L2b[\" \"]\n        direction LR\n        N6[\"6 · Confirm&lt;br/&gt;then vs now\"]:::ask\n    end\n    subgraph L3[\"WATCH · CLOSE\"]\n        direction LR\n        N7[\"7 · Monitoring&lt;br/&gt;sampled scores, alerts\"]:::ask\n        NC([\"Close&lt;br/&gt;scheduled golden runs\"]):::ok\n        N7 --&gt; NC\n    end\n    L1 --&gt; L2 --&gt; L2b --&gt; L3\n    classDef in fill:#D1D5DB,stroke:#9CA3AF,color:#000\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n</div></figure>"
+    ]
   },
   "rag-q63": {
     "type": "design",
@@ -6280,8 +6218,7 @@
         "label": "Scaling — Index Size, QPS, GPU & Autoscaling",
         "target": "04-RAG/12-Production RAG Systems (arch lens)/11-Scaling — Index Size, QPS, GPU & Autoscaling"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph L1[\"WHAT · WHY\"]\n        direction LR\n        N1[\"1 · What&lt;br/&gt;one multilingual space\"]:::in\n        N2[\"2 · Why&lt;br/&gt;query ≠ doc language\"]:::in\n        N1 --&gt; N2\n    end\n    subgraph L2[\"HOW\"]\n        direction LR\n        N3[\"3 · Size&lt;br/&gt;100M chunks, quantise\"]:::step\n        N4[\"4 · Retrieve&lt;br/&gt;dense ‖ BM25 → RRF\"]:::step\n        N5[\"5 · Weak langs&lt;br/&gt;translate as extra query\"]:::step\n        N3 --&gt; N4 --&gt; N5\n    end\n    subgraph L2b[\" \"]\n        direction LR\n        N6[\"6 · Answer&lt;br/&gt;reply in user's language\"]:::step\n    end\n    subgraph L3[\"WATCH · CLOSE\"]\n        direction LR\n        N7[\"7 · Watch&lt;br/&gt;metrics per language\"]:::bad\n        NC([\"Close&lt;br/&gt;fix the lagging language\"]):::ok\n        N7 --&gt; NC\n    end\n    L1 --&gt; L2 --&gt; L2b --&gt; L3\n    classDef in fill:#D1D5DB,stroke:#9CA3AF,color:#000\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n</div></figure>"
+    ]
   },
   "rag-q64": {
     "type": "design",
@@ -6403,8 +6340,7 @@
         "label": "idempotency exactly once",
         "target": "01-System Design/01-Networking/14-performance-reliability/155-idempotency-exactly-once"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph L1[\"WHAT · WHY\"]\n        direction LR\n        N1[\"1 · What&lt;br/&gt;202, then workers\"]:::in\n        N2[\"2 · Why&lt;br/&gt;queues deliver twice\"]:::in\n        N1 --&gt; N2\n    end\n    subgraph L2[\"HOW\"]\n        direction LR\n        N3[\"3 · Dedupe&lt;br/&gt;content hash + tenant\"]:::step\n        N4[\"4 · Worker&lt;br/&gt;stage status, upsert\"]:::step\n        N5[\"5 · Failures&lt;br/&gt;backoff, then DLQ\"]:::step\n        N3 --&gt; N4 --&gt; N5\n    end\n    subgraph L2b[\" \"]\n        direction LR\n        N6[\"6 · Versions&lt;br/&gt;swap, tombstone\"]:::step\n    end\n    subgraph L3[\"WATCH · CLOSE\"]\n        direction LR\n        N7[\"7 · Watch&lt;br/&gt;upload → searchable p95\"]:::bad\n        NC([\"Close&lt;br/&gt;replay from originals\"]):::ok\n        N7 --&gt; NC\n    end\n    L1 --&gt; L2 --&gt; L2b --&gt; L3\n    classDef in fill:#D1D5DB,stroke:#9CA3AF,color:#000\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n</div></figure>"
+    ]
   },
   "rag-q65": {
     "type": "trade-off",
@@ -6513,7 +6449,6 @@
         "label": "million token rag obsolete",
         "target": "model-answers/05-RAG/03-million-token-rag-obsolete"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph L1[\"WHAT · WHY\"]\n        direction LR\n        N1[\"1 · What&lt;br/&gt;pick by the corpus\"]:::in\n        N2[\"2 · Why&lt;br/&gt;each fails differently\"]:::in\n        N1 --&gt; N2\n    end\n    subgraph L2[\"HOW\"]\n        direction LR\n        N3[\"3 · Small&lt;br/&gt;long context + cache\"]:::step\n        N4[\"4 · Structured&lt;br/&gt;LLM walks the tree\"]:::step\n        N5[\"5 · Large&lt;br/&gt;hybrid + filters\"]:::step\n        N3 --&gt; N4 --&gt; N5\n    end\n    subgraph L3[\"WATCH · CLOSE\"]\n        direction LR\n        N6[\"6 · Watch&lt;br/&gt;same golden set\"]:::bad\n        NC([\"Close&lt;br/&gt;simplest that passes\"]):::ok\n        N6 --&gt; NC\n    end\n    L1 --&gt; L2 --&gt; L3\n    classDef in fill:#D1D5DB,stroke:#9CA3AF,color:#000\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n</div></figure>"
+    ]
   }
 }

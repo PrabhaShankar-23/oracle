@@ -83,8 +83,7 @@
         "label": "speed of light budget",
         "target": "01-mental-models/008-speed-of-light-budget"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · The human number&lt;br/&gt;turn gaps and tolerance\"]):::calc\n        N2[\"2 · Budget is a chain&lt;br/&gt;every hop adds\"]:::step\n        N3(\"3 · Where it goes&lt;br/&gt;our budget\"):::ask\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · The two levers&lt;br/&gt;endpointing and&lt;br/&gt;generation\"]:::step\n        N5([\"5 · How we set ours&lt;br/&gt;N1 as a product&lt;br/&gt;requirement\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "real-time-systems-q2": {
     "type": "concept",
@@ -165,8 +164,7 @@
         "label": "Streaming and real time",
         "target": "11-Production Agentic Systems (architect lens)/10-Streaming and real-time"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Plain definition&lt;br/&gt;the silence after they&lt;br/&gt;stop\"]):::step\n        N2(\"2 · Why first audio,&lt;br/&gt;not completion&lt;br/&gt;they hear the start\"):::ask\n        N3[\"3 · How to shape it&lt;br/&gt;stream, chunk, bridge\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · What to measure&lt;br/&gt;p95 per turn\"]:::calc\n        N5([\"5 · Where it bites&lt;br/&gt;the first turn and the&lt;br/&gt;tail\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "real-time-systems-q3": {
     "type": "mechanism",
@@ -258,8 +256,7 @@
         "label": "Latency",
         "target": "11-Production Agentic Systems (architect lens)/03-Latency"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · The one-line claim&lt;br/&gt;move work before the&lt;br/&gt;endpoint\"]):::step\n        N2[\"2 · Work during speech&lt;br/&gt;analysis on final&lt;br/&gt;phrases\"]:::step\n        N3[\"3 · Speculate on&lt;br/&gt;partials&lt;br/&gt;draft, then select\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Stream into TTS&lt;br/&gt;sentence chunks, one&lt;br/&gt;stream each\"]:::step\n        N5[\"5 · Keep everything&lt;br/&gt;warm&lt;br/&gt;no cold starts on the&lt;br/&gt;clock\"]:::step\n        N6([\"6 · What it costs&lt;br/&gt;compute for latency\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "real-time-systems-q4": {
     "type": "concept",
@@ -344,8 +341,7 @@
         "label": "latency bandwidth throughput",
         "target": "01-mental-models/006-latency-bandwidth-throughput"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Plain definition&lt;br/&gt;what no engineering&lt;br/&gt;removes\"]):::step\n        N2[\"2 · Physics: distance&lt;br/&gt;region is a latency&lt;br/&gt;decision\"]:::step\n        N3[\"3 · Framing and&lt;br/&gt;buffering&lt;br/&gt;inherent, small, tunable\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · The avoidable&lt;br/&gt;'floor'&lt;br/&gt;cold starts\"]:::step\n        N5([\"5 · Where we placed&lt;br/&gt;things&lt;br/&gt;one Indian region\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "real-time-systems-q5": {
     "type": "design",
@@ -442,8 +438,7 @@
         "label": "webrtc for voice ai",
         "target": "09-webrtc/087-webrtc-for-voice-ai"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · It's a session,&lt;br/&gt;not a request&lt;br/&gt;state per call\"]):::step\n        N2[\"2 · The audio path, in&lt;br/&gt;order&lt;br/&gt;each stage streams\"]:::step\n        N3[\"3 · The two control&lt;br/&gt;loops&lt;br/&gt;interruption and turn&lt;br/&gt;state\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Who owns what&lt;br/&gt;the boundary\"]:::step\n        N5([\"5 · Per-turn&lt;br/&gt;observability&lt;br/&gt;the numbers per turn\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "real-time-systems-q6": {
     "type": "mechanism",
@@ -524,8 +519,7 @@
         "label": "Voice agents",
         "target": "12-Applied & Domain Patterns/05-Voice agents"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Three different&lt;br/&gt;questions&lt;br/&gt;speech, utterance end,&lt;br/&gt;turn end\"]):::ask\n        N2[\"2 · Why a silence&lt;br/&gt;timer fails&lt;br/&gt;one number, two failure&lt;br/&gt;modes\"]:::bad\n        N3[\"3 · How a semantic&lt;br/&gt;model decides&lt;br/&gt;words plus silence\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Tuning it&lt;br/&gt;measure cut-offs, not&lt;br/&gt;feel\"]:::step\n        N5([\"5 · Where it breaks&lt;br/&gt;noise, accent, code-&lt;br/&gt;switching\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "real-time-systems-q7": {
     "type": "mechanism",
@@ -613,8 +607,7 @@
         "label": "Streaming and real time",
         "target": "11-Production Agentic Systems (architect lens)/10-Streaming and real-time"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · The one-line claim&lt;br/&gt;yield on sound, record&lt;br/&gt;what's heard\"]):::step\n        N2[\"2 · Detect on sound&lt;br/&gt;VAD, not transcript\"]:::step\n        N3[\"3 · Stop everything&lt;br/&gt;upstream&lt;br/&gt;three buffers and the&lt;br/&gt;generator\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Record what was&lt;br/&gt;heard&lt;br/&gt;history and plan\"]:::step\n        N5[\"5 · Not every sound is&lt;br/&gt;a turn&lt;br/&gt;backchannels, noise,&lt;br/&gt;echo\"]:::step\n        N6([\"6 · So what for the&lt;br/&gt;system&lt;br/&gt;metrics\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "real-time-systems-q8": {
     "type": "mechanism",
@@ -695,8 +688,7 @@
         "label": "Voice agents",
         "target": "12-Applied & Domain Patterns/05-Voice agents"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · What each one is&lt;br/&gt;revisable vs stable\"]):::step\n        N2[\"2 · Partials for&lt;br/&gt;responsiveness&lt;br/&gt;discardable work only\"]:::step\n        N3[\"3 · Finals for&lt;br/&gt;commitment&lt;br/&gt;and one level above them\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Confidence gates&lt;br/&gt;action&lt;br/&gt;confirm, don't act\"]:::step\n        N5([\"5 · How we use them&lt;br/&gt;what we don't pass on\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "real-time-systems-q9": {
     "type": "mechanism",
@@ -777,8 +769,7 @@
         "label": "Token Streaming Mechanics",
         "target": "08-AI systems & serving Architecture/02-Token Streaming Mechanics"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · The one-line claim&lt;br/&gt;sentence-sized, bounded,&lt;br/&gt;pipelined\"]):::step\n        N2[\"2 · Chunk on&lt;br/&gt;boundaries&lt;br/&gt;the 12-word flush\"]:::step\n        N3[\"3 · One stream per&lt;br/&gt;segment&lt;br/&gt;why not one stream per&lt;br/&gt;reply\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Normalise before&lt;br/&gt;synthesis&lt;br/&gt;complete words, then the&lt;br/&gt;lexicon\"]:::step\n        N5([\"5 · What it measured&lt;br/&gt;pipelining pays\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "real-time-systems-q10": {
     "type": "trade-off",
@@ -860,8 +851,7 @@
         "label": "Voice agents",
         "target": "12-Applied & Domain Patterns/05-Voice agents"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · The honest answer&lt;br/&gt;not yet, for a specific&lt;br/&gt;reason\"]):::step\n        N2[\"2 · What speech-to-&lt;br/&gt;speech wins&lt;br/&gt;latency and&lt;br/&gt;paralinguistics\"]:::step\n        N3[\"3 · What the cascade&lt;br/&gt;keeps&lt;br/&gt;our product's needs\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4(\"4 · Where the line&lt;br/&gt;falls for us&lt;br/&gt;hybrid by path\"):::ask\n        N5([\"5 · What would change&lt;br/&gt;my mind&lt;br/&gt;measured triggers\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "real-time-systems-q11": {
     "type": "trade-off",
@@ -946,8 +936,7 @@
         "label": "webRTC_flow",
         "target": "03-hld/webRTC_flow"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · The answer by path&lt;br/&gt;browser media or server-&lt;br/&gt;to-server\"]):::step\n        N2(\"2 · Why TCP hurts live&lt;br/&gt;audio&lt;br/&gt;head-of-line blocking\"):::ask\n        N3[\"3 · What WebRTC brings&lt;br/&gt;media machinery\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · What it costs&lt;br/&gt;signalling and NAT&lt;br/&gt;traversal\"]:::bad\n        N5([\"5 · What we did&lt;br/&gt;WebRTC to the user,&lt;br/&gt;WebSocket to vendors\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "real-time-systems-q12": {
     "type": "mechanism",
@@ -1047,8 +1036,7 @@
         "label": "nat types why p2p fails",
         "target": "09-webrtc/082-nat-types-why-p2p-fails"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Signalling&lt;br/&gt;your channel, not&lt;br/&gt;WebRTC's\"]):::step\n        N2[\"2 · ICE gathers&lt;br/&gt;candidates&lt;br/&gt;host, srflx, relay\"]:::step\n        N3(\"3 · Connectivity&lt;br/&gt;checks&lt;br/&gt;pick a pair\"):::ask\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · DTLS then SRTP&lt;br/&gt;keys, then media\"]:::step\n        N5[\"5 · Changes mid-call&lt;br/&gt;ICE restart,&lt;br/&gt;renegotiation\"]:::step\n        N6([\"6 · How it looks with&lt;br/&gt;an SFU&lt;br/&gt;negotiate with the&lt;br/&gt;server\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "real-time-systems-q13": {
     "type": "trade-off",
@@ -1146,8 +1134,7 @@
         "target": "03-hld/webRTC_flow"
       }
     ],
-    "warning": "Built on <strong>S3 · WebRTC &amp; TURN</strong> and War Story #3 in <span class=\"vault-ref\" title=\"16-PROJECT-STORIES\">PROJECT-STORIES</span> / <span class=\"vault-ref\" title=\"War-Stories\">War-Stories</span>. The architecture facts come from the ADRs; the relay ratio, concurrency and cost figures are <code>&lt;fill&gt;</code> — don&#39;t invent them in the room.",
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Why TURN costs&lt;br/&gt;what it costs&lt;br/&gt;bandwidth × relayed&lt;br/&gt;minutes\"]):::bad\n        N2[\"2 · Measure the relay&lt;br/&gt;ratio&lt;br/&gt;per session\"]:::calc\n        N3[\"3 · Cut the rate&lt;br/&gt;make direct paths work\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Cut the cost per&lt;br/&gt;relayed minute&lt;br/&gt;region and ownership\"]:::bad\n        N5[\"5 · What we did&lt;br/&gt;coturn to LiveKit's&lt;br/&gt;built-in TURN\"]:::step\n        N6([\"6 · The number&lt;br/&gt;yours\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    "warning": "Built on <strong>S3 · WebRTC &amp; TURN</strong> and War Story #3 in <span class=\"vault-ref\" title=\"16-PROJECT-STORIES\">PROJECT-STORIES</span> / <span class=\"vault-ref\" title=\"War-Stories\">War-Stories</span>. The architecture facts come from the ADRs; the relay ratio, concurrency and cost figures are <code>&lt;fill&gt;</code> — don&#39;t invent them in the room."
   },
   "real-time-systems-q14": {
     "type": "diagnose",
@@ -1232,8 +1219,7 @@
         "label": "webrtc for voice ai",
         "target": "09-webrtc/087-webrtc-for-voice-ai"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Media absorbs it&lt;br/&gt;first&lt;br/&gt;owned by LiveKit\"]):::step\n        N2[\"2 · Then the&lt;br/&gt;transcript degrades&lt;br/&gt;confirm more\"]:::step\n        N3[\"3 · Then the interview&lt;br/&gt;adapts&lt;br/&gt;the degradation ladder\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Disconnect and&lt;br/&gt;resume&lt;br/&gt;state lives server-side\"]:::step\n        N5([\"5 · What we measure&lt;br/&gt;media and outcome\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "real-time-systems-q15": {
     "type": "diagnose",
@@ -1314,8 +1300,7 @@
         "label": "Autoscaling LLM workloads",
         "target": "07-Efficient Inference & Serving (core)/04-Autoscaling LLM workloads"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Voice breaks the&lt;br/&gt;stateless playbook&lt;br/&gt;sessions pin to&lt;br/&gt;processes\"]):::bad\n        N2[\"2 · The order things&lt;br/&gt;break&lt;br/&gt;ranked\"]:::bad\n        N3[\"3 · How each shows up&lt;br/&gt;the symptom table\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4(\"4 · What I'd check&lt;br/&gt;first&lt;br/&gt;quotas and one load test\"):::ask\n        N5([\"5 · What never to do&lt;br/&gt;three anti-patterns\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "real-time-systems-q16": {
     "type": "diagnose",
@@ -1408,8 +1393,7 @@
         "target": "War-Stories"
       }
     ],
-    "warning": "Built on <strong>S2 · Deepgram ingest</strong> and War Story #2 in <span class=\"vault-ref\" title=\"16-PROJECT-STORIES\">PROJECT-STORIES</span> / <span class=\"vault-ref\" title=\"War-Stories\">War-Stories</span>: a bounded <code>asyncio.Queue</code> with the producer awaiting <code>put()</code>. The queue size, dropped-frame rate and before/after are <code>&lt;fill&gt;</code>.",
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · The producer can't&lt;br/&gt;be paused&lt;br/&gt;50 frames a second,&lt;br/&gt;regardless\"]):::step\n        N2[\"2 · Bound the buffer&lt;br/&gt;size it in time, not&lt;br/&gt;items\"]:::step\n        N3[\"3 · Drop stale, don't&lt;br/&gt;block&lt;br/&gt;for live decisions\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Degrade&lt;br/&gt;deliberately&lt;br/&gt;shed the provisional&lt;br/&gt;work first\"]:::step\n        N5[\"5 · Alert on depth&lt;br/&gt;backlog is a capacity&lt;br/&gt;signal\"]:::step\n        N6([\"6 · What I did&lt;br/&gt;the story slot\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    "warning": "Built on <strong>S2 · Deepgram ingest</strong> and War Story #2 in <span class=\"vault-ref\" title=\"16-PROJECT-STORIES\">PROJECT-STORIES</span> / <span class=\"vault-ref\" title=\"War-Stories\">War-Stories</span>: a bounded <code>asyncio.Queue</code> with the producer awaiting <code>put()</code>. The queue size, dropped-frame rate and before/after are <code>&lt;fill&gt;</code>."
   },
   "real-time-systems-q17": {
     "type": "diagnose",
@@ -1490,8 +1474,7 @@
         "label": "Reliability engineering",
         "target": "11-Production Agentic Systems (architect lens)/02-Reliability engineering"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Detect it&lt;br/&gt;slow or bad\"]):::step\n        N2[\"2 · Don't hang the&lt;br/&gt;turn&lt;br/&gt;timeout, breaker, bridge\"]:::step\n        N3[\"3 · Fail over or&lt;br/&gt;degrade&lt;br/&gt;the options\"]:::bad\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Say something&lt;br/&gt;honest&lt;br/&gt;never silence\"]:::step\n        N5([\"5 · Protect the record&lt;br/&gt;committed turns are safe\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "real-time-systems-q18": {
     "type": "concept",
@@ -1572,8 +1555,7 @@
         "label": "Cost modelling",
         "target": "11-Production Agentic Systems (architect lens)/04-Cost modelling"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · The meters&lt;br/&gt;five of them\"]):::step\n        N2(\"2 · Why it grows&lt;br/&gt;within a call&lt;br/&gt;context re-sent every&lt;br/&gt;turn\"):::ask\n        N3[\"3 · Our shape of the&lt;br/&gt;bill&lt;br/&gt;three tiers\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · The levers&lt;br/&gt;and budgets\"]:::step\n        N5([\"5 · Model the tail&lt;br/&gt;p99 per interview\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "real-time-systems-q19": {
     "type": "design",
@@ -1661,8 +1643,7 @@
         "label": "Tracing and observability",
         "target": "09-Evaluation & Observability/06-Tracing and observability"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Layers, evaluated&lt;br/&gt;separately&lt;br/&gt;speech, conversation,&lt;br/&gt;outcome\"]):::step\n        N2[\"2 · Speech layer&lt;br/&gt;goldens\"]:::step\n        N3[\"3 · Conversation layer&lt;br/&gt;per-turn metrics and&lt;br/&gt;live cases\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Outcome layer&lt;br/&gt;the scorer against&lt;br/&gt;labels\"]:::step\n        N5[\"5 · Regression, not&lt;br/&gt;demos&lt;br/&gt;the loop\"]:::step\n        N6([\"6 · What ours has and&lt;br/&gt;lacks&lt;br/&gt;synthetic inputs,&lt;br/&gt;provisional labels\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "real-time-systems-q20": {
     "type": "design",
@@ -1743,8 +1724,7 @@
         "label": "Conversational and interview agents",
         "target": "12-Applied & Domain Patterns/06-Conversational and interview agents"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Errors propagate&lt;br/&gt;silently&lt;br/&gt;the trust boundary\"]):::step\n        N2[\"2 · Reduce the error&lt;br/&gt;at the source&lt;br/&gt;vocabulary and&lt;br/&gt;formatting\"]:::step\n        N3(\"3 · Validate against&lt;br/&gt;the format&lt;br/&gt;checksum and lookup\"):::ask\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4(\"4 · Confirm high-&lt;br/&gt;stakes slots&lt;br/&gt;read back\"):::ask\n        N5([\"5 · Act only on&lt;br/&gt;confirmed values&lt;br/&gt;never on a partial\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "real-time-systems-q21": {
     "type": "design",
@@ -1825,8 +1805,7 @@
         "label": "Conversation Memory",
         "target": "05-Memory/03-Conversation Memory"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Two horizons&lt;br/&gt;within the call, across&lt;br/&gt;calls\"]):::step\n        N2[\"2 · Within the call&lt;br/&gt;compact and event-source\"]:::step\n        N3[\"3 · Retrieval off the&lt;br/&gt;critical path&lt;br/&gt;pre-fetch at session&lt;br/&gt;start\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Across calls&lt;br/&gt;written after\"]:::step\n        N5([\"5 · Memory must match&lt;br/&gt;what was heard&lt;br/&gt;store the truncated&lt;br/&gt;reply\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "real-time-systems-q22": {
     "type": "design",
@@ -1919,8 +1898,7 @@
         "label": "Privacy — memorization, PII extraction & data governance",
         "target": "11-Hallucination, Safety & Guardrails/07-Privacy — memorization, PII extraction & data governance"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Clarify&lt;br/&gt;who speaks, and can it&lt;br/&gt;act\"]):::ask\n        N2[\"2 · Constraints and&lt;br/&gt;numbers&lt;br/&gt;PHI first\"]:::calc\n        N3[\"3 · Baseline design&lt;br/&gt;cascaded, with a rules&lt;br/&gt;layer\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Deep-dive: the&lt;br/&gt;four asks&lt;br/&gt;vocabulary beats noise\"]:::step\n        N5[\"5 · Failure modes&lt;br/&gt;clinical consequences\"]:::bad\n        N6([\"6 · What I'd reuse&lt;br/&gt;from my platform&lt;br/&gt;patterns, not code\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "real-time-systems-q23": {
     "type": "design",
@@ -2001,8 +1979,7 @@
         "label": "Multi Tenant Serving",
         "target": "08-AI systems & serving Architecture/03-Multi-Tenant Serving"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Noisy neighbours&lt;br/&gt;are audible&lt;br/&gt;no retry on a live call\"]):::step\n        N2[\"2 · Concurrency caps,&lt;br/&gt;not rate limits&lt;br/&gt;the unit is a session\"]:::bad\n        N3[\"3 · Isolation by tier&lt;br/&gt;shared, pooled,&lt;br/&gt;dedicated\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Per-tenant config&lt;br/&gt;runs deep&lt;br/&gt;voice to retention\"]:::step\n        N5([\"5 · Everything tenant-&lt;br/&gt;tagged&lt;br/&gt;or no attribution\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "real-time-systems-q24": {
     "type": "trade-off",
@@ -2083,8 +2060,7 @@
         "label": "Privacy — memorization, PII extraction & data governance",
         "target": "11-Hallucination, Safety & Guardrails/07-Privacy — memorization, PII extraction & data governance"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · The answer for us&lt;br/&gt;transcript yes, audio no\"]):::step\n        N2[\"2 · Separate the&lt;br/&gt;artifacts&lt;br/&gt;one rule each\"]:::step\n        N3[\"3 · Consent and&lt;br/&gt;disclosure&lt;br/&gt;part of the design\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Know every data&lt;br/&gt;flow&lt;br/&gt;including defaults\"]:::step\n        N5([\"5 · Retention and&lt;br/&gt;erasure&lt;br/&gt;every copy\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "real-time-systems-q25": {
     "type": "story",
@@ -2178,8 +2154,7 @@
         "target": "12-Applied & Domain Patterns/06-Conversational and interview agents"
       }
     ],
-    "warning": "Built on <strong>S1 · VhAIre</strong> in <span class=\"vault-ref\" title=\"16-PROJECT-STORIES\">PROJECT-STORIES</span> and the Utkarsh architecture (ADD + ADRs) and prototype (<code>convo_agentic</code>). The design, the prototype and its measured numbers come from those; production figures from the live deployment (p50/p95 turn latency, concurrency, what broke in production) are <code>&lt;fill&gt;</code>. Keep designed, built and measured separate when you speak.",
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · The decision it&lt;br/&gt;served&lt;br/&gt;sub-second turns, valid&lt;br/&gt;scores\"]):::step\n        N2[\"2 · The constraint&lt;br/&gt;two vendor stages, 80%&lt;br/&gt;of the budget\"]:::calc\n        N3[\"3 · Options weighed&lt;br/&gt;what owns turn-taking\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · What I built&lt;br/&gt;tiers and ownership\"]:::step\n        N5[\"5 · What broke&lt;br/&gt;four lessons with&lt;br/&gt;numbers\"]:::step\n        N6([\"6 · The number&lt;br/&gt;production\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    "warning": "Built on <strong>S1 · VhAIre</strong> in <span class=\"vault-ref\" title=\"16-PROJECT-STORIES\">PROJECT-STORIES</span> and the Utkarsh architecture (ADD + ADRs) and prototype (<code>convo_agentic</code>). The design, the prototype and its measured numbers come from those; production figures from the live deployment (p50/p95 turn latency, concurrency, what broke in production) are <code>&lt;fill&gt;</code>. Keep designed, built and measured separate when you speak."
   },
   "real-time-systems-q26": {
     "type": "design",
@@ -2289,8 +2264,7 @@
         "label": "webrtc for voice ai",
         "target": "09-webrtc/087-webrtc-for-voice-ai"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · The product&lt;br/&gt;constraint&lt;br/&gt;800 ms, endpoint to&lt;br/&gt;first audio\"]):::calc\n        N2[\"2 · Four tiers&lt;br/&gt;split by scaling axis\"]:::step\n        N3[\"3 · One turn through&lt;br/&gt;the system&lt;br/&gt;six stages, two vendor-&lt;br/&gt;bound\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · The agents by&lt;br/&gt;latency tier&lt;br/&gt;select in the turn,&lt;br/&gt;think around it\"]:::step\n        N5[\"5 · After the call&lt;br/&gt;independent scoring,&lt;br/&gt;durable\"]:::step\n        N6([\"6 · What I'd defend&lt;br/&gt;and what's open&lt;br/&gt;say both\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "real-time-systems-q27": {
     "type": "defend",
@@ -2387,8 +2361,7 @@
         "label": "webrtc for voice ai",
         "target": "09-webrtc/087-webrtc-for-voice-ai"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · The decision&lt;br/&gt;self-hosted SFU plus&lt;br/&gt;Agents runtime\"]):::step\n        N2[\"2 · The constraint&lt;br/&gt;that forced it&lt;br/&gt;the criterion ranking\"]:::calc\n        N3[\"3 · What we rejected&lt;br/&gt;one reason each\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · What it cost&lt;br/&gt;say it before they find&lt;br/&gt;it\"]:::bad\n        N5([\"5 · What would reopen&lt;br/&gt;it&lt;br/&gt;measurable triggers\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "real-time-systems-q28": {
     "type": "mechanism",
@@ -2484,8 +2457,7 @@
         "label": "webrtc for voice ai",
         "target": "09-webrtc/087-webrtc-for-voice-ai"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · The rule&lt;br/&gt;lossy media, reliable&lt;br/&gt;control\"]):::step\n        N2[\"2 · The channel map&lt;br/&gt;one WebRTC path, four&lt;br/&gt;WebSockets\"]:::step\n        N3[\"3 · How the client&lt;br/&gt;learns state&lt;br/&gt;attributes and text&lt;br/&gt;streams\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · The contract&lt;br/&gt;between repos&lt;br/&gt;small, versioned,&lt;br/&gt;mirrored\"]:::step\n        N5([\"5 · What breaks if&lt;br/&gt;mixed up&lt;br/&gt;two concrete failures\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "real-time-systems-q29": {
     "type": "mechanism",
@@ -2577,8 +2549,7 @@
         "label": "Voice agents",
         "target": "12-Applied & Domain Patterns/05-Voice agents"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · The one-line flow&lt;br/&gt;five hops, one of them&lt;br/&gt;HTTP\"]):::step\n        N2[\"2 · The token carries&lt;br/&gt;the dispatch&lt;br/&gt;signed, scoped, short-&lt;br/&gt;lived\"]:::step\n        N3[\"3 · The worker and the&lt;br/&gt;job&lt;br/&gt;one subprocess per&lt;br/&gt;interview\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · What's ready&lt;br/&gt;before the first word&lt;br/&gt;plan, vocabulary,&lt;br/&gt;budgets\"]:::step\n        N5([\"5 · Why it's built&lt;br/&gt;this way&lt;br/&gt;three failure modes&lt;br/&gt;avoided\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "real-time-systems-q30": {
     "type": "defend",
@@ -2664,8 +2635,7 @@
         "label": "Streaming and real time",
         "target": "11-Production Agentic Systems (architect lens)/10-Streaming and real-time"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · The decision&lt;br/&gt;three runtime shapes,&lt;br/&gt;one is FastAPI\"]):::step\n        N2[\"2 · The constraint&lt;br/&gt;one event loop per&lt;br/&gt;worker\"]:::calc\n        N3[\"3 · What we rejected&lt;br/&gt;two tempting shortcuts\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · What it cost&lt;br/&gt;three processes and a&lt;br/&gt;scope rule\"]:::bad\n        N5([\"5 · What would reopen&lt;br/&gt;it&lt;br/&gt;a platform-level&lt;br/&gt;decision\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "real-time-systems-q31": {
     "type": "mechanism",
@@ -2757,8 +2727,7 @@
         "label": "Voice agents",
         "target": "12-Applied & Domain Patterns/05-Voice agents"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Where the clock&lt;br/&gt;starts&lt;br/&gt;the endpoint, not the&lt;br/&gt;speech\"]):::ask\n        N2[\"2 · What already&lt;br/&gt;happened during speech&lt;br/&gt;interims feed the warm&lt;br/&gt;tier\"]:::step\n        N3[\"3 · The six stages&lt;br/&gt;after the endpoint&lt;br/&gt;a budget with owners\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4(\"4 · Where the&lt;br/&gt;prototype differs&lt;br/&gt;one LLM call still in&lt;br/&gt;the turn\"):::ask\n        N5([\"5 · How I measure it&lt;br/&gt;per turn, per stage\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "real-time-systems-q32": {
     "type": "defend",
@@ -2850,8 +2819,7 @@
         "label": "Conversational and interview agents",
         "target": "12-Applied & Domain Patterns/06-Conversational and interview agents"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Concede it&lt;br/&gt;one streamed LLM call&lt;br/&gt;per turn\"]):::step\n        N2(\"2 · Why the design&lt;br/&gt;forbids it&lt;br/&gt;the budget can't fit&lt;br/&gt;generation\"):::ask\n        N3[\"3 · What the prototype&lt;br/&gt;does instead&lt;br/&gt;constrain, overlap,&lt;br/&gt;chunk\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · What it costs&lt;br/&gt;today&lt;br/&gt;named, not hidden\"]:::bad\n        N5([\"5 · The path out&lt;br/&gt;speculation, hit metric&lt;br/&gt;first\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "real-time-systems-q33": {
     "type": "defend",
@@ -2943,8 +2911,7 @@
         "label": "Latency",
         "target": "11-Production Agentic Systems (architect lens)/03-Latency"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · The decision&lt;br/&gt;a semantic model, one&lt;br/&gt;authority\"]):::step\n        N2[\"2 · The constraint&lt;br/&gt;no fixed hangover works\"]:::calc\n        N3[\"3 · What we rejected&lt;br/&gt;a guessed heuristic, two&lt;br/&gt;authorities\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · What it cost&lt;br/&gt;English-only, slower&lt;br/&gt;replies\"]:::bad\n        N5([\"5 · What would reopen&lt;br/&gt;it&lt;br/&gt;a per-cohort cut-off&lt;br/&gt;rate\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "real-time-systems-q34": {
     "type": "mechanism",
@@ -3043,8 +3010,7 @@
         "label": "Voice agents",
         "target": "12-Applied & Domain Patterns/05-Voice agents"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Detect on sound&lt;br/&gt;VAD, 0.4 s, while the&lt;br/&gt;agent speaks\"]):::step\n        N2[\"2 · Stop the audio&lt;br/&gt;three buffers, owned by&lt;br/&gt;LiveKit\"]:::step\n        N3[\"3 · Record what was&lt;br/&gt;heard&lt;br/&gt;truncated text, marked&lt;br/&gt;interrupted\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Decide what the&lt;br/&gt;move was worth&lt;br/&gt;delivered moves only\"]:::step\n        N5[\"5 · Treat the answer&lt;br/&gt;as one answer&lt;br/&gt;merge since the last&lt;br/&gt;heard move\"]:::step\n        N6([\"6 · Tell noise from&lt;br/&gt;interruption&lt;br/&gt;resume on no words\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "real-time-systems-q35": {
     "type": "mechanism",
@@ -3136,8 +3102,7 @@
         "label": "webrtc for voice ai",
         "target": "09-webrtc/087-webrtc-for-voice-ai"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Why echo is a&lt;br/&gt;scoring bug&lt;br/&gt;four stages misread it\"]):::ask\n        N2[\"2 · Layer 1, cancel it&lt;br/&gt;in the browser&lt;br/&gt;AEC with the far-end&lt;br/&gt;reference\"]:::step\n        N3[\"3 · Layer 2, drop it&lt;br/&gt;before the record&lt;br/&gt;a string check, not a&lt;br/&gt;classifier\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · What the guard&lt;br/&gt;can't do&lt;br/&gt;prevent the interruption\"]:::step\n        N5([\"5 · The weak spots&lt;br/&gt;partial leaks, a caption&lt;br/&gt;flash\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "real-time-systems-q36": {
     "type": "mechanism",
@@ -3226,8 +3191,7 @@
         "label": "Voice agents",
         "target": "12-Applied & Domain Patterns/05-Voice agents"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Why a wrong term&lt;br/&gt;is unfair&lt;br/&gt;it changes the evidence\"]):::bad\n        N2[\"2 · Listening: keyterm&lt;br/&gt;prompting&lt;br/&gt;contextual biasing, no&lt;br/&gt;weights\"]:::step\n        N3(\"3 · Which 100 terms&lt;br/&gt;the cap cuts from the&lt;br/&gt;end\"):::ask\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Speaking: the&lt;br/&gt;pronunciation lexicon&lt;br/&gt;reviewed, versioned,&lt;br/&gt;pinned\"]:::step\n        N5[\"5 · The last line of&lt;br/&gt;defence&lt;br/&gt;the LLM reads past slips\"]:::step\n        N6([\"6 · What we measured&lt;br/&gt;and what is still&lt;br/&gt;synthetic\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "real-time-systems-q37": {
     "type": "defend",
@@ -3309,8 +3273,7 @@
         "label": "Voice agents",
         "target": "12-Applied & Domain Patterns/05-Voice agents"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · The decision&lt;br/&gt;en-IN, English, stated&lt;br/&gt;up front\"]):::step\n        N2[\"2 · The measurement&lt;br/&gt;that forced it&lt;br/&gt;term recall and script&lt;br/&gt;mixing\"]:::calc\n        N3[\"3 · What we rejected&lt;br/&gt;two ways to support&lt;br/&gt;Hinglish\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · What it cost&lt;br/&gt;silent loss for code-&lt;br/&gt;switchers\"]:::bad\n        N5([\"5 · What would reopen&lt;br/&gt;it&lt;br/&gt;two triggers\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "real-time-systems-q38": {
     "type": "diagnose",
@@ -3392,8 +3355,7 @@
         "label": "Latency",
         "target": "11-Production Agentic Systems (architect lens)/03-Latency"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Trust the&lt;br/&gt;measurement first&lt;br/&gt;the harness bug that&lt;br/&gt;read 1.3 s\"]):::calc\n        N2[\"2 · Is 19 ms the real&lt;br/&gt;problem?&lt;br/&gt;the gate against the&lt;br/&gt;budget\"]:::step\n        N3[\"3 · What's already&lt;br/&gt;optimised&lt;br/&gt;chunking, pipelining,&lt;br/&gt;warm pools\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · The options&lt;br/&gt;region, engine or&lt;br/&gt;rebalance\"]:::step\n        N5([\"5 · The decision rule&lt;br/&gt;p95 at target&lt;br/&gt;concurrency\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "real-time-systems-q39": {
     "type": "design",
@@ -3499,8 +3461,7 @@
         "label": "Latency",
         "target": "11-Production Agentic Systems (architect lens)/03-Latency"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Why the naive&lt;br/&gt;design fails&lt;br/&gt;a supervisor on the&lt;br/&gt;clock\"]):::bad\n        N2[\"2 · Split by latency&lt;br/&gt;tier&lt;br/&gt;three budgets, three&lt;br/&gt;runtimes\"]:::step\n        N3[\"3 · T0, the turn&lt;br/&gt;rules pick, one node&lt;br/&gt;speaks\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · T1, while they&lt;br/&gt;speak&lt;br/&gt;fan out, never block\"]:::step\n        N5[\"5 · T2, after the call&lt;br/&gt;independent branches\"]:::step\n        N6[\"6 · The seam with&lt;br/&gt;LiveKit&lt;br/&gt;loop against decision\"]:::step\n        N4 --&gt; N5 --&gt; N6\n    end\n    subgraph R2[\" \"]\n        direction LR\n        N7([\"7 · The invariants&lt;br/&gt;six rules that keep it&lt;br/&gt;working\"]):::ok\n    end\n    R0 --&gt; R1\n    R1 --&gt; R2\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n    style R2 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "real-time-systems-q40": {
     "type": "defend",
@@ -3582,8 +3543,7 @@
         "label": "Conversational and interview agents",
         "target": "12-Applied & Domain Patterns/06-Conversational and interview agents"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · The decision&lt;br/&gt;ordered rules, first&lt;br/&gt;match wins\"]):::step\n        N2[\"2 · The constraint&lt;br/&gt;on the clock, enforcing&lt;br/&gt;invariants\"]:::calc\n        N3[\"3 · What we rejected&lt;br/&gt;an LLM supervisor, in&lt;br/&gt;two forms\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · What it cost&lt;br/&gt;rigidity, and rule order\"]:::bad\n        N5([\"5 · What would reopen&lt;br/&gt;it&lt;br/&gt;evidence a rule is the&lt;br/&gt;bottleneck\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "real-time-systems-q41": {
     "type": "mechanism",
@@ -3672,8 +3632,7 @@
         "label": "Conversational and interview agents",
         "target": "12-Applied & Domain Patterns/06-Conversational and interview agents"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · What the Prober is&lt;br/&gt;for&lt;br/&gt;find the gap, never&lt;br/&gt;score\"]):::step\n        N2[\"2 · What it looks for&lt;br/&gt;a verdict and a short&lt;br/&gt;hint\"]:::step\n        N3(\"3 · When it runs&lt;br/&gt;on final phrases,&lt;br/&gt;restarted\"):::ask\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · How Chair uses it&lt;br/&gt;input, not authority\"]:::step\n        N5(\"5 · When it's late&lt;br/&gt;a heuristic, never a&lt;br/&gt;wait\"):::ask\n        N6([\"6 · What it doesn't do&lt;br/&gt;generate, block, judge&lt;br/&gt;integrity\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "real-time-systems-q42": {
     "type": "mechanism",
@@ -3755,8 +3714,7 @@
         "label": "Conversational and interview agents",
         "target": "12-Applied & Domain Patterns/06-Conversational and interview agents"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Two layers, two&lt;br/&gt;budgets&lt;br/&gt;act now, or flag for&lt;br/&gt;later\"]):::step\n        N2[\"2 · Intent on the&lt;br/&gt;clock&lt;br/&gt;the guard, in order\"]:::step\n        N3[\"3 · Behaviour off the&lt;br/&gt;clock&lt;br/&gt;Sentinel and diarization\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Signals, never&lt;br/&gt;verdicts&lt;br/&gt;the injection defence is&lt;br/&gt;structural\"]:::step\n        N5([\"5 · What's weak&lt;br/&gt;regex recall, untested&lt;br/&gt;signals\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "real-time-systems-q43": {
     "type": "defend",
@@ -3844,8 +3802,7 @@
         "label": "Conversational and interview agents",
         "target": "12-Applied & Domain Patterns/06-Conversational and interview agents"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · The decision&lt;br/&gt;separate roles,&lt;br/&gt;independent judges\"]):::step\n        N2[\"2 · The constraint&lt;br/&gt;bias, latency and&lt;br/&gt;durability\"]:::calc\n        N3[\"3 · What we rejected&lt;br/&gt;one scorer, sequential&lt;br/&gt;judges, live\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · What it cost&lt;br/&gt;unmeasured consensus,&lt;br/&gt;generous scores\"]:::bad\n        N5([\"5 · What would reopen&lt;br/&gt;it&lt;br/&gt;human-labelled agreement\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "real-time-systems-q44": {
     "type": "mechanism",
@@ -3927,8 +3884,7 @@
         "label": "Conversational and interview agents",
         "target": "12-Applied & Domain Patterns/06-Conversational and interview agents"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · What it's for&lt;br/&gt;feedback, not the score\"]):::step\n        N2[\"2 · What it returns&lt;br/&gt;a schema, not prose\"]:::step\n        N3[\"3 · Reading past ASR&lt;br/&gt;slips&lt;br/&gt;context rebuilds the&lt;br/&gt;term\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Independent of the&lt;br/&gt;Panel&lt;br/&gt;no anchoring, no&lt;br/&gt;coupling\"]:::step\n        N5([\"5 · Its limits&lt;br/&gt;the record keeps the&lt;br/&gt;slip\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "real-time-systems-q45": {
     "type": "defend",
@@ -4010,8 +3966,7 @@
         "label": "Reliability engineering",
         "target": "11-Production Agentic Systems (architect lens)/02-Reliability engineering"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · The decision&lt;br/&gt;three gateways, three&lt;br/&gt;jobs\"]):::step\n        N2[\"2 · The constraint&lt;br/&gt;no hop in the turn\"]:::calc\n        N3[\"3 · What we rejected&lt;br/&gt;a central LLM proxy\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · What it cost&lt;br/&gt;per-pod breakers, a&lt;br/&gt;growing edge\"]:::bad\n        N5([\"5 · What would reopen&lt;br/&gt;it&lt;br/&gt;central policy needs\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "real-time-systems-q46": {
     "type": "diagnose",
@@ -4093,8 +4048,7 @@
         "label": "Reliability engineering",
         "target": "11-Production Agentic Systems (architect lens)/02-Reliability engineering"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · The rule&lt;br/&gt;never silence, never&lt;br/&gt;lose the scorecard\"]):::step\n        N2[\"2 · Fail fast&lt;br/&gt;a breaker per dependency\"]:::bad\n        N3[\"3 · Per vendor, the&lt;br/&gt;ladder&lt;br/&gt;what the candidate hears\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · The floor&lt;br/&gt;scripted mode and text&lt;br/&gt;fallback\"]:::step\n        N5([\"5 · Make sure the&lt;br/&gt;scorecard survives&lt;br/&gt;queue, idempotency, dead&lt;br/&gt;letters\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "real-time-systems-q47": {
     "type": "design",
@@ -4193,8 +4147,7 @@
         "label": "topologies mesh sfu mcu",
         "target": "09-webrtc/085-topologies-mesh-sfu-mcu"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Vendors first&lt;br/&gt;the real ceiling\"]):::step\n        N2[\"2 · Four tiers, four&lt;br/&gt;scaling axes&lt;br/&gt;why they are separate\"]:::step\n        N3[\"3 · The numbers&lt;br/&gt;with their assumptions\"]:::calc\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · What breaks in&lt;br/&gt;order&lt;br/&gt;vendors, SFU, loop lag,&lt;br/&gt;nodes\"]:::bad\n        N5[\"5 · Setup order&lt;br/&gt;contracts before&lt;br/&gt;clusters\"]:::step\n        N6([\"6 · What's unproven&lt;br/&gt;say it\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "real-time-systems-q48": {
     "type": "mechanism",
@@ -4286,8 +4239,7 @@
         "label": "Streaming and real time",
         "target": "11-Production Agentic Systems (architect lens)/10-Streaming and real-time"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · The failure mode&lt;br/&gt;one loop, one blocking&lt;br/&gt;call\"]):::bad\n        N2[\"2 · Isolation by&lt;br/&gt;process&lt;br/&gt;the blast radius is one&lt;br/&gt;interview\"]:::step\n        N3[\"3 · Discipline inside&lt;br/&gt;the process&lt;br/&gt;deadlines, off-loop&lt;br/&gt;work, warm pools\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Budgets per run&lt;br/&gt;nothing spends without&lt;br/&gt;limit\"]:::step\n        N5([\"5 · The metric that&lt;br/&gt;watches it&lt;br/&gt;loop lag per process\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "real-time-systems-q49": {
     "type": "design",
@@ -4369,8 +4321,7 @@
         "label": "Tracing and observability",
         "target": "09-Evaluation & Observability/06-Tracing and observability"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Why voice fails&lt;br/&gt;silently&lt;br/&gt;the errors are plausible\"]):::bad\n        N2(\"2 · Three suites,&lt;br/&gt;three questions&lt;br/&gt;words, calls, scores\"):::ask\n        N3[\"3 · The metrics and&lt;br/&gt;gates&lt;br/&gt;gate only what you claim\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · The improvement&lt;br/&gt;loop&lt;br/&gt;one change, side by&lt;br/&gt;side, pinned\"]:::step\n        N5([\"5 · What's still&lt;br/&gt;synthetic&lt;br/&gt;and what isn't measured&lt;br/&gt;at all\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "real-time-systems-q50": {
     "type": "defend",
@@ -4452,8 +4403,7 @@
         "label": "Conversational and interview agents",
         "target": "12-Applied & Domain Patterns/06-Conversational and interview agents"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · The decision&lt;br/&gt;no direct signal,&lt;br/&gt;measured proxies\"]):::step\n        N2[\"2 · The constraint&lt;br/&gt;three paths from accent&lt;br/&gt;to score\"]:::calc\n        N3[\"3 · What we rejected&lt;br/&gt;blind scoring as the&lt;br/&gt;whole answer\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · What it cost&lt;br/&gt;built controls, owed&lt;br/&gt;measurement\"]:::bad\n        N5([\"5 · What would reopen&lt;br/&gt;it&lt;br/&gt;cohort data\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "real-time-systems-q51": {
     "type": "defend",
@@ -4539,7 +4489,6 @@
         "label": "Latency",
         "target": "11-Production Agentic Systems (architect lens)/03-Latency"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · The pattern behind&lt;br/&gt;the gaps&lt;br/&gt;boundaries defined,&lt;br/&gt;algorithms not\"]):::step\n        N2[\"2 · The three I'd name&lt;br/&gt;first&lt;br/&gt;latency, fairness,&lt;br/&gt;scoring\"]:::step\n        N3[\"3 · What's built vs&lt;br/&gt;designed&lt;br/&gt;keep them apart\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · What I'd do next,&lt;br/&gt;in order&lt;br/&gt;by what could invalidate&lt;br/&gt;the design\"]:::step\n        N5([\"5 · Why the gaps are&lt;br/&gt;where they are&lt;br/&gt;honest about sequencing\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   }
 }

@@ -94,8 +94,7 @@
         "label": "ConcurrentHashMap Internals",
         "target": "08-java/06-Concurrency/29-ConcurrentHashMap-Internals"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · The one-line claim&lt;br/&gt;an array of buckets\"]):::step\n        N2[\"2 · How it works&lt;br/&gt;put, step by step\"]:::calc\n        N3[\"3 · Prove it&lt;br/&gt;two keys, one bucket\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · What it costs or&lt;br/&gt;breaks&lt;br/&gt;resize and concurrency\"]:::bad\n        N5([\"5 · So what for the&lt;br/&gt;system&lt;br/&gt;keys, sizing, sharing\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "java-spring-q2": {
     "type": "predict",
@@ -192,8 +191,7 @@
         "label": "Designing an Immutable Class",
         "target": "08-java/01-Core-language & Object Model/05-Designing-an-Immutable-Class"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Predict it out&lt;br/&gt;loud&lt;br/&gt;present but unreachable\"]):::step\n        N2[\"2 · Trace the&lt;br/&gt;mechanism&lt;br/&gt;the lookup probes the&lt;br/&gt;wrong bucket\"]:::calc\n        N3[\"3 · The rule that&lt;br/&gt;decides it&lt;br/&gt;stable hash and equality&lt;br/&gt;while stored\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Variants that flip&lt;br/&gt;it&lt;br/&gt;when mutation is safe\"]:::step\n        N5([\"5 · The production&lt;br/&gt;version&lt;br/&gt;a slow leak\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "java-spring-q3": {
     "type": "trade-off",
@@ -290,8 +288,7 @@
         "label": "ArrayList vs LinkedList",
         "target": "08-java/07-Collections/36-ArrayList-vs-LinkedList"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Frame the axis&lt;br/&gt;throw, or show a&lt;br/&gt;possibly stale view\"]):::step\n        N2[\"2 · Where fail-fast&lt;br/&gt;fits&lt;br/&gt;a bug detector\"]:::bad\n        N3[\"3 · Where fail-safe&lt;br/&gt;fits&lt;br/&gt;and what it costs\"]:::bad\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4(\"4 · The deciding&lt;br/&gt;question&lt;br/&gt;shared, and how write-&lt;br/&gt;heavy\"):::ask\n        N5([\"5 · What I'd pick here&lt;br/&gt;by case\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "java-spring-q4": {
     "type": "concept",
@@ -388,8 +385,7 @@
         "label": "configuration model",
         "target": "09-spring/01-container/06-configuration-model"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Plain definition&lt;br/&gt;who owns the lifecycle\"]):::step\n        N2[\"2 · What the container&lt;br/&gt;does&lt;br/&gt;definitions, graph,&lt;br/&gt;instances\"]:::step\n        N3[\"3 · Where it breaks&lt;br/&gt;the four startup&lt;br/&gt;failures\"]:::bad\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · How I use it&lt;br/&gt;constructor injection,&lt;br/&gt;stateless singletons\"]:::step\n        N5([\"5 · Adjacent concept&lt;br/&gt;the lifecycle and the&lt;br/&gt;proxy\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "java-spring-q5": {
     "type": "concept",
@@ -486,8 +482,7 @@
         "label": "proxy mechanics",
         "target": "09-spring/02-aop/09-proxy-mechanics"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Plain definition&lt;br/&gt;instances and lifetime\"]):::step\n        N2[\"2 · The scopes&lt;br/&gt;five to know\"]:::step\n        N3[\"3 · Where it breaks&lt;br/&gt;injected once\"]:::bad\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · How I fix it&lt;br/&gt;ask each time\"]:::step\n        N5([\"5 · Adjacent concept&lt;br/&gt;singletons must be&lt;br/&gt;stateless\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "java-spring-q6": {
     "type": "predict",
@@ -580,8 +575,7 @@
         "label": "OOP Pillars and Dispatch Traps",
         "target": "08-java/01-Core-language & Object Model/01a-OOP-Pillars-and-Dispatch-Traps"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Predict it out&lt;br/&gt;loud&lt;br/&gt;a compile error\"]):::step\n        N2[\"2 · Trace the&lt;br/&gt;mechanism&lt;br/&gt;override and pick\"]:::calc\n        N3[\"3 · The rule that&lt;br/&gt;decides it&lt;br/&gt;three rules in order\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Variants that flip&lt;br/&gt;it&lt;br/&gt;when it compiles\"]:::step\n        N5([\"5 · The production&lt;br/&gt;version&lt;br/&gt;why defaults exist\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "java-spring-q7": {
     "type": "mechanism",
@@ -678,8 +672,7 @@
         "label": "proxy mechanics",
         "target": "09-spring/02-aop/09-proxy-mechanics"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · The one-line claim&lt;br/&gt;definition, instance,&lt;br/&gt;initialised, proxied\"]):::step\n        N2[\"2 · The steps in order&lt;br/&gt;and who runs each\"]:::step\n        N3[\"3 · Prove it&lt;br/&gt;what others receive is&lt;br/&gt;the proxy\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · What it costs or&lt;br/&gt;breaks&lt;br/&gt;three consequences of&lt;br/&gt;the order\"]:::bad\n        N5([\"5 · So what for the&lt;br/&gt;system&lt;br/&gt;where to put startup&lt;br/&gt;work\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "java-spring-q8": {
     "type": "predict",
@@ -776,8 +769,7 @@
         "label": "transaction boundary session boundary",
         "target": "09-spring/05-data/26-transaction-boundary-session-boundary"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Predict it out&lt;br/&gt;loud&lt;br/&gt;it runs, without a&lt;br/&gt;transaction of its own\"]):::step\n        N2[\"2 · Trace the&lt;br/&gt;mechanism&lt;br/&gt;the call never reaches&lt;br/&gt;the proxy\"]:::calc\n        N3[\"3 · The rule that&lt;br/&gt;decides it&lt;br/&gt;through the proxy, or&lt;br/&gt;not at all\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Variants that flip&lt;br/&gt;it&lt;br/&gt;fixes and other silent&lt;br/&gt;cases\"]:::step\n        N5([\"5 · The production&lt;br/&gt;version&lt;br/&gt;and the rollback default\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "java-spring-q9": {
     "type": "mechanism",
@@ -874,8 +866,7 @@
         "label": "Reflection Annotations and Dynamic Proxies",
         "target": "08-java/03-JVM-Internals/16a-Reflection-Annotations-and-Dynamic-Proxies"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · The one-line claim&lt;br/&gt;two ways to wrap a bean\"]):::step\n        N2[\"2 · How it works&lt;br/&gt;the selection rule\"]:::calc\n        N3[\"3 · Prove it&lt;br/&gt;what an interface proxy&lt;br/&gt;is and isn't\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · What it costs or&lt;br/&gt;breaks&lt;br/&gt;what a subclass can't&lt;br/&gt;override\"]:::bad\n        N5([\"5 · So what for the&lt;br/&gt;system&lt;br/&gt;coding rules that follow\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "java-spring-q10": {
     "type": "mechanism",
@@ -972,8 +963,7 @@
         "label": "conditional wiring bean selection",
         "target": "09-spring/01-container/07-conditional-wiring-bean-selection"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · The one-line claim&lt;br/&gt;conditional&lt;br/&gt;configuration classes\"]):::step\n        N2[\"2 · How it works&lt;br/&gt;candidates and&lt;br/&gt;conditions\"]:::calc\n        N3[\"3 · Prove it&lt;br/&gt;the shape of an auto-&lt;br/&gt;configuration\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · What it costs or&lt;br/&gt;breaks&lt;br/&gt;the classpath is&lt;br/&gt;configuration\"]:::bad\n        N5([\"5 · So what for the&lt;br/&gt;system&lt;br/&gt;read the report\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "java-spring-q11": {
     "type": "mechanism",
@@ -1070,8 +1060,7 @@
         "label": "Atomics and CAS",
         "target": "08-java/06-Concurrency/27-Atomics-and-CAS"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · The one-line claim&lt;br/&gt;visibility yes,&lt;br/&gt;atomicity no\"]):::step\n        N2[\"2 · How it works&lt;br/&gt;the happens-before edge\"]:::calc\n        N3[\"3 · Prove it&lt;br/&gt;a volatile counter loses&lt;br/&gt;updates\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · What it costs or&lt;br/&gt;breaks&lt;br/&gt;right and wrong uses\"]:::bad\n        N5([\"5 · So what for the&lt;br/&gt;system&lt;br/&gt;pick by the operation\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "java-spring-q12": {
     "type": "mechanism",
@@ -1168,8 +1157,7 @@
         "label": "HashMap Internals",
         "target": "08-java/07-Collections/34-HashMap-Internals"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · The one-line claim&lt;br/&gt;reads never block\"]):::step\n        N2[\"2 · How it works&lt;br/&gt;Java 8 design\"]:::calc\n        N3[\"3 · Prove it&lt;br/&gt;atomic method against&lt;br/&gt;get-then-put\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · What it costs or&lt;br/&gt;breaks&lt;br/&gt;weaker global guarantees\"]:::bad\n        N5([\"5 · So what for the&lt;br/&gt;system&lt;br/&gt;use the atomic API\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "java-spring-q13": {
     "type": "diagnose",
@@ -1273,8 +1261,7 @@
         "label": "Virtual Threads",
         "target": "08-java/09-Modern-Java/45-Virtual-Threads"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Name it&lt;br/&gt;sum when it could be max\"]):::step\n        N2(\"2 · Rule out the fakes&lt;br/&gt;is parallelism even the&lt;br/&gt;answer\"):::ask\n        N3(\"3 · Confirm with&lt;br/&gt;evidence&lt;br/&gt;spans end to end\"):::ask\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Fix by experiment&lt;br/&gt;futures on a dedicated&lt;br/&gt;executor\"]:::step\n        N5(\"5 · Validate&lt;br/&gt;under load, at the tail\"):::ask\n        N6([\"6 · Productionise&lt;br/&gt;bounded, named,&lt;br/&gt;traceable\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "java-spring-q14": {
     "type": "mechanism",
@@ -1371,8 +1358,7 @@
         "label": "filters vs interceptors",
         "target": "09-spring/03-mvc/13-filters-vs-interceptors"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · The one-line claim&lt;br/&gt;one front controller\"]):::step\n        N2[\"2 · The path in order&lt;br/&gt;component by component\"]:::step\n        N3[\"3 · Prove it&lt;br/&gt;one POST, traced\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · What it costs or&lt;br/&gt;breaks&lt;br/&gt;where errors are caught\"]:::bad\n        N5([\"5 · So what for the&lt;br/&gt;system&lt;br/&gt;place concerns by layer\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "java-spring-q15": {
     "type": "mechanism",
@@ -1469,8 +1455,7 @@
         "label": "filters vs interceptors",
         "target": "09-spring/03-mvc/13-filters-vs-interceptors"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · The one-line claim&lt;br/&gt;filters before MVC\"]):::step\n        N2[\"2 · How it works&lt;br/&gt;authenticate, store,&lt;br/&gt;authorise\"]:::calc\n        N3[\"3 · Prove it&lt;br/&gt;a stateless JWT resource&lt;br/&gt;server\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · What it costs or&lt;br/&gt;breaks&lt;br/&gt;threads and proxies\"]:::bad\n        N5([\"5 · So what for the&lt;br/&gt;system&lt;br/&gt;layered checks\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "java-spring-q16": {
     "type": "trade-off",
@@ -1567,8 +1552,7 @@
         "label": "Concurrency Hazards",
         "target": "08-java/06-Concurrency/31-Concurrency-Hazards"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Frame the axis&lt;br/&gt;simplicity against&lt;br/&gt;capability\"]):::step\n        N2(\"2 · Where synchronized&lt;br/&gt;wins&lt;br/&gt;you can't forget to&lt;br/&gt;release\"):::ask\n        N3(\"3 · Where the lock&lt;br/&gt;wins&lt;br/&gt;bounded and cancellable&lt;br/&gt;waits\"):::ask\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4(\"4 · The deciding&lt;br/&gt;question&lt;br/&gt;which capability do I&lt;br/&gt;need\"):::ask\n        N5([\"5 · What I'd pick here&lt;br/&gt;and the price of the&lt;br/&gt;lock\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "java-spring-q17": {
     "type": "trade-off",
@@ -1665,8 +1649,7 @@
         "label": "jdbc and pooling",
         "target": "09-spring/05-data/27-jdbc-and-pooling"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Frame the axis&lt;br/&gt;join or start\"]):::step\n        N2(\"2 · Where REQUIRED&lt;br/&gt;fits&lt;br/&gt;one unit of work\"):::ask\n        N3(\"3 · Where REQUIRESNEW&lt;br/&gt;fits&lt;br/&gt;work that must survive\"):::ask\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4(\"4 · The deciding&lt;br/&gt;question&lt;br/&gt;must it outlive the&lt;br/&gt;caller\"):::ask\n        N5([\"5 · What I'd pick here&lt;br/&gt;count the connections\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "java-spring-q18": {
     "type": "trade-off",
@@ -1763,8 +1746,7 @@
         "label": "virtual threads aot native",
         "target": "09-spring/04-boot/24-virtual-threads-aot-native"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Frame the axis&lt;br/&gt;cheap blocking or no&lt;br/&gt;blocking\"]):::step\n        N2(\"2 · Where virtual&lt;br/&gt;threads win&lt;br/&gt;blocking code that&lt;br/&gt;scales\"):::ask\n        N3(\"3 · Where reactive&lt;br/&gt;wins&lt;br/&gt;backpressure and streams\"):::ask\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4(\"4 · The deciding&lt;br/&gt;question&lt;br/&gt;and what neither fixes\"):::ask\n        N5([\"5 · What I'd pick here&lt;br/&gt;the 2026 default\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "java-spring-q19": {
     "type": "diagnose",
@@ -1868,8 +1850,7 @@
         "label": "context events and spel",
         "target": "09-spring/01-container/08-context-events-and-spel"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Name it&lt;br/&gt;a design problem&lt;br/&gt;surfacing as wiring\"]):::step\n        N2[\"2 · How Spring reacts&lt;br/&gt;by injection style\"]:::step\n        N3(\"3 · Confirm with&lt;br/&gt;evidence&lt;br/&gt;the startup report\"):::ask\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Fix by experiment&lt;br/&gt;extract or invert\"]:::step\n        N5(\"5 · Validate&lt;br/&gt;the context starts with&lt;br/&gt;cycles forbidden\"):::ask\n        N6([\"6 · Productionise&lt;br/&gt;keep cycles from&lt;br/&gt;returning\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "java-spring-q20": {
     "type": "trade-off",
@@ -1966,8 +1947,7 @@
         "label": "JMH and Benchmarking Correctly",
         "target": "08-java/10-Performance-and-Profiling/50-JMH-and-Benchmarking-Correctly"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Frame the axis&lt;br/&gt;split, compute, merge on&lt;br/&gt;a shared pool\"]):::step\n        N2(\"2 · Where parallel&lt;br/&gt;wins&lt;br/&gt;four conditions together\"):::ask\n        N3[\"3 · Where it is wrong&lt;br/&gt;the four ways it hurts\"]:::bad\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4(\"4 · The deciding&lt;br/&gt;question&lt;br/&gt;CPU-bound, large,&lt;br/&gt;splittable, independent\"):::ask\n        N5([\"5 · What I'd pick here&lt;br/&gt;defaults by context\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "java-spring-q21": {
     "type": "trade-off",
@@ -2064,8 +2044,7 @@
         "label": "Parallel Streams",
         "target": "08-java/08-Streams-and-Functional/41-Parallel-Streams"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Frame the axis&lt;br/&gt;stateless or stateful\"]):::step\n        N2[\"2 · The grouping&lt;br/&gt;solution&lt;br/&gt;both written and run\"]:::step\n        N3[\"3 · The seen-set&lt;br/&gt;solution&lt;br/&gt;short, with two caveats\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4(\"4 · The deciding&lt;br/&gt;question&lt;br/&gt;counts, parallel, order\"):::ask\n        N5([\"5 · What I'd pick here&lt;br/&gt;and what I'd say while&lt;br/&gt;writing it\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "java-spring-q22": {
     "type": "trade-off",
@@ -2162,8 +2141,7 @@
         "label": "dispatcherservlet request flow",
         "target": "09-spring/03-mvc/12-dispatcherservlet-request-flow"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Frame the axis&lt;br/&gt;three layers of wrapping\"]):::step\n        N2(\"2 · Where a filter&lt;br/&gt;fits&lt;br/&gt;protocol-level concerns\"):::ask\n        N3(\"3 · Where an&lt;br/&gt;interceptor fits&lt;br/&gt;handler-aware concerns\"):::ask\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4(\"4 · Where an aspect&lt;br/&gt;fits&lt;br/&gt;method-level concerns\"):::ask\n        N5([\"5 · The deciding&lt;br/&gt;question&lt;br/&gt;what does the concern&lt;br/&gt;need to know\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "java-spring-q23": {
     "type": "trade-off",
@@ -2264,8 +2242,7 @@
         "label": "transactional internals",
         "target": "09-spring/02-aop/11-transactional-internals"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Frame the axis&lt;br/&gt;can the caller recover\"]):::step\n        N2(\"2 · Where unchecked&lt;br/&gt;fits&lt;br/&gt;failures that travel to&lt;br/&gt;the edge\"):::ask\n        N3(\"3 · Where checked fits&lt;br/&gt;the caller must decide\"):::ask\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4(\"4 · The deciding&lt;br/&gt;question&lt;br/&gt;and the rollback table\"):::ask\n        N5([\"5 · What I'd pick here&lt;br/&gt;a hierarchy mapped at&lt;br/&gt;the edge\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "java-spring-q24": {
     "type": "trade-off",
@@ -2366,8 +2343,7 @@
         "label": "final field safe publication",
         "target": "08-java/05-jmm/23-final-field-safe-publication"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Frame the axis&lt;br/&gt;visible at construction,&lt;br/&gt;or injected later\"]):::step\n        N2(\"2 · Where constructor&lt;br/&gt;wins&lt;br/&gt;a test with plain new\"):::ask\n        N3(\"3 · Where field falls&lt;br/&gt;short&lt;br/&gt;four hidden costs\"):::ask\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4(\"4 · The deciding&lt;br/&gt;question&lt;br/&gt;does it work without the&lt;br/&gt;container\"):::ask\n        N5([\"5 · What I'd pick here&lt;br/&gt;and the long-constructor&lt;br/&gt;signal\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "java-spring-q25": {
     "type": "concept",
@@ -2464,8 +2440,7 @@
         "label": "Designing an Immutable Class",
         "target": "08-java/01-Core-language & Object Model/05-Designing-an-Immutable-Class"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Plain definition&lt;br/&gt;the class is its data\"]):::step\n        N2[\"2 · What the compiler&lt;br/&gt;generates&lt;br/&gt;and the compact&lt;br/&gt;constructor\"]:::step\n        N3[\"3 · Where they break&lt;br/&gt;three limits\"]:::bad\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4(\"4 · Where I use them&lt;br/&gt;the data edges\"):::ask\n        N5([\"5 · Adjacent concept&lt;br/&gt;sealed types and pattern&lt;br/&gt;matching\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "java-spring-q26": {
     "type": "trade-off",
@@ -2562,8 +2537,7 @@
         "label": "virtual threads aot native",
         "target": "09-spring/04-boot/24-virtual-threads-aot-native"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Frame the axis&lt;br/&gt;when the wiring is&lt;br/&gt;resolved\"]):::step\n        N2(\"2 · Where Spring wins&lt;br/&gt;ecosystem and people\"):::ask\n        N3(\"3 · Where the others&lt;br/&gt;win&lt;br/&gt;cold start and density\"):::ask\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4(\"4 · The deciding&lt;br/&gt;question&lt;br/&gt;constraint and team\"):::ask\n        N5([\"5 · What I'd pick here&lt;br/&gt;default and exceptions\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "java-spring-q27": {
     "type": "trade-off",
@@ -2660,8 +2634,7 @@
         "label": "JPA Hibernate Performance",
         "target": "08-java/12-Frameworks/56-JPA-Hibernate-Performance"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Frame the axis&lt;br/&gt;three layers, three&lt;br/&gt;scopes\"]):::step\n        N2[\"2 · The first-level&lt;br/&gt;cache&lt;br/&gt;identity within a&lt;br/&gt;session\"]:::step\n        N3(\"3 · Where second-level&lt;br/&gt;fits&lt;br/&gt;read-mostly reference&lt;br/&gt;data\"):::ask\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4(\"4 · Where it hurts&lt;br/&gt;invalidation\"):::ask\n        N5([\"5 · What I'd enable&lt;br/&gt;a short, explicit list\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "java-spring-q28": {
     "type": "diagnose",
@@ -2765,8 +2738,7 @@
         "label": "spring data jpa",
         "target": "09-spring/05-data/25-spring-data-jpa"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Name it&lt;br/&gt;one query, then one per&lt;br/&gt;row\"]):::step\n        N2(\"2 · Rule out the fakes&lt;br/&gt;other reasons for a slow&lt;br/&gt;page\"):::ask\n        N3(\"3 · Confirm with&lt;br/&gt;evidence&lt;br/&gt;count the statements\"):::ask\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Fix by experiment&lt;br/&gt;pick per use case\"]:::step\n        N5(\"5 · Validate&lt;br/&gt;assert the query count\"):::ask\n        N6([\"6 · Productionise&lt;br/&gt;the two traps and the&lt;br/&gt;guards\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "java-spring-q29": {
     "type": "diagnose",
@@ -2870,8 +2842,7 @@
         "label": "JVM Architecture and Runtime Areas",
         "target": "08-java/03-JVM-Internals/12-JVM-Architecture-and-Runtime-Areas"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Name it&lt;br/&gt;which memory ran out\"]):::step\n        N2(\"2 · Rule out the fakes&lt;br/&gt;leak or pressure\"):::ask\n        N3(\"3 · Confirm with&lt;br/&gt;evidence&lt;br/&gt;the heap dump\"):::ask\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Fix by experiment&lt;br/&gt;at the owner\"]:::step\n        N5(\"5 · Validate&lt;br/&gt;the floor stays flat\"):::ask\n        N6([\"6 · Productionise&lt;br/&gt;catch the next one early\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "java-spring-q30": {
     "type": "trade-off",
@@ -2972,8 +2943,7 @@
         "label": "Generational GC Model",
         "target": "08-java/04-Garbage-Collection/17-Generational-GC-Model"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Frame the axis&lt;br/&gt;pause, throughput,&lt;br/&gt;footprint\"]):::step\n        N2(\"2 · Where G1 fits&lt;br/&gt;regions and a pause&lt;br/&gt;target\"):::ask\n        N3(\"3 · Where ZGC fits&lt;br/&gt;concurrent everything\"):::ask\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4(\"4 · The deciding&lt;br/&gt;question&lt;br/&gt;pause budget, heap size,&lt;br/&gt;workload\"):::ask\n        N5([\"5 · What I'd tune&lt;br/&gt;in this order\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "java-spring-q31": {
     "type": "design",
@@ -3077,8 +3047,7 @@
         "label": "transaction boundary session boundary",
         "target": "09-spring/05-data/26-transaction-boundary-session-boundary"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Clarify&lt;br/&gt;three numbers first\"]):::ask\n        N2[\"2 · Constraints and&lt;br/&gt;numbers&lt;br/&gt;the database decides\"]:::calc\n        N3[\"3 · Baseline design&lt;br/&gt;small, fail-fast,&lt;br/&gt;observable\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Deep-dive the hard&lt;br/&gt;part&lt;br/&gt;hold time is the lever\"]:::step\n        N5[\"5 · Failure modes&lt;br/&gt;two causes, one symptom\"]:::bad\n        N6([\"6 · Evolve&lt;br/&gt;poolers and separate&lt;br/&gt;pools\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "java-spring-q32": {
     "type": "diagnose",
@@ -3182,8 +3151,7 @@
         "label": "fetching strategies and entity graphs",
         "target": "09-spring/09-hibernate/41-fetching-strategies-and-entity-graphs"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Name it&lt;br/&gt;the proxy outlived its&lt;br/&gt;session\"]):::step\n        N2[\"2 · Rule out the wrong&lt;br/&gt;fixes&lt;br/&gt;the error is the&lt;br/&gt;messenger\"]:::bad\n        N3(\"3 · Confirm with&lt;br/&gt;evidence&lt;br/&gt;who touched what, where\"):::ask\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Fix by experiment&lt;br/&gt;fetch inside the&lt;br/&gt;boundary\"]:::step\n        N5(\"5 · Validate&lt;br/&gt;with OSIV off\"):::ask\n        N6([\"6 · Productionise&lt;br/&gt;fail loudly in&lt;br/&gt;development\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "java-spring-q33": {
     "type": "design",
@@ -3287,8 +3255,7 @@
         "label": "Virtual Threads",
         "target": "08-java/09-Modern-Java/45-Virtual-Threads"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Clarify&lt;br/&gt;what the tasks do, and&lt;br/&gt;what overload should do\"]):::ask\n        N2[\"2 · Constraints and&lt;br/&gt;numbers&lt;br/&gt;the sizing formula\"]:::calc\n        N3[\"3 · Baseline design&lt;br/&gt;an explicit executor\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Deep-dive the hard&lt;br/&gt;part&lt;br/&gt;what 'full' does\"]:::step\n        N5[\"5 · Failure modes&lt;br/&gt;the convenient factories\"]:::bad\n        N6([\"6 · Evolve&lt;br/&gt;bulkheads and metrics\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "java-spring-q34": {
     "type": "design",
@@ -3392,8 +3359,7 @@
         "label": "Resilience Patterns on the JVM",
         "target": "08-java/12-Frameworks/59-Resilience-Patterns-on-the-JVM"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Clarify&lt;br/&gt;hops, boundaries, volume\"]):::ask\n        N2[\"2 · Constraints and&lt;br/&gt;numbers&lt;br/&gt;the header and sampling\"]:::calc\n        N3[\"3 · Baseline design&lt;br/&gt;one ID, propagated and&lt;br/&gt;logged\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Deep-dive the hard&lt;br/&gt;part&lt;br/&gt;where context doesn't&lt;br/&gt;travel\"]:::step\n        N5[\"5 · Failure modes&lt;br/&gt;reading a broken trace\"]:::bad\n        N6([\"6 · Evolve&lt;br/&gt;correlate the three&lt;br/&gt;signals\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "java-spring-q35": {
     "type": "design",
@@ -3493,8 +3459,7 @@
         "label": "transaction boundary session boundary",
         "target": "09-spring/05-data/26-transaction-boundary-session-boundary"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Clarify&lt;br/&gt;steps, reversibility,&lt;br/&gt;what the user sees\"]):::ask\n        N2[\"2 · Constraints and&lt;br/&gt;numbers&lt;br/&gt;why not a distributed&lt;br/&gt;transaction\"]:::calc\n        N3[\"3 · Baseline design&lt;br/&gt;an orchestrated saga\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Deep-dive the hard&lt;br/&gt;part&lt;br/&gt;outbox and idempotency\"]:::step\n        N5[\"5 · Failure modes&lt;br/&gt;the unhappy paths are&lt;br/&gt;the design\"]:::bad\n        N6([\"6 · Evolve&lt;br/&gt;durable workflows and&lt;br/&gt;visibility\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "java-spring-q36": {
     "type": "design",
@@ -3598,8 +3563,7 @@
         "label": "actuator and observability",
         "target": "09-spring/04-boot/21-actuator-and-observability"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Clarify&lt;br/&gt;how A dies, and what it&lt;br/&gt;should return\"]):::ask\n        N2[\"2 · Constraints and&lt;br/&gt;numbers&lt;br/&gt;the cascade is thread&lt;br/&gt;exhaustion\"]:::calc\n        N3[\"3 · Baseline design&lt;br/&gt;four layers in order\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Deep-dive the hard&lt;br/&gt;part&lt;br/&gt;the breaker's three&lt;br/&gt;states\"]:::step\n        N5[\"5 · Failure modes&lt;br/&gt;when the protection&lt;br/&gt;hurts\"]:::bad\n        N6([\"6 · Evolve&lt;br/&gt;fallbacks and visibility\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "java-spring-q37": {
     "type": "design",
@@ -3703,8 +3667,7 @@
         "label": "advisors and chat memory",
         "target": "09-spring/08-ai-mcp/36-advisors-and-chat-memory"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Clarify&lt;br/&gt;documents, access,&lt;br/&gt;freshness, targets\"]):::ask\n        N2[\"2 · Constraints and&lt;br/&gt;numbers&lt;br/&gt;a budget per answer\"]:::calc\n        N3[\"3 · Baseline design&lt;br/&gt;two pipelines, Spring&lt;br/&gt;bindings\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Deep-dive the hard&lt;br/&gt;part&lt;br/&gt;the contract and access&lt;br/&gt;control\"]:::step\n        N5[\"5 · Failure modes&lt;br/&gt;the Spring-specific ones&lt;br/&gt;too\"]:::bad\n        N6([\"6 · Evolve&lt;br/&gt;what the Java platform&lt;br/&gt;already provides\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "java-spring-q38": {
     "type": "design",
@@ -3808,8 +3771,7 @@
         "label": "tool function calling",
         "target": "09-spring/08-ai-mcp/34-tool-function-calling"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Clarify&lt;br/&gt;tasks, side effects, on&lt;br/&gt;whose behalf\"]):::ask\n        N2[\"2 · Constraints and&lt;br/&gt;numbers&lt;br/&gt;few tools, each paid for&lt;br/&gt;in tokens\"]:::calc\n        N3[\"3 · Baseline design&lt;br/&gt;an MCP server on Spring\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Deep-dive the hard&lt;br/&gt;part&lt;br/&gt;the tool surface and the&lt;br/&gt;trust boundary\"]:::step\n        N5[\"5 · Failure modes&lt;br/&gt;the model retries and&lt;br/&gt;improvises\"]:::bad\n        N6([\"6 · Evolve&lt;br/&gt;operate it like an API\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "java-spring-q39": {
     "type": "design",
@@ -3913,8 +3875,7 @@
         "label": "agentic patterns",
         "target": "09-spring/08-ai-mcp/39-agentic-patterns"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Clarify&lt;br/&gt;retention, durability,&lt;br/&gt;rules\"]):::ask\n        N2[\"2 · Constraints and&lt;br/&gt;numbers&lt;br/&gt;memory is re-sent&lt;br/&gt;history\"]:::calc\n        N3[\"3 · Baseline design&lt;br/&gt;one advisor chain\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Deep-dive the hard&lt;br/&gt;part&lt;br/&gt;bounded, durable,&lt;br/&gt;tenant-keyed\"]:::step\n        N5[\"5 · Failure modes&lt;br/&gt;where it goes wrong\"]:::bad\n        N6([\"6 · Evolve&lt;br/&gt;long-term memory and&lt;br/&gt;measurement\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "java-spring-q40": {
     "type": "story",
@@ -4019,8 +3980,7 @@
         "target": "model-answers/03-JAVA-SPRING/29-oom-every-two-days"
       }
     ],
-    "warning": "The story bank (<span class=\"vault-ref\" title=\"16-PROJECT-STORIES\">PROJECT-STORIES</span>) maps one memory incident to this file: S4, the cv-parser service that was repeatedly OOM-killed in production, diagnosed as algorithmic (a Cartesian product in the matching path, fixed with deduplication) and not a leak. The bank does not record which runtime that service ran on, which tool found the cause, or any numbers. If S4 wasn&#39;t a JVM service, choose a JVM incident of your own and keep this structure. Every <code>&lt;fill&gt;</code> below is yours.",
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · The decision it&lt;br/&gt;served&lt;br/&gt;the symptom in business&lt;br/&gt;terms\"]):::step\n        N2[\"2 · The constraint&lt;br/&gt;why it was hard\"]:::calc\n        N3[\"3 · Options weighed&lt;br/&gt;and the hypothesis that&lt;br/&gt;was wrong\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · What I built&lt;br/&gt;the tool, the cause, the&lt;br/&gt;fix\"]:::step\n        N5[\"5 · What broke&lt;br/&gt;the scar and the guard\"]:::step\n        N6([\"6 · The number&lt;br/&gt;before and after\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    "warning": "The story bank (<span class=\"vault-ref\" title=\"16-PROJECT-STORIES\">PROJECT-STORIES</span>) maps one memory incident to this file: S4, the cv-parser service that was repeatedly OOM-killed in production, diagnosed as algorithmic (a Cartesian product in the matching path, fixed with deduplication) and not a leak. The bank does not record which runtime that service ran on, which tool found the cause, or any numbers. If S4 wasn&#39;t a JVM service, choose a JVM incident of your own and keep this structure. Every <code>&lt;fill&gt;</code> below is yours."
   },
   "java-spring-q41": {
     "type": "diagnose",
@@ -4120,8 +4080,7 @@
         "label": "transaction across three services",
         "target": "model-answers/03-JAVA-SPRING/35-transaction-across-three-services"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Name it&lt;br/&gt;at-least-once delivery\"]):::step\n        N2(\"2 · Rule out the fakes&lt;br/&gt;other sources of 'twice'\"):::ask\n        N3(\"3 · Confirm with&lt;br/&gt;evidence&lt;br/&gt;the same ID, twice\"):::ask\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Fix by experiment&lt;br/&gt;make reprocessing&lt;br/&gt;harmless\"]:::step\n        N5(\"5 · Validate&lt;br/&gt;crash it on purpose\"):::ask\n        N6([\"6 · Productionise&lt;br/&gt;commits, rebalances,&lt;br/&gt;poison messages\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "java-spring-q42": {
     "type": "mechanism",
@@ -4218,8 +4177,7 @@
         "label": "equals hashCode compareTo Contracts",
         "target": "08-java/01-Core-language & Object Model/01-equals-hashCode-compareTo-Contracts"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · The one-line claim&lt;br/&gt;a String never changes\"]):::step\n        N2[\"2 · How it works&lt;br/&gt;the pool, references and&lt;br/&gt;content\"]:::calc\n        N3[\"3 · Prove it&lt;br/&gt;literals, new, intern&lt;br/&gt;and concatenation\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · What it costs or&lt;br/&gt;breaks&lt;br/&gt;garbage and accidental&lt;br/&gt;==\"]:::bad\n        N5([\"5 · So what for the&lt;br/&gt;system&lt;br/&gt;rules that follow\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "java-spring-q43": {
     "type": "diagnose",
@@ -4323,8 +4281,7 @@
         "label": "ReentrantLock and AQS",
         "target": "08-java/06-Concurrency/26-ReentrantLock-and-AQS"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Name it&lt;br/&gt;a cycle of waiting\"]):::step\n        N2(\"2 · Rule out the fakes&lt;br/&gt;stuck is not always&lt;br/&gt;deadlocked\"):::ask\n        N3(\"3 · Confirm with&lt;br/&gt;evidence&lt;br/&gt;the JVM names the cycle\"):::ask\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Fix by experiment&lt;br/&gt;order, timeout or less&lt;br/&gt;locking\"]:::step\n        N5(\"5 · Validate&lt;br/&gt;stress both directions\"):::ask\n        N6([\"6 · Productionise&lt;br/&gt;detect and capture\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "java-spring-q44": {
     "type": "trade-off",
@@ -4417,8 +4374,7 @@
         "label": "transaction boundary session boundary",
         "target": "09-spring/05-data/26-transaction-boundary-session-boundary"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Frame the axis&lt;br/&gt;detect the conflict or&lt;br/&gt;prevent it\"]):::step\n        N2(\"2 · Where optimistic&lt;br/&gt;wins&lt;br/&gt;a version check at write&lt;br/&gt;time\"):::ask\n        N3(\"3 · Where pessimistic&lt;br/&gt;wins&lt;br/&gt;short, contended, costly&lt;br/&gt;to retry\"):::ask\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4(\"4 · The deciding&lt;br/&gt;question&lt;br/&gt;collision rate and retry&lt;br/&gt;cost\"):::ask\n        N5([\"5 · What I'd pick here&lt;br/&gt;by use case\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "java-spring-q45": {
     "type": "mechanism",
@@ -4515,8 +4471,7 @@
         "label": "Generic Inference and var",
         "target": "08-java/02-Generics/11-Generic-Inference-and-var"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · The one-line claim&lt;br/&gt;checked at compile time,&lt;br/&gt;gone at run time\"]):::step\n        N2[\"2 · How it works&lt;br/&gt;erase to the bound,&lt;br/&gt;insert casts\"]:::calc\n        N3[\"3 · Prove it&lt;br/&gt;one class, and a failure&lt;br/&gt;at the read\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · What it costs or&lt;br/&gt;breaks&lt;br/&gt;what you can't write\"]:::bad\n        N5([\"5 · So what for the&lt;br/&gt;system&lt;br/&gt;tokens, no raw types,&lt;br/&gt;PECS\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "java-spring-q46": {
     "type": "concept",
@@ -4613,8 +4568,7 @@
         "label": "Records",
         "target": "08-java/09-Modern-Java/43-Records"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Plain definition&lt;br/&gt;state fixed at&lt;br/&gt;construction\"]):::step\n        N2[\"2 · The recipe&lt;br/&gt;five rules\"]:::step\n        N3[\"3 · Where it breaks&lt;br/&gt;final fixes the&lt;br/&gt;reference only\"]:::bad\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4(\"4 · Where I use it&lt;br/&gt;values, keys, messages\"):::ask\n        N5([\"5 · Adjacent concept&lt;br/&gt;safe publication through&lt;br/&gt;final fields\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "java-spring-q47": {
     "type": "diagnose",
@@ -4718,8 +4672,7 @@
         "label": "kafka consumer crash before commit",
         "target": "model-answers/03-JAVA-SPRING/41-kafka-consumer-crash-before-commit"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Name it&lt;br/&gt;a timeout is not a&lt;br/&gt;failure\"]):::step\n        N2(\"2 · Rule out the fakes&lt;br/&gt;who sent it twice\"):::ask\n        N3(\"3 · Confirm with&lt;br/&gt;evidence&lt;br/&gt;one intent, two requests\"):::ask\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Fix by experiment&lt;br/&gt;an idempotency key,&lt;br/&gt;stored atomically\"]:::step\n        N5(\"5 · Validate&lt;br/&gt;concurrent duplicates\"):::ask\n        N6([\"6 · Productionise&lt;br/&gt;the details that decide&lt;br/&gt;it\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "java-spring-q48": {
     "type": "design",
@@ -4823,7 +4776,6 @@
         "label": "rest controller toolkit",
         "target": "09-spring/03-mvc/14-rest-controller-toolkit"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Clarify&lt;br/&gt;which bug, which test\"]):::ask\n        N2[\"2 · Constraints and&lt;br/&gt;numbers&lt;br/&gt;feedback time decides&lt;br/&gt;the shape\"]:::calc\n        N3[\"3 · Baseline design&lt;br/&gt;four levels\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Deep-dive the hard&lt;br/&gt;part&lt;br/&gt;real infrastructure at&lt;br/&gt;the boundaries\"]:::step\n        N5[\"5 · Failure modes&lt;br/&gt;tests that pass and&lt;br/&gt;prove little\"]:::bad\n        N6([\"6 · Evolve&lt;br/&gt;contracts, architecture,&lt;br/&gt;pipelines\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   }
 }

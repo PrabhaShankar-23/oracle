@@ -102,8 +102,7 @@
         "label": "top two per department",
         "target": "model-answers/12-DATABASES/02-top-two-per-department"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Read the tables&lt;br/&gt;value or person\"]):::step\n        N2[\"2 · Name the pattern&lt;br/&gt;rank, then pick\"]:::step\n        N3[\"3 · Write it&lt;br/&gt;dense rank in a subquery\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Trace it on data&lt;br/&gt;the three functions side&lt;br/&gt;by side\"]:::step\n        N5[\"5 · Variants and traps&lt;br/&gt;no Nth row, and the&lt;br/&gt;other forms\"]:::bad\n        N6([\"6 · How it performs&lt;br/&gt;read the index from the&lt;br/&gt;top\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "databases-q2": {
     "type": "query",
@@ -208,8 +207,7 @@
         "label": "Index Internals",
         "target": "11-dbms/Sql/02-Schema-and-Indexing/Index-Internals"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Read the tables&lt;br/&gt;one table, N rows per&lt;br/&gt;group out\"]):::step\n        N2[\"2 · Name the pattern&lt;br/&gt;top-N per group\"]:::step\n        N3[\"3 · Write it&lt;br/&gt;number in a subquery,&lt;br/&gt;filter outside\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Trace it on data&lt;br/&gt;the numbering, row by&lt;br/&gt;row\"]:::step\n        N5[\"5 · Variants and traps&lt;br/&gt;ties, and where the&lt;br/&gt;filter goes\"]:::bad\n        N6([\"6 · How it performs&lt;br/&gt;an index that matches&lt;br/&gt;the window\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "databases-q3": {
     "type": "query",
@@ -314,8 +312,7 @@
         "label": "Schema Design",
         "target": "11-dbms/Sql/02-Schema-and-Indexing/Schema-Design"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Read the tables&lt;br/&gt;what 'same' and 'keep'&lt;br/&gt;mean\"]):::step\n        N2[\"2 · Name the pattern&lt;br/&gt;group, pick a keeper,&lt;br/&gt;delete the rest\"]:::step\n        N3[\"3 · Write it&lt;br/&gt;HAVING to find, NOT IN&lt;br/&gt;the keepers to delete\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Trace it on data&lt;br/&gt;the keeper per group\"]:::step\n        N5[\"5 · Variants and traps&lt;br/&gt;preview, then prevent\"]:::bad\n        N6([\"6 · How it performs&lt;br/&gt;batches, and the index&lt;br/&gt;that prevents it\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "databases-q4": {
     "type": "query",
@@ -420,8 +417,7 @@
         "label": "Aggregation and Group By",
         "target": "11-dbms/Sql/01-Query-Writing/Aggregation-and-Group-By"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Read the tables&lt;br/&gt;every row kept, two&lt;br/&gt;columns added\"]):::step\n        N2[\"2 · Name the pattern&lt;br/&gt;one ordering, two frames\"]:::step\n        N3[\"3 · Write it&lt;br/&gt;SUM and AVG over ordered&lt;br/&gt;frames\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Trace it on data&lt;br/&gt;the frame for each row\"]:::step\n        N5[\"5 · Variants and traps&lt;br/&gt;ties and the default&lt;br/&gt;frame\"]:::bad\n        N6([\"6 · How it performs&lt;br/&gt;one sort, one pass\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "databases-q5": {
     "type": "query",
@@ -530,8 +526,7 @@
         "label": "recursive reports",
         "target": "model-answers/12-DATABASES/12-recursive-reports"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Read the tables&lt;br/&gt;a table that points at&lt;br/&gt;itself\"]):::step\n        N2[\"2 · Name the pattern&lt;br/&gt;one table, two roles\"]:::step\n        N3[\"3 · Write it&lt;br/&gt;join managerid to id\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Trace it on data&lt;br/&gt;each employee beside&lt;br/&gt;their manager\"]:::step\n        N5[\"5 · Variants and traps&lt;br/&gt;the direction of the&lt;br/&gt;join\"]:::bad\n        N6([\"6 · How it performs&lt;br/&gt;a key lookup per row\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "databases-q6": {
     "type": "query",
@@ -636,8 +631,7 @@
         "label": "Joins",
         "target": "11-dbms/Sql/01-Query-Writing/Joins"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Read the tables&lt;br/&gt;a nullable foreign key\"]):::step\n        N2[\"2 · Name the pattern&lt;br/&gt;an anti-join\"]:::step\n        N3[\"3 · Write it&lt;br/&gt;NOT EXISTS\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Trace it on data&lt;br/&gt;three forms on the same&lt;br/&gt;rows\"]:::step\n        N5[\"5 · Variants and traps&lt;br/&gt;NULLs and duplicates\"]:::bad\n        N6([\"6 · How it performs&lt;br/&gt;an anti-join with early&lt;br/&gt;exit\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "databases-q7": {
     "type": "query",
@@ -742,8 +736,7 @@
         "label": "CTEs and Recursive",
         "target": "11-dbms/Sql/01-Query-Writing/CTEs-and-Recursive"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Read the tables&lt;br/&gt;rows per order, answer&lt;br/&gt;per month\"]):::step\n        N2[\"2 · Name the pattern&lt;br/&gt;aggregate, then look&lt;br/&gt;back one row\"]:::step\n        N3[\"3 · Write it&lt;br/&gt;a CTE for months, LAG&lt;br/&gt;outside\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Trace it on data&lt;br/&gt;the lagged column&lt;br/&gt;appears\"]:::step\n        N5[\"5 · Variants and traps&lt;br/&gt;integer division and&lt;br/&gt;missing months\"]:::bad\n        N6([\"6 · How it performs&lt;br/&gt;the group-by is the cost\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "databases-q8": {
     "type": "query",
@@ -848,8 +841,7 @@
         "label": "CTEs and Recursive",
         "target": "11-dbms/Sql/01-Query-Writing/CTEs-and-Recursive"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Read the tables&lt;br/&gt;events, possibly several&lt;br/&gt;a day\"]):::step\n        N2[\"2 · Name the pattern&lt;br/&gt;gaps and islands\"]:::step\n        N3[\"3 · Write it&lt;br/&gt;subtract the row number&lt;br/&gt;from the date\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Trace it on data&lt;br/&gt;the island id appears\"]:::step\n        N5[\"5 · Variants and traps&lt;br/&gt;duplicates, and what&lt;br/&gt;they ask next\"]:::bad\n        N6([\"6 · How it performs&lt;br/&gt;one ordered pass per&lt;br/&gt;user\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "databases-q9": {
     "type": "query",
@@ -954,8 +946,7 @@
         "label": "NULL Semantics",
         "target": "11-dbms/Sql/01-Query-Writing/NULL-Semantics"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Read the tables&lt;br/&gt;values that should&lt;br/&gt;become columns\"]):::step\n        N2[\"2 · Name the pattern&lt;br/&gt;conditional aggregation\"]:::step\n        N3[\"3 · Write it&lt;br/&gt;SUM of a CASE per column\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Trace it on data&lt;br/&gt;what each row adds to&lt;br/&gt;each column\"]:::step\n        N5[\"5 · Variants and traps&lt;br/&gt;ELSE 0, counts, and&lt;br/&gt;dialects\"]:::bad\n        N6([\"6 · How it performs&lt;br/&gt;one scan, any number of&lt;br/&gt;columns\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "databases-q10": {
     "type": "query",
@@ -1060,8 +1051,7 @@
         "label": "Query Patterns",
         "target": "11-dbms/Sql/01-Query-Writing/Query-Patterns"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Read the tables&lt;br/&gt;a middle, not a mean\"]):::step\n        N2[\"2 · Name the pattern&lt;br/&gt;row number and count,&lt;br/&gt;keep the middle\"]:::step\n        N3[\"3 · Write it&lt;br/&gt;keep rn in the two&lt;br/&gt;middle positions\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Trace it on data&lt;br/&gt;which rows survive the&lt;br/&gt;filter\"]:::step\n        N5[\"5 · Variants and traps&lt;br/&gt;mean, even counts,&lt;br/&gt;dialects\"]:::bad\n        N6([\"6 · How it performs&lt;br/&gt;a sort per group\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "databases-q11": {
     "type": "query",
@@ -1170,8 +1160,7 @@
         "label": "composite index",
         "target": "model-answers/12-DATABASES/19-composite-index"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Read the tables&lt;br/&gt;many rows per key, want&lt;br/&gt;one whole row\"]):::step\n        N2[\"2 · Name the pattern&lt;br/&gt;top-1 per group\"]:::step\n        N3[\"3 · Write it&lt;br/&gt;row number 1 per user\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Trace it on data&lt;br/&gt;the numbering per user\"]:::step\n        N5[\"5 · Variants and traps&lt;br/&gt;ties, and the MAX&lt;br/&gt;shortcut\"]:::bad\n        N6([\"6 · How it performs&lt;br/&gt;an index in the window's&lt;br/&gt;order\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "databases-q12": {
     "type": "query",
@@ -1280,8 +1269,7 @@
         "label": "earns more than manager",
         "target": "model-answers/12-DATABASES/05-earns-more-than-manager"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Read the tables&lt;br/&gt;a tree stored as parent&lt;br/&gt;pointers\"]):::step\n        N2[\"2 · Name the pattern&lt;br/&gt;anchor plus recursive&lt;br/&gt;step\"]:::step\n        N3[\"3 · Write it&lt;br/&gt;WITH RECURSIVE\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Trace it on data&lt;br/&gt;one round at a time\"]:::step\n        N5[\"5 · Variants and traps&lt;br/&gt;cycles and direction\"]:::bad\n        N6([\"6 · How it performs&lt;br/&gt;a lookup per node\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "databases-q13": {
     "type": "query",
@@ -1390,8 +1378,7 @@
         "label": "longest login streak",
         "target": "model-answers/12-DATABASES/08-longest-login-streak"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Read the tables&lt;br/&gt;events with gaps between&lt;br/&gt;them\"]):::step\n        N2[\"2 · Name the pattern&lt;br/&gt;flag the starts, sum the&lt;br/&gt;flags\"]:::step\n        N3[\"3 · Write it&lt;br/&gt;LAG in a CTE, SUM over&lt;br/&gt;it\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Trace it on data&lt;br/&gt;previous, gap, flag, sum\"]:::step\n        N5[\"5 · Variants and traps&lt;br/&gt;the first row, and fixed&lt;br/&gt;buckets\"]:::bad\n        N6([\"6 · How it performs&lt;br/&gt;one ordering, reused\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "databases-q14": {
     "type": "query",
@@ -1500,8 +1487,7 @@
         "label": "isolation levels",
         "target": "model-answers/12-DATABASES/22-isolation-levels"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Read the tables&lt;br/&gt;intervals on a timeline\"]):::step\n        N2[\"2 · Name the pattern&lt;br/&gt;one overlap test, one&lt;br/&gt;sweep\"]:::step\n        N3[\"3 · Write it&lt;br/&gt;a self-join for pairs, a&lt;br/&gt;running sum for the peak\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Trace it on data&lt;br/&gt;the sweep, point by&lt;br/&gt;point\"]:::step\n        N5[\"5 · Variants and traps&lt;br/&gt;touching intervals\"]:::bad\n        N6([\"6 · How it performs&lt;br/&gt;quadratic pairs, linear&lt;br/&gt;sweep\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "databases-q15": {
     "type": "query",
@@ -1610,8 +1596,7 @@
         "label": "customers who never ordered",
         "target": "model-answers/12-DATABASES/06-customers-who-never-ordered"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Read the tables&lt;br/&gt;define the cohort and&lt;br/&gt;'back'\"]):::step\n        N2[\"2 · Name the pattern&lt;br/&gt;first event, then a&lt;br/&gt;look-ahead join\"]:::step\n        N3[\"3 · Write it&lt;br/&gt;a cohort CTE and a LEFT&lt;br/&gt;JOIN\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Trace it on data&lt;br/&gt;the join, row by row\"]:::step\n        N5[\"5 · Variants and traps&lt;br/&gt;the inner join, and&lt;br/&gt;duplicates\"]:::bad\n        N6([\"6 · How it performs&lt;br/&gt;a seek per user\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "databases-q16": {
     "type": "query",
@@ -1720,8 +1705,7 @@
         "label": "order and event outbox",
         "target": "model-answers/12-DATABASES/49-order-and-event-outbox"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Read the tables&lt;br/&gt;a key, a value, a&lt;br/&gt;version\"]):::step\n        N2[\"2 · Name the pattern&lt;br/&gt;atomic upsert plus a&lt;br/&gt;guard\"]:::step\n        N3[\"3 · Write it&lt;br/&gt;ON CONFLICT with a WHERE\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Trace it on data&lt;br/&gt;three messages, one&lt;br/&gt;ignored\"]:::step\n        N5[\"5 · Variants and traps&lt;br/&gt;REPLACE, timestamps,&lt;br/&gt;dialects\"]:::bad\n        N6([\"6 · How it performs&lt;br/&gt;one lookup, one write\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "databases-q17": {
     "type": "query",
@@ -1826,8 +1810,7 @@
         "label": "composite index",
         "target": "model-answers/12-DATABASES/19-composite-index"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Read the tables&lt;br/&gt;what OFFSET costs\"]):::step\n        N2[\"2 · Name the pattern&lt;br/&gt;seek past the last row&lt;br/&gt;seen\"]:::step\n        N3[\"3 · Write it&lt;br/&gt;a row-value comparison\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Trace it on data&lt;br/&gt;page, cursor, page\"]:::step\n        N5[\"5 · Variants and traps&lt;br/&gt;the tie-breaker, and&lt;br/&gt;what you give up\"]:::bad\n        N6([\"6 · How it performs&lt;br/&gt;a seek against a scan\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "databases-q18": {
     "type": "concept",
@@ -1929,8 +1912,7 @@
         "label": "covering index",
         "target": "model-answers/12-DATABASES/20-covering-index"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Plain definition&lt;br/&gt;a sorted copy with&lt;br/&gt;pointers\"]):::step\n        N2[\"2 · Mechanism&lt;br/&gt;wide nodes, few levels\"]:::calc\n        N3[\"3 · Where it breaks&lt;br/&gt;predicates that hide the&lt;br/&gt;order\"]:::bad\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · How I'd use it&lt;br/&gt;from the queries,&lt;br/&gt;checked by the plan\"]:::step\n        N5([\"5 · Adjacent concept&lt;br/&gt;other index types\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "databases-q19": {
     "type": "concept",
@@ -2028,8 +2010,7 @@
         "label": "query suddenly slow",
         "target": "model-answers/12-DATABASES/38-query-suddenly-slow"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Plain definition&lt;br/&gt;sorted by first, then&lt;br/&gt;second\"]):::step\n        N2[\"2 · Mechanism&lt;br/&gt;the leftmost prefix\"]:::calc\n        N3[\"3 · Where it breaks&lt;br/&gt;no leader, function,&lt;br/&gt;early range\"]:::bad\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · How I'd use it&lt;br/&gt;equality, then range,&lt;br/&gt;then sort\"]:::step\n        N5([\"5 · Adjacent concept&lt;br/&gt;covering indexes\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "databases-q20": {
     "type": "concept",
@@ -2131,8 +2112,7 @@
         "label": "btree index",
         "target": "model-answers/12-DATABASES/18-btree-index"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Plain definition&lt;br/&gt;the index answers alone\"]):::step\n        N2[\"2 · Mechanism&lt;br/&gt;removing the row fetch\"]:::calc\n        N3[\"3 · Where it breaks&lt;br/&gt;one more column, and the&lt;br/&gt;write cost\"]:::bad\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · How I'd use it&lt;br/&gt;a few hot, narrow&lt;br/&gt;queries\"]:::step\n        N5([\"5 · Adjacent concept&lt;br/&gt;INCLUDE columns and&lt;br/&gt;clustered tables\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "databases-q21": {
     "type": "concept",
@@ -2234,8 +2214,7 @@
         "label": "join algorithms",
         "target": "model-answers/12-DATABASES/26-join-algorithms"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Plain definition&lt;br/&gt;the plan, and the two&lt;br/&gt;commands\"]):::step\n        N2[\"2 · Mechanism&lt;br/&gt;read from the inside out\"]:::calc\n        N3[\"3 · Where it breaks&lt;br/&gt;estimates against&lt;br/&gt;actuals\"]:::bad\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · How I'd use it&lt;br/&gt;the expensive shapes\"]:::step\n        N5([\"5 · Adjacent concept&lt;br/&gt;statistics and the&lt;br/&gt;planner\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "databases-q22": {
     "type": "concept",
@@ -2337,8 +2316,7 @@
         "label": "ACID",
         "target": "11-dbms/Sql/03-Transactions/ACID"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Plain definition&lt;br/&gt;levels are defined by&lt;br/&gt;what they allow\"]):::step\n        N2[\"2 · Mechanism&lt;br/&gt;the four levels\"]:::calc\n        N3[\"3 · Where it breaks&lt;br/&gt;lost updates and write&lt;br/&gt;skew\"]:::bad\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · How I'd use it&lt;br/&gt;protect the invariant,&lt;br/&gt;not the whole workload\"]:::step\n        N5([\"5 · Adjacent concept&lt;br/&gt;MVCC\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "databases-q23": {
     "type": "concept",
@@ -2440,8 +2418,7 @@
         "label": "isolation levels",
         "target": "model-answers/12-DATABASES/22-isolation-levels"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Plain definition&lt;br/&gt;several versions of one&lt;br/&gt;row\"]):::step\n        N2[\"2 · Mechanism&lt;br/&gt;versions and a snapshot\"]:::calc\n        N3[\"3 · Where it breaks&lt;br/&gt;dead versions and the&lt;br/&gt;long transaction\"]:::bad\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · How I'd use it&lt;br/&gt;short transactions,&lt;br/&gt;watched cleanup\"]:::step\n        N5([\"5 · Adjacent concept&lt;br/&gt;snapshots and isolation&lt;br/&gt;levels\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "databases-q24": {
     "type": "concept",
@@ -2543,8 +2520,7 @@
         "label": "isolation levels",
         "target": "model-answers/12-DATABASES/22-isolation-levels"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Plain definition&lt;br/&gt;a cycle of waiting\"]):::step\n        N2[\"2 · Mechanism&lt;br/&gt;opposite order, then a&lt;br/&gt;victim\"]:::calc\n        N3[\"3 · Where it breaks&lt;br/&gt;the less obvious sources\"]:::bad\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · How I'd use it&lt;br/&gt;order, shorten, retry\"]:::step\n        N5([\"5 · Adjacent concept&lt;br/&gt;lock waits and timeouts\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "databases-q25": {
     "type": "concept",
@@ -2646,8 +2622,7 @@
         "label": "order and event outbox",
         "target": "model-answers/12-DATABASES/49-order-and-event-outbox"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Plain definition&lt;br/&gt;log first, data files&lt;br/&gt;later\"]):::step\n        N2[\"2 · Mechanism&lt;br/&gt;commit, checkpoint,&lt;br/&gt;recover\"]:::calc\n        N3[\"3 · Where it breaks&lt;br/&gt;a flush that isn't, and&lt;br/&gt;a log that grows\"]:::bad\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · How I'd use it&lt;br/&gt;what I set and watch\"]:::step\n        N5([\"5 · Adjacent concept&lt;br/&gt;one log, four uses\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "databases-q26": {
     "type": "concept",
@@ -2749,8 +2724,7 @@
         "label": "query suddenly slow",
         "target": "model-answers/12-DATABASES/38-query-suddenly-slow"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Plain definition&lt;br/&gt;logical join, physical&lt;br/&gt;algorithm\"]):::step\n        N2[\"2 · Mechanism&lt;br/&gt;three ways to find&lt;br/&gt;matches\"]:::calc\n        N3[\"3 · Where it breaks&lt;br/&gt;when each one wins and&lt;br/&gt;fails\"]:::bad\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · How I'd use it&lt;br/&gt;fix the estimate, not&lt;br/&gt;the algorithm\"]:::step\n        N5([\"5 · Adjacent concept&lt;br/&gt;join order\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "databases-q27": {
     "type": "trade-off",
@@ -2848,8 +2822,7 @@
         "label": "btree index",
         "target": "model-answers/12-DATABASES/18-btree-index"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Frame the axis&lt;br/&gt;three amplifications\"]):::step\n        N2(\"2 · Where B-tree wins&lt;br/&gt;in-place updates, one&lt;br/&gt;read path\"):::ask\n        N3(\"3 · Where LSM wins&lt;br/&gt;sequential writes,&lt;br/&gt;merged later\"):::ask\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4(\"4 · The deciding&lt;br/&gt;question&lt;br/&gt;the shape of the&lt;br/&gt;workload\"):::ask\n        N5([\"5 · What I'd pick&lt;br/&gt;by workload, with the&lt;br/&gt;cost named\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "databases-q28": {
     "type": "concept",
@@ -2951,8 +2924,7 @@
         "label": "Joins",
         "target": "11-dbms/Sql/01-Query-Writing/Joins"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Plain definition&lt;br/&gt;one query, then one per&lt;br/&gt;row\"]):::step\n        N2[\"2 · Mechanism&lt;br/&gt;lazy loading in a loop\"]:::calc\n        N3[\"3 · Where it breaks&lt;br/&gt;fast queries, slow&lt;br/&gt;endpoint\"]:::bad\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · How I'd use it&lt;br/&gt;batch the fetch, count&lt;br/&gt;the queries\"]:::step\n        N5([\"5 · Adjacent concept&lt;br/&gt;the same shape elsewhere\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "databases-q29": {
     "type": "concept",
@@ -3054,8 +3026,7 @@
         "label": "max connections under load",
         "target": "model-answers/12-DATABASES/42-max-connections-under-load"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Plain definition&lt;br/&gt;a connection is not&lt;br/&gt;cheap\"]):::step\n        N2[\"2 · Mechanism&lt;br/&gt;borrow, use, return\"]:::calc\n        N3[\"3 · Where it breaks&lt;br/&gt;bigger is slower, and it&lt;br/&gt;multiplies\"]:::bad\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · How I'd use it&lt;br/&gt;size from demand, fix&lt;br/&gt;the hold time first\"]:::step\n        N5([\"5 · Adjacent concept&lt;br/&gt;a proxy pooler\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "databases-q30": {
     "type": "trade-off",
@@ -3157,8 +3128,7 @@
         "label": "OLTP vs OLAP",
         "target": "11-dbms/Sql/06-Data-Systems/OLTP-vs-OLAP"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Frame the axis&lt;br/&gt;flexibility against&lt;br/&gt;predictable scale\"]):::step\n        N2(\"2 · Where relational&lt;br/&gt;wins&lt;br/&gt;unknown questions and&lt;br/&gt;invariants\"):::ask\n        N3(\"3 · Where NoSQL wins&lt;br/&gt;known patterns at scale\"):::ask\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4(\"4 · The deciding&lt;br/&gt;question&lt;br/&gt;can I list the queries\"):::ask\n        N5([\"5 · What I'd pick&lt;br/&gt;relational first, a&lt;br/&gt;second store on evidence\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "databases-q31": {
     "type": "trade-off",
@@ -3260,8 +3230,7 @@
         "label": "sql or nosql",
         "target": "model-answers/12-DATABASES/30-sql-or-nosql"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Frame the axis&lt;br/&gt;one fact in one place,&lt;br/&gt;or in several\"]):::step\n        N2(\"2 · Where normalised&lt;br/&gt;wins&lt;br/&gt;the system of record\"):::ask\n        N3(\"3 · Where denormalised&lt;br/&gt;wins&lt;br/&gt;hot reads and history\"):::ask\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4(\"4 · The deciding&lt;br/&gt;question&lt;br/&gt;which query, how stale,&lt;br/&gt;who maintains\"):::ask\n        N5([\"5 · What I'd pick&lt;br/&gt;normalised core, derived&lt;br/&gt;edges\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "databases-q32": {
     "type": "trade-off",
@@ -3363,8 +3332,7 @@
         "label": "btree or lsm",
         "target": "model-answers/12-DATABASES/27-btree-or-lsm"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Frame the axis&lt;br/&gt;how much the store&lt;br/&gt;understands\"]):::step\n        N2(\"2 · Where key-value&lt;br/&gt;and document win&lt;br/&gt;by key, by aggregate\"):::ask\n        N3(\"3 · Where wide-column&lt;br/&gt;and graph win&lt;br/&gt;partitions, and paths\"):::ask\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4(\"4 · The deciding&lt;br/&gt;question&lt;br/&gt;the dominant query\"):::ask\n        N5([\"5 · What I'd pick&lt;br/&gt;relational first, then&lt;br/&gt;one specialised store\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "databases-q33": {
     "type": "trade-off",
@@ -3466,8 +3434,7 @@
         "label": "btree index",
         "target": "model-answers/12-DATABASES/18-btree-index"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Frame the axis&lt;br/&gt;generation against&lt;br/&gt;locality\"]):::step\n        N2(\"2 · Where auto-&lt;br/&gt;increment wins&lt;br/&gt;small and sequential\"):::ask\n        N3(\"3 · Where UUID wins&lt;br/&gt;ids without a round trip\"):::ask\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4(\"4 · The deciding&lt;br/&gt;question&lt;br/&gt;who mints the id, and&lt;br/&gt;who sees it\"):::ask\n        N5([\"5 · What I'd pick&lt;br/&gt;UUID v7, or a sequence&lt;br/&gt;with a public id\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "databases-q34": {
     "type": "trade-off",
@@ -3569,8 +3536,7 @@
         "label": "deadlocks",
         "target": "model-answers/12-DATABASES/24-deadlocks"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Frame the axis&lt;br/&gt;prevent or detect\"]):::step\n        N2(\"2 · Where optimistic&lt;br/&gt;wins&lt;br/&gt;a version check at write&lt;br/&gt;time\"):::ask\n        N3(\"3 · Where pessimistic&lt;br/&gt;wins&lt;br/&gt;a short, exclusive&lt;br/&gt;section\"):::ask\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4(\"4 · The deciding&lt;br/&gt;question&lt;br/&gt;conflict rate and retry&lt;br/&gt;cost\"):::ask\n        N5([\"5 · What I'd pick&lt;br/&gt;by case\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "databases-q35": {
     "type": "trade-off",
@@ -3672,8 +3638,7 @@
         "label": "sql or nosql",
         "target": "model-answers/12-DATABASES/30-sql-or-nosql"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Frame the axis&lt;br/&gt;the same table, two&lt;br/&gt;layouts\"]):::step\n        N2(\"2 · Where row store&lt;br/&gt;wins&lt;br/&gt;whole rows, by key\"):::ask\n        N3(\"3 · Where column store&lt;br/&gt;wins&lt;br/&gt;few columns, many rows\"):::ask\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4(\"4 · The deciding&lt;br/&gt;question&lt;br/&gt;the shape of reads and&lt;br/&gt;writes\"):::ask\n        N5([\"5 · What I'd pick&lt;br/&gt;both, joined by a&lt;br/&gt;pipeline\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "databases-q36": {
     "type": "trade-off",
@@ -3775,8 +3740,7 @@
         "label": "connection pool",
         "target": "model-answers/12-DATABASES/29-connection-pool"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Frame the axis&lt;br/&gt;who writes the cache,&lt;br/&gt;and when\"]):::step\n        N2(\"2 · Where cache-aside&lt;br/&gt;wins&lt;br/&gt;lazy, and survives a&lt;br/&gt;cache outage\"):::ask\n        N3(\"3 · Where the other two win&lt;br/&gt;warm reads, fast writes\"):::ask\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4(\"4 · The deciding&lt;br/&gt;question&lt;br/&gt;staleness, loss, read&lt;br/&gt;share\"):::ask\n        N5([\"5 · What I'd pick&lt;br/&gt;cache-aside, hardened\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "databases-q37": {
     "type": "concept",
@@ -3878,8 +3842,7 @@
         "label": "shard key multi tenant",
         "target": "model-answers/12-DATABASES/48-shard-key-multi-tenant"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Plain definition&lt;br/&gt;split inside, copy,&lt;br/&gt;split across\"]):::step\n        N2[\"2 · Mechanism&lt;br/&gt;what each one buys\"]:::calc\n        N3[\"3 · Where it breaks&lt;br/&gt;the cost of each\"]:::bad\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · How I'd use it&lt;br/&gt;from the symptom,&lt;br/&gt;cheapest first\"]:::step\n        N5([\"5 · Adjacent concept&lt;br/&gt;they compose\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "databases-q38": {
     "type": "diagnose",
@@ -3988,8 +3951,7 @@
         "label": "composite index",
         "target": "model-answers/12-DATABASES/19-composite-index"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Name it&lt;br/&gt;plan, data or waiting\"]):::step\n        N2(\"2 · Rule out the fakes&lt;br/&gt;is the query even&lt;br/&gt;running\"):::ask\n        N3(\"3 · Confirm with&lt;br/&gt;evidence&lt;br/&gt;the actual plan,&lt;br/&gt;estimated against actual\"):::ask\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Fix by experiment&lt;br/&gt;one change, then the&lt;br/&gt;plan again\"]:::step\n        N5(\"5 · Validate&lt;br/&gt;the plan and the&lt;br/&gt;percentiles\"):::ask\n        N6([\"6 · Productionise&lt;br/&gt;see the next flip early\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "databases-q39": {
     "type": "diagnose",
@@ -4098,8 +4060,7 @@
         "label": "partition replicate shard",
         "target": "model-answers/12-DATABASES/37-partition-replicate-shard"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Name it&lt;br/&gt;replication lag, read-&lt;br/&gt;your-writes\"]):::step\n        N2(\"2 · Rule out the fakes&lt;br/&gt;four other ways to see&lt;br/&gt;old data\"):::ask\n        N3(\"3 · Confirm with&lt;br/&gt;evidence&lt;br/&gt;where the read went, and&lt;br/&gt;the lag then\"):::ask\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Fix by experiment&lt;br/&gt;give the writer a&lt;br/&gt;consistent read\"]:::step\n        N5(\"5 · Validate&lt;br/&gt;write, then read, under&lt;br/&gt;load\"):::ask\n        N6([\"6 · Productionise&lt;br/&gt;staleness as a declared&lt;br/&gt;property\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "databases-q40": {
     "type": "design",
@@ -4204,8 +4165,7 @@
         "label": "Replication",
         "target": "11-dbms/Sql/05-Scaling/Replication"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Clarify&lt;br/&gt;engine, version and the&lt;br/&gt;value\"]):::ask\n        N2[\"2 · Constraints and&lt;br/&gt;numbers&lt;br/&gt;lock time and lag\"]:::calc\n        N3[\"3 · Baseline design&lt;br/&gt;expand, backfill,&lt;br/&gt;contract\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Deep-dive&lt;br/&gt;the batched backfill\"]:::step\n        N5[\"5 · Failure modes&lt;br/&gt;the lock queue and the&lt;br/&gt;long transaction\"]:::bad\n        N6([\"6 · Evolve&lt;br/&gt;make it the only way to&lt;br/&gt;migrate\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "databases-q41": {
     "type": "diagnose",
@@ -4314,8 +4274,7 @@
         "label": "partition replicate shard",
         "target": "model-answers/12-DATABASES/37-partition-replicate-shard"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Name it&lt;br/&gt;three kinds of skew\"]):::step\n        N2(\"2 · Rule out the fakes&lt;br/&gt;is it skew at all\"):::ask\n        N3(\"3 · Confirm with&lt;br/&gt;evidence&lt;br/&gt;load by key\"):::ask\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Fix by experiment&lt;br/&gt;move it, split it, or&lt;br/&gt;absorb it\"]:::step\n        N5(\"5 · Validate&lt;br/&gt;per-shard load, and what&lt;br/&gt;it cost\"):::ask\n        N6([\"6 · Productionise&lt;br/&gt;skew visible, moves&lt;br/&gt;routine\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "databases-q42": {
     "type": "diagnose",
@@ -4424,8 +4383,7 @@
         "label": "connection pool",
         "target": "model-answers/12-DATABASES/29-connection-pool"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Name it&lt;br/&gt;too many asked for, or&lt;br/&gt;held too long\"]):::step\n        N2(\"2 · Rule out the fakes&lt;br/&gt;add up the fleet\"):::ask\n        N3(\"3 · Confirm with&lt;br/&gt;evidence&lt;br/&gt;what the sessions are&lt;br/&gt;doing\"):::ask\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Fix by experiment&lt;br/&gt;shorten the hold, then&lt;br/&gt;cap the total\"]:::step\n        N5(\"5 · Validate&lt;br/&gt;at peak, with the fleet&lt;br/&gt;scaled out\"):::ask\n        N6([\"6 · Productionise&lt;br/&gt;budgets, timeouts, early&lt;br/&gt;alerts\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "databases-q43": {
     "type": "diagnose",
@@ -4534,8 +4492,7 @@
         "label": "optimistic or pessimistic locking",
         "target": "model-answers/12-DATABASES/34-optimistic-or-pessimistic-locking"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Name it&lt;br/&gt;what a release can&lt;br/&gt;change\"]):::step\n        N2(\"2 · Rule out the fakes&lt;br/&gt;which lock error is it\"):::ask\n        N3(\"3 · Confirm with&lt;br/&gt;evidence&lt;br/&gt;the deadlock report&lt;br/&gt;against the diff\"):::ask\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Fix by experiment&lt;br/&gt;the cause the report&lt;br/&gt;shows\"]:::step\n        N5(\"5 · Validate&lt;br/&gt;reproduce, then compare&lt;br/&gt;rates\"):::ask\n        N6([\"6 · Productionise&lt;br/&gt;a documented order and a&lt;br/&gt;watched rate\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "databases-q44": {
     "type": "diagnose",
@@ -4644,8 +4601,7 @@
         "label": "delete 200 million rows",
         "target": "model-answers/12-DATABASES/45-delete-200-million-rows"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Name it&lt;br/&gt;dead rows and reusable&lt;br/&gt;space\"]):::step\n        N2(\"2 · Rule out the fakes&lt;br/&gt;is it really bloat\"):::ask\n        N3(\"3 · Confirm with&lt;br/&gt;evidence&lt;br/&gt;dead rows, last cleanup,&lt;br/&gt;oldest snapshot\"):::ask\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Fix by experiment&lt;br/&gt;unblock, clean, then&lt;br/&gt;shrink\"]:::step\n        N5(\"5 · Validate&lt;br/&gt;dead rows down, size&lt;br/&gt;flat\"):::ask\n        N6([\"6 · Productionise&lt;br/&gt;cleanup that can't fall&lt;br/&gt;behind unseen\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "databases-q45": {
     "type": "design",
@@ -4754,8 +4710,7 @@
         "label": "table keeps growing",
         "target": "model-answers/12-DATABASES/44-table-keeps-growing"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Clarify&lt;br/&gt;share, partitioning,&lt;br/&gt;recurrence, references\"]):::ask\n        N2[\"2 · Constraints and&lt;br/&gt;numbers&lt;br/&gt;what one statement would&lt;br/&gt;do\"]:::calc\n        N3[\"3 · Baseline design&lt;br/&gt;three shapes\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Deep-dive&lt;br/&gt;the batched delete\"]:::step\n        N5[\"5 · Failure modes&lt;br/&gt;what the delete sets off\"]:::bad\n        N6([\"6 · Evolve&lt;br/&gt;retention by design\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "databases-q46": {
     "type": "concept",
@@ -4853,8 +4808,7 @@
         "label": "write ahead log",
         "target": "model-answers/12-DATABASES/25-write-ahead-log"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Plain definition&lt;br/&gt;two numbers on a&lt;br/&gt;timeline\"]):::step\n        N2[\"2 · Mechanism&lt;br/&gt;what each backup method&lt;br/&gt;gives\"]:::calc\n        N3[\"3 · Where it breaks&lt;br/&gt;the three false comforts\"]:::bad\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · How I'd use it&lt;br/&gt;a restore on a schedule,&lt;br/&gt;with a stopwatch\"]:::step\n        N5([\"5 · Adjacent concept&lt;br/&gt;availability is not&lt;br/&gt;recoverability\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "databases-q47": {
     "type": "concept",
@@ -4956,8 +4910,7 @@
         "label": "read your writes",
         "target": "model-answers/12-DATABASES/39-read-your-writes"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Plain definition&lt;br/&gt;a choice during a&lt;br/&gt;partition\"]):::step\n        N2[\"2 · Mechanism&lt;br/&gt;PACELC adds the normal&lt;br/&gt;case\"]:::calc\n        N3[\"3 · Where it breaks&lt;br/&gt;real systems, with their&lt;br/&gt;settings\"]:::bad\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · How I'd use it&lt;br/&gt;decide per data type\"]:::step\n        N5([\"5 · Adjacent concept&lt;br/&gt;the consistency spectrum\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "databases-q48": {
     "type": "design",
@@ -5066,8 +5019,7 @@
         "label": "Design Scenarios",
         "target": "11-dbms/Sql/07-Practice/Design-Scenarios"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Clarify&lt;br/&gt;do we need shards, and&lt;br/&gt;what are the queries\"]):::ask\n        N2[\"2 · Constraints and&lt;br/&gt;numbers&lt;br/&gt;three tests for a key\"]:::calc\n        N3[\"3 · Baseline design&lt;br/&gt;tenant id on every table\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Deep-dive&lt;br/&gt;skew, and the directory&lt;br/&gt;that absorbs it\"]:::step\n        N5[\"5 · Failure modes&lt;br/&gt;what sharding takes away\"]:::bad\n        N6([\"6 · Evolve&lt;br/&gt;rebalance by moving&lt;br/&gt;tenants\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "databases-q49": {
     "type": "design",
@@ -5176,8 +5128,7 @@
         "label": "Design Scenarios",
         "target": "11-dbms/Sql/07-Practice/Design-Scenarios"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Clarify&lt;br/&gt;the dual-write problem\"]):::ask\n        N2[\"2 · Constraints and&lt;br/&gt;numbers&lt;br/&gt;which guarantee I need\"]:::calc\n        N3[\"3 · Baseline design&lt;br/&gt;the outbox row in the&lt;br/&gt;same transaction\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Deep-dive&lt;br/&gt;atomic write, duplicate&lt;br/&gt;delivery, one effect\"]:::step\n        N5[\"5 · Failure modes&lt;br/&gt;where each crash lands\"]:::bad\n        N6([\"6 · Evolve&lt;br/&gt;sagas for multi-service&lt;br/&gt;flows\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "databases-q50": {
     "type": "concept",
@@ -5279,8 +5230,7 @@
         "label": "order and event outbox",
         "target": "model-answers/12-DATABASES/49-order-and-event-outbox"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Plain definition&lt;br/&gt;committed changes as a&lt;br/&gt;stream\"]):::step\n        N2[\"2 · Mechanism&lt;br/&gt;read the log, snapshot&lt;br/&gt;first\"]:::calc\n        N3[\"3 · Where it breaks&lt;br/&gt;duplicates, slots,&lt;br/&gt;schemas\"]:::bad\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · How I'd use it&lt;br/&gt;the jobs it's right for\"]:::step\n        N5([\"5 · Adjacent concept&lt;br/&gt;outbox and event&lt;br/&gt;sourcing\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "databases-q51": {
     "type": "concept",
@@ -5382,8 +5332,7 @@
         "label": "nosql data models",
         "target": "model-answers/12-DATABASES/32-nosql-data-models"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Plain definition&lt;br/&gt;three numbers per key\"]):::step\n        N2[\"2 · Mechanism&lt;br/&gt;why R + W &gt; N overlaps\"]:::calc\n        N3[\"3 · Where it breaks&lt;br/&gt;what each setting&lt;br/&gt;tolerates\"]:::bad\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · How I'd use it&lt;br/&gt;tune per operation, keep&lt;br/&gt;repair running\"]:::step\n        N5([\"5 · Adjacent concept&lt;br/&gt;quorums against&lt;br/&gt;consensus\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "databases-q52": {
     "type": "design",
@@ -5492,8 +5441,7 @@
         "label": "hot shard",
         "target": "model-answers/12-DATABASES/41-hot-shard"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Clarify&lt;br/&gt;the access patterns,&lt;br/&gt;before any table\"]):::ask\n        N2[\"2 · Constraints and&lt;br/&gt;numbers&lt;br/&gt;what the store allows\"]:::calc\n        N3[\"3 · Baseline design&lt;br/&gt;one table per query\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Deep-dive&lt;br/&gt;buckets, single-table&lt;br/&gt;design, indexes\"]:::step\n        N5[\"5 · Failure modes&lt;br/&gt;hot, unbounded,&lt;br/&gt;unplanned\"]:::bad\n        N6([\"6 · Evolve&lt;br/&gt;keeping the copies in&lt;br/&gt;step\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "databases-q53": {
     "type": "trade-off",
@@ -5595,8 +5543,7 @@
         "label": "shard key multi tenant",
         "target": "model-answers/12-DATABASES/48-shard-key-multi-tenant"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Frame the axis&lt;br/&gt;isolation against&lt;br/&gt;density\"]):::step\n        N2(\"2 · Where shared&lt;br/&gt;tables win&lt;br/&gt;many small tenants,&lt;br/&gt;enforced isolation\"):::ask\n        N3(\"3 · Where separation wins&lt;br/&gt;hard isolation\"):::ask\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4(\"4 · The deciding&lt;br/&gt;question&lt;br/&gt;count, skew, compliance\"):::ask\n        N5([\"5 · What I'd pick&lt;br/&gt;hybrid, behind a tenant&lt;br/&gt;directory\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "databases-q54": {
     "type": "trade-off",
@@ -5698,8 +5645,7 @@
         "label": "sql or nosql",
         "target": "model-answers/12-DATABASES/30-sql-or-nosql"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Frame the axis&lt;br/&gt;one system or a&lt;br/&gt;specialised one\"]):::step\n        N2(\"2 · Where pgvector&lt;br/&gt;wins&lt;br/&gt;vectors beside their&lt;br/&gt;rows\"):::ask\n        N3(\"3 · Where a dedicated&lt;br/&gt;store wins&lt;br/&gt;scale and search&lt;br/&gt;features\"):::ask\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4(\"4 · The deciding&lt;br/&gt;question&lt;br/&gt;size, filters,&lt;br/&gt;freshness, ownership\"):::ask\n        N5([\"5 · What I'd pick&lt;br/&gt;start in Postgres, move&lt;br/&gt;on evidence\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "databases-q55": {
     "type": "design",
@@ -5801,8 +5747,7 @@
         "label": "evaluate an agent",
         "target": "model-answers/06-AGENTIC-AI/20-evaluate-an-agent"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Clarify&lt;br/&gt;users, questions, data&lt;br/&gt;and its owners\"]):::ask\n        N2[\"2 · Constraints and&lt;br/&gt;numbers&lt;br/&gt;warehouse cost and&lt;br/&gt;latency\"]:::calc\n        N3[\"3 · Baseline design&lt;br/&gt;the semantic layer first\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Deep-dive&lt;br/&gt;ambiguity and&lt;br/&gt;verification\"]:::step\n        N5[\"5 · Failure modes&lt;br/&gt;plausible wrong answers\"]:::bad\n        N6([\"6 · Evolve&lt;br/&gt;grow the semantic layer&lt;br/&gt;from questions\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "databases-q56": {
     "type": "story",
@@ -5908,8 +5853,7 @@
         "target": "model-answers/12-DATABASES/38-query-suddenly-slow"
       }
     ],
-    "warning": "The story bank (<span class=\"vault-ref\" title=\"16-PROJECT-STORIES\">PROJECT-STORIES</span> S4) records four facts: the cv-parser service was repeatedly OOM-killed in production; the cause was algorithmic, not a leak; it was a Cartesian product in the matching path; the fix was deduplication. Everything else here is a <code>&lt;fill: …&gt;</code> slot: how you found it, where the product was formed, and every number. Don&#39;t say one you didn&#39;t measure.",
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · The decision it&lt;br/&gt;served&lt;br/&gt;more memory, or the&lt;br/&gt;cause\"]):::step\n        N2[\"2 · The constraint&lt;br/&gt;production only\"]:::calc\n        N3[\"3 · Options weighed&lt;br/&gt;limit, stream, or fix\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · What I built&lt;br/&gt;find the multiplication,&lt;br/&gt;remove it\"]:::step\n        N5[\"5 · What broke&lt;br/&gt;the wrong turn, and the&lt;br/&gt;guard\"]:::step\n        N6([\"6 · The number&lt;br/&gt;before and after\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    "warning": "The story bank (<span class=\"vault-ref\" title=\"16-PROJECT-STORIES\">PROJECT-STORIES</span> S4) records four facts: the cv-parser service was repeatedly OOM-killed in production; the cause was algorithmic, not a leak; it was a Cartesian product in the matching path; the fix was deduplication. Everything else here is a <code>&lt;fill: …&gt;</code> slot: how you found it, where the product was formed, and every number. Don&#39;t say one you didn&#39;t measure."
   },
   "databases-q57": {
     "type": "concept",
@@ -6011,7 +5955,6 @@
         "label": "reading explain",
         "target": "model-answers/12-DATABASES/21-reading-explain"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Plain definition&lt;br/&gt;element → rows that&lt;br/&gt;contain it\"]):::step\n        N2[\"2 · Mechanism&lt;br/&gt;posting lists, bitmap,&lt;br/&gt;recheck\"]:::calc\n        N3[\"3 · Where it breaks&lt;br/&gt;wrong operator, pending&lt;br/&gt;list, write cost\"]:::bad\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · How I'd use it&lt;br/&gt;metadata, keywords,&lt;br/&gt;fuzzy lookup\"]:::step\n        N5([\"5 · Adjacent concept&lt;br/&gt;GiST, BRIN, and&lt;br/&gt;HNSW is not GIN\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   }
 }

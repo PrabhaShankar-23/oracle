@@ -122,8 +122,7 @@
         "label": "Model Comparison Significance — McNemar, Paired t test, 5x2 CV",
         "target": "01-ML/11-Model Selection, Validation & Tuning/08-Model Comparison Significance — McNemar, Paired t-test, 5x2 CV"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Name it&lt;br/&gt;a generalisation gap,&lt;br/&gt;hypothesis: high…\"]):::step\n        N2(\"2 · Rule out the fakes&lt;br/&gt;audit the split before&lt;br/&gt;the model\"):::ask\n        N3(\"3 · Confirm with&lt;br/&gt;evidence&lt;br/&gt;curves, data and the&lt;br/&gt;right metric\"):::ask\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Experiment, one&lt;br/&gt;change at a time&lt;br/&gt;cheapest first\"]:::step\n        N5(\"5 · Interpret the&lt;br/&gt;result&lt;br/&gt;same symptom, different&lt;br/&gt;root causes\"):::ask\n        N6([\"6 · Validate once,&lt;br/&gt;then monitor&lt;br/&gt;keep the test set honest\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "ml-dl-q2": {
     "type": "diagnose",
@@ -238,8 +237,7 @@
         "label": "Feature Stores — Feast, Tecton",
         "target": "01-ML/15-System & Architecture/03-Feature Stores — Feast, Tecton"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Frame the gap&lt;br/&gt;an optimistic offline&lt;br/&gt;number, not a broken…\"]):::step\n        N2[\"2 · Leakage first&lt;br/&gt;four families, checked&lt;br/&gt;in order\"]:::step\n        N3[\"3 · Then train–serve&lt;br/&gt;skew&lt;br/&gt;two implementations of&lt;br/&gt;one feature\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Drift last&lt;br/&gt;detectable without&lt;br/&gt;labels\"]:::step\n        N5[\"5 · Prove it by replay&lt;br/&gt;row-level comparison\"]:::step\n        N6([\"6 · Make it structural&lt;br/&gt;so the next model can't&lt;br/&gt;do this\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "ml-dl-q3": {
     "type": "concept",
@@ -341,8 +339,7 @@
         "label": "No Free Lunch Theorem",
         "target": "01-ML/01-Foundations/07-No Free Lunch Theorem"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Decompose into&lt;br/&gt;three terms&lt;br/&gt;bias², variance, noise\"]):::calc\n        N2[\"2 · The classical&lt;br/&gt;U-curve&lt;br/&gt;capacity trades bias for&lt;br/&gt;variance\"]:::calc\n        N3[\"3 · Where it misleads&lt;br/&gt;double descent, and the&lt;br/&gt;wrong loss\"]:::bad\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · What survives&lt;br/&gt;the diagnostic use\"]:::step\n        N5([\"5 · Fix the dominant&lt;br/&gt;term&lt;br/&gt;each lever hits one term\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "ml-dl-q4": {
     "type": "design",
@@ -447,8 +444,7 @@
         "label": "Train Validation Test Splits",
         "target": "01-ML/02-Data Handling & EDA/06-Train-Validation-Test Splits"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Name the two leaks&lt;br/&gt;entity and time\"]):::step\n        N2[\"2 · Split by time&lt;br/&gt;first&lt;br/&gt;past trains, future&lt;br/&gt;tests\"]:::step\n        N3[\"3 · Keep users&lt;br/&gt;disjoint&lt;br/&gt;decide it from the&lt;br/&gt;production case\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Respect horizon&lt;br/&gt;and label delay&lt;br/&gt;no peeking, no censored&lt;br/&gt;rows\"]:::step\n        N5[\"5 · Walk forward and&lt;br/&gt;slice&lt;br/&gt;many cutoffs, per-period&lt;br/&gt;metrics\"]:::step\n        N6([\"6 · Mirror production&lt;br/&gt;the evaluation is the&lt;br/&gt;spec\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "ml-dl-q5": {
     "type": "diagnose",
@@ -546,8 +542,7 @@
         "label": "Model Comparison Significance — McNemar, Paired t test, 5x2 CV",
         "target": "01-ML/11-Model Selection, Validation & Tuning/08-Model Comparison Significance — McNemar, Paired t-test, 5x2 CV"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Name the bias&lt;br/&gt;selection and estimation&lt;br/&gt;used the same data\"]):::step\n        N2(\"2 · Why selection&lt;br/&gt;inflates&lt;br/&gt;the winner's curse\"):::ask\n        N3[\"3 · How big it gets&lt;br/&gt;scales with search&lt;br/&gt;intensity\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Fix: nested CV or&lt;br/&gt;an untouched holdout&lt;br/&gt;pick by data budget\"]:::step\n        N5([\"5 · Compare models&lt;br/&gt;honestly&lt;br/&gt;noise-level differences&lt;br/&gt;are ties\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "ml-dl-q6": {
     "type": "design",
@@ -662,8 +657,7 @@
         "label": "Online vs Batch vs Streaming Inference",
         "target": "01-ML/15-System & Architecture/04-Online vs Batch vs Streaming Inference"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Pin the decision&lt;br/&gt;no action, no project\"]):::step\n        N2[\"2 · Define the label&lt;br/&gt;and horizon&lt;br/&gt;'churn by when, meaning&lt;br/&gt;what?'\"]:::step\n        N3[\"3 · Choose the unit&lt;br/&gt;what gets a score, how&lt;br/&gt;often\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Price the errors&lt;br/&gt;the cost matrix picks&lt;br/&gt;the metric\"]:::step\n        N5[\"5 · Beat a baseline&lt;br/&gt;set the bar before&lt;br/&gt;modelling\"]:::step\n        N6([\"6 · Decide: ML or not&lt;br/&gt;concrete conditions\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "ml-dl-q7": {
     "type": "diagnose",
@@ -772,8 +766,7 @@
         "label": "Cost of Error Analysis",
         "target": "01-ML/15-System & Architecture/05-Cost-of-Error Analysis"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Both are right&lt;br/&gt;different questions,&lt;br/&gt;different answers\"]):::step\n        N2(\"2 · Check prevalence&lt;br/&gt;ROC flatters rare&lt;br/&gt;positives\"):::ask\n        N3(\"3 · Look where the&lt;br/&gt;business operates&lt;br/&gt;precision at the budget\"):::ask\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4(\"4 · Check calibration&lt;br/&gt;ranking isn't&lt;br/&gt;probability\"):::ask\n        N5[\"5 · Set the threshold&lt;br/&gt;from cost&lt;br/&gt;never default to 0.5\"]:::bad\n        N6([\"6 · Agree the metric&lt;br/&gt;up front&lt;br/&gt;prevent the next&lt;br/&gt;mismatch\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "ml-dl-q8": {
     "type": "diagnose",
@@ -882,8 +875,7 @@
         "label": "Imbalanced Data — Class Weights, SMOTE ADASYN, Undersampling, Cost Sensitive Learning",
         "target": "01-ML/11-Model Selection, Validation & Tuning/07-Imbalanced Data — Class Weights, SMOTE-ADASYN, Undersampling, Cost-Sensitive Learning"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Ranking ≠&lt;br/&gt;calibration&lt;br/&gt;two different properties\"]):::step\n        N2(\"2 · Why boosted scores&lt;br/&gt;lie&lt;br/&gt;training choices distort&lt;br/&gt;them\"):::ask\n        N3(\"3 · Diagnose with a&lt;br/&gt;reliability curve&lt;br/&gt;AUC can't see it\"):::ask\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Calibrate on held-&lt;br/&gt;out data&lt;br/&gt;Platt or isotonic\"]:::step\n        N5[\"5 · Correct for&lt;br/&gt;resampling&lt;br/&gt;restore the true prior\"]:::step\n        N6([\"6 · Monitor&lt;br/&gt;calibration drift&lt;br/&gt;it decays with the&lt;br/&gt;population\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "ml-dl-q9": {
     "type": "design",
@@ -992,8 +984,7 @@
         "label": "Cross Validation — K Fold, Stratified, LOO LPO, Group K Fold",
         "target": "01-ML/11-Model Selection, Validation & Tuning/01-Cross-Validation — K-Fold, Stratified, LOO-LPO, Group K-Fold"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Stratify every&lt;br/&gt;split&lt;br/&gt;protect the positives\"]):::step\n        N2[\"2 · Weight before you&lt;br/&gt;resample&lt;br/&gt;the cheapest honest&lt;br/&gt;lever\"]:::step\n        N3[\"3 · Resample inside&lt;br/&gt;the training fold only&lt;br/&gt;never before the split\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Measure with PR&lt;br/&gt;metrics at the budget&lt;br/&gt;not accuracy, not ROC\"]:::calc\n        N5[\"5 · Report the noise&lt;br/&gt;intervals, not points\"]:::step\n        N6([\"6 · Deliver a ranked&lt;br/&gt;list&lt;br/&gt;the real product\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "ml-dl-q10": {
     "type": "trade-off",
@@ -1102,8 +1093,7 @@
         "label": "Boosting — AdaBoost & Gradient Boosting",
         "target": "01-ML/09-Ensemble Methods/04-Boosting — AdaBoost & Gradient Boosting"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Frame the axis&lt;br/&gt;variance reduction vs&lt;br/&gt;bias reduction\"]):::step\n        N2(\"2 · Where Random&lt;br/&gt;Forest wins&lt;br/&gt;robust, cheap, honest\"):::ask\n        N3(\"3 · Where boosting&lt;br/&gt;wins&lt;br/&gt;the ceiling, and the&lt;br/&gt;features\"):::ask\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · The failure&lt;br/&gt;asymmetry&lt;br/&gt;mediocrity vs&lt;br/&gt;overfitting\"]:::bad\n        N5[\"5 · How I actually&lt;br/&gt;decide&lt;br/&gt;let the gaps talk\"]:::step\n        N6([\"6 · What I'd pick here&lt;br/&gt;usually boosting, with&lt;br/&gt;RF as the bar\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "ml-dl-q11": {
     "type": "concept",
@@ -1209,8 +1199,7 @@
         "label": "Bias Variance Tradeoff",
         "target": "01-ML/01-Foundations/05-Bias-Variance Tradeoff"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Bagging averages&lt;br/&gt;errors&lt;br/&gt;and variance is the&lt;br/&gt;averageable part\"]):::step\n        N2(\"2 · Decorrelation is&lt;br/&gt;the real lever&lt;br/&gt;why Random Forest&lt;br/&gt;samples features\"):::ask\n        N3[\"3 · Boosting fits&lt;br/&gt;what's left&lt;br/&gt;each round corrects the&lt;br/&gt;ensemble\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Gradient descent&lt;br/&gt;in function space&lt;br/&gt;the senior sentence\"]:::step\n        N5([\"5 · Consequences for&lt;br/&gt;tree depth and tuning&lt;br/&gt;the mechanism predicts&lt;br/&gt;the settings\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "ml-dl-q12": {
     "type": "trade-off",
@@ -1319,8 +1308,7 @@
         "label": "Fairness — Demographic Parity, Equalized Odds, Equal Opportunity",
         "target": "01-ML/12-Interpretability & Responsible ML/06-Fairness — Demographic Parity, Equalized Odds, Equal Opportunity"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · SHAP: fair credit&lt;br/&gt;with guarantees&lt;br/&gt;Shapley values\"]):::step\n        N2[\"2 · LIME: a local&lt;br/&gt;surrogate&lt;br/&gt;fit a simple model&lt;br/&gt;nearby\"]:::step\n        N3(\"3 · Where each wins&lt;br/&gt;pick by model and need\"):::ask\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · The shared&lt;br/&gt;weakness: correlated…&lt;br/&gt;off-manifold samples\"]:::step\n        N5[\"5 · What neither can&lt;br/&gt;tell you&lt;br/&gt;causality, and whether&lt;br/&gt;the reason is acceptable\"]:::step\n        N6([\"6 · How I use them in&lt;br/&gt;production&lt;br/&gt;debugging and reason&lt;br/&gt;codes, with review\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "ml-dl-q13": {
     "type": "design",
@@ -1429,8 +1417,7 @@
         "label": "ColumnTransformer & sklearn Pipelines",
         "target": "01-ML/03-Feature-engineering/03-ColumnTransformer & sklearn Pipelines"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Name the enemy:&lt;br/&gt;skew&lt;br/&gt;two code paths, one&lt;br/&gt;feature name\"]):::step\n        N2[\"2 · One definition,&lt;br/&gt;two materialisations&lt;br/&gt;the feature-store&lt;br/&gt;pattern\"]:::step\n        N3[\"3 · Point-in-time&lt;br/&gt;correctness&lt;br/&gt;features as they were at&lt;br/&gt;the event\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Ship preprocessing&lt;br/&gt;with the model&lt;br/&gt;no reimplementation\"]:::step\n        N5[\"5 · Version together,&lt;br/&gt;roll back together&lt;br/&gt;atomic releases\"]:::step\n        N6([\"6 · Detect it anyway&lt;br/&gt;log, replay, compare\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "ml-dl-q14": {
     "type": "diagnose",
@@ -1542,8 +1529,7 @@
         "label": "Data Quality & Contracts",
         "target": "01-ML/02-Data Handling & EDA/04-Data Quality & Contracts"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Is it real?&lt;br/&gt;labels, definitions,&lt;br/&gt;population\"]):::ask\n        N2(\"2 · Rule out the&lt;br/&gt;impostors&lt;br/&gt;breaks look like drift\"):::ask\n        N3[\"3 · Classify the drift&lt;br/&gt;covariate, label,&lt;br/&gt;concept\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Localise it&lt;br/&gt;slice before you act\"]:::step\n        N5[\"5 · Decide the&lt;br/&gt;response&lt;br/&gt;match the fix to the&lt;br/&gt;cause\"]:::step\n        N6[\"6 · Retrain through a&lt;br/&gt;gate&lt;br/&gt;automation without&lt;br/&gt;evaluation ships…\"]:::step\n        N4 --&gt; N5 --&gt; N6\n    end\n    subgraph R2[\" \"]\n        direction LR\n        N7([\"7 · Run it as a loop&lt;br/&gt;SLOs for the ML system\"]):::ok\n    end\n    R0 --&gt; R1\n    R1 --&gt; R2\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n    style R2 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "ml-dl-q15": {
     "type": "diagnose",
@@ -1652,8 +1638,7 @@
         "label": "Train Validation Test Splits",
         "target": "01-ML/02-Data Handling & EDA/06-Train-Validation-Test Splits"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Suspect the label&lt;br/&gt;in the feature&lt;br/&gt;the encoding contains&lt;br/&gt;the target\"]):::step\n        N2(\"2 · Why high&lt;br/&gt;cardinality makes it…&lt;br/&gt;rare levels memorise&lt;br/&gt;rows\"):::ask\n        N3[\"3 · Test it honestly&lt;br/&gt;recompute and re-score\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Encode safely&lt;br/&gt;out-of-fold, inside the&lt;br/&gt;fold\"]:::step\n        N5[\"5 · Handle rare and&lt;br/&gt;unseen levels&lt;br/&gt;smoothing and a fallback\"]:::step\n        N6([\"6 · Compare the leak-&lt;br/&gt;free alternatives&lt;br/&gt;no target, no leak\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "ml-dl-q16": {
     "type": "diagnose",
@@ -1762,8 +1747,7 @@
         "label": "Train Serve Skew",
         "target": "01-ML/15-System & Architecture/02-Train-Serve Skew"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Offline data is&lt;br/&gt;biased by the old…&lt;br/&gt;you can only grade what&lt;br/&gt;was shown\"]):::step\n        N2[\"2 · Position bias&lt;br/&gt;clicks measure rank, not&lt;br/&gt;just relevance\"]:::step\n        N3[\"3 · Diversity collapse&lt;br/&gt;per-list relevance&lt;br/&gt;misses the session\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4(\"4 · Rule out the&lt;br/&gt;boring causes&lt;br/&gt;before blaming bias\"):::ask\n        N5[\"5 · Let the A/B decide&lt;br/&gt;offline gates, online&lt;br/&gt;decides\"]:::step\n        N6([\"6 · Fix the evaluation&lt;br/&gt;loop&lt;br/&gt;make offline trustworthy\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "ml-dl-q17": {
     "type": "concept",
@@ -1872,8 +1856,7 @@
         "label": "Optimizer Family",
         "target": "02-DL/05-Training Mechanics that make transformers work/08-Optimizer Family"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Chain rule over a&lt;br/&gt;graph&lt;br/&gt;composition of simple&lt;br/&gt;local derivatives\"]):::step\n        N2[\"2 · Forward pass&lt;br/&gt;caches&lt;br/&gt;keep what the backward&lt;br/&gt;pass will need\"]:::step\n        N3[\"3 · Backward pass&lt;br/&gt;reuses&lt;br/&gt;upstream gradient ×&lt;br/&gt;local derivative\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4(\"4 · Why it's cheap&lt;br/&gt;reverse-mode autodiff\"):::ask\n        N5[\"5 · What it isn't&lt;br/&gt;not a learning rule\"]:::step\n        N6([\"6 · The memory&lt;br/&gt;consequence&lt;br/&gt;activations dominate\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "ml-dl-q18": {
     "type": "diagnose",
@@ -1979,8 +1962,7 @@
         "label": "Batch Normalization",
         "target": "02-DL/05-Training Mechanics that make transformers work/05-Batch Normalization"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Name it: vanishing&lt;br/&gt;gradients&lt;br/&gt;top learns, bottom&lt;br/&gt;doesn't\"]):::step\n        N2[\"2 · The multiplicative&lt;br/&gt;mechanism&lt;br/&gt;a product of shrinking&lt;br/&gt;factors\"]:::calc\n        N3(\"3 · Confirm with per-&lt;br/&gt;layer gradient norms&lt;br/&gt;measure, don't guess\"):::ask\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Fix: activations,&lt;br/&gt;init, normalisation…&lt;br/&gt;in that order\"]:::step\n        N5([\"5 · Verify&lt;br/&gt;the gradient profile&lt;br/&gt;should flatten\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "ml-dl-q19": {
     "type": "concept",
@@ -2088,8 +2070,7 @@
         "label": "Logistic Regression",
         "target": "01-ML/08-Classification Models/01-Logistic Regression"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · The principled&lt;br/&gt;reason: maximum…&lt;br/&gt;CE is the NLL\"]):::step\n        N2[\"2 · The gradient&lt;br/&gt;mechanism&lt;br/&gt;σ' cancels in CE\"]:::calc\n        N3(\"3 · Where MSE stalls&lt;br/&gt;confidently wrong,&lt;br/&gt;barely corrected\"):::ask\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Landscape and&lt;br/&gt;penalties&lt;br/&gt;why CE optimises better\"]:::step\n        N5([\"5 · The practical&lt;br/&gt;corollary&lt;br/&gt;fused, stable losses\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "ml-dl-q20": {
     "type": "diagnose",
@@ -2191,8 +2172,7 @@
         "label": "Vanishing & Exploding Gradients",
         "target": "02-DL/01-Foundations/10-Vanishing & Exploding Gradients"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Symmetry never&lt;br/&gt;breaks&lt;br/&gt;identical neurons get&lt;br/&gt;identical updates\"]):::bad\n        N2[\"2 · The layer&lt;br/&gt;collapses to one…&lt;br/&gt;width is wasted\"]:::step\n        N3[\"3 · What init is&lt;br/&gt;really for&lt;br/&gt;preserving variance&lt;br/&gt;across depth\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Pick the scheme by&lt;br/&gt;activation&lt;br/&gt;Xavier vs He\"]:::step\n        N5([\"5 · Get&lt;br/&gt;reproducibility the…&lt;br/&gt;seeds, not constants\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "ml-dl-q21": {
     "type": "diagnose",
@@ -2294,8 +2274,7 @@
         "label": "Reproducibility in DL",
         "target": "02-DL/09-diagnostics & engineering Judgement/03-Reproducibility in DL"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · What train mode&lt;br/&gt;does&lt;br/&gt;drop and rescale\"]):::step\n        N2[\"2 · What eval mode&lt;br/&gt;must be&lt;br/&gt;the identity\"]:::step\n        N3[\"3 · What leaving it on&lt;br/&gt;does&lt;br/&gt;a random sub-network per&lt;br/&gt;call\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · The symptom and&lt;br/&gt;its twin&lt;br/&gt;BatchNorm in train mode\"]:::step\n        N5([\"5 · Fix and guard&lt;br/&gt;make the mode explicit\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "ml-dl-q22": {
     "type": "diagnose",
@@ -2404,8 +2383,7 @@
         "label": "Overfitting, Underfitting & Generalization",
         "target": "01-ML/01-Foundations/06-Overfitting, Underfitting & Generalization"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Gap vs no gap: two&lt;br/&gt;diseases&lt;br/&gt;the pattern picks the&lt;br/&gt;path\"]):::step\n        N2[\"2 · Open with the one-&lt;br/&gt;batch overfit test&lt;br/&gt;broken vs undertuned\"]:::step\n        N3[\"3 · Model A: variance&lt;br/&gt;path&lt;br/&gt;data first, regularise&lt;br/&gt;second\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Model B:&lt;br/&gt;optimisation or bug…&lt;br/&gt;learning rate first\"]:::step\n        N5[\"5 · Read the loss&lt;br/&gt;against baselines&lt;br/&gt;is 2.3 'nothing&lt;br/&gt;learned'?\"]:::step\n        N6([\"6 · Verify each fix&lt;br/&gt;one change, one&lt;br/&gt;measurement\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "ml-dl-q23": {
     "type": "concept",
@@ -2514,8 +2492,7 @@
         "label": "Vanishing & Exploding Gradients",
         "target": "02-DL/01-Foundations/10-Vanishing & Exploding Gradients"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Unroll in time:&lt;br/&gt;BPTT&lt;br/&gt;an RNN is a deep network&lt;br/&gt;in time\"]):::step\n        N2[\"2 · One matrix,&lt;br/&gt;multiplied T times&lt;br/&gt;the core argument\"]:::step\n        N3[\"3 · Vanish vs explode&lt;br/&gt;different symptoms,&lt;br/&gt;different difficulty\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · The patches:&lt;br/&gt;clipping, truncation&lt;br/&gt;symptom relief\"]:::step\n        N5[\"5 · Gated cells: an&lt;br/&gt;additive path&lt;br/&gt;LSTM and GRU\"]:::step\n        N6([\"6 · The second&lt;br/&gt;failure: sequential…&lt;br/&gt;why transformers won\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "ml-dl-q24": {
     "type": "trade-off",
@@ -2628,8 +2605,7 @@
         "label": "Build vs Buy vs Fine tune",
         "target": "01-ML/15-System & Architecture/06-Build vs Buy vs Fine-tune"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Frame it as a&lt;br/&gt;judgement call&lt;br/&gt;DL's cost must be earned\"]):::step\n        N2[\"2 · Tabular data&lt;br/&gt;boosted trees still win\"]:::step\n        N3[\"3 · Small data with&lt;br/&gt;strong structure&lt;br/&gt;encode the prior, don't&lt;br/&gt;learn it\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4(\"4 · Interpretability&lt;br/&gt;you must defend&lt;br/&gt;regulators and customers\"):::ask\n        N5[\"5 · Cost, latency and&lt;br/&gt;the edge&lt;br/&gt;the inference bill&lt;br/&gt;decides\"]:::bad\n        N6([\"6 · Say what you'd&lt;br/&gt;ship instead&lt;br/&gt;the strongest version\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "ml-dl-q25": {
     "type": "story",
@@ -2733,8 +2709,7 @@
         "target": "War-Stories"
       }
     ],
-    "warning": "This answer is built on <strong>S1 · VhAIre</strong> from <span class=\"vault-ref\" title=\"16-PROJECT-STORIES\">PROJECT-STORIES</span>. Situation, constraint and options come from the vault; every <code>&lt;fill&gt;</code> is a fact only you have. Don&#39;t invent a latency number or an outcome in the room. If you have a classical ML project that fits better, keep this spine and swap the content.",
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · The decision it&lt;br/&gt;served&lt;br/&gt;who acts on the output\"]):::step\n        N2[\"2 · The constraint&lt;br/&gt;that made it hard&lt;br/&gt;sub-second turns\"]:::calc\n        N3[\"3 · Options I weighed&lt;br/&gt;the highest-signal&lt;br/&gt;sentence\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · What I built&lt;br/&gt;around the model&lt;br/&gt;the actual work\"]:::step\n        N5[\"5 · What broke&lt;br/&gt;the scar\"]:::step\n        N6([\"6 · The number&lt;br/&gt;business outcome, not&lt;br/&gt;just latency\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    "warning": "This answer is built on <strong>S1 · VhAIre</strong> from <span class=\"vault-ref\" title=\"16-PROJECT-STORIES\">PROJECT-STORIES</span>. Situation, constraint and options come from the vault; every <code>&lt;fill&gt;</code> is a fact only you have. Don&#39;t invent a latency number or an outcome in the room. If you have a classical ML project that fits better, keep this spine and swap the content."
   },
   "ml-dl-q26": {
     "type": "concept",
@@ -2827,8 +2802,7 @@
         "label": "K Nearest Neighbors",
         "target": "01-ML/08-Classification Models/07-K-Nearest Neighbors"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Define by what&lt;br/&gt;grows&lt;br/&gt;parameters or the model&lt;br/&gt;itself\"]):::step\n        N2[\"2 · Instance-based vs&lt;br/&gt;model-based&lt;br/&gt;when the work happens\"]:::step\n        N3[\"3 · What it does to&lt;br/&gt;serving&lt;br/&gt;latency, memory,&lt;br/&gt;hardware\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · What it does to&lt;br/&gt;training and data&lt;br/&gt;updates and scale\"]:::step\n        N5([\"5 · Pick by the&lt;br/&gt;operational constraint&lt;br/&gt;not by elegance\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "ml-dl-q27": {
     "type": "design",
@@ -2925,8 +2899,7 @@
         "label": "Feature Stores — Feast, Tecton",
         "target": "01-ML/15-System & Architecture/03-Feature Stores — Feast, Tecton"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Separate size from&lt;br/&gt;recency&lt;br/&gt;two different problems\"]):::step\n        N2[\"2 · Size: out-of-core&lt;br/&gt;stream the data, not the&lt;br/&gt;model\"]:::step\n        N3[\"3 · Recency: retrain&lt;br/&gt;cadence&lt;br/&gt;the boring, correct&lt;br/&gt;default\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · What online&lt;br/&gt;learning breaks&lt;br/&gt;know the failure list\"]:::bad\n        N5([\"5 · Decouple feature&lt;br/&gt;freshness from weight…&lt;br/&gt;the senior answer\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "ml-dl-q28": {
     "type": "design",
@@ -3034,8 +3007,7 @@
         "label": "Sampling Strategies",
         "target": "01-ML/02-Data Handling & EDA/05-Sampling Strategies"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Frame EDA as&lt;br/&gt;decisions&lt;br/&gt;the output isn't charts\"]):::step\n        N2[\"2 · Sample and audit&lt;br/&gt;the schema&lt;br/&gt;make it fast first\"]:::step\n        N3[\"3 · Missingness,&lt;br/&gt;target and cardinality&lt;br/&gt;the structural facts\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Hunt leakage and&lt;br/&gt;traps&lt;br/&gt;the part that saves the&lt;br/&gt;project\"]:::bad\n        N5[\"5 · Automate the first&lt;br/&gt;pass&lt;br/&gt;then think\"]:::step\n        N6([\"6 · Deliver by end of&lt;br/&gt;day&lt;br/&gt;four artefacts\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "ml-dl-q29": {
     "type": "concept",
@@ -3138,8 +3110,7 @@
         "label": "ColumnTransformer & sklearn Pipelines",
         "target": "01-ML/03-Feature-engineering/03-ColumnTransformer & sklearn Pipelines"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · The rule: what the&lt;br/&gt;model computes with…&lt;br/&gt;magnitude or order\"]):::calc\n        N2(\"2 · Where it matters&lt;br/&gt;three families\"):::ask\n        N3(\"3 · Where it's a no-op&lt;br/&gt;trees and friends\"):::ask\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4(\"4 · Which scaler&lt;br/&gt;by the data's shape\"):::ask\n        N5([\"5 · Fit it inside the&lt;br/&gt;fold&lt;br/&gt;or it's leakage\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "ml-dl-q30": {
     "type": "concept",
@@ -3232,8 +3203,7 @@
         "label": "Train Serve Skew",
         "target": "01-ML/15-System & Architecture/02-Train-Serve Skew"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Guarantee 1:&lt;br/&gt;leakage-free CV&lt;br/&gt;transforms refit per&lt;br/&gt;fold\"]):::step\n        N2[\"2 · Guarantee 2: one&lt;br/&gt;artifact for serving&lt;br/&gt;no reimplementation\"]:::step\n        N3[\"3 · ColumnTransformer:&lt;br/&gt;declarative wiring&lt;br/&gt;columns by name\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Tune the whole&lt;br/&gt;function&lt;br/&gt;preprocessing is a&lt;br/&gt;hyperparameter\"]:::step\n        N5([\"5 · The pipeline as a&lt;br/&gt;contract&lt;br/&gt;schema in, prediction&lt;br/&gt;out\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "ml-dl-q31": {
     "type": "concept",
@@ -3337,8 +3307,7 @@
         "label": "Imputation — CCA, Mean Median, Mode, Random Sample, End of Distribution",
         "target": "01-ML/04-Missing Data & Outliers/02-Imputation — CCA, Mean-Median, Mode, Random Sample, End-of-Distribution"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Ask what&lt;br/&gt;missingness depends on&lt;br/&gt;the defining question\"]):::ask\n        N2[\"2 · MCAR: deletion is&lt;br/&gt;safe&lt;br/&gt;but wasteful\"]:::step\n        N3[\"3 · MAR: model-based&lt;br/&gt;imputation&lt;br/&gt;observed columns recover&lt;br/&gt;the value\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · MNAR: missingness&lt;br/&gt;is signal&lt;br/&gt;keep it, don't hide it\"]:::step\n        N5[\"5 · You can't prove it&lt;br/&gt;from data&lt;br/&gt;reason from the process\"]:::step\n        N6([\"6 · Ship it in the&lt;br/&gt;pipeline&lt;br/&gt;train-only fit, serving-&lt;br/&gt;safe\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "ml-dl-q32": {
     "type": "diagnose",
@@ -3442,8 +3411,7 @@
         "label": "Imputation — CCA, Mean Median, Mode, Random Sample, End of Distribution",
         "target": "01-ML/04-Missing Data & Outliers/02-Imputation — CCA, Mean-Median, Mode, Random Sample, End-of-Distribution"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · It's a skew&lt;br/&gt;question, not…&lt;br/&gt;find the cause\"]):::ask\n        N2[\"2 · Suspect&lt;br/&gt;availability timing&lt;br/&gt;the feature used the&lt;br/&gt;future\"]:::step\n        N3[\"3 · Rule out a&lt;br/&gt;pipeline break&lt;br/&gt;timing of the change\"]:::bad\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Fix point-in-time&lt;br/&gt;correctness&lt;br/&gt;rebuild the feature as-&lt;br/&gt;of prediction\"]:::step\n        N5[\"5 · Protect the model&lt;br/&gt;now&lt;br/&gt;graceful degradation\"]:::step\n        N6([\"6 · Monitor null rates&lt;br/&gt;catch the next one early\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "ml-dl-q33": {
     "type": "trade-off",
@@ -3547,8 +3515,7 @@
         "label": "Model Based Outliers — Isolation Forest, LOF, One Class SVM",
         "target": "01-ML/04-Missing Data & Outliers/05-Model-Based Outliers — Isolation Forest, LOF, One-Class SVM"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Classify by origin&lt;br/&gt;first&lt;br/&gt;three kinds of outlier\"]):::step\n        N2[\"2 · Errors: correct or&lt;br/&gt;remove&lt;br/&gt;fix the source too\"]:::step\n        N3[\"3 · Legitimate&lt;br/&gt;extremes: keep, cap or…&lt;br/&gt;depends on the model\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · The signal itself:&lt;br/&gt;never touch&lt;br/&gt;anomalies are the&lt;br/&gt;positives\"]:::step\n        N5[\"5 · Detection only&lt;br/&gt;flags&lt;br/&gt;methods and their&lt;br/&gt;assumptions\"]:::step\n        N6([\"6 · Make it a pipeline&lt;br/&gt;policy&lt;br/&gt;reproducible and logged\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "ml-dl-q34": {
     "type": "concept",
@@ -3645,8 +3612,7 @@
         "label": "PCA — Intuition, Math, Explained Variance & Limitations",
         "target": "01-ML/05-Dimensionality Reduction/03-PCA — Intuition, Math, Explained Variance & Limitations"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Distances&lt;br/&gt;concentrate&lt;br/&gt;near and far look the&lt;br/&gt;same\"]):::step\n        N2[\"2 · Data becomes&lt;br/&gt;sparse&lt;br/&gt;coverage needs&lt;br/&gt;exponentially more rows\"]:::step\n        N3[\"3 · Spurious&lt;br/&gt;correlations multiply&lt;br/&gt;chance looks like signal\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Who breaks first,&lt;br/&gt;who resists&lt;br/&gt;by mechanism\"]:::bad\n        N5([\"5 · The response&lt;br/&gt;ladder&lt;br/&gt;cheapest and most&lt;br/&gt;interpretable first\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "ml-dl-q35": {
     "type": "concept",
@@ -3750,8 +3716,7 @@
         "label": "t SNE vs UMAP",
         "target": "01-ML/05-Dimensionality Reduction/05-t-SNE vs UMAP"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · The objective&lt;br/&gt;maximum variance,&lt;br/&gt;minimum reconstruction…\"]):::step\n        N2[\"2 · The linear algebra&lt;br/&gt;eigenvectors or SVD\"]:::step\n        N3[\"3 · Three assumptions&lt;br/&gt;the ones people violate\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Where it silently&lt;br/&gt;fails&lt;br/&gt;no errors, just worse&lt;br/&gt;models\"]:::bad\n        N5[\"5 · Choosing k&lt;br/&gt;by purpose\"]:::step\n        N6([\"6 · The supervised&lt;br/&gt;alternative&lt;br/&gt;LDA\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "ml-dl-q36": {
     "type": "diagnose",
@@ -3851,8 +3816,7 @@
         "label": "Cluster Evaluation",
         "target": "01-ML/10-Unsupervised Learning/05-Cluster Evaluation"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · What t-SNE&lt;br/&gt;preserves&lt;br/&gt;local neighbourhoods&lt;br/&gt;only\"]):::step\n        N2[\"2 · What it distorts&lt;br/&gt;everything they reported\"]:::step\n        N3[\"3 · Use it as a&lt;br/&gt;picture, not a ruler&lt;br/&gt;hypothesis generation\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Cluster in the&lt;br/&gt;real space&lt;br/&gt;then visualise\"]:::step\n        N5(\"5 · Validate the&lt;br/&gt;segments&lt;br/&gt;three layers\"):::ask\n        N6([\"6 · Say it kindly&lt;br/&gt;the Mercator line\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "ml-dl-q37": {
     "type": "concept",
@@ -3952,8 +3916,7 @@
         "label": "Linear Regression — OLS Closed Form & Matrix Formulation",
         "target": "01-ML/06-Regression Models/01-Linear Regression — OLS Closed Form & Matrix Formulation"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Ask what the model&lt;br/&gt;is for&lt;br/&gt;prediction or&lt;br/&gt;explanation\"]):::ask\n        N2[\"2 · Linearity breaks&lt;br/&gt;predictions&lt;br/&gt;the model is wrong\"]:::bad\n        N3[\"3 · Independence&lt;br/&gt;breaks validation&lt;br/&gt;the silent one\"]:::bad\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Constant variance&lt;br/&gt;and normality break…&lt;br/&gt;not the fit\"]:::bad\n        N5[\"5 · Multicollinearity&lt;br/&gt;breaks interpretation&lt;br/&gt;predictions survive\"]:::bad\n        N6([\"6 · Diagnose with&lt;br/&gt;residuals&lt;br/&gt;four quick plots\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "ml-dl-q38": {
     "type": "trade-off",
@@ -4053,8 +4016,7 @@
         "label": "Feature Selection — Filter, Wrapper & Embedded",
         "target": "01-ML/05-Dimensionality Reduction/02-Feature Selection — Filter, Wrapper & Embedded"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Both trade bias&lt;br/&gt;for variance&lt;br/&gt;penalised least squares\"]):::step\n        N2[\"2 · Ridge: smooth&lt;br/&gt;shrinkage&lt;br/&gt;a round constraint\"]:::step\n        N3[\"3 · Lasso: exact zeros&lt;br/&gt;from corners&lt;br/&gt;a diamond constraint\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Lasso's weakness&lt;br/&gt;correlated groups\"]:::step\n        N5[\"5 · Elastic Net&lt;br/&gt;selection that survives&lt;br/&gt;correlation\"]:::step\n        N6([\"6 · Practicalities&lt;br/&gt;scale, tune, interpret&lt;br/&gt;carefully\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "ml-dl-q39": {
     "type": "concept",
@@ -4151,8 +4113,7 @@
         "label": "LR Schedules & the Loss Landscape",
         "target": "02-DL/05-Training Mechanics that make transformers work/09-LR Schedules & the Loss Landscape"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Three ways to&lt;br/&gt;estimate the gradient&lt;br/&gt;how much data per step\"]):::step\n        N2[\"2 · Problem 1: noisy&lt;br/&gt;direction&lt;br/&gt;momentum\"]:::step\n        N3[\"3 · Problem 2: one&lt;br/&gt;step size for all&lt;br/&gt;adaptive scaling\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Adam = both fixes&lt;br/&gt;plus bias correction\"]:::step\n        N5([\"5 · What still&lt;br/&gt;dominates: the…&lt;br/&gt;and its schedule\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "ml-dl-q40": {
     "type": "design",
@@ -4256,8 +4217,7 @@
         "label": "Quantile & Robust Regression",
         "target": "01-ML/06-Regression Models/07-Quantile & Robust Regression"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Two requirements&lt;br/&gt;in one sentence&lt;br/&gt;tail and asymmetry\"]):::step\n        N2[\"2 · Why MSE and MAE&lt;br/&gt;fail&lt;br/&gt;each misses at least one\"]:::bad\n        N3[\"3 · Huber for the tail&lt;br/&gt;robust with smooth&lt;br/&gt;gradients\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Quantile loss for&lt;br/&gt;the asymmetry&lt;br/&gt;cost in the objective\"]:::step\n        N5[\"5 · Log target as an&lt;br/&gt;alternative&lt;br/&gt;for the tail only\"]:::step\n        N6([\"6 · The loss is where&lt;br/&gt;business cost enters&lt;br/&gt;say it\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "ml-dl-q41": {
     "type": "concept",
@@ -4354,8 +4314,7 @@
         "label": "Cross Entropy — Binary & Categorical",
         "target": "01-ML/07-Loss Functions/03-Cross-Entropy — Binary & Categorical"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · What it models:&lt;br/&gt;linear log-odds&lt;br/&gt;not 'squashing'\"]):::step\n        N2[\"2 · How it's trained:&lt;br/&gt;maximum likelihood&lt;br/&gt;equals cross-entropy\"]:::step\n        N3(\"3 · Why it's first: it&lt;br/&gt;prices the problem&lt;br/&gt;the baseline that means&lt;br/&gt;something\"):::ask\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Operational&lt;br/&gt;virtues&lt;br/&gt;why it survives in&lt;br/&gt;production\"]:::step\n        N5([\"5 · Making it&lt;br/&gt;competitive&lt;br/&gt;features do the heavy&lt;br/&gt;lifting\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "ml-dl-q42": {
     "type": "trade-off",
@@ -4452,8 +4411,7 @@
         "label": "Naive Bayes",
         "target": "01-ML/08-Classification Models/08-Naive Bayes"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Decision tree&lt;br/&gt;readable, unstable\"]):::step\n        N2[\"2 · kNN&lt;br/&gt;no training, expensive&lt;br/&gt;queries\"]:::step\n        N3[\"3 · Naive Bayes&lt;br/&gt;fast, overconfident\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · The pattern:&lt;br/&gt;regime specialists&lt;br/&gt;match to the data\"]:::step\n        N5([\"5 · Where each still&lt;br/&gt;ships&lt;br/&gt;real uses\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "ml-dl-q43": {
     "type": "trade-off",
@@ -4546,8 +4504,7 @@
         "label": "Model Comparison Significance — McNemar, Paired t test, 5x2 CV",
         "target": "01-ML/11-Model Selection, Validation & Tuning/08-Model Comparison Significance — McNemar, Paired t-test, 5x2 CV"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · First, is the gain&lt;br/&gt;real?&lt;br/&gt;verify before debating\"]):::ask\n        N2[\"2 · The case for&lt;br/&gt;shipping&lt;br/&gt;when accuracy is money\"]:::step\n        N3[\"3 · The case against&lt;br/&gt;the operations bill\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Middle paths&lt;br/&gt;most of the gain, less&lt;br/&gt;cost\"]:::step\n        N5([\"5 · Decide in money&lt;br/&gt;the senior line\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "ml-dl-q44": {
     "type": "diagnose",
@@ -4651,8 +4608,7 @@
         "label": "XGBoost",
         "target": "01-ML/09-Ensemble Methods/05-XGBoost"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · What gain&lt;br/&gt;importance counts&lt;br/&gt;training-time usage\"]):::step\n        N2[\"2 · Its biases&lt;br/&gt;why it can mislead\"]:::step\n        N3[\"3 · Permutation&lt;br/&gt;importance&lt;br/&gt;what performance depends&lt;br/&gt;on\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · SHAP&lt;br/&gt;consistent per-&lt;br/&gt;prediction credit\"]:::step\n        N5[\"5 · None is causal&lt;br/&gt;the sentence to say\"]:::step\n        N6([\"6 · Use disagreements&lt;br/&gt;as a diagnostic&lt;br/&gt;investigate, don't&lt;br/&gt;average\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "ml-dl-q45": {
     "type": "concept",
@@ -4756,8 +4712,7 @@
         "label": "Cluster Evaluation",
         "target": "01-ML/10-Unsupervised Learning/05-Cluster Evaluation"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · The objective&lt;br/&gt;within-cluster sum of&lt;br/&gt;squares\"]):::step\n        N2[\"2 · The assumptions it&lt;br/&gt;hides&lt;br/&gt;read them off the loss\"]:::step\n        N3[\"3 · Mechanics that&lt;br/&gt;matter&lt;br/&gt;practical settings\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Choosing K&lt;br/&gt;honestly&lt;br/&gt;three signals\"]:::step\n        N5(\"5 · Validate outside&lt;br/&gt;the geometry&lt;br/&gt;business evidence\"):::ask\n        N6([\"6 · Alternatives when&lt;br/&gt;shapes are wrong&lt;br/&gt;pick by structure\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "ml-dl-q46": {
     "type": "diagnose",
@@ -4861,8 +4816,7 @@
         "label": "Curse of Dimensionality",
         "target": "01-ML/05-Dimensionality Reduction/01-Curse of Dimensionality"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Not a bug: a&lt;br/&gt;density verdict&lt;br/&gt;noise has a definition\"]):::step\n        N2[\"2 · What eps and&lt;br/&gt;minPts control&lt;br/&gt;radius and density bar\"]:::step\n        N3(\"3 · Check scaling and&lt;br/&gt;eps&lt;br/&gt;the likely culprits\"):::ask\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · The one-global-eps&lt;br/&gt;weakness&lt;br/&gt;varying densities\"]:::step\n        N5[\"5 · Switch to HDBSCAN&lt;br/&gt;density hierarchy\"]:::step\n        N6([\"6 · Where DBSCAN still&lt;br/&gt;earns its place&lt;br/&gt;strengths\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "ml-dl-q47": {
     "type": "design",
@@ -4959,8 +4913,7 @@
         "label": "Clustering vs Density Estimation",
         "target": "01-ML/10-Unsupervised Learning/08-Clustering vs Density Estimation"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Internal metrics:&lt;br/&gt;consistency, not truth&lt;br/&gt;know their bias\"]):::step\n        N2[\"2 · Stability under&lt;br/&gt;resampling&lt;br/&gt;does it replicate?\"]:::step\n        N3[\"3 · External&lt;br/&gt;validation on unseen…&lt;br/&gt;the convincing layer\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Actionability&lt;br/&gt;a sentence per cluster\"]:::step\n        N5([\"5 · Guard against&lt;br/&gt;p-hacking geometry&lt;br/&gt;pre-register\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "ml-dl-q48": {
     "type": "trade-off",
@@ -5064,8 +5017,7 @@
         "label": "Multi Fidelity Optimization — Hyperband, BOHB",
         "target": "01-ML/11-Model Selection, Validation & Tuning/06-Multi-Fidelity Optimization — Hyperband, BOHB"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Two axes: trial&lt;br/&gt;cost and important…&lt;br/&gt;frame the choice\"]):::bad\n        N2[\"2 · Grid&lt;br/&gt;exhaustive, rarely&lt;br/&gt;efficient\"]:::step\n        N3[\"3 · Random&lt;br/&gt;the cheap-trial default\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Bayesian&lt;br/&gt;when each trial is&lt;br/&gt;expensive\"]:::step\n        N5[\"5 · Hyperband&lt;br/&gt;kill losers early\"]:::step\n        N6([\"6 · Discipline for any&lt;br/&gt;method&lt;br/&gt;what makes results&lt;br/&gt;trustworthy\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "ml-dl-q49": {
     "type": "diagnose",
@@ -5162,8 +5114,7 @@
         "label": "Cost of Error Analysis",
         "target": "01-ML/15-System & Architecture/05-Cost-of-Error Analysis"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Is 0.004 inside&lt;br/&gt;the noise?&lt;br/&gt;measure the uncertainty\"]):::step\n        N2[\"2 · Selection bias&lt;br/&gt;the winner's curse\"]:::step\n        N3[\"3 · Does it move the&lt;br/&gt;business?&lt;br/&gt;translate the metric\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Settle it online&lt;br/&gt;the real verdict\"]:::step\n        N5([\"5 · Weigh what the&lt;br/&gt;metric hides&lt;br/&gt;other dimensions\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "ml-dl-q50": {
     "type": "design",
@@ -5256,8 +5207,7 @@
         "label": "Model Cards & Datasheets",
         "target": "01-ML/12-Interpretability & Responsible ML/07-Model Cards & Datasheets"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · It's a theorem,&lt;br/&gt;not a bug&lt;br/&gt;why the definitions&lt;br/&gt;conflict\"]):::step\n        N2[\"2 · Choose the&lt;br/&gt;definition that…&lt;br/&gt;domain-specific\"]:::step\n        N3[\"3 · Make it a&lt;br/&gt;governance decision&lt;br/&gt;the architect supplies&lt;br/&gt;the curve\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Apply technical&lt;br/&gt;levers&lt;br/&gt;pre, in, post\"]:::step\n        N5([\"5 · Monitor in&lt;br/&gt;production&lt;br/&gt;fairness drifts too\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "ml-dl-q51": {
     "type": "diagnose",
@@ -5354,8 +5304,7 @@
         "label": "Stationarity, ADF test, differencing",
         "target": "01-ML/13-Time Series/02-Stationarity, ADF test, differencing"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Leak 1: the fold&lt;br/&gt;structure&lt;br/&gt;training on the future\"]):::step\n        N2[\"2 · Leak 2: the&lt;br/&gt;features&lt;br/&gt;computed before the&lt;br/&gt;split\"]:::step\n        N3[\"3 · Honest scheme:&lt;br/&gt;walk-forward with a…&lt;br/&gt;mimic deployment\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Report over time&lt;br/&gt;decay is information\"]:::step\n        N5([\"5 · Beat the naive&lt;br/&gt;baselines&lt;br/&gt;the reality check\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "ml-dl-q52": {
     "type": "trade-off",
@@ -5463,8 +5412,7 @@
         "label": "Exponential smoothing — Holt, Holt Winters",
         "target": "01-ML/13-Time Series/05-Exponential smoothing — Holt, Holt-Winters"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Sort by what each&lt;br/&gt;is structurally good…&lt;br/&gt;problem shape first\"]):::step\n        N2[\"2 · ARIMA&lt;br/&gt;explicit structure, one&lt;br/&gt;series at a time\"]:::step\n        N3[\"3 · Prophet&lt;br/&gt;decomposable, analyst-&lt;br/&gt;friendly\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Global GBM&lt;br/&gt;features and cross-&lt;br/&gt;series learning\"]:::step\n        N5[\"5 · The decision shape&lt;br/&gt;plus a pragmatic recipe\"]:::step\n        N6([\"6 · Always against&lt;br/&gt;seasonal-naive&lt;br/&gt;the reality check\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "ml-dl-q53": {
     "type": "trade-off",
@@ -5565,8 +5513,7 @@
         "label": "Cold Start Problem & Mitigations",
         "target": "01-ML/14-Recommender Systems (Classical)/04-Cold Start Problem & Mitigations"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Content-based&lt;br/&gt;item features and my&lt;br/&gt;history\"]):::step\n        N2[\"2 · Collaborative&lt;br/&gt;filtering&lt;br/&gt;the interaction matrix&lt;br/&gt;only\"]:::step\n        N3[\"3 · Matrix&lt;br/&gt;factorisation&lt;br/&gt;latent factors\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Cold-start&lt;br/&gt;playbook&lt;br/&gt;three cases, three&lt;br/&gt;answers\"]:::step\n        N5([\"5 · Implicit feedback&lt;br/&gt;is confidence&lt;br/&gt;not preference\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "ml-dl-q54": {
     "type": "design",
@@ -5663,8 +5610,7 @@
         "label": "Metric Selection & Threshold Tuning",
         "target": "01-ML/08-Classification Models/04-Metric Selection & Threshold Tuning"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Price the two&lt;br/&gt;errors first&lt;br/&gt;decisions before models\"]):::step\n        N2(\"2 · When to buy&lt;br/&gt;network effects and&lt;br/&gt;speed\"):::ask\n        N3(\"3 · When to build&lt;br/&gt;proprietary patterns and&lt;br/&gt;scale\"):::ask\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Hybrid is usual&lt;br/&gt;vendor score as a&lt;br/&gt;feature\"]:::step\n        N5([\"5 · Own the ongoing&lt;br/&gt;loop&lt;br/&gt;adversarial drift\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "ml-dl-q55": {
     "type": "diagnose",
@@ -5757,8 +5703,7 @@
         "label": "Attention Numerics at Long Context",
         "target": "02-DL/03-Transformer Architecture Core/06-Attention Numerics at Long Context"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Overflow and&lt;br/&gt;underflow&lt;br/&gt;where NaN comes from\"]):::step\n        N2[\"2 · Softmax is shift-&lt;br/&gt;invariant&lt;br/&gt;the key property\"]:::step\n        N3[\"3 · Subtract the max&lt;br/&gt;the standard fix\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Log-sum-exp and&lt;br/&gt;fused losses&lt;br/&gt;use the library\"]:::step\n        N5([\"5 · Where it reappears&lt;br/&gt;attention at long&lt;br/&gt;context\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "ml-dl-q56": {
     "type": "concept",
@@ -5855,8 +5800,7 @@
         "label": "ReLU & Variants",
         "target": "02-DL/05-Training Mechanics that make transformers work/03-ReLU & Variants"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Linear layers&lt;br/&gt;collapse&lt;br/&gt;depth needs nonlinearity\"]):::step\n        N2[\"2 · Saturating&lt;br/&gt;activations&lt;br/&gt;sigmoid and tanh\"]:::step\n        N3[\"3 · ReLU&lt;br/&gt;cheap and sparse\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · GELU/SiLU&lt;br/&gt;smooth, transformer&lt;br/&gt;default\"]:::step\n        N5([\"5 · The picking rule&lt;br/&gt;hidden vs output\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "ml-dl-q57": {
     "type": "concept",
@@ -5949,8 +5893,7 @@
         "label": "Encoder only vs Decoder only vs Encoder Decoder",
         "target": "02-DL/03-Transformer Architecture Core/01-Encoder-only vs Decoder-only vs Encoder-Decoder"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · A learned lookup&lt;br/&gt;table&lt;br/&gt;mechanically\"]):::step\n        N2(\"2 · Why the geometry&lt;br/&gt;means something&lt;br/&gt;shaped by the loss\"):::ask\n        N3[\"3 · What one-hot can't&lt;br/&gt;do&lt;br/&gt;three problems\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Tokenisation&lt;br/&gt;decides the units&lt;br/&gt;before embedding\"]:::step\n        N5([\"5 · Where embeddings&lt;br/&gt;go next&lt;br/&gt;beyond tokens\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "ml-dl-q58": {
     "type": "concept",
@@ -6043,8 +5986,7 @@
         "label": "Inductive Bias",
         "target": "02-DL/01-Foundations/12-Inductive Bias"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · What UAT actually&lt;br/&gt;says&lt;br/&gt;existence\"]):::step\n        N2[\"2 · What it doesn't:&lt;br/&gt;size&lt;br/&gt;width can explode\"]:::step\n        N3[\"3 · What it doesn't:&lt;br/&gt;findability&lt;br/&gt;optimisation\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · What it doesn't:&lt;br/&gt;generalisation&lt;br/&gt;data efficiency\"]:::step\n        N5([\"5 · Depth as inductive&lt;br/&gt;bias&lt;br/&gt;matching the data's&lt;br/&gt;structure\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "ml-dl-q59": {
     "type": "concept",
@@ -6141,8 +6083,7 @@
         "label": "RNN, BPTT & Failure Modes",
         "target": "02-DL/02-why transformers won/01-RNN, BPTT & Failure Modes"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · The cell state is&lt;br/&gt;an additive highway&lt;br/&gt;the key equation\"]):::step\n        N2[\"2 · Forget gate&lt;br/&gt;what to keep\"]:::step\n        N3[\"3 · Input gate&lt;br/&gt;what to write\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Output gate&lt;br/&gt;what to expose\"]:::step\n        N5([\"5 · GRU and the honest&lt;br/&gt;limit&lt;br/&gt;simpler, still&lt;br/&gt;sequential\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "ml-dl-q60": {
     "type": "concept",
@@ -6228,8 +6169,7 @@
         "label": "Self Attention",
         "target": "02-DL/03-Transformer Architecture Core/04-Self-Attention"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · The fixed-vector&lt;br/&gt;bottleneck&lt;br/&gt;one vector for a whole&lt;br/&gt;sentence\"]):::step\n        N2[\"2 · Bahdanau: soft&lt;br/&gt;lookup per step&lt;br/&gt;additive attention\"]:::step\n        N1 --&gt; N2\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N3[\"3 · Luong: simpler&lt;br/&gt;scoring&lt;br/&gt;multiplicative attention\"]:::step\n        N4([\"4 · The reframe: the&lt;br/&gt;retrofit became the…&lt;br/&gt;toward transformers\"]):::ok\n        N3 --&gt; N4\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "ml-dl-q61": {
     "type": "trade-off",
@@ -6319,8 +6259,7 @@
         "label": "FlashAttention",
         "target": "02-DL/03-Transformer Architecture Core/10-FlashAttention"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Reason 1: parallel&lt;br/&gt;training&lt;br/&gt;hardware fit\"]):::step\n        N2[\"2 · Reason 2: constant&lt;br/&gt;path length&lt;br/&gt;optimisation\"]:::step\n        N1 --&gt; N2\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N3[\"3 · Reason 3: scaling&lt;br/&gt;economics&lt;br/&gt;more model per dollar\"]:::step\n        N4([\"4 · The price paid&lt;br/&gt;what transformers gave&lt;br/&gt;up\"]):::ok\n        N3 --&gt; N4\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "ml-dl-q62": {
     "type": "concept",
@@ -6424,8 +6363,7 @@
         "label": "GPU Memory Budget & the Levers",
         "target": "02-DL/06-Training at scale/01-GPU Memory Budget & the Levers"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · First moment&lt;br/&gt;steers&lt;br/&gt;momentum\"]):::step\n        N2[\"2 · Second moment&lt;br/&gt;scales&lt;br/&gt;per-parameter step size\"]:::step\n        N3[\"3 · Bias correction&lt;br/&gt;fixing the zero start\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · The coupling bug&lt;br/&gt;L2 inside the adaptive&lt;br/&gt;denominator\"]:::step\n        N5[\"5 · AdamW's fix&lt;br/&gt;decay outside\"]:::step\n        N6([\"6 · The memory cost&lt;br/&gt;optimizer state\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "ml-dl-q63": {
     "type": "diagnose",
@@ -6522,8 +6460,7 @@
         "label": "Normalization in Transformers",
         "target": "02-DL/03-Transformer Architecture Core/07-Normalization in Transformers"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Culprit 1: Adam's&lt;br/&gt;noisy second moment&lt;br/&gt;unreliable scaling\"]):::step\n        N2[\"2 · Culprit 2: an&lt;br/&gt;unformed network&lt;br/&gt;large, ill-conditioned&lt;br/&gt;gradients\"]:::step\n        N3[\"3 · What warmup does&lt;br/&gt;small steps until&lt;br/&gt;statistics settle\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Then decay&lt;br/&gt;cover ground, then&lt;br/&gt;converge\"]:::step\n        N5([\"5 · Pair it with&lt;br/&gt;clipping&lt;br/&gt;insurance for later&lt;br/&gt;spikes\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "ml-dl-q64": {
     "type": "trade-off",
@@ -6620,8 +6557,7 @@
         "label": "He vs Xavier Initialization",
         "target": "02-DL/05-Training Mechanics that make transformers work/02-He vs Xavier Initialization"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · ReLU's hard zero&lt;br/&gt;dead units, a kink\"]):::step\n        N2[\"2 · GELU: smooth&lt;br/&gt;gating&lt;br/&gt;scale by probability\"]:::step\n        N3[\"3 · SwiGLU: a learned&lt;br/&gt;gate&lt;br/&gt;gated FFN\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · The costs&lt;br/&gt;small, honestly stated\"]:::bad\n        N5([\"5 · The init tie-in&lt;br/&gt;variance assumptions\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "ml-dl-q65": {
     "type": "design",
@@ -6718,8 +6654,7 @@
         "label": "Optimizer Family",
         "target": "02-DL/05-Training Mechanics that make transformers work/08-Optimizer Family"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Count bytes per&lt;br/&gt;parameter&lt;br/&gt;four categories\"]):::step\n        N2[\"2 · Multiply&lt;br/&gt;the 7B headline\"]:::step\n        N3[\"3 · Add activations&lt;br/&gt;the variable part\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Contrast with&lt;br/&gt;inference&lt;br/&gt;an order of magnitude&lt;br/&gt;less\"]:::step\n        N5([\"5 · What the&lt;br/&gt;arithmetic justifies&lt;br/&gt;sharding and savers\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "ml-dl-q66": {
     "type": "diagnose",
@@ -6812,8 +6747,7 @@
         "label": "Diagnosing a Non Converging Model",
         "target": "02-DL/09-diagnostics & engineering Judgement/01-Diagnosing a Non-Converging Model"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Same 16 bits,&lt;br/&gt;different split&lt;br/&gt;exponent vs mantissa\"]):::step\n        N2[\"2 · fp16's narrow&lt;br/&gt;range&lt;br/&gt;underflow and overflow\"]:::step\n        N3[\"3 · Loss scaling&lt;br/&gt;shift gradients into&lt;br/&gt;range\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · bf16 keeps fp32's&lt;br/&gt;range&lt;br/&gt;drop-in\"]:::step\n        N5([\"5 · What stays in fp32&lt;br/&gt;the safety net\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "ml-dl-q67": {
     "type": "diagnose",
@@ -6903,8 +6837,7 @@
         "label": "Batch Normalization",
         "target": "02-DL/05-Training Mechanics that make transformers work/05-Batch Normalization"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Gradient&lt;br/&gt;accumulation fakes the…&lt;br/&gt;memory for time\"]):::step\n        N2[\"2 · Clipping caps the&lt;br/&gt;bad step&lt;br/&gt;global norm\"]:::step\n        N1 --&gt; N2\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N3[\"3 · Order of&lt;br/&gt;operations&lt;br/&gt;once, at the end\"]:::step\n        N4([\"4 · Log the pre-clip&lt;br/&gt;norm&lt;br/&gt;the vital sign\"]):::ok\n        N3 --&gt; N4\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "ml-dl-q68": {
     "type": "design",
@@ -7004,8 +6937,7 @@
         "label": "GPU Memory Budget & the Levers",
         "target": "02-DL/06-Training at scale/01-GPU Memory Budget & the Levers"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Ask what stopped&lt;br/&gt;fitting&lt;br/&gt;diagnose first\"]):::ask\n        N2[\"2 · Data parallel&lt;br/&gt;replicate, split the&lt;br/&gt;batch\"]:::step\n        N3[\"3 · ZeRO/FSDP&lt;br/&gt;shard the redundancy\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Tensor parallel&lt;br/&gt;split the matmuls\"]:::step\n        N5[\"5 · Pipeline parallel&lt;br/&gt;split the depth\"]:::step\n        N6([\"6 · Compose: 3D&lt;br/&gt;typical layout\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "ml-dl-q69": {
     "type": "diagnose",
@@ -7095,8 +7027,7 @@
         "label": "Attention Numerics at Long Context",
         "target": "02-DL/03-Transformer Architecture Core/06-Attention Numerics at Long Context"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Look first: grad&lt;br/&gt;norms and the first…&lt;br/&gt;data or numerics?\"]):::step\n        N2[\"2 · Four usual&lt;br/&gt;suspects&lt;br/&gt;check in order\"]:::step\n        N1 --&gt; N2\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N3(\"3 · Recover from a&lt;br/&gt;checkpoint&lt;br/&gt;don't train through&lt;br/&gt;poison\"):::ask\n        N4([\"4 · Prevent the next&lt;br/&gt;one&lt;br/&gt;make spikes cheap\"]):::ok\n        N3 --&gt; N4\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "ml-dl-q70": {
     "type": "diagnose",
@@ -7196,8 +7127,7 @@
         "label": "Train Serve Skew",
         "target": "01-ML/15-System & Architecture/02-Train-Serve Skew"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Diff the request&lt;br/&gt;path against the eval…&lt;br/&gt;side by side\"]):::step\n        N2[\"2 · Tokeniser and&lt;br/&gt;template&lt;br/&gt;the top suspect\"]:::step\n        N3[\"3 · Numerics&lt;br/&gt;you served a different&lt;br/&gt;model\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Decoding settings&lt;br/&gt;a different policy\"]:::step\n        N5[\"5 · Real traffic and&lt;br/&gt;mode flags&lt;br/&gt;the remaining gaps\"]:::step\n        N6([\"6 · Fix: replay a&lt;br/&gt;golden set through…&lt;br/&gt;release gate\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "ml-dl-q71": {
     "type": "trade-off",
@@ -7291,8 +7221,7 @@
         "label": "Generative Lineage Flashcards",
         "target": "02-DL/10-Adjacent coverage/01-Generative Lineage Flashcards"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Convolution's two&lt;br/&gt;built-in assumptions&lt;br/&gt;true for images\"]):::step\n        N2[\"2 · What a ViT must&lt;br/&gt;learn&lt;br/&gt;from data\"]:::step\n        N1 --&gt; N2\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N3[\"3 · The general law&lt;br/&gt;bias vs data\"]:::step\n        N4([\"4 · What to do in&lt;br/&gt;practice&lt;br/&gt;use pretraining\"]):::ok\n        N3 --&gt; N4\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "ml-dl-q72": {
     "type": "diagnose",
@@ -7392,8 +7321,7 @@
         "label": "The Transformer Block, End to End",
         "target": "02-DL/03-Transformer Architecture Core/08-The Transformer Block, End-to-End"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Localise in depth:&lt;br/&gt;logit lens&lt;br/&gt;where the answer appears\"]):::step\n        N2[\"2 · Localise causally:&lt;br/&gt;activation patching&lt;br/&gt;which component matters\"]:::step\n        N3[\"3 · The working&lt;br/&gt;picture: MLPs store…&lt;br/&gt;a model of recall\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Editing as surgery&lt;br/&gt;ROME-class methods\"]:::step\n        N5[\"5 · Caveats&lt;br/&gt;what can mislead you\"]:::step\n        N6([\"6 · What you'd&lt;br/&gt;actually ship&lt;br/&gt;production judgement\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "ml-dl-q73": {
     "type": "design",
@@ -7502,8 +7430,7 @@
         "label": "Online vs Batch vs Streaming Inference",
         "target": "01-ML/15-System & Architecture/04-Online vs Batch vs Streaming Inference"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph L1[\"WHAT · WHY\"]\n        direction LR\n        N1[\"1 · What&lt;br/&gt;legs, quantile, fresh\"]:::in\n        N2[\"2 · Why&lt;br/&gt;late costs more\"]:::in\n        N1 --&gt; N2\n    end\n    subgraph L2[\"HOW\"]\n        direction LR\n        N3[\"3 · Legs&lt;br/&gt;prep, pickup, drive\"]:::step\n        N4[\"4 · Features&lt;br/&gt;streaming feature store\"]:::step\n        N5[\"5 · Loss&lt;br/&gt;pinball at p80\"]:::step\n        N3 --&gt; N4 --&gt; N5\n    end\n    subgraph L2b[\" \"]\n        direction LR\n        N6[\"6 · Serving&lt;br/&gt;re-predict on events\"]:::step\n    end\n    subgraph L3[\"WATCH · CLOSE\"]\n        direction LR\n        N7[\"7 · Watch&lt;br/&gt;on-time rate by segment\"]:::bad\n        NC([\"Close&lt;br/&gt;a calibrated promise\"]):::ok\n        N7 --&gt; NC\n    end\n    L1 --&gt; L2 --&gt; L2b --&gt; L3\n    classDef in fill:#D1D5DB,stroke:#9CA3AF,color:#000\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n</div></figure>"
+    ]
   },
   "ml-dl-q74": {
     "type": "concept",
@@ -7622,8 +7549,7 @@
         "label": "Self Attention",
         "target": "02-DL/03-Transformer Architecture Core/04-Self-Attention"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph L1[\"WHAT · WHY\"]\n        direction LR\n        N1[\"1 · What&lt;br/&gt;one idea, four steps\"]:::in\n        N2[\"2 · Why&lt;br/&gt;three limits to fix\"]:::in\n        N1 --&gt; N2\n    end\n    subgraph L2[\"HOW\"]\n        direction LR\n        N3[\"3 · Neuron&lt;br/&gt;sigmoid of w·x + b\"]:::calc\n        N4[\"4 · Stack&lt;br/&gt;layers + nonlinearity\"]:::step\n        N5[\"5 · Embed&lt;br/&gt;IDs → dense vectors\"]:::step\n        N3 --&gt; N4 --&gt; N5\n    end\n    subgraph L2b[\" \"]\n        direction LR\n        N6[\"6 · Attend&lt;br/&gt;weights from the input\"]:::calc\n    end\n    subgraph L3[\"WATCH · CLOSE\"]\n        direction LR\n        N7[\"7 · Cost&lt;br/&gt;O(n²), needs data\"]:::bad\n        NC([\"Close&lt;br/&gt;same loss, more learned\"]):::ok\n        N7 --&gt; NC\n    end\n    L1 --&gt; L2 --&gt; L2b --&gt; L3\n    classDef in fill:#D1D5DB,stroke:#9CA3AF,color:#000\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n</div></figure>"
+    ]
   },
   "ml-dl-q75": {
     "type": "diagnose",
@@ -7742,8 +7668,7 @@
         "label": "Guardrails",
         "target": "03-Agentic-AI/10-Safety, Security & Guardrails/09-Guardrails"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph L1[\"WHAT · WHY\"]\n        direction LR\n        N1[\"1 · What&lt;br/&gt;flag rate ≠ quality\"]:::in\n        N2[\"2 · Why&lt;br/&gt;both errors cost\"]:::in\n        N1 --&gt; N2\n    end\n    subgraph L2[\"HOW\"]\n        direction LR\n        N3[\"3 · Sample&lt;br/&gt;two labellers, kappa\"]:::step\n        N4[\"4 · Measure&lt;br/&gt;P and R per harm\"]:::calc\n        N5[\"5 · Threshold&lt;br/&gt;cost sets the cut\"]:::step\n        N3 --&gt; N4 --&gt; N5\n    end\n    subgraph L3[\"WATCH · CLOSE\"]\n        direction LR\n        N6[\"6 · Drift&lt;br/&gt;flag rate + fresh labels\"]:::ask\n        NC([\"Close&lt;br/&gt;a number per harm\"]):::ok\n        N6 --&gt; NC\n    end\n    L1 --&gt; L2 --&gt; L3\n    classDef in fill:#D1D5DB,stroke:#9CA3AF,color:#000\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n</div></figure>"
+    ]
   },
   "ml-dl-q76": {
     "type": "trade-off",
@@ -7855,8 +7780,7 @@
         "label": "When DL is the Wrong Choice",
         "target": "02-DL/09-diagnostics & engineering Judgement/05-When DL is the Wrong Choice"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph L1[\"WHAT · WHY\"]\n        direction LR\n        N1[\"1 · What&lt;br/&gt;not on the hot path\"]:::in\n        N2[\"2 · Why&lt;br/&gt;833 req/s, 20 ms\"]:::in\n        N1 --&gt; N2\n    end\n    subgraph L2[\"HOW\"]\n        direction LR\n        N3[\"3 · Classify&lt;br/&gt;embed → logistic head\"]:::step\n        N4[\"4 · Fallback&lt;br/&gt;low confidence → LLM\"]:::step\n        N5[\"5 · Learn&lt;br/&gt;LLM labels → retrain\"]:::step\n        N3 --&gt; N4 --&gt; N5\n    end\n    subgraph L3[\"WATCH · CLOSE\"]\n        direction LR\n        N6[\"6 · Unknowns&lt;br/&gt;calibration, new intents\"]:::bad\n        NC([\"Close&lt;br/&gt;cheapest that meets SLA\"]):::ok\n        N6 --&gt; NC\n    end\n    L1 --&gt; L2 --&gt; L3\n    classDef in fill:#D1D5DB,stroke:#9CA3AF,color:#000\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n</div></figure>"
+    ]
   },
   "ml-dl-q77": {
     "type": "diagnose",
@@ -7979,7 +7903,6 @@
         "label": "Catastrophic forgetting during fine tuning",
         "target": "05-LLM-Production/04-Post-Training& Alignment/10-Catastrophic forgetting during fine-tuning"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph L1[\"WHAT · WHY\"]\n        direction LR\n        N1[\"1 · What&lt;br/&gt;high variance\"]:::in\n        N2[\"2 · Why&lt;br/&gt;small data, big capacity\"]:::in\n        N1 --&gt; N2\n    end\n    subgraph L2[\"HOW\"]\n        direction LR\n        N3[\"3 · Rule out&lt;br/&gt;leak, template, noise\"]:::ask\n        N4[\"4 · Stop early&lt;br/&gt;best checkpoint by eval\"]:::step\n        N5[\"5 · Shrink&lt;br/&gt;lower rank, LR, dropout\"]:::step\n        N3 --&gt; N4 --&gt; N5\n    end\n    subgraph L2b[\" \"]\n        direction LR\n        N6[\"6 · Data&lt;br/&gt;dedupe, augment, mix\"]:::step\n    end\n    subgraph L3[\"WATCH · CLOSE\"]\n        direction LR\n        N7[\"7 · Forgetting&lt;br/&gt;general eval set\"]:::ask\n        NC([\"Close&lt;br/&gt;best on eval, not last\"]):::ok\n        N7 --&gt; NC\n    end\n    L1 --&gt; L2 --&gt; L2b --&gt; L3\n    classDef in fill:#D1D5DB,stroke:#9CA3AF,color:#000\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n</div></figure>"
+    ]
   }
 }

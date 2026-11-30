@@ -99,8 +99,7 @@
         "label": "in context learning",
         "target": "model-answers/04-LLM-FOUNDATIONS/18-in-context-learning"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · The one-line claim&lt;br/&gt;a prompt is the prefix&lt;br/&gt;the output is…\"]):::step\n        N2[\"2 · How it works&lt;br/&gt;one token stream,&lt;br/&gt;attention, a learned…\"]:::calc\n        N3[\"3 · Prove it&lt;br/&gt;the same question, a&lt;br/&gt;different prefix, a…\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · What it costs or&lt;br/&gt;breaks&lt;br/&gt;sensitivity, non-&lt;br/&gt;portability, no hard…\"]:::bad\n        N5([\"5 · So what for the&lt;br/&gt;system&lt;br/&gt;version it, cache it,&lt;br/&gt;test it\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "prompt-engineering-q2": {
     "type": "concept",
@@ -202,8 +201,7 @@
         "label": "json mode schema or repair",
         "target": "model-answers/19-PROMPT-ENGINEERING/17-json-mode-schema-or-repair"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · The six parts&lt;br/&gt;each part answers one&lt;br/&gt;question\"]):::step\n        N2(\"2 · Why the order&lt;br/&gt;stable first, volatile&lt;br/&gt;last\"):::ask\n        N3[\"3 · Prove it on one&lt;br/&gt;prompt&lt;br/&gt;label every block of a&lt;br/&gt;rendered request\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Where it breaks&lt;br/&gt;loose format, cache&lt;br/&gt;misses, rule pile-up\"]:::bad\n        N5([\"5 · What I enforce&lt;br/&gt;outside the prompt&lt;br/&gt;the contract lives in&lt;br/&gt;code too\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "prompt-engineering-q3": {
     "type": "concept",
@@ -305,8 +303,7 @@
         "label": "prompt injection vs jailbreak",
         "target": "model-answers/04-LLM-FOUNDATIONS/21-prompt-injection-vs-jailbreak"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · One stream, three&lt;br/&gt;roles&lt;br/&gt;markers in one sequence\"]):::step\n        N2[\"2 · What goes in&lt;br/&gt;system&lt;br/&gt;stable policy you&lt;br/&gt;authored\"]:::step\n        N3[\"3 · What goes in user&lt;br/&gt;untrusted input,&lt;br/&gt;delimited as data\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · What prefill is&lt;br/&gt;for&lt;br/&gt;committing a shape\"]:::step\n        N5([\"5 · Where the roles&lt;br/&gt;break&lt;br/&gt;a contract, not a&lt;br/&gt;security boundary\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "prompt-engineering-q4": {
     "type": "trade-off",
@@ -415,8 +412,7 @@
         "label": "in context learning",
         "target": "model-answers/04-LLM-FOUNDATIONS/18-in-context-learning"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Frame the axis&lt;br/&gt;diminishing gain, linear&lt;br/&gt;cost\"]):::step\n        N2(\"2 · Where zero-shot&lt;br/&gt;wins&lt;br/&gt;a well-specified task\"):::ask\n        N3(\"3 · Where one example&lt;br/&gt;wins&lt;br/&gt;it pins the output shape\"):::ask\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4(\"4 · Where a few win&lt;br/&gt;a boundary you can't&lt;br/&gt;state\"):::ask\n        N5(\"5 · The deciding&lt;br/&gt;question&lt;br/&gt;which failure does the&lt;br/&gt;eval show\"):::ask\n        N6([\"6 · What I'd pick&lt;br/&gt;sweep and stop at the&lt;br/&gt;knee\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "prompt-engineering-q5": {
     "type": "trade-off",
@@ -518,8 +514,7 @@
         "label": "design the prompt layer",
         "target": "model-answers/19-PROMPT-ENGINEERING/35-design-the-prompt-layer"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Frame the axis&lt;br/&gt;where the string is&lt;br/&gt;resolved\"]):::step\n        N2(\"2 · Where code wins&lt;br/&gt;it ships what CI tested\"):::ask\n        N3(\"3 · Where config wins&lt;br/&gt;release without a deploy\"):::ask\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4(\"4 · The deciding&lt;br/&gt;question&lt;br/&gt;velocity and who holds&lt;br/&gt;the pen\"):::ask\n        N5([\"5 · What I'd pick&lt;br/&gt;repo as source, registry&lt;br/&gt;as channel\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "prompt-engineering-q6": {
     "type": "concept",
@@ -625,8 +620,7 @@
         "label": "Regression suites & CI for prompts",
         "target": "08-Prompt-engineering/08-Evaluation & Testing Prompts/78-Regression suites & CI for prompts"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Plain definition&lt;br/&gt;inputs, a definition of&lt;br/&gt;correct, and a metric\"]):::step\n        N2[\"2 · Mechanism&lt;br/&gt;reading twenty outputs&lt;br/&gt;can't see a five-point…\"]:::calc\n        N3[\"3 · Where it breaks&lt;br/&gt;an eval can lie too\"]:::bad\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · How I use it&lt;br/&gt;eval first, tiered&lt;br/&gt;checks, failures flow…\"]:::step\n        N5([\"5 · Adjacent concept&lt;br/&gt;test-driven development,&lt;br/&gt;with statistics\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "prompt-engineering-q7": {
     "type": "mechanism",
@@ -732,8 +726,7 @@
         "label": "reasoning models test time compute",
         "target": "model-answers/04-LLM-FOUNDATIONS/19-reasoning-models-test-time-compute"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · The one-line claim&lt;br/&gt;more tokens buy compute&lt;br/&gt;and working memory\"]):::step\n        N2[\"2 · How it works&lt;br/&gt;fixed work per token,&lt;br/&gt;results fed back\"]:::calc\n        N3[\"3 · Prove it&lt;br/&gt;the latency bill for a&lt;br/&gt;five-token answer\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · What it costs or&lt;br/&gt;breaks&lt;br/&gt;narrow gains, real cost,&lt;br/&gt;unfaithful chains\"]:::bad\n        N5([\"5 · So what for the&lt;br/&gt;system&lt;br/&gt;route by difficulty,&lt;br/&gt;keep the chain internal\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "prompt-engineering-q8": {
     "type": "trade-off",
@@ -835,8 +828,7 @@
         "label": "in context learning",
         "target": "model-answers/04-LLM-FOUNDATIONS/18-in-context-learning"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Frame the axis&lt;br/&gt;four axes and an order\"]):::step\n        N2(\"2 · Where a static&lt;br/&gt;block wins&lt;br/&gt;narrow inputs, full&lt;br/&gt;cache\"):::ask\n        N3(\"3 · Where retrieval&lt;br/&gt;wins&lt;br/&gt;demonstrations that fit&lt;br/&gt;the input\"):::ask\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4(\"4 · The deciding&lt;br/&gt;question&lt;br/&gt;does the gain pay for&lt;br/&gt;the cache\"):::ask\n        N5([\"5 · What I'd pick&lt;br/&gt;static first, per-&lt;br/&gt;cluster next\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "prompt-engineering-q9": {
     "type": "mechanism",
@@ -938,8 +930,7 @@
         "label": "in context learning",
         "target": "model-answers/04-LLM-FOUNDATIONS/18-in-context-learning"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · The one-line claim&lt;br/&gt;accuracy is a spread\"]):::step\n        N2[\"2 · How it works&lt;br/&gt;tokens, not meanings\"]:::calc\n        N3[\"3 · Prove it&lt;br/&gt;the noise on a 200-case&lt;br/&gt;eval\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · What it costs or&lt;br/&gt;breaks&lt;br/&gt;every single-number&lt;br/&gt;comparison\"]:::bad\n        N5([\"5 · So what for the&lt;br/&gt;system&lt;br/&gt;vary, pick the robust&lt;br/&gt;one, pin it\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "prompt-engineering-q10": {
     "type": "mechanism",
@@ -1041,8 +1032,7 @@
         "label": "kv cache memory",
         "target": "model-answers/04-LLM-FOUNDATIONS/03-kv-cache-memory"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · The one-line claim&lt;br/&gt;it caches computed state&lt;br/&gt;for a prefix\"]):::step\n        N2[\"2 · How it works&lt;br/&gt;match from token one,&lt;br/&gt;stop at the first…\"]:::calc\n        N3[\"3 · Prove it&lt;br/&gt;the bill for one hit and&lt;br/&gt;one write\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · What it costs or&lt;br/&gt;breaks&lt;br/&gt;early volatility,&lt;br/&gt;writes, expiry\"]:::bad\n        N5([\"5 · So what for the&lt;br/&gt;system&lt;br/&gt;order by stability,&lt;br/&gt;watch the hit rate\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "prompt-engineering-q11": {
     "type": "mechanism",
@@ -1144,8 +1134,7 @@
         "label": "eval is the discipline",
         "target": "model-answers/19-PROMPT-ENGINEERING/06-eval-is-the-discipline"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · The one-line claim&lt;br/&gt;prompt text, searched&lt;br/&gt;against your metric\"]):::step\n        N2[\"2 · How it works&lt;br/&gt;bootstrap, propose,&lt;br/&gt;search\"]:::calc\n        N3[\"3 · Prove it&lt;br/&gt;a compile is an&lt;br/&gt;inference bill\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · What it costs or&lt;br/&gt;breaks&lt;br/&gt;it optimises the metric,&lt;br/&gt;whatever that is\"]:::bad\n        N5([\"5 · So what for the&lt;br/&gt;system&lt;br/&gt;a build step with a&lt;br/&gt;held-out gate\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "prompt-engineering-q12": {
     "type": "mechanism",
@@ -1247,8 +1236,7 @@
         "label": "calibration and uncertainty",
         "target": "model-answers/04-LLM-FOUNDATIONS/39-calibration-and-uncertainty"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · The one-line claim&lt;br/&gt;sample N chains and vote\"]):::step\n        N2[\"2 · How it works&lt;br/&gt;wrong chains scatter,&lt;br/&gt;right ones converge\"]:::calc\n        N3[\"3 · Prove it&lt;br/&gt;the vote, its share, and&lt;br/&gt;the arithmetic\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · What it costs or&lt;br/&gt;breaks&lt;br/&gt;N× tokens, and shared&lt;br/&gt;bias gets louder\"]:::bad\n        N5([\"5 · So what for the&lt;br/&gt;system&lt;br/&gt;route on agreement\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "prompt-engineering-q13": {
     "type": "concept",
@@ -1342,8 +1330,7 @@
         "label": "Context ordering for prompt cache hit rate",
         "target": "08-Prompt-engineering/05-Context Engineering/48-Context ordering for prompt-cache hit rate"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Why it's a prompt&lt;br/&gt;read at the call&lt;br/&gt;decision\"]):::ask\n        N2[\"2 · What a good one&lt;br/&gt;says&lt;br/&gt;purpose, when not,&lt;br/&gt;parameters, returns\"]:::step\n        N3[\"3 · Prove it on one&lt;br/&gt;tool&lt;br/&gt;each line closes one&lt;br/&gt;wrong call\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Where it breaks&lt;br/&gt;overlap, vague names,&lt;br/&gt;rules kept elsewhere\"]:::bad\n        N5([\"5 · How I test it&lt;br/&gt;tool-selection accuracy,&lt;br/&gt;and enforcement in code\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "prompt-engineering-q14": {
     "type": "mechanism",
@@ -1441,8 +1428,7 @@
         "label": "what a prompt does",
         "target": "model-answers/19-PROMPT-ENGINEERING/01-what-a-prompt-does"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · The one-line claim&lt;br/&gt;it sets register, not&lt;br/&gt;accuracy\"]):::step\n        N2[\"2 · How it works&lt;br/&gt;conditioning on a voice\"]:::calc\n        N3[\"3 · Prove it&lt;br/&gt;an A/B on the same eval\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · What it costs or&lt;br/&gt;breaks&lt;br/&gt;not a guardrail, not a&lt;br/&gt;lever\"]:::bad\n        N5([\"5 · So what for the&lt;br/&gt;system&lt;br/&gt;one plain line, then the&lt;br/&gt;real work\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "prompt-engineering-q15": {
     "type": "predict",
@@ -1544,8 +1530,7 @@
         "label": "json mode schema or repair",
         "target": "model-answers/19-PROMPT-ENGINEERING/17-json-mode-schema-or-repair"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Predict it out&lt;br/&gt;loud&lt;br/&gt;mostly the same,&lt;br/&gt;sometimes not\"]):::step\n        N2[\"2 · Trace the&lt;br/&gt;mechanism&lt;br/&gt;greedy decoding over&lt;br/&gt;non-reproducible logits\"]:::calc\n        N3[\"3 · The rule that&lt;br/&gt;decides it&lt;br/&gt;a near-tie flips one&lt;br/&gt;token\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Variants that flip&lt;br/&gt;it&lt;br/&gt;what a seed and a pinned&lt;br/&gt;stack do\"]:::step\n        N5([\"5 · The production&lt;br/&gt;version&lt;br/&gt;guarantee structure,&lt;br/&gt;test with tolerance\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "prompt-engineering-q16": {
     "type": "trade-off",
@@ -1647,8 +1632,7 @@
         "label": "rag finetune or long context",
         "target": "model-answers/05-RAG/02-rag-finetune-or-long-context"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Frame the axis&lt;br/&gt;four levers for four&lt;br/&gt;different gaps\"]):::step\n        N2(\"2 · Where prompting&lt;br/&gt;wins&lt;br/&gt;the capability is there,&lt;br/&gt;the behaviour isn't\"):::ask\n        N3(\"3 · Where RAG or a&lt;br/&gt;tool wins&lt;br/&gt;knowledge and action&lt;br/&gt;don't belong in weights\"):::ask\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4(\"4 · Where fine-tuning&lt;br/&gt;wins&lt;br/&gt;stable behaviour at&lt;br/&gt;volume\"):::ask\n        N5([\"5 · What I'd pick, and&lt;br/&gt;in what order&lt;br/&gt;cheapest lever first,&lt;br/&gt;then combine\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "prompt-engineering-q17": {
     "type": "trade-off",
@@ -1758,8 +1742,7 @@
         "label": "guarantee llm output shape",
         "target": "model-answers/01-PYTHON/15-guarantee-llm-output-shape"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Frame the axis&lt;br/&gt;parses, has the shape,&lt;br/&gt;is correct\"]):::step\n        N2(\"2 · Where JSON mode is&lt;br/&gt;enough&lt;br/&gt;loose output, tolerant&lt;br/&gt;consumer\"):::ask\n        N3(\"3 · Where schema-&lt;br/&gt;constrained wins&lt;br/&gt;shape by construction\"):::ask\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4(\"4 · Where repair loops&lt;br/&gt;earn their place&lt;br/&gt;meaning, with a budget\"):::ask\n        N5([\"5 · What I'd ship&lt;br/&gt;constrain, validate,&lt;br/&gt;repair once, fail typed\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "prompt-engineering-q18": {
     "type": "trade-off",
@@ -1857,8 +1840,7 @@
         "label": "json mode schema or repair",
         "target": "model-answers/19-PROMPT-ENGINEERING/17-json-mode-schema-or-repair"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Frame the axis&lt;br/&gt;jobs per call\"]):::step\n        N2(\"2 · Where one prompt&lt;br/&gt;wins&lt;br/&gt;one job, tight latency\"):::ask\n        N3(\"3 · Where a chain wins&lt;br/&gt;focused context and a&lt;br/&gt;test per stage\"):::ask\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4(\"4 · The deciding&lt;br/&gt;question&lt;br/&gt;can I test the&lt;br/&gt;intermediate output\"):::ask\n        N5([\"5 · What I'd pick&lt;br/&gt;split on evidence,&lt;br/&gt;validate between stages\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "prompt-engineering-q19": {
     "type": "trade-off",
@@ -1964,8 +1946,7 @@
         "label": "reasoning models test time compute",
         "target": "model-answers/04-LLM-FOUNDATIONS/19-reasoning-models-test-time-compute"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Frame the axis&lt;br/&gt;who manages the&lt;br/&gt;reasoning\"]):::step\n        N2(\"2 · Where the&lt;br/&gt;reasoning model wins&lt;br/&gt;hard problems, goal-only&lt;br/&gt;prompts\"):::ask\n        N3(\"3 · Where the standard&lt;br/&gt;model wins&lt;br/&gt;cheap tasks and tight&lt;br/&gt;latency\"):::ask\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4(\"4 · The deciding&lt;br/&gt;question&lt;br/&gt;does reasoning change&lt;br/&gt;the answer here\"):::ask\n        N5([\"5 · What I'd pick&lt;br/&gt;route by difficulty, two&lt;br/&gt;prompts\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "prompt-engineering-q20": {
     "type": "trade-off",
@@ -2071,8 +2052,7 @@
         "label": "eval driven prompt development",
         "target": "model-answers/19-PROMPT-ENGINEERING/36-eval-driven-prompt-development"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Frame the axis&lt;br/&gt;two searches over the&lt;br/&gt;same space\"]):::step\n        N2(\"2 · Where hand-tuning&lt;br/&gt;wins&lt;br/&gt;early, low-traffic,&lt;br/&gt;structural\"):::ask\n        N3(\"3 · Where auto-&lt;br/&gt;optimisation wins&lt;br/&gt;stable, high-volume,&lt;br/&gt;multi-step\"):::ask\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4(\"4 · The deciding&lt;br/&gt;question&lt;br/&gt;is the search worth its&lt;br/&gt;bill\"):::ask\n        N5([\"5 · What I'd pick&lt;br/&gt;harness, baseline, then&lt;br/&gt;optimise selectively\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "prompt-engineering-q21": {
     "type": "trade-off",
@@ -2174,8 +2154,7 @@
         "label": "prompt caching and ordering",
         "target": "model-answers/19-PROMPT-ENGINEERING/10-prompt-caching-and-ordering"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Frame the axis&lt;br/&gt;it only matters at&lt;br/&gt;length\"]):::step\n        N2(\"2 · Where the top wins&lt;br/&gt;stable framing, cached\"):::ask\n        N3(\"3 · Where the bottom&lt;br/&gt;wins&lt;br/&gt;the ask, next to&lt;br/&gt;generation\"):::ask\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4(\"4 · The deciding&lt;br/&gt;question&lt;br/&gt;is this sentence stable&lt;br/&gt;or per-request\"):::ask\n        N5([\"5 · What I'd pick&lt;br/&gt;policy on top, question&lt;br/&gt;last, sandwich the…\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "prompt-engineering-q22": {
     "type": "trade-off",
@@ -2277,8 +2256,7 @@
         "label": "eval is the discipline",
         "target": "model-answers/19-PROMPT-ENGINEERING/06-eval-is-the-discipline"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Frame the axis&lt;br/&gt;can code check it\"]):::step\n        N2(\"2 · Where assertions&lt;br/&gt;win&lt;br/&gt;the contract, on every&lt;br/&gt;commit\"):::ask\n        N3(\"3 · Where a judge wins&lt;br/&gt;meaning, compared in&lt;br/&gt;pairs\"):::ask\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4(\"4 · The deciding&lt;br/&gt;question&lt;br/&gt;assert on the contract,&lt;br/&gt;not the prose\"):::ask\n        N5([\"5 · What I'd pick&lt;br/&gt;tiers, with a calibrated&lt;br/&gt;judge\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "prompt-engineering-q23": {
     "type": "trade-off",
@@ -2380,8 +2358,7 @@
         "label": "prompt rag finetune or tool",
         "target": "model-answers/19-PROMPT-ENGINEERING/16-prompt-rag-finetune-or-tool"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Frame the axis&lt;br/&gt;capability against&lt;br/&gt;prompt effort\"]):::step\n        N2(\"2 · Where the big&lt;br/&gt;model wins&lt;br/&gt;proving the task and the&lt;br/&gt;hard tail\"):::ask\n        N3(\"3 · Where the small&lt;br/&gt;model wins&lt;br/&gt;narrow tasks, with more&lt;br/&gt;structure\"):::ask\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4(\"4 · The deciding&lt;br/&gt;question&lt;br/&gt;does volume pay, and&lt;br/&gt;what does a miss cost\"):::ask\n        N5([\"5 · What I'd pick&lt;br/&gt;prove, move down, route\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "prompt-engineering-q24": {
     "type": "trade-off",
@@ -2483,8 +2460,7 @@
         "label": "assertions or llm judge",
         "target": "model-answers/19-PROMPT-ENGINEERING/22-assertions-or-llm-judge"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Frame the axis&lt;br/&gt;two different questions\"]):::step\n        N2(\"2 · Where offline wins&lt;br/&gt;a fast, tiered gate\"):::ask\n        N3(\"3 · Where online wins&lt;br/&gt;behaviour, measured on&lt;br/&gt;users\"):::ask\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4(\"4 · The deciding&lt;br/&gt;question&lt;br/&gt;how risky, and is the&lt;br/&gt;offline metric trusted\"):::ask\n        N5([\"5 · What I'd pick&lt;br/&gt;gate, canary, then a&lt;br/&gt;properly analysed A/B\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "prompt-engineering-q25": {
     "type": "trade-off",
@@ -2590,8 +2566,7 @@
         "label": "design the prompt layer",
         "target": "model-answers/19-PROMPT-ENGINEERING/35-design-the-prompt-layer"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Frame the axis&lt;br/&gt;one level of indirection\"]):::step\n        N2(\"2 · Where decoupling&lt;br/&gt;wins&lt;br/&gt;recovery in one cache&lt;br/&gt;lifetime\"):::ask\n        N3(\"3 · Where coupling&lt;br/&gt;wins&lt;br/&gt;one parser can't read&lt;br/&gt;two shapes\"):::ask\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4(\"4 · The deciding&lt;br/&gt;question&lt;br/&gt;does anything parse what&lt;br/&gt;changed\"):::ask\n        N5([\"5 · What I'd pick&lt;br/&gt;decouple, with four&lt;br/&gt;rules\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "prompt-engineering-q26": {
     "type": "trade-off",
@@ -2693,8 +2668,7 @@
         "label": "system prompt of patches",
         "target": "model-answers/19-PROMPT-ENGINEERING/29-system-prompt-of-patches"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Frame the axis&lt;br/&gt;a rule against a shape\"]):::step\n        N2(\"2 · Where instructions&lt;br/&gt;win&lt;br/&gt;a precise, positive,&lt;br/&gt;non-overlapping rule\"):::ask\n        N3(\"3 · Where examples win&lt;br/&gt;a shape words can't pin\"):::ask\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4(\"4 · The deciding&lt;br/&gt;question&lt;br/&gt;which failure am I&lt;br/&gt;looking at\"):::ask\n        N5([\"5 · What I'd pick&lt;br/&gt;rule first, then diverse&lt;br/&gt;examples, each earning…\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "prompt-engineering-q27": {
     "type": "concept",
@@ -2796,8 +2770,7 @@
         "label": "prompt injection vs jailbreak",
         "target": "model-answers/04-LLM-FOUNDATIONS/21-prompt-injection-vs-jailbreak"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · What structure&lt;br/&gt;does&lt;br/&gt;it makes boundaries&lt;br/&gt;explicit\"]):::step\n        N2[\"2 · How to choose a&lt;br/&gt;scheme&lt;br/&gt;one scheme, used&lt;br/&gt;everywhere\"]:::step\n        N3[\"3 · Prove it on one&lt;br/&gt;input&lt;br/&gt;a closing tag inside the&lt;br/&gt;data\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Where it breaks&lt;br/&gt;clarity, not containment\"]:::bad\n        N5([\"5 · What I enforce&lt;br/&gt;outside the prompt&lt;br/&gt;controls that don't&lt;br/&gt;depend on reading\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "prompt-engineering-q28": {
     "type": "diagnose",
@@ -2910,8 +2883,7 @@
         "label": "Reasoning models & test time compute",
         "target": "08-Prompt-engineering/03-Reasoning & Decomposition Prompting/32-Reasoning models & test-time compute"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Name it&lt;br/&gt;a prompt is co-tuned&lt;br/&gt;with one model\"]):::step\n        N2(\"2 · Rule out the fakes&lt;br/&gt;is it really the model?\"):::ask\n        N3(\"3 · Confirm with&lt;br/&gt;evidence&lt;br/&gt;same prompts, both&lt;br/&gt;models, by slice\"):::ask\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Fix one change at&lt;br/&gt;a time&lt;br/&gt;cheapest first, often by&lt;br/&gt;deleting\"]:::step\n        N5(\"5 · Interpret the&lt;br/&gt;result&lt;br/&gt;same drop, different&lt;br/&gt;causes\"):::ask\n        N6([\"6 · Validate and&lt;br/&gt;prevent&lt;br/&gt;canary now, a planned&lt;br/&gt;process next time\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "prompt-engineering-q29": {
     "type": "diagnose",
@@ -3017,8 +2989,7 @@
         "label": "Context ordering for prompt cache hit rate",
         "target": "08-Prompt-engineering/05-Context Engineering/48-Context ordering for prompt-cache hit rate"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Name it&lt;br/&gt;one rule per incident,&lt;br/&gt;resolved silently\"]):::step\n        N2(\"2 · Rule out the fakes&lt;br/&gt;is the prompt really the&lt;br/&gt;problem?\"):::ask\n        N3(\"3 · Confirm with&lt;br/&gt;evidence&lt;br/&gt;incidents become cases,&lt;br/&gt;rules get audited\"):::ask\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Fix by design&lt;br/&gt;rewrite from the task,&lt;br/&gt;split by layer\"]:::step\n        N5([\"5 · Validate&lt;br/&gt;the incident suite gates&lt;br/&gt;it, and gates every…\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "prompt-engineering-q30": {
     "type": "diagnose",
@@ -3127,8 +3098,7 @@
         "label": "eval is the discipline",
         "target": "model-answers/19-PROMPT-ENGINEERING/06-eval-is-the-discipline"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Name it&lt;br/&gt;a per-language gap&lt;br/&gt;hidden by an average\"]):::step\n        N2(\"2 · Rule out the fakes&lt;br/&gt;retrieval, the&lt;br/&gt;evaluator, truncation\"):::ask\n        N3(\"3 · Confirm with&lt;br/&gt;evidence&lt;br/&gt;slice, then classify the&lt;br/&gt;failures\"):::ask\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Fix by experiment&lt;br/&gt;one change at a time\"]:::step\n        N5(\"5 · Validate&lt;br/&gt;native cases, native&lt;br/&gt;reviewers\"):::ask\n        N6([\"6 · Productionise&lt;br/&gt;a locale slot and a per-&lt;br/&gt;language gate\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "prompt-engineering-q31": {
     "type": "threat",
@@ -3230,8 +3200,7 @@
         "label": "prompt injection vs jailbreak",
         "target": "model-answers/04-LLM-FOUNDATIONS/21-prompt-injection-vs-jailbreak"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · The asset and the&lt;br/&gt;attacker&lt;br/&gt;the harm is what's&lt;br/&gt;embedded\"]):::step\n        N2[\"2 · The attack path&lt;br/&gt;ask, rephrase, repeat\"]:::step\n        N3(\"3 · Why the model&lt;br/&gt;can't be the control&lt;br/&gt;the prompt is in the&lt;br/&gt;context\"):::ask\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Layered controls&lt;br/&gt;treat the prompt as&lt;br/&gt;public\"]:::step\n        N5([\"5 · Residual risk and&lt;br/&gt;what I monitor&lt;br/&gt;wording, and a map of my&lt;br/&gt;rules\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "prompt-engineering-q32": {
     "type": "threat",
@@ -3341,8 +3310,7 @@
         "label": "prompt injection vs jailbreak",
         "target": "model-answers/04-LLM-FOUNDATIONS/21-prompt-injection-vs-jailbreak"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · The asset and the&lt;br/&gt;attacker&lt;br/&gt;anyone who can write&lt;br/&gt;text you will read\"]):::step\n        N2[\"2 · The attack path&lt;br/&gt;retrieved text arrives&lt;br/&gt;next to your…\"]:::step\n        N3(\"3 · Why the model&lt;br/&gt;can't be the control&lt;br/&gt;one stream, a learned&lt;br/&gt;preference\"):::ask\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Layered controls&lt;br/&gt;reduce at the prompt,&lt;br/&gt;contain in the…\"]:::step\n        N5([\"5 · Residual risk and&lt;br/&gt;what I monitor&lt;br/&gt;assume some attacks land\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "prompt-engineering-q33": {
     "type": "diagnose",
@@ -3451,8 +3419,7 @@
         "label": "prompt caching and ordering",
         "target": "model-answers/19-PROMPT-ENGINEERING/10-prompt-caching-and-ordering"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Name it&lt;br/&gt;rot and pollution, and&lt;br/&gt;neither throws an error\"]):::step\n        N2(\"2 · Rule out the fakes&lt;br/&gt;truncation, version&lt;br/&gt;change, a new goal\"):::ask\n        N3(\"3 · Confirm with&lt;br/&gt;evidence&lt;br/&gt;read the rendered&lt;br/&gt;context at turn 30\"):::ask\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Fix by experiment&lt;br/&gt;a history policy, one&lt;br/&gt;piece at a time\"]:::step\n        N5(\"5 · Validate&lt;br/&gt;adherence by turn number\"):::ask\n        N6([\"6 · Productionise&lt;br/&gt;compact in batches,&lt;br/&gt;monitor long sessions\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "prompt-engineering-q34": {
     "type": "diagnose",
@@ -3561,8 +3528,7 @@
         "label": "json mode schema or repair",
         "target": "model-answers/19-PROMPT-ENGINEERING/17-json-mode-schema-or-repair"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Name it&lt;br/&gt;output is the expensive,&lt;br/&gt;serial side\"]):::step\n        N2(\"2 · Rule out the fakes&lt;br/&gt;it isn't always the&lt;br/&gt;answer\"):::ask\n        N3(\"3 · Confirm with&lt;br/&gt;evidence&lt;br/&gt;the tail, per route\"):::ask\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Fix by experiment&lt;br/&gt;countable limits,&lt;br/&gt;bounded structure, short…\"]:::step\n        N5(\"5 · Validate&lt;br/&gt;quality holds, the tail&lt;br/&gt;drops, nothing truncates\"):::ask\n        N6([\"6 · Productionise&lt;br/&gt;a backstop, a finish-&lt;br/&gt;reason check, a…\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "prompt-engineering-q35": {
     "type": "design",
@@ -3679,8 +3645,7 @@
         "label": "Prompt templating",
         "target": "08-Prompt-engineering/06-System Prompts & Agent Instructions/61-Prompt templating"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Clarify&lt;br/&gt;who edits, how often,&lt;br/&gt;and what consumes the…\"]):::ask\n        N2[\"2 · Constraints and&lt;br/&gt;numbers&lt;br/&gt;budgets for the layer,&lt;br/&gt;not the model\"]:::calc\n        N3[\"3 · Baseline design&lt;br/&gt;six stages between the&lt;br/&gt;app and the provider\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Deep-dive&lt;br/&gt;render, stamp, and&lt;br/&gt;release by label\"]:::step\n        N5[\"5 · Failure modes&lt;br/&gt;skew, broken renders,&lt;br/&gt;cross-team breakage\"]:::bad\n        N6([\"6 · Evolve&lt;br/&gt;routing, tenants,&lt;br/&gt;optimisation\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "prompt-engineering-q36": {
     "type": "design",
@@ -3797,8 +3762,7 @@
         "label": "A B testing prompts in production",
         "target": "08-Prompt-engineering/08-Evaluation & Testing Prompts/79-A-B testing prompts in production"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Clarify&lt;br/&gt;what's correct, what's a&lt;br/&gt;wrong answer worth, what…\"]):::ask\n        N2[\"2 · Constraints and&lt;br/&gt;numbers&lt;br/&gt;size, cost and stability&lt;br/&gt;of the suite\"]:::calc\n        N3[\"3 · Baseline loop&lt;br/&gt;the eval is written&lt;br/&gt;first\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Deep-dive&lt;br/&gt;a tiered gate for&lt;br/&gt;stochastic, non-local…\"]:::step\n        N5[\"5 · Failure modes&lt;br/&gt;flaky suites, leaks, and&lt;br/&gt;metrics that drift from…\"]:::bad\n        N6([\"6 · Evolve&lt;br/&gt;canary, A/B on&lt;br/&gt;behaviour, failures back…\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "prompt-engineering-q37": {
     "type": "design",
@@ -3907,8 +3871,7 @@
         "label": "prompt caching and ordering",
         "target": "model-answers/19-PROMPT-ENGINEERING/10-prompt-caching-and-ordering"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Clarify&lt;br/&gt;what varies, and who&lt;br/&gt;edits\"]):::ask\n        N2[\"2 · Constraints and&lt;br/&gt;numbers&lt;br/&gt;eval and cache decide it\"]:::calc\n        N3[\"3 · Baseline design&lt;br/&gt;one template, typed&lt;br/&gt;slots, config rows\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Deep-dive the hard&lt;br/&gt;part&lt;br/&gt;tenant text is untrusted&lt;br/&gt;input\"]:::step\n        N5[\"5 · Failure modes&lt;br/&gt;interaction, leakage,&lt;br/&gt;cold caches\"]:::bad\n        N6([\"6 · Evolve&lt;br/&gt;staged rollout, and when&lt;br/&gt;to fork\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "prompt-engineering-q38": {
     "type": "design",
@@ -4021,8 +3984,7 @@
         "label": "output length over budget",
         "target": "model-answers/19-PROMPT-ENGINEERING/34-output-length-over-budget"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Clarify&lt;br/&gt;the shape of one call\"]):::ask\n        N2[\"2 · Constraints and&lt;br/&gt;numbers&lt;br/&gt;price ratios, not prices\"]:::calc\n        N3[\"3 · Baseline model&lt;br/&gt;four terms, and output&lt;br/&gt;dominates\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Deep-dive the&lt;br/&gt;levers&lt;br/&gt;ranked by effect and&lt;br/&gt;risk\"]:::step\n        N5[\"5 · Failure modes&lt;br/&gt;the spend that cost-per-&lt;br/&gt;call hides\"]:::bad\n        N6([\"6 · Evolve&lt;br/&gt;a living model, per&lt;br/&gt;route\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "prompt-engineering-q39": {
     "type": "design",
@@ -4135,8 +4097,7 @@
         "label": "design the prompt layer",
         "target": "model-answers/19-PROMPT-ENGINEERING/35-design-the-prompt-layer"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Clarify&lt;br/&gt;who writes, and what&lt;br/&gt;must be proven\"]):::ask\n        N2[\"2 · Constraints and&lt;br/&gt;numbers&lt;br/&gt;rigour without a bypass\"]:::calc\n        N3[\"3 · Baseline design&lt;br/&gt;authoring and promotion&lt;br/&gt;are separate rights\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Deep-dive the hard&lt;br/&gt;part&lt;br/&gt;the audit trail is a&lt;br/&gt;logging schema\"]:::step\n        N5[\"5 · Failure modes&lt;br/&gt;advisory gates, moving&lt;br/&gt;aliases, emergencies\"]:::bad\n        N6([\"6 · Evolve&lt;br/&gt;approval by risk\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "prompt-engineering-q40": {
     "type": "story",
@@ -4242,7 +4203,6 @@
         "target": "model-answers/19-PROMPT-ENGINEERING/36-eval-driven-prompt-development"
       }
     ],
-    "warning": "The vault and the project ADRs record how the interview-agent system pins and gates prompts, but no prompt incident. Every <code>&lt;fill: …&gt;</code> below is a fact only you have. Don&#39;t say this answer aloud until they&#39;re filled, and never with an invented incident or number.",
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · The decision it&lt;br/&gt;served&lt;br/&gt;start with what the&lt;br/&gt;output drove\"]):::step\n        N2[\"2 · The symptom&lt;br/&gt;what was seen, by whom,&lt;br/&gt;how often\"]:::step\n        N3[\"3 · The rendered&lt;br/&gt;prompt&lt;br/&gt;debug what ran, not the&lt;br/&gt;template\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · The failure class&lt;br/&gt;name it, and the fix&lt;br/&gt;follows\"]:::bad\n        N5[\"5 · The fix and the&lt;br/&gt;eval case&lt;br/&gt;one change, and a test&lt;br/&gt;that stays\"]:::step\n        N6([\"6 · The number&lt;br/&gt;before, after, and what&lt;br/&gt;changed in how I work\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    "warning": "The vault and the project ADRs record how the interview-agent system pins and gates prompts, but no prompt incident. Every <code>&lt;fill: …&gt;</code> below is a fact only you have. Don&#39;t say this answer aloud until they&#39;re filled, and never with an invented incident or number."
   }
 }

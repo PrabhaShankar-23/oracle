@@ -113,8 +113,7 @@
         "label": "reference counting",
         "target": "05-memory-management-gc/28-reference-counting"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · The one-line claim&lt;br/&gt;interpreter state, not&lt;br/&gt;your data\"]):::step\n        N2[\"2 · What CPython does&lt;br/&gt;refcounts, a token, a 5&lt;br/&gt;ms hand-off\"]:::step\n        N3[\"3 · Prove it&lt;br/&gt;scaling, and a race it&lt;br/&gt;doesn't stop\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4(\"4 · Where it bites in&lt;br/&gt;production&lt;br/&gt;CPU work in an I/O&lt;br/&gt;service\"):::ask\n        N5([\"5 · What changes by&lt;br/&gt;version&lt;br/&gt;free-threading arrives\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "python-q2": {
     "type": "trade-off",
@@ -226,8 +225,7 @@
         "label": "concurrent futures",
         "target": "06-concurrency-gil/36-concurrent-futures"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Frame the axis&lt;br/&gt;waiting vs computing,&lt;br/&gt;and in which language\"]):::step\n        N2(\"2 · Where asyncio wins&lt;br/&gt;many concurrent waits,&lt;br/&gt;cheap\"):::ask\n        N3(\"3 · Where threads win&lt;br/&gt;sync libraries and&lt;br/&gt;C-heavy work\"):::ask\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4(\"4 · Where processes&lt;br/&gt;win&lt;br/&gt;pure-Python CPU work\"):::ask\n        N5([\"5 · What I'd pick for&lt;br/&gt;an AI backend&lt;br/&gt;all three, each in its&lt;br/&gt;lane\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "python-q3": {
     "type": "predict",
@@ -324,8 +322,7 @@
         "label": "names binding assignment",
         "target": "01-data-model-object-semantics/01-names-binding-assignment"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Predict it out&lt;br/&gt;loud&lt;br/&gt;the list grows\"]):::step\n        N2[\"2 · Trace it step by&lt;br/&gt;step&lt;br/&gt;one object, stored on&lt;br/&gt;the function\"]:::step\n        N3[\"3 · The rule that&lt;br/&gt;decides it&lt;br/&gt;defaults are def-time&lt;br/&gt;expressions\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Variants that flip&lt;br/&gt;the answer&lt;br/&gt;same root cause&lt;br/&gt;elsewhere\"]:::step\n        N5([\"5 · The production&lt;br/&gt;version&lt;br/&gt;cross-request state in a&lt;br/&gt;worker\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "python-q4": {
     "type": "mechanism",
@@ -422,8 +419,7 @@
         "label": "str internals",
         "target": "04-cpython-object-internals/23-str-internals"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · The one-line claim&lt;br/&gt;value vs identity\"]):::step\n        N2[\"2 · What CPython does&lt;br/&gt;caches that make is pass&lt;br/&gt;by luck\"]:::step\n        N3[\"3 · Prove it&lt;br/&gt;same value, different&lt;br/&gt;objects\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4(\"4 · Where it bites in&lt;br/&gt;production&lt;br/&gt;legit uses and real bugs\"):::ask\n        N5([\"5 · What changes by&lt;br/&gt;version&lt;br/&gt;a warning in 3.8,&lt;br/&gt;immortal objects in 3.12\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "python-q5": {
     "type": "mechanism",
@@ -530,8 +526,7 @@
         "label": "itertools patterns",
         "target": "03-iterators-generators-comprehensions/19-itertools-patterns"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · The one-line claim&lt;br/&gt;lazy pull, constant&lt;br/&gt;memory\"]):::step\n        N2[\"2 · What CPython does&lt;br/&gt;a frame that survives&lt;br/&gt;between calls\"]:::step\n        N3[\"3 · Prove it&lt;br/&gt;memory, and single-pass\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4(\"4 · Where it bites in&lt;br/&gt;production&lt;br/&gt;ingestion pipelines\"):::ask\n        N5([\"5 · What changes by&lt;br/&gt;version&lt;br/&gt;itertools.batched and&lt;br/&gt;PEP 479\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "python-q6": {
     "type": "mechanism",
@@ -632,8 +627,7 @@
         "label": "structured outputs tool schemas",
         "target": "08-typing-interfaces/50b-structured-outputs-tool-schemas"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · The one-line claim&lt;br/&gt;stored, not enforced\"]):::step\n        N2[\"2 · What CPython does&lt;br/&gt;evaluate, store, move on\"]:::step\n        N3[\"3 · Prove it&lt;br/&gt;the interpreter ignores,&lt;br/&gt;libraries read\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4(\"4 · Where it bites in&lt;br/&gt;production&lt;br/&gt;schemas and boundaries\"):::ask\n        N5([\"5 · What changes by&lt;br/&gt;version&lt;br/&gt;lazy annotations arrive&lt;br/&gt;in 3.14\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "python-q7": {
     "type": "mechanism",
@@ -740,8 +734,7 @@
         "label": "coroutine style generators",
         "target": "03-iterators-generators-comprehensions/17-coroutine-style-generators"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · The one-line claim&lt;br/&gt;resumable functions, one&lt;br/&gt;scheduler\"]):::step\n        N2[\"2 · What the event&lt;br/&gt;loop does&lt;br/&gt;ready queue plus a&lt;br/&gt;selector\"]:::step\n        N3[\"3 · Prove it&lt;br/&gt;the order of execution\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4(\"4 · Where it bites in&lt;br/&gt;production&lt;br/&gt;blocked loops, lost&lt;br/&gt;tasks, sequential awaits\"):::ask\n        N5([\"5 · What changes by&lt;br/&gt;version&lt;br/&gt;TaskGroup in 3.11, eager&lt;br/&gt;tasks in 3.12\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "python-q8": {
     "type": "mechanism",
@@ -838,8 +831,7 @@
         "label": "eq hash contract",
         "target": "01-data-model-object-semantics/04a-eq-hash-contract"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · The one-line claim&lt;br/&gt;sparse index, dense&lt;br/&gt;entries\"]):::step\n        N2[\"2 · What CPython does&lt;br/&gt;hash, probe, compare\"]:::step\n        N3[\"3 · Prove it&lt;br/&gt;order kept, and the&lt;br/&gt;hash/eq contract\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4(\"4 · Where it bites in&lt;br/&gt;production&lt;br/&gt;mutable keys, memory,&lt;br/&gt;hash flooding\"):::ask\n        N5([\"5 · What changes by&lt;br/&gt;version&lt;br/&gt;ordered by guarantee&lt;br/&gt;since 3.7\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "python-q9": {
     "type": "mechanism",
@@ -940,8 +932,7 @@
         "label": "weakref and finalization",
         "target": "05-memory-management-gc/30-weakref-and-finalization"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · The one-line claim&lt;br/&gt;refcounting first, GC&lt;br/&gt;for cycles\"]):::step\n        N2[\"2 · What CPython does&lt;br/&gt;three layers\"]:::step\n        N3[\"3 · Prove it&lt;br/&gt;immediate free vs cycle\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4(\"4 · Where it bites in&lt;br/&gt;production&lt;br/&gt;RSS, fork copies, pinned&lt;br/&gt;buffers\"):::ask\n        N5([\"5 · What changes by&lt;br/&gt;version&lt;br/&gt;immortal objects,&lt;br/&gt;incremental GC\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "python-q10": {
     "type": "mechanism",
@@ -1038,8 +1029,7 @@
         "label": "slots instance layout",
         "target": "01-data-model-object-semantics/05-slots-instance-layout"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · The one-line claim&lt;br/&gt;a fixed precedence\"]):::step\n        N2[\"2 · What CPython does&lt;br/&gt;object.getattribute\"]:::step\n        N3[\"3 · Prove it&lt;br/&gt;property beats the&lt;br/&gt;instance dict\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4(\"4 · Where it bites in&lt;br/&gt;production&lt;br/&gt;proxies, ORMs, cached&lt;br/&gt;properties\"):::ask\n        N5([\"5 · What changes by&lt;br/&gt;version&lt;br/&gt;faster since 3.11, same&lt;br/&gt;rules\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "python-q11": {
     "type": "design",
@@ -1136,8 +1126,7 @@
         "label": "functools toolkit",
         "target": "02-functions-scope-closures/13-functools-toolkit"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Constraints&lt;br/&gt;what the timer must&lt;br/&gt;preserve\"]):::calc\n        N2[\"2 · Runtime model&lt;br/&gt;closure over the target\"]:::step\n        N3[\"3 · The hard part&lt;br/&gt;metadata the framework&lt;br/&gt;depends on\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Failure modes&lt;br/&gt;each shortcut breaks&lt;br/&gt;something\"]:::bad\n        N5([\"5 · What I'd monitor&lt;br/&gt;a histogram, not a print\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "python-q12": {
     "type": "trade-off",
@@ -1234,8 +1223,7 @@
         "label": "async primitives patterns",
         "target": "07-async-io/44-async-primitives-patterns"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Frame the axis&lt;br/&gt;same guarantee,&lt;br/&gt;different owner\"]):::step\n        N2(\"2 · Where try/finally&lt;br/&gt;is enough&lt;br/&gt;one-off, local cleanup\"):::ask\n        N3(\"3 · Where context&lt;br/&gt;managers win&lt;br/&gt;reuse, reaction,&lt;br/&gt;composition\"):::ask\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4(\"4 · The deciding&lt;br/&gt;question&lt;br/&gt;will anyone else acquire&lt;br/&gt;it?\"):::ask\n        N5([\"5 · What I'd pick for&lt;br/&gt;an AI backend&lt;br/&gt;context managers for&lt;br/&gt;every resource\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "python-q13": {
     "type": "design",
@@ -1332,8 +1320,7 @@
         "label": "dataclasses",
         "target": "09-idiomatic-structural/52-dataclasses"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Constraints&lt;br/&gt;untrusted in, typed out\"]):::calc\n        N2(\"2 · Where it sits&lt;br/&gt;the edges, not the core\"):::ask\n        N3[\"3 · The hard part&lt;br/&gt;coercion, strictness and&lt;br/&gt;errors\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Failure modes&lt;br/&gt;validating in the wrong&lt;br/&gt;place\"]:::bad\n        N5([\"5 · What I'd monitor&lt;br/&gt;failure rates per field\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "python-q14": {
     "type": "trade-off",
@@ -1430,8 +1417,7 @@
         "label": "async primitives patterns",
         "target": "07-async-io/44-async-primitives-patterns"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Frame the axis&lt;br/&gt;who owns the tasks on&lt;br/&gt;failure\"]):::step\n        N2(\"2 · Where gather still&lt;br/&gt;fits&lt;br/&gt;best-effort work, older&lt;br/&gt;Pythons\"):::ask\n        N3(\"3 · Where TaskGroup&lt;br/&gt;wins&lt;br/&gt;no orphans, all errors\"):::ask\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · How cancellation&lt;br/&gt;actually works&lt;br/&gt;thrown in, must&lt;br/&gt;propagate\"]:::step\n        N5([\"5 · What I'd pick for&lt;br/&gt;an AI backend&lt;br/&gt;TaskGroup + timeout +&lt;br/&gt;semaphore\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "python-q15": {
     "type": "design",
@@ -1528,8 +1514,7 @@
         "label": "reliability mechanics",
         "target": "13-production-services/74-reliability-mechanics"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Constraints&lt;br/&gt;the output drives code\"]):::calc\n        N2[\"2 · Runtime model&lt;br/&gt;one schema, three uses\"]:::step\n        N3[\"3 · The hard part&lt;br/&gt;semantic validation and&lt;br/&gt;repair\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Failure modes&lt;br/&gt;truncation, drift,&lt;br/&gt;injection, loops\"]:::bad\n        N5([\"5 · What I'd monitor&lt;br/&gt;failures per model&lt;br/&gt;version\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "python-q16": {
     "type": "debug",
@@ -1637,8 +1622,7 @@
         "label": "profiling the right way",
         "target": "10-performance-profiling/59-profiling-the-right-way"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Read the symptom&lt;br/&gt;latency without load\"]):::step\n        N2[\"2 · Measure before&lt;br/&gt;guessing&lt;br/&gt;loop lag\"]:::calc\n        N3[\"3 · Rank the suspects&lt;br/&gt;sync clients, sleeps,&lt;br/&gt;files, CPU\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4(\"4 · Confirm&lt;br/&gt;see the frame\"):::ask\n        N5[\"5 · Fix&lt;br/&gt;async client, thread, or&lt;br/&gt;process\"]:::step\n        N6([\"6 · Guard against the&lt;br/&gt;next one&lt;br/&gt;a lint rule, a lag alert\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "python-q17": {
     "type": "design",
@@ -1739,8 +1723,7 @@
         "label": "queues background workers",
         "target": "13-production-services/80-queues-background-workers"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Constraints&lt;br/&gt;loop lag within budget\"]):::calc\n        N2[\"2 · Runtime model&lt;br/&gt;a ladder\"]:::step\n        N3[\"3 · The hard part&lt;br/&gt;the process boundary\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Failure modes&lt;br/&gt;each wrong placement has&lt;br/&gt;a symptom\"]:::bad\n        N5([\"5 · What I'd monitor&lt;br/&gt;loop lag, executor&lt;br/&gt;queue, worker backlog\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "python-q18": {
     "type": "trade-off",
@@ -1841,8 +1824,7 @@
         "label": "pandas memory efficiency",
         "target": "14-applied-adjacent/84-pandas-memory-efficiency"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Frame the axis&lt;br/&gt;memory per instance vs&lt;br/&gt;flexibility\"]):::step\n        N2(\"2 · Where slots wins&lt;br/&gt;many small instances\"):::ask\n        N3[\"3 · Where it costs you&lt;br/&gt;flexibility,&lt;br/&gt;inheritance, tools\"]:::bad\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4(\"4 · The deciding&lt;br/&gt;question&lt;br/&gt;millions of instances,&lt;br/&gt;by a profile?\"):::ask\n        N5([\"5 · What I'd pick for&lt;br/&gt;an AI backend&lt;br/&gt;columnar first, slots&lt;br/&gt;last\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "python-q19": {
     "type": "trade-off",
@@ -1939,8 +1921,7 @@
         "label": "slots instance layout",
         "target": "01-data-model-object-semantics/05-slots-instance-layout"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Frame the axis&lt;br/&gt;trust and behaviour\"]):::step\n        N2(\"2 · Where each one&lt;br/&gt;wins&lt;br/&gt;one input, three&lt;br/&gt;contracts\"):::ask\n        N3[\"3 · What each one&lt;br/&gt;costs&lt;br/&gt;cost, no checks, or&lt;br/&gt;coupling\"]:::bad\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4(\"4 · The deciding&lt;br/&gt;question&lt;br/&gt;where did this data come&lt;br/&gt;from?\"):::ask\n        N5([\"5 · What I'd pick for&lt;br/&gt;an AI backend&lt;br/&gt;Pydantic outside,&lt;br/&gt;dataclasses inside\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "python-q20": {
     "type": "trade-off",
@@ -2033,8 +2014,7 @@
         "label": "connection pooling async",
         "target": "13-production-services/78-connection-pooling-async"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Frame the axis&lt;br/&gt;productivity vs control\"]):::step\n        N2(\"2 · Where the ORM wins&lt;br/&gt;domain writes and&lt;br/&gt;migrations\"):::ask\n        N3(\"3 · Where SQL wins&lt;br/&gt;and the N+1 trap\"):::ask\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4(\"4 · The deciding&lt;br/&gt;question&lt;br/&gt;a domain write or a&lt;br/&gt;shaped read?\"):::ask\n        N5([\"5 · What I'd pick for&lt;br/&gt;an AI backend&lt;br/&gt;ORM for entities, SQL&lt;br/&gt;for bulk\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "python-q21": {
     "type": "trade-off",
@@ -2131,8 +2111,7 @@
         "label": "synchronization hazards",
         "target": "06-concurrency-gil/37-synchronization-hazards"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Frame the axis&lt;br/&gt;parallelism vs&lt;br/&gt;ecosystem risk\"]):::step\n        N2(\"2 · Where free-&lt;br/&gt;threading wins&lt;br/&gt;Python CPU threads, no&lt;br/&gt;pickling\"):::ask\n        N3[\"3 · What it costs&lt;br/&gt;single-thread speed,&lt;br/&gt;extension readiness\"]:::bad\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4(\"4 · The deciding&lt;br/&gt;question&lt;br/&gt;Python CPU, and green&lt;br/&gt;dependencies?\"):::ask\n        N5([\"5 · What I'd pick for&lt;br/&gt;an AI backend&lt;br/&gt;standard build, a batch&lt;br/&gt;pilot\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "python-q22": {
     "type": "trade-off",
@@ -2229,8 +2208,7 @@
         "label": "no gil free threaded cpython",
         "target": "06-concurrency-gil/38-no-gil-free-threaded-cpython"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Frame the axis&lt;br/&gt;where the isolation&lt;br/&gt;boundary sits\"]):::step\n        N2(\"2 · Where sub-&lt;br/&gt;interpreters win&lt;br/&gt;many short CPU tasks\"):::ask\n        N3(\"3 · Where processes win&lt;br/&gt;compatibility, isolation&lt;br/&gt;and maturity\"):::ask\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4(\"4 · The deciding&lt;br/&gt;question&lt;br/&gt;extension support, spawn&lt;br/&gt;cost?\"):::ask\n        N5([\"5 · What I'd pick for&lt;br/&gt;an AI backend&lt;br/&gt;process pools today\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "python-q23": {
     "type": "design",
@@ -2327,8 +2305,7 @@
         "label": "serialization",
         "target": "12-stdlib-systems/69-serialization"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Constraints&lt;br/&gt;staleness budget and hit&lt;br/&gt;value\"]):::calc\n        N2[\"2 · The layers&lt;br/&gt;speed against a single&lt;br/&gt;view\"]:::step\n        N3[\"3 · The hard part&lt;br/&gt;invalidation\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Failure modes&lt;br/&gt;outages, stampedes,&lt;br/&gt;growth\"]:::bad\n        N5([\"5 · What I'd monitor&lt;br/&gt;hit rate, latency and&lt;br/&gt;money saved\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "python-q24": {
     "type": "design",
@@ -2425,8 +2402,7 @@
         "label": "reliability mechanics",
         "target": "13-production-services/74-reliability-mechanics"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Constraints&lt;br/&gt;retries happen,&lt;br/&gt;duplicates must not\"]):::calc\n        N2[\"2 · Runtime model&lt;br/&gt;claim, execute, record,&lt;br/&gt;replay\"]:::step\n        N3[\"3 · The hard part&lt;br/&gt;the crash window\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Failure modes&lt;br/&gt;scope, replay and&lt;br/&gt;cleanup mistakes\"]:::bad\n        N5([\"5 · What I'd monitor&lt;br/&gt;replays, stuck claims,&lt;br/&gt;mismatches\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "python-q25": {
     "type": "trade-off",
@@ -2523,8 +2499,7 @@
         "label": "async primitives patterns",
         "target": "07-async-io/44-async-primitives-patterns"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Frame the axis&lt;br/&gt;burst tolerance vs state\"]):::step\n        N2[\"2 · The four&lt;br/&gt;algorithms&lt;br/&gt;token bucket in code\"]:::step\n        N3[\"3 · Making it&lt;br/&gt;distributed&lt;br/&gt;one atomic step in Redis\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4(\"4 · The deciding&lt;br/&gt;question&lt;br/&gt;what are you protecting?\"):::ask\n        N5([\"5 · What I'd pick for&lt;br/&gt;an AI backend&lt;br/&gt;buckets per tenant, on&lt;br/&gt;tokens too\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "python-q26": {
     "type": "design",
@@ -2621,8 +2596,7 @@
         "label": "reliability mechanics",
         "target": "13-production-services/74-reliability-mechanics"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Constraints&lt;br/&gt;correctness vs&lt;br/&gt;availability\"]):::calc\n        N2[\"2 · Runtime model&lt;br/&gt;group or per-task&lt;br/&gt;results\"]:::step\n        N3[\"3 · The hard part&lt;br/&gt;the partial-failure&lt;br/&gt;policy\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Failure modes&lt;br/&gt;first-error-only and&lt;br/&gt;unchecked results\"]:::bad\n        N5([\"5 · What I'd monitor&lt;br/&gt;per-provider errors and&lt;br/&gt;breakers\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "python-q27": {
     "type": "trade-off",
@@ -2719,8 +2693,7 @@
         "label": "generics variance",
         "target": "08-typing-interfaces/47-generics-variance"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Frame the axis&lt;br/&gt;must the implementer&lt;br/&gt;know it?\"]):::step\n        N2(\"2 · Where Protocol&lt;br/&gt;wins&lt;br/&gt;ports you don't own\"):::ask\n        N3(\"3 · Where ABC wins&lt;br/&gt;owned hierarchies with&lt;br/&gt;shared behaviour\"):::ask\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4(\"4 · The deciding&lt;br/&gt;question&lt;br/&gt;own them? share code?\"):::ask\n        N5([\"5 · What I'd pick for&lt;br/&gt;an AI backend&lt;br/&gt;Protocols for ports,&lt;br/&gt;ABCs inside\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "python-q28": {
     "type": "debug",
@@ -2828,8 +2801,7 @@
         "label": "functools toolkit",
         "target": "02-functions-scope-closures/13-functools-toolkit"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Read the symptom&lt;br/&gt;shape of the curve\"]):::step\n        N2[\"2 · Measure before&lt;br/&gt;guessing&lt;br/&gt;tracemalloc diff\"]:::calc\n        N3[\"3 · Rank the suspects&lt;br/&gt;unbounded first, native&lt;br/&gt;last\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4(\"4 · Confirm&lt;br/&gt;who holds it\"):::ask\n        N5[\"5 · Fix&lt;br/&gt;bound, weaken or isolate\"]:::step\n        N6([\"6 · Guard against the&lt;br/&gt;next one&lt;br/&gt;metrics and a soak test\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "python-q29": {
     "type": "design",
@@ -2930,8 +2902,7 @@
         "label": "docker for python",
         "target": "14-applied-adjacent/87-docker-for-python"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Constraints&lt;br/&gt;quota, memory, workload&lt;br/&gt;shape\"]):::calc\n        N2[\"2 · Runtime model&lt;br/&gt;where concurrency comes&lt;br/&gt;from\"]:::step\n        N3[\"3 · The hard part&lt;br/&gt;memory per worker\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Failure modes&lt;br/&gt;each symptom, a&lt;br/&gt;different ceiling\"]:::bad\n        N5([\"5 · What I'd monitor&lt;br/&gt;throttling, RSS, loop&lt;br/&gt;lag\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "python-q30": {
     "type": "debug",
@@ -3035,8 +3006,7 @@
         "label": "async primitives patterns",
         "target": "07-async-io/44-async-primitives-patterns"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Read the symptom&lt;br/&gt;slow requests, idle&lt;br/&gt;database\"]):::step\n        N2[\"2 · Measure before&lt;br/&gt;guessing&lt;br/&gt;checkout wait vs query&lt;br/&gt;time\"]:::calc\n        N3[\"3 · Rank the suspects&lt;br/&gt;held across slow awaits\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4(\"4 · Confirm&lt;br/&gt;checkout wait or query&lt;br/&gt;time\"):::ask\n        N5[\"5 · Fix&lt;br/&gt;narrow transactions&lt;br/&gt;first\"]:::step\n        N6([\"6 · Guard against the&lt;br/&gt;next one&lt;br/&gt;pool metrics, a capacity&lt;br/&gt;formula\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "python-q31": {
     "type": "design",
@@ -3137,8 +3107,7 @@
         "label": "observability instrumentation",
         "target": "13-production-services/82-observability-instrumentation"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Constraints&lt;br/&gt;first token fast, tokens&lt;br/&gt;cost\"]):::calc\n        N2[\"2 · Runtime model&lt;br/&gt;async generator → SSE\"]:::step\n        N3[\"3 · The hard part&lt;br/&gt;disconnects and&lt;br/&gt;backpressure\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Failure modes&lt;br/&gt;buffering, cut-offs,&lt;br/&gt;cost leaks\"]:::bad\n        N5([\"5 · What I'd monitor&lt;br/&gt;TTFT, aborts, wasted&lt;br/&gt;tokens\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "python-q32": {
     "type": "debug",
@@ -3246,8 +3215,7 @@
         "label": "observability instrumentation",
         "target": "13-production-services/82-observability-instrumentation"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Read the symptom&lt;br/&gt;which percentile, since&lt;br/&gt;when\"]):::step\n        N2[\"2 · Measure before&lt;br/&gt;guessing&lt;br/&gt;wall vs CPU\"]:::calc\n        N3[\"3 · Rank the suspects&lt;br/&gt;waiting is the usual&lt;br/&gt;cause\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4(\"4 · Confirm&lt;br/&gt;the right tool\"):::ask\n        N5[\"5 · Fix&lt;br/&gt;top of the profile only\"]:::step\n        N6([\"6 · Guard against the&lt;br/&gt;next one&lt;br/&gt;SLOs, benchmarks,&lt;br/&gt;continuous profiling\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "python-q33": {
     "type": "design",
@@ -3344,8 +3312,7 @@
         "label": "serialization",
         "target": "12-stdlib-systems/69-serialization"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Constraints&lt;br/&gt;when a queue earns it\"]):::calc\n        N2[\"2 · Runtime model&lt;br/&gt;enqueue, return id, ack&lt;br/&gt;late\"]:::step\n        N3[\"3 · The hard part&lt;br/&gt;at-least-once means&lt;br/&gt;duplicates\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Failure modes&lt;br/&gt;every failure needs a&lt;br/&gt;guard\"]:::bad\n        N5([\"5 · What I'd monitor&lt;br/&gt;depth, oldest message,&lt;br/&gt;DLQ\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "python-q34": {
     "type": "design",
@@ -3446,8 +3413,7 @@
         "label": "bridging sync async",
         "target": "07-async-io/43-bridging-sync-async"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Constraints&lt;br/&gt;one ID, per-hop timing,&lt;br/&gt;linked logs\"]):::calc\n        N2[\"2 · Runtime model&lt;br/&gt;propagate, continue,&lt;br/&gt;record\"]:::step\n        N3[\"3 · The hard part&lt;br/&gt;context across&lt;br/&gt;boundaries\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Failure modes&lt;br/&gt;the queue hop breaks&lt;br/&gt;first\"]:::bad\n        N5([\"5 · What I'd monitor&lt;br/&gt;complete traces, RED&lt;br/&gt;metrics\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "python-q35": {
     "type": "design",
@@ -3552,8 +3518,7 @@
         "label": "structured outputs tool schemas",
         "target": "08-typing-interfaces/50b-structured-outputs-tool-schemas"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Constraints&lt;br/&gt;an unusual dependency\"]):::calc\n        N2[\"2 · Runtime model&lt;br/&gt;edge, logic, a&lt;br/&gt;reliability gateway\"]:::step\n        N3[\"3 · The hard part&lt;br/&gt;reliability without&lt;br/&gt;multiplying cost\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Failure modes&lt;br/&gt;each failure has a guard\"]:::bad\n        N5([\"5 · What I'd monitor&lt;br/&gt;TTFT, tokens, cost, by&lt;br/&gt;version\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "python-q36": {
     "type": "design",
@@ -3654,8 +3619,7 @@
         "label": "async primitives patterns",
         "target": "07-async-io/44-async-primitives-patterns"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Constraints&lt;br/&gt;two shapes\"]):::calc\n        N2[\"2 · Runtime model&lt;br/&gt;split the tiers\"]:::step\n        N3[\"3 · The hard part&lt;br/&gt;batching\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Failure modes&lt;br/&gt;one process for both&lt;br/&gt;shapes\"]:::bad\n        N5([\"5 · What I'd monitor&lt;br/&gt;batch size, GPU, API&lt;br/&gt;unaffected\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "python-q37": {
     "type": "design",
@@ -3752,8 +3716,7 @@
         "label": "docker for python",
         "target": "14-applied-adjacent/87-docker-for-python"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Constraints&lt;br/&gt;many machines, one&lt;br/&gt;reproducible build\"]):::calc\n        N2[\"2 · The policy&lt;br/&gt;ranges declared,&lt;br/&gt;everything locked\"]:::step\n        N3[\"3 · The hard part&lt;br/&gt;the AI stack\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Failure modes&lt;br/&gt;no lock, no cadence, no&lt;br/&gt;hashes\"]:::bad\n        N5([\"5 · What I'd monitor&lt;br/&gt;staleness, advisories,&lt;br/&gt;reproducibility\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "python-q38": {
     "type": "design",
@@ -3850,8 +3813,7 @@
         "label": "logging",
         "target": "12-stdlib-systems/71-logging"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Constraints&lt;br/&gt;failures here often&lt;br/&gt;return 200\"]):::calc\n        N2[\"2 · Runtime model&lt;br/&gt;what to emit\"]:::step\n        N3[\"3 · The hard part&lt;br/&gt;quality signals\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Failure modes&lt;br/&gt;averages, missing tags,&lt;br/&gt;PII\"]:::bad\n        N5([\"5 · What I'd monitor&lt;br/&gt;per-feature dashboards,&lt;br/&gt;by version\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "python-q39": {
     "type": "trade-off",
@@ -3952,8 +3914,7 @@
         "label": "profiling the right way",
         "target": "10-performance-profiling/59-profiling-the-right-way"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Frame the axis&lt;br/&gt;speed vs maintenance&lt;br/&gt;cost\"]):::step\n        N2[\"2 · What to try first&lt;br/&gt;the ladder\"]:::step\n        N3(\"3 · Where native code&lt;br/&gt;wins&lt;br/&gt;irregular loops,&lt;br/&gt;parallelism, layout\"):::ask\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4(\"4 · The deciding&lt;br/&gt;question&lt;br/&gt;a proven hot loop?\"):::ask\n        N5([\"5 · What I'd pick for&lt;br/&gt;an AI backend&lt;br/&gt;native code for proven&lt;br/&gt;hot paths\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "python-q40": {
     "type": "story",
@@ -4068,8 +4029,7 @@
         "target": "03-iterators-generators-comprehensions/19-itertools-patterns"
       }
     ],
-    "warning": "Built on <strong>S4 · cv-parser OOMKill</strong> from <span class=\"vault-ref\" title=\"16-PROJECT-STORIES\">PROJECT-STORIES</span> and <span class=\"vault-ref\" title=\"War-Stories\">War-Stories</span>. The situation and the fix (a cartesian product in the matching path, replaced by a dedup) come from the vault; every <code>&lt;fill&gt;</code> is a fact only you have. Don&#39;t invent a memory figure in the room. <strong>Alternative:</strong> S2 (Deepgram backpressure with a bounded <code>asyncio.Queue</code>) fits the same spine if the interviewer asks specifically about concurrency.",
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · The symptom&lt;br/&gt;failed uploads, restarts\"]):::step\n        N2[\"2 · What I first&lt;br/&gt;suspected&lt;br/&gt;a leak\"]:::step\n        N3[\"3 · The measurement&lt;br/&gt;spikes, not a slope\"]:::calc\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · The fix&lt;br/&gt;dedupe first, not more&lt;br/&gt;memory\"]:::step\n        N5[\"5 · What I added&lt;br/&gt;the guardrail\"]:::step\n        N6([\"6 · The number&lt;br/&gt;before and after\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    "warning": "Built on <strong>S4 · cv-parser OOMKill</strong> from <span class=\"vault-ref\" title=\"16-PROJECT-STORIES\">PROJECT-STORIES</span> and <span class=\"vault-ref\" title=\"War-Stories\">War-Stories</span>. The situation and the fix (a cartesian product in the matching path, replaced by a dedup) come from the vault; every <code>&lt;fill&gt;</code> is a fact only you have. Don&#39;t invent a memory figure in the room. <strong>Alternative:</strong> S2 (Deepgram backpressure with a bounded <code>asyncio.Queue</code>) fits the same spine if the interviewer asks specifically about concurrency."
   },
   "python-q41": {
     "type": "debug",
@@ -4173,8 +4133,7 @@
         "label": "serialization",
         "target": "12-stdlib-systems/69-serialization"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Read the symptom&lt;br/&gt;each error names a cause\"]):::step\n        N2[\"2 · Measure before&lt;br/&gt;guessing&lt;br/&gt;which start method?\"]:::calc\n        N3[\"3 · Rank the suspects&lt;br/&gt;guards and pickling&lt;br/&gt;first\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4(\"4 · Confirm&lt;br/&gt;force spawn on Linux\"):::ask\n        N5[\"5 · Fix&lt;br/&gt;main guard, plain&lt;br/&gt;functions, initializers\"]:::step\n        N6([\"6 · Guard against the&lt;br/&gt;next one&lt;br/&gt;tests under spawn in CI\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "python-q42": {
     "type": "mechanism",
@@ -4271,8 +4230,7 @@
         "label": "multiprocessing",
         "target": "06-concurrency-gil/35-multiprocessing"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · The one-line claim&lt;br/&gt;loads() runs code\"]):::step\n        N2[\"2 · What pickle does&lt;br/&gt;a stack machine with&lt;br/&gt;REDUCE\"]:::step\n        N3[\"3 · Prove it&lt;br/&gt;a payload that runs on&lt;br/&gt;load\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4(\"4 · Where it bites in&lt;br/&gt;production&lt;br/&gt;brokers, caches, model&lt;br/&gt;files\"):::ask\n        N5([\"5 · What to use&lt;br/&gt;instead&lt;br/&gt;data-only formats\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "python-q43": {
     "type": "trade-off",
@@ -4373,8 +4331,7 @@
         "label": "caching patterns",
         "target": "13-production-services/79-caching-patterns"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Frame the axis&lt;br/&gt;scope and bounds\"]):::step\n        N2(\"2 · Where&lt;br/&gt;cachedproperty wins&lt;br/&gt;values that die with the&lt;br/&gt;object\"):::ask\n        N3(\"3 · Where lrucache&lt;br/&gt;wins&lt;br/&gt;bounded, keyed by&lt;br/&gt;arguments\"):::ask\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · The method trap&lt;br/&gt;pinned instances\"]:::bad\n        N5([\"5 · What I'd pick for&lt;br/&gt;an AI backend&lt;br/&gt;match lifetime to the&lt;br/&gt;data\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "python-q44": {
     "type": "trade-off",
@@ -4471,7 +4428,6 @@
         "label": "why python is slow",
         "target": "10-performance-profiling/58-why-python-is-slow"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Frame the axis&lt;br/&gt;speed vs ecosystem\"]):::step\n        N2(\"2 · Where CPython wins&lt;br/&gt;the AI stack's native&lt;br/&gt;extensions\"):::ask\n        N3(\"3 · Where PyPy or&lt;br/&gt;compiling wins&lt;br/&gt;pure-Python hot paths\"):::ask\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4(\"4 · The deciding&lt;br/&gt;question&lt;br/&gt;which dependencies,&lt;br/&gt;which hot path?\"):::ask\n        N5([\"5 · What I'd pick for&lt;br/&gt;an AI backend&lt;br/&gt;CPython, compile the hot&lt;br/&gt;module\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   }
 }

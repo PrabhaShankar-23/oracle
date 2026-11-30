@@ -90,8 +90,7 @@
         "label": "R2 Component Identity and Composition",
         "target": "02-React-Rendering-Model/R2-Component-Identity-and-Composition"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Plain definition&lt;br/&gt;UI as a function of&lt;br/&gt;state\"]):::step\n        N2[\"2 · Mechanism&lt;br/&gt;declarative description&lt;br/&gt;plus reconciliation\"]:::calc\n        N3[\"3 · What it costs&lt;br/&gt;a model to learn and a&lt;br/&gt;runtime to ship\"]:::bad\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · How I've used it&lt;br/&gt;one source of truth,&lt;br/&gt;many views\"]:::step\n        N5([\"5 · Adjacent concept&lt;br/&gt;render, commit, paint\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "react-q2": {
     "type": "predict",
@@ -188,8 +187,7 @@
         "label": "R1 The React Rendering Model",
         "target": "02-React-Rendering-Model/R1-The-React-Rendering-Model"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Predict it out&lt;br/&gt;loud&lt;br/&gt;1\"]):::step\n        N2[\"2 · Trace the render&lt;br/&gt;three writes of the same&lt;br/&gt;value\"]:::step\n        N3[\"3 · The rule that&lt;br/&gt;decides it&lt;br/&gt;snapshots and the update&lt;br/&gt;queue\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Variants that flip&lt;br/&gt;it&lt;br/&gt;updaters change the&lt;br/&gt;arithmetic\"]:::step\n        N5([\"5 · The production&lt;br/&gt;version&lt;br/&gt;lost increments under&lt;br/&gt;fast input\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "react-q3": {
     "type": "mechanism",
@@ -286,8 +284,7 @@
         "label": "H3 useLayoutEffect vs useEffect",
         "target": "03-Hooks/H3-useLayoutEffect-vs-useEffect"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · The one-line claim&lt;br/&gt;schedule, render,&lt;br/&gt;commit, paint, effects\"]):::step\n        N2[\"2 · What React does&lt;br/&gt;per phase\"]:::step\n        N3[\"3 · Prove it&lt;br/&gt;the log order\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4(\"4 · Where it bites&lt;br/&gt;impure render and heavy&lt;br/&gt;layout effects\"):::ask\n        N5([\"5 · What changed by&lt;br/&gt;version&lt;br/&gt;interruptible rendering&lt;br/&gt;since 18\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "react-q4": {
     "type": "mechanism",
@@ -380,8 +377,7 @@
         "label": "R1 The React Rendering Model",
         "target": "02-React-Rendering-Model/R1-The-React-Rendering-Model"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · The one-line claim&lt;br/&gt;type decides remount,&lt;br/&gt;key is identity\"]):::step\n        N2[\"2 · What React does&lt;br/&gt;two heuristics\"]:::step\n        N3[\"3 · Prove it&lt;br/&gt;state follows the key,&lt;br/&gt;not the position\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4(\"4 · Where it bites&lt;br/&gt;index, random and reused&lt;br/&gt;slots\"):::ask\n        N5([\"5 · What changed by&lt;br/&gt;version&lt;br/&gt;stable since Fiber\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "react-q5": {
     "type": "debug",
@@ -481,8 +477,7 @@
         "label": "FA1 Forms",
         "target": "12-Forms-Accessibility/FA1-Forms"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Read the symptom&lt;br/&gt;labels right, inputs&lt;br/&gt;wrong\"]):::step\n        N2[\"2 · Measure before&lt;br/&gt;guessing&lt;br/&gt;reproduce with a delete&lt;br/&gt;in the middle\"]:::calc\n        N3[\"3 · Rank the suspects&lt;br/&gt;identity first\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4(\"4 · Confirm&lt;br/&gt;a minimal reproduction\"):::ask\n        N5[\"5 · Fix&lt;br/&gt;stable IDs from the data\"]:::step\n        N6([\"6 · Guard against the&lt;br/&gt;next one&lt;br/&gt;a lint rule and a delete&lt;br/&gt;test\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "react-q6": {
     "type": "trade-off",
@@ -575,8 +570,7 @@
         "label": "P1 Diagnosing Slow React",
         "target": "10-Performance/P1-Diagnosing-Slow-React"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Frame the axis&lt;br/&gt;raw speed vs a fast-&lt;br/&gt;enough declarative model\"]):::step\n        N2(\"2 · Where direct DOM&lt;br/&gt;wins&lt;br/&gt;minimal, targeted&lt;br/&gt;updates\"):::ask\n        N3(\"3 · Where React's&lt;br/&gt;model wins&lt;br/&gt;correctness and batching\"):::ask\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4(\"4 · The deciding&lt;br/&gt;question&lt;br/&gt;render work or DOM work\"):::ask\n        N5([\"5 · What I'd say&lt;br/&gt;React, with escape&lt;br/&gt;hatches\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "react-q7": {
     "type": "mechanism",
@@ -669,8 +663,7 @@
         "label": "R3 Fiber and Concurrent Rendering",
         "target": "02-React-Rendering-Model/R3-Fiber-and-Concurrent-Rendering"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · The one-line claim&lt;br/&gt;position is identity\"]):::step\n        N2[\"2 · What React does&lt;br/&gt;a linked list per fiber\"]:::step\n        N3[\"3 · Prove it&lt;br/&gt;the runtime check, when&lt;br/&gt;it fires\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4(\"4 · Where it bites&lt;br/&gt;early returns, loops,&lt;br/&gt;silent state loss\"):::ask\n        N5([\"5 · What changed by&lt;br/&gt;version&lt;br/&gt;only use is exempt\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "react-q8": {
     "type": "predict",
@@ -767,8 +760,7 @@
         "label": "H8 The React 19 API Surface",
         "target": "03-Hooks/H8-The-React-19-API-Surface"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Predict it out&lt;br/&gt;loud&lt;br/&gt;B, a stale closure\"]):::step\n        N2[\"2 · Trace the render&lt;br/&gt;every tick writes 1\"]:::step\n        N3[\"3 · The rule that&lt;br/&gt;decides it&lt;br/&gt;effects see the render&lt;br/&gt;they were created in\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Variants that flip&lt;br/&gt;it&lt;br/&gt;updater, ref or&lt;br/&gt;useEffectEvent\"]:::step\n        N5([\"5 · The production&lt;br/&gt;version&lt;br/&gt;polling and&lt;br/&gt;subscriptions\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "react-q9": {
     "type": "debug",
@@ -872,8 +864,7 @@
         "label": "F2 Closures Equality and Immutability",
         "target": "01-JS-Runtime-Foundations/F2-Closures-Equality-and-Immutability"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Read the symptom&lt;br/&gt;every render, often a&lt;br/&gt;request flood\"]):::step\n        N2[\"2 · Measure before&lt;br/&gt;guessing&lt;br/&gt;is the reference&lt;br/&gt;changing\"]:::calc\n        N3[\"3 · Rank the suspects&lt;br/&gt;literals created during&lt;br/&gt;render\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4(\"4 · Confirm&lt;br/&gt;find where it is created\"):::ask\n        N5[\"5 · Fix&lt;br/&gt;at the creation site\"]:::step\n        N6([\"6 · Guard against the&lt;br/&gt;next one&lt;br/&gt;lint, review rule,&lt;br/&gt;compiler\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "react-q10": {
     "type": "predict",
@@ -966,8 +957,7 @@
         "label": "R3 Fiber and Concurrent Rendering",
         "target": "02-React-Rendering-Model/R3-Fiber-and-Concurrent-Rendering"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Predict it out&lt;br/&gt;loud&lt;br/&gt;B: 2 then 1\"]):::step\n        N2[\"2 · Trace the render&lt;br/&gt;where the updates run\"]:::step\n        N3[\"3 · The rule that&lt;br/&gt;decides it&lt;br/&gt;batching scope\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Variants that flip&lt;br/&gt;it&lt;br/&gt;flushSync and legacy&lt;br/&gt;roots opt out\"]:::step\n        N5([\"5 · The production&lt;br/&gt;version&lt;br/&gt;fewer renders after&lt;br/&gt;upgrading\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "react-q11": {
     "type": "trade-off",
@@ -1064,8 +1054,7 @@
         "label": "H4 Refs and Imperative Escape Hatches",
         "target": "03-Hooks/H4-Refs-and-Imperative-Escape-Hatches"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Frame the axis&lt;br/&gt;before paint or after&lt;br/&gt;paint\"]):::step\n        N2(\"2 · Where useEffect&lt;br/&gt;wins&lt;br/&gt;everything that isn't&lt;br/&gt;layout\"):::ask\n        N3(\"3 · Where&lt;br/&gt;useLayoutEffect wins&lt;br/&gt;measure then correct\"):::ask\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4(\"4 · The deciding&lt;br/&gt;question&lt;br/&gt;would the user see a&lt;br/&gt;wrong frame\"):::ask\n        N5([\"5 · What I'd pick&lt;br/&gt;effect by default,&lt;br/&gt;layout by exception\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "react-q12": {
     "type": "predict",
@@ -1158,8 +1147,7 @@
         "label": "H8 The React 19 API Surface",
         "target": "03-Hooks/H8-The-React-19-API-Surface"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Predict it out&lt;br/&gt;loud&lt;br/&gt;C\"]):::step\n        N2[\"2 · Trace the render&lt;br/&gt;mount, simulated&lt;br/&gt;unmount, remount\"]:::step\n        N3[\"3 · The rule that&lt;br/&gt;decides it&lt;br/&gt;effects must be&lt;br/&gt;resumable\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Variants that flip&lt;br/&gt;it&lt;br/&gt;missing cleanups show up&lt;br/&gt;twice\"]:::step\n        N5([\"5 · The production&lt;br/&gt;version&lt;br/&gt;leaks under real&lt;br/&gt;remounts\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "react-q13": {
     "type": "debug",
@@ -1263,8 +1251,7 @@
         "label": "D4 Large Lists and Noisy Input",
         "target": "05-Data-Fetching-Async-UI/D4-Large-Lists-and-Noisy-Input"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Read the symptom&lt;br/&gt;results don't match the&lt;br/&gt;input\"]):::step\n        N2[\"2 · Measure before&lt;br/&gt;guessing&lt;br/&gt;reproduce with delays\"]:::calc\n        N3[\"3 · Rank the suspects&lt;br/&gt;missing invalidation&lt;br/&gt;comes first\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4(\"4 · Confirm&lt;br/&gt;the minimal reproduction\"):::ask\n        N5[\"5 · Fix&lt;br/&gt;invalidate in cleanup,&lt;br/&gt;or let a library key it\"]:::step\n        N6([\"6 · Guard against the&lt;br/&gt;next one&lt;br/&gt;a slow-first-response&lt;br/&gt;test\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "react-q14": {
     "type": "predict",
@@ -1357,8 +1344,7 @@
         "label": "H5 The Memoization Family",
         "target": "03-Hooks/H5-The-Memoization-Family"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Predict it out&lt;br/&gt;loud&lt;br/&gt;B: 5\"]):::step\n        N2[\"2 · Trace the render&lt;br/&gt;the call runs before&lt;br/&gt;useState\"]:::step\n        N3[\"3 · The rule that&lt;br/&gt;decides it&lt;br/&gt;arguments are eager\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Variants that flip&lt;br/&gt;it&lt;br/&gt;lazy initialisers run&lt;br/&gt;once\"]:::step\n        N5([\"5 · The production&lt;br/&gt;version&lt;br/&gt;expensive reads on every&lt;br/&gt;render\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "react-q15": {
     "type": "predict",
@@ -1455,8 +1441,7 @@
         "label": "D2 Request Waterfalls vs Parallel Fetching",
         "target": "05-Data-Fetching-Async-UI/D2-Request-Waterfalls-vs-Parallel-Fetching"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Predict it out&lt;br/&gt;loud&lt;br/&gt;B\"]):::step\n        N2[\"2 · Trace the commit&lt;br/&gt;render down, effects up\"]:::step\n        N3[\"3 · The rule that&lt;br/&gt;decides it&lt;br/&gt;the parent sees a&lt;br/&gt;finished subtree\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Variants that flip&lt;br/&gt;it&lt;br/&gt;layout effects run&lt;br/&gt;before passive\"]:::step\n        N5([\"5 · The production&lt;br/&gt;version&lt;br/&gt;focus and measurement\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "react-q16": {
     "type": "mechanism",
@@ -1553,8 +1538,7 @@
         "label": "AI3 Chat UX Under Streaming",
         "target": "14-AI-Powered-UIs/AI3-Chat-UX-Under-Streaming"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · The one-line claim&lt;br/&gt;a mutable box React&lt;br/&gt;doesn't watch\"]):::step\n        N2[\"2 · What React does&lt;br/&gt;the same object every&lt;br/&gt;render\"]:::step\n        N3[\"3 · Prove it&lt;br/&gt;three writes, zero&lt;br/&gt;renders\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4(\"4 · Where it bites&lt;br/&gt;displayed values go&lt;br/&gt;stale\"):::ask\n        N5([\"5 · What changed by&lt;br/&gt;version&lt;br/&gt;ref as a prop in 19\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "react-q17": {
     "type": "predict",
@@ -1651,8 +1635,7 @@
         "label": "F2 Closures Equality and Immutability",
         "target": "01-JS-Runtime-Foundations/F2-Closures-Equality-and-Immutability"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Predict it out&lt;br/&gt;loud&lt;br/&gt;it re-renders every time\"]):::step\n        N2[\"2 · Trace the render&lt;br/&gt;new references each time\"]:::step\n        N3[\"3 · The rule that&lt;br/&gt;decides it&lt;br/&gt;shallow equality\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Variants that flip&lt;br/&gt;it&lt;br/&gt;stable props make memo&lt;br/&gt;work\"]:::step\n        N5([\"5 · The production&lt;br/&gt;version&lt;br/&gt;memo that never hits\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "react-q18": {
     "type": "trade-off",
@@ -1749,8 +1732,7 @@
         "label": "R2 Component Identity and Composition",
         "target": "02-React-Rendering-Model/R2-Component-Identity-and-Composition"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Frame the axis&lt;br/&gt;skipped work against&lt;br/&gt;cost\"]):::step\n        N2(\"2 · Where memoization&lt;br/&gt;wins&lt;br/&gt;expensive, stable\"):::ask\n        N3[\"3 · Where it costs&lt;br/&gt;everywhere else\"]:::bad\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4(\"4 · The deciding&lt;br/&gt;question&lt;br/&gt;did the profiler show it\"):::ask\n        N5([\"5 · What I'd say in&lt;br/&gt;review&lt;br/&gt;measure, restructure,&lt;br/&gt;then memo\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "react-q19": {
     "type": "predict",
@@ -1839,8 +1821,7 @@
         "label": "H5 The Memoization Family",
         "target": "03-Hooks/H5-The-Memoization-Family"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Predict it out&lt;br/&gt;loud&lt;br/&gt;nothing\"]):::step\n        N2[\"2 · Trace the&lt;br/&gt;equivalence&lt;br/&gt;both return the cached&lt;br/&gt;value\"]:::step\n        N3[\"3 · The rule that&lt;br/&gt;decides it&lt;br/&gt;both cache a value by&lt;br/&gt;deps\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Variants that flip&lt;br/&gt;it&lt;br/&gt;stale deps break both\"]:::step\n        N5([\"5 · The production&lt;br/&gt;version&lt;br/&gt;only where identity&lt;br/&gt;matters\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "react-q20": {
     "type": "design",
@@ -1944,8 +1925,7 @@
         "label": "N3 Navigation",
         "target": "06-Nextjs-App-Router/N3-Navigation"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Clarify&lt;br/&gt;which state belongs in&lt;br/&gt;the URL\"]):::ask\n        N2[\"2 · Constraints&lt;br/&gt;back and forward, SSR,&lt;br/&gt;no spam\"]:::calc\n        N3[\"3 · Baseline design&lt;br/&gt;URL as source,&lt;br/&gt;subscribed to\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Deep-dive&lt;br/&gt;the hard parts\"]:::step\n        N5[\"5 · Failure modes&lt;br/&gt;two sources of truth&lt;br/&gt;drift\"]:::bad\n        N6([\"6 · Evolve&lt;br/&gt;use the router's&lt;br/&gt;primitives\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "react-q21": {
     "type": "mechanism",
@@ -2042,8 +2022,7 @@
         "label": "R3 Fiber and Concurrent Rendering",
         "target": "02-React-Rendering-Model/R3-Fiber-and-Concurrent-Rendering"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · The one-line claim&lt;br/&gt;tearing-safe external&lt;br/&gt;subscriptions\"]):::step\n        N2[\"2 · What React does&lt;br/&gt;snapshot checks, forced&lt;br/&gt;sync render\"]:::step\n        N3[\"3 · Prove it&lt;br/&gt;two components stay&lt;br/&gt;consistent\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4(\"4 · Where it bites&lt;br/&gt;uncached snapshots loop\"):::ask\n        N5([\"5 · What changed by&lt;br/&gt;version&lt;br/&gt;arrived with concurrent&lt;br/&gt;React\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "react-q22": {
     "type": "predict",
@@ -2140,8 +2119,7 @@
         "label": "H5 The Memoization Family",
         "target": "03-Hooks/H5-The-Memoization-Family"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Predict it out&lt;br/&gt;loud&lt;br/&gt;two causes\"]):::step\n        N2[\"2 · Trace the render&lt;br/&gt;measured\"]:::step\n        N3[\"3 · The rule that&lt;br/&gt;decides it&lt;br/&gt;renders cascade, context&lt;br/&gt;is by reference\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Variants that flip&lt;br/&gt;it&lt;br/&gt;state placement, split&lt;br/&gt;contexts\"]:::step\n        N5([\"5 · The production&lt;br/&gt;version&lt;br/&gt;context as a re-render&lt;br/&gt;amplifier\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "react-q23": {
     "type": "trade-off",
@@ -2238,8 +2216,7 @@
         "label": "ST3 Global Store Landscape",
         "target": "04-State-Management/ST3-Global-Store-Landscape"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Frame the axis&lt;br/&gt;injection against re-&lt;br/&gt;render cost\"]):::step\n        N2(\"2 · Where Context wins&lt;br/&gt;stable, global-ish&lt;br/&gt;values\"):::ask\n        N3[\"3 · Where it's the&lt;br/&gt;wrong instinct&lt;br/&gt;high-frequency and&lt;br/&gt;server data\"]:::bad\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4(\"4 · The deciding&lt;br/&gt;question&lt;br/&gt;how often, and how many&lt;br/&gt;read it\"):::ask\n        N5([\"5 · What I'd pick&lt;br/&gt;context for stable&lt;br/&gt;values\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "react-q24": {
     "type": "trade-off",
@@ -2340,8 +2317,7 @@
         "label": "ST5 URL as State",
         "target": "04-State-Management/ST5-URL-as-State"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Frame the axis&lt;br/&gt;what kind of state is it\"]):::step\n        N2[\"2 · Server state&lt;br/&gt;a cache, not a store\"]:::step\n        N3[\"3 · Shared client&lt;br/&gt;state&lt;br/&gt;selectors matter\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Local and URL&lt;br/&gt;state&lt;br/&gt;colocate first, URL for&lt;br/&gt;shareable\"]:::step\n        N5([\"5 · What I'd pick here&lt;br/&gt;for an AI chat product\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "react-q25": {
     "type": "concept",
@@ -2438,8 +2414,7 @@
         "label": "C1 The Four Nextjs Caches",
         "target": "09-Caching/C1-The-Four-Nextjs-Caches"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Plain definition&lt;br/&gt;a local copy of remote&lt;br/&gt;truth\"]):::step\n        N2[\"2 · Mechanism&lt;br/&gt;a cache keyed by request\"]:::calc\n        N3[\"3 · Where it breaks&lt;br/&gt;inconsistent keys,&lt;br/&gt;mirrored copies\"]:::bad\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · How I've used it&lt;br/&gt;staleTime per resource\"]:::step\n        N5([\"5 · Adjacent concept&lt;br/&gt;Server Components\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "react-q26": {
     "type": "mechanism",
@@ -2536,8 +2511,7 @@
         "label": "H8 The React 19 API Surface",
         "target": "03-Hooks/H8-The-React-19-API-Surface"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · The one-line claim&lt;br/&gt;show the result,&lt;br/&gt;reconcile later\"]):::step\n        N2[\"2 · How it works&lt;br/&gt;snapshot, apply,&lt;br/&gt;reconcile\"]:::calc\n        N3[\"3 · Prove it&lt;br/&gt;the TanStack Query shape\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4(\"4 · Where it bites&lt;br/&gt;rollback and ordering\"):::ask\n        N5([\"5 · What changed by&lt;br/&gt;version&lt;br/&gt;useOptimistic in 19\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "react-q27": {
     "type": "trade-off",
@@ -2630,8 +2604,7 @@
         "label": "AI3 Chat UX Under Streaming",
         "target": "14-AI-Powered-UIs/AI3-Chat-UX-Under-Streaming"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Frame the axis&lt;br/&gt;scattered setters or one&lt;br/&gt;function\"]):::step\n        N2(\"2 · Where useState&lt;br/&gt;wins&lt;br/&gt;independent values\"):::ask\n        N3(\"3 · Where useReducer&lt;br/&gt;wins&lt;br/&gt;coupled fields and&lt;br/&gt;lifecycles\"):::ask\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4(\"4 · The deciding&lt;br/&gt;question&lt;br/&gt;do several fields change&lt;br/&gt;together\"):::ask\n        N5([\"5 · What I'd pick&lt;br/&gt;reducers for lifecycles\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "react-q28": {
     "type": "design",
@@ -2735,8 +2708,7 @@
         "label": "AR3 Scaling the Codebase",
         "target": "18-Architecture-Staff-Lens/AR3-Scaling-the-Codebase"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Clarify&lt;br/&gt;what is in the swamp\"]):::ask\n        N2[\"2 · Constraints&lt;br/&gt;no freeze, many&lt;br/&gt;contributors\"]:::calc\n        N3[\"3 · Baseline plan&lt;br/&gt;classify, rule, strangle\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Deep-dive&lt;br/&gt;enforcement\"]:::step\n        N5[\"5 · Failure modes&lt;br/&gt;rewrites stall, new&lt;br/&gt;copies appear\"]:::bad\n        N6([\"6 · Evolve&lt;br/&gt;legacy usages trending&lt;br/&gt;down\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "react-q29": {
     "type": "debug",
@@ -2844,8 +2816,7 @@
         "label": "D4 Large Lists and Noisy Input",
         "target": "05-Data-Fetching-Async-UI/D4-Large-Lists-and-Noisy-Input"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Read the symptom&lt;br/&gt;typing lags behind the&lt;br/&gt;finger\"]):::step\n        N2[\"2 · Measure before&lt;br/&gt;guessing&lt;br/&gt;Profiler with reasons\"]:::calc\n        N3[\"3 · Rank the suspects&lt;br/&gt;breadth or depth\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4(\"4 · Confirm&lt;br/&gt;the structural fix\"):::ask\n        N5[\"5 · Fix&lt;br/&gt;structure, priority,&lt;br/&gt;then memo\"]:::step\n        N6([\"6 · Guard against the&lt;br/&gt;next one&lt;br/&gt;INP by route, render-&lt;br/&gt;count tests\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "react-q30": {
     "type": "predict",
@@ -2938,8 +2909,7 @@
         "label": "H2 useEffect The Whole Story",
         "target": "03-Hooks/H2-useEffect-The-Whole-Story"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Predict it out&lt;br/&gt;loud&lt;br/&gt;B\"]):::step\n        N2[\"2 · Trace the render&lt;br/&gt;same slot, same instance\"]:::step\n        N3[\"3 · The rule that&lt;br/&gt;decides it&lt;br/&gt;identity = type +&lt;br/&gt;position + key\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Variants that flip&lt;br/&gt;it&lt;br/&gt;the effect and memo fall&lt;br/&gt;short\"]:::step\n        N5([\"5 · The production&lt;br/&gt;version&lt;br/&gt;per-record forms and&lt;br/&gt;editors\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "react-q31": {
     "type": "trade-off",
@@ -3036,8 +3006,7 @@
         "label": "FA2 Accessibility",
         "target": "12-Forms-Accessibility/FA2-Accessibility"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Frame the axis&lt;br/&gt;render less before&lt;br/&gt;render faster\"]):::step\n        N2[\"2 · Virtualisation&lt;br/&gt;only the visible rows\"]:::step\n        N3[\"3 · Server-side paging&lt;br/&gt;never ship 10,000 rows\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Cheaper rows&lt;br/&gt;smallest wins\"]:::step\n        N5([\"5 · What I'd pick&lt;br/&gt;virtualise, and let the&lt;br/&gt;server filter\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "react-q32": {
     "type": "design",
@@ -3145,8 +3114,7 @@
         "label": "B1 Bundler Landscape",
         "target": "16-Build-Tooling/B1-Bundler-Landscape"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Clarify&lt;br/&gt;what is on the first&lt;br/&gt;screen\"]):::ask\n        N2[\"2 · Constraints&lt;br/&gt;latency moves, it&lt;br/&gt;doesn't vanish\"]:::calc\n        N3[\"3 · Baseline&lt;br/&gt;boundaries&lt;br/&gt;lazy, prefetch on&lt;br/&gt;intent, transition\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Deep-dive&lt;br/&gt;where boundaries pay\"]:::step\n        N5[\"5 · Failure modes&lt;br/&gt;spinners and waterfalls\"]:::bad\n        N6([\"6 · Evolve&lt;br/&gt;JS per route and a CI&lt;br/&gt;budget\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "react-q33": {
     "type": "predict",
@@ -3239,8 +3207,7 @@
         "label": "why hooks cant be conditional",
         "target": "model-answers/18-REACT/07-why-hooks-cant-be-conditional"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Predict it out&lt;br/&gt;loud&lt;br/&gt;A (on React 19.3)\"]):::step\n        N2[\"2 · Trace the render&lt;br/&gt;measured\"]:::step\n        N3[\"3 · The rule that&lt;br/&gt;decides it&lt;br/&gt;the check needs a&lt;br/&gt;partial list\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Variants that flip&lt;br/&gt;it&lt;br/&gt;one hook above makes it&lt;br/&gt;throw\"]:::step\n        N5([\"5 · The production&lt;br/&gt;version&lt;br/&gt;silent state loss, not a&lt;br/&gt;crash\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "react-q34": {
     "type": "design",
@@ -3344,8 +3311,7 @@
         "label": "P1 Diagnosing Slow React",
         "target": "10-Performance/P1-Diagnosing-Slow-React"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Clarify&lt;br/&gt;which experiences matter\"]):::ask\n        N2[\"2 · Constraints&lt;br/&gt;real devices are slow&lt;br/&gt;and varied\"]:::calc\n        N3[\"3 · Baseline setup&lt;br/&gt;RUM with web-vitals\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Deep-dive&lt;br/&gt;metrics and segmentation\"]:::step\n        N5[\"5 · Failure modes&lt;br/&gt;lab-only numbers and&lt;br/&gt;averages\"]:::bad\n        N6([\"6 · Evolve&lt;br/&gt;alert on p75 per route\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "react-q35": {
     "type": "concept",
@@ -3438,8 +3404,7 @@
         "label": "H6 Concurrent Hooks",
         "target": "03-Hooks/H6-Concurrent-Hooks"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Plain definition&lt;br/&gt;interruptible,&lt;br/&gt;prioritised rendering\"]):::step\n        N2[\"2 · Mechanism&lt;br/&gt;lanes and yielding\"]:::calc\n        N3(\"3 · Where it doesn't&lt;br/&gt;help&lt;br/&gt;one heavy render, slow&lt;br/&gt;effects\"):::ask\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · How I've used it&lt;br/&gt;search, tabs and&lt;br/&gt;dashboards\"]:::step\n        N5([\"5 · Adjacent concept&lt;br/&gt;Suspense and transitions\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "react-q36": {
     "type": "trade-off",
@@ -3536,8 +3501,7 @@
         "label": "H8 The React 19 API Surface",
         "target": "03-Hooks/H8-The-React-19-API-Surface"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Frame the axis&lt;br/&gt;wrap the update or wrap&lt;br/&gt;the value\"]):::step\n        N2(\"2 · Where&lt;br/&gt;useTransition wins&lt;br/&gt;you own the update\"):::ask\n        N3(\"3 · Where&lt;br/&gt;useDeferredValue wins&lt;br/&gt;you only have the value\"):::ask\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4(\"4 · The deciding&lt;br/&gt;question&lt;br/&gt;do you own the state&lt;br/&gt;update\"):::ask\n        N5([\"5 · What I'd pick&lt;br/&gt;transitions for updates\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "react-q37": {
     "type": "mechanism",
@@ -3634,8 +3598,7 @@
         "label": "RS1 Rendering Strategies",
         "target": "08-Rendering-Strategies/RS1-Rendering-Strategies"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · The one-line claim&lt;br/&gt;output ships, code&lt;br/&gt;doesn't\"]):::step\n        N2[\"2 · What ships&lt;br/&gt;a payload plus client&lt;br/&gt;component code\"]:::step\n        N3[\"3 · Prove it&lt;br/&gt;server data, client&lt;br/&gt;interactivity\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · What you can't do&lt;br/&gt;no state, effects or&lt;br/&gt;handlers\"]:::step\n        N5([\"5 · So what for the&lt;br/&gt;system&lt;br/&gt;small client boundaries\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "react-q38": {
     "type": "predict",
@@ -3732,8 +3695,7 @@
         "label": "why hooks cant be conditional",
         "target": "model-answers/18-REACT/07-why-hooks-cant-be-conditional"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Predict it out&lt;br/&gt;loud&lt;br/&gt;B\"]):::step\n        N2[\"2 · Trace the render&lt;br/&gt;measured\"]:::step\n        N3[\"3 · The rule that&lt;br/&gt;decides it&lt;br/&gt;use reads, it doesn't&lt;br/&gt;own a slot\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Variants that flip&lt;br/&gt;it&lt;br/&gt;promises made in render&lt;br/&gt;never resolve\"]:::step\n        N5([\"5 · The production&lt;br/&gt;version&lt;br/&gt;server starts it, client&lt;br/&gt;reads it\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "react-q39": {
     "type": "debug",
@@ -3837,8 +3799,7 @@
         "label": "C2 CDN Caching and Cache Control",
         "target": "09-Caching/C2-CDN-Caching-and-Cache-Control"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Read the symptom&lt;br/&gt;server HTML ≠ first&lt;br/&gt;client render\"]):::step\n        N2[\"2 · Measure before&lt;br/&gt;guessing&lt;br/&gt;read the diff, use a&lt;br/&gt;prod build\"]:::calc\n        N3[\"3 · Rank the suspects&lt;br/&gt;differences localhost&lt;br/&gt;hides\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4(\"4 · Confirm&lt;br/&gt;the minimal cause\"):::ask\n        N5[\"5 · Fix&lt;br/&gt;deterministic first&lt;br/&gt;render\"]:::step\n        N6([\"6 · Guard against the&lt;br/&gt;next one&lt;br/&gt;prod build, foreign&lt;br/&gt;timezone in CI\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "react-q40": {
     "type": "trade-off",
@@ -3935,8 +3896,7 @@
         "label": "AR4 Living with a Fast Moving Framework",
         "target": "18-Architecture-Staff-Lens/AR4-Living-with-a-Fast-Moving-Framework"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Frame the axis&lt;br/&gt;automatic memo or&lt;br/&gt;explicit guarantee\"]):::step\n        N2[\"2 · What the compiler&lt;br/&gt;takes over&lt;br/&gt;values, callbacks and&lt;br/&gt;JSX\"]:::step\n        N3(\"3 · Where manual memo&lt;br/&gt;remains&lt;br/&gt;bail-outs and&lt;br/&gt;correctness needs\"):::ask\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4(\"4 · The deciding&lt;br/&gt;question&lt;br/&gt;can the compiler prove&lt;br/&gt;it pure\"):::ask\n        N5([\"5 · What changes in&lt;br/&gt;review&lt;br/&gt;purity over memo\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "react-q41": {
     "type": "trade-off",
@@ -4033,8 +3993,7 @@
         "label": "C2 CDN Caching and Cache Control",
         "target": "09-Caching/C2-CDN-Caching-and-Cache-Control"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Frame the axis&lt;br/&gt;when the HTML is made\"]):::step\n        N2[\"2 · The docs site&lt;br/&gt;SSG\"]:::step\n        N3[\"3 · The category page&lt;br/&gt;ISR, personalisation&lt;br/&gt;separate\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · The dashboard&lt;br/&gt;CSR data in a server&lt;br/&gt;shell\"]:::step\n        N5([\"5 · What I'd pick and&lt;br/&gt;revisit&lt;br/&gt;revisit when correctness&lt;br/&gt;demands\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "react-q42": {
     "type": "trade-off",
@@ -4131,8 +4090,7 @@
         "label": "AR1 Frontend System Design Framework",
         "target": "18-Architecture-Staff-Lens/AR1-Frontend-System-Design-Framework"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Frame the axis&lt;br/&gt;deploy independence,&lt;br/&gt;runtime cost\"]):::step\n        N2(\"2 · Where micro-&lt;br/&gt;frontends win&lt;br/&gt;many teams, clean seams\"):::ask\n        N3(\"3 · Where a modular&lt;br/&gt;monolith wins&lt;br/&gt;boundaries without a&lt;br/&gt;runtime split\"):::ask\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4(\"4 · The deciding&lt;br/&gt;question&lt;br/&gt;is the release train the&lt;br/&gt;bottleneck\"):::ask\n        N5([\"5 · What I'd pick&lt;br/&gt;monorepo first\"]):::ok\n        N4 --&gt; N5\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "react-q43": {
     "type": "design",
@@ -4236,8 +4194,7 @@
         "label": "FA2 Accessibility",
         "target": "12-Forms-Accessibility/FA2-Accessibility"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Clarify&lt;br/&gt;which failures hurt most\"]):::ask\n        N2[\"2 · Constraints&lt;br/&gt;speed and flakiness\"]:::calc\n        N3[\"3 · Baseline strategy&lt;br/&gt;integration-heavy\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Deep-dive&lt;br/&gt;an integration test\"]:::step\n        N5[\"5 · Failure modes&lt;br/&gt;snapshots and internals\"]:::bad\n        N6([\"6 · Evolve&lt;br/&gt;escaped defects, flake&lt;br/&gt;rate\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "react-q44": {
     "type": "design",
@@ -4341,8 +4298,7 @@
         "label": "AR4 Living with a Fast Moving Framework",
         "target": "18-Architecture-Staff-Lens/AR4-Living-with-a-Fast-Moving-Framework"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Clarify the need&lt;br/&gt;the symptom behind the&lt;br/&gt;request\"]):::ask\n        N2[\"2 · Constraints&lt;br/&gt;cost of each library\"]:::calc\n        N3[\"3 · Baseline process&lt;br/&gt;spike, record, boundary,&lt;br/&gt;removal\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Deep-dive&lt;br/&gt;the evaluation criteria\"]:::step\n        N5[\"5 · Failure modes&lt;br/&gt;libraries without&lt;br/&gt;boundaries\"]:::bad\n        N6([\"6 · Evolve&lt;br/&gt;fewer libraries, problem&lt;br/&gt;solved\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   },
   "react-q45": {
     "type": "design",
@@ -4454,7 +4410,6 @@
         "label": "AR2 The AI App Architecture Lens",
         "target": "18-Architecture-Staff-Lens/AR2-The-AI-App-Architecture-Lens"
       }
-    ],
-    "map": "<figure><div class=\"mermaid\">flowchart TB\n    subgraph R0[\" \"]\n        direction LR\n        N1([\"1 · Clarify&lt;br/&gt;what the UI must handle\"]):::ask\n        N2[\"2 · What breaks&lt;br/&gt;three assumptions\"]:::bad\n        N3[\"3 · Baseline design&lt;br/&gt;server-owned runs,&lt;br/&gt;buffered leaf\"]:::step\n        N1 --&gt; N2 --&gt; N3\n    end\n    subgraph R1[\" \"]\n        direction LR\n        N4[\"4 · Deep-dive&lt;br/&gt;the streaming leaf\"]:::step\n        N5[\"5 · Failure modes&lt;br/&gt;per-token updates, tab-&lt;br/&gt;bound runs\"]:::bad\n        N6([\"6 · Evolve&lt;br/&gt;monitor TTFT, frames,&lt;br/&gt;reconnects\"]):::ok\n        N4 --&gt; N5 --&gt; N6\n    end\n    R0 --&gt; R1\n    classDef step fill:#6EE7B7,stroke:#34D399,color:#000\n    classDef calc fill:#FCD34D,stroke:#F59E0B,color:#000\n    classDef ask fill:#C4B5FD,stroke:#8B5CF6,color:#000\n    classDef ok fill:#93C5FD,stroke:#60A5FA,color:#000\n    classDef bad fill:#FCA5A5,stroke:#F87171,color:#000\n    style R0 fill:none,stroke:none\n    style R1 fill:none,stroke:none\n</div></figure>"
+    ]
   }
 }
