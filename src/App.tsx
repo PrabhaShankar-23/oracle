@@ -53,6 +53,7 @@ export default function App() {
           <Route path="system-design/docs/:slug" element={<SdDocPage />} />
           <Route path="system-design/voice/:slug" element={<VoiceNotePage />} />
           <Route path="python/snippet-questions" element={<PythonDocPage slug="snippet-questions" />} />
+          <Route path="java/snippet-questions" element={<PythonDocPage lang="java" slug="snippet-questions" />} />
           <Route path="python/:slug" element={<PythonNotePage />} />
           <Route path="ai-ml/prompt-engineering/:slug" element={<PromptNotePage />} />
           <Route path="ai-ml/llm-production/:slug" element={<LlmNotePage />} />

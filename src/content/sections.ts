@@ -85,6 +85,11 @@ export const AI_CODING_SUBTITLES: Record<string, string> = {
   practice: '17 hands-on problems: task, how to do it, run code, follow-ups with cues.',
 }
 
+/** Subtitles for the Java drill pages. */
+export const JAVA_DOC_SUBTITLES: Record<string, string> = {
+  'snippet-questions': '129 predict-the-output questions, every output run on JDK 25. Answers and the 🔍 Go deeper explanations stay closed until you open them.',
+}
+
 /** Subtitles for the Python drill pages that aren't topic notes. */
 export const PYTHON_DOC_SUBTITLES: Record<string, string> = {
   'snippet-questions': '162 predict-the-output questions. Answers and the 🔍 Go deeper explanations stay closed until you open them.',
@@ -300,7 +305,20 @@ export const sections: Section[] = [
       })),
     ],
   },
-  { id: 'java', title: 'Java', path: '/java', description: 'Core Java, collections and concurrency.', icon: CoffeeOutlined, pages: [] },
+  {
+    id: 'java',
+    title: 'Java',
+    path: '/java',
+    description: 'Core Java, collections and concurrency.',
+    icon: CoffeeOutlined,
+    pages: manifest.javaDocs.map((d, i) => ({
+      title: d.title,
+      path: `/java/${d.slug}`,
+      description: JAVA_DOC_SUBTITLES[d.slug] ?? '',
+      group: '00 Java questions',
+      order: String(i).padStart(2, '0'),
+    })),
+  },
   { id: 'spring', title: 'Spring', path: '/spring', description: 'Spring Boot, data and security.', icon: BoltOutlined, pages: [] },
   { id: 'fastapi', title: 'FastAPI', path: '/fastapi', description: 'FastAPI services end to end.', icon: HubOutlined, pages: [] },
   { id: 'dbms', title: 'DBMS', path: '/dbms', description: 'Databases, indexing and transactions.', icon: StorageOutlined, pages: [] },
@@ -464,6 +482,16 @@ export const searchIndex: SearchItem[] = [
       secondary: `Python · ${d.title}`,
       path: `/python/${d.slug}#${h.id}`,
       group: 'Python',
+    })),
+  ]),
+  ...manifest.javaDocs.flatMap((d) => [
+    { key: `java-doc:${d.slug}`, label: d.title, secondary: 'Java · Java questions', path: `/java/${d.slug}`, group: 'Java' },
+    ...d.headings.map((h) => ({
+      key: `java-doc:${d.slug}:${h.id}`,
+      label: h.text.replace(/^[^\p{Letter}\p{Number}]+/u, ''),
+      secondary: `Java · ${d.title}`,
+      path: `/java/${d.slug}#${h.id}`,
+      group: 'Java',
     })),
   ]),
   ...manifest.aiCodingDocs.flatMap((d) => [

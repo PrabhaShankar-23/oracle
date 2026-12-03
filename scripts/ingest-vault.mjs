@@ -870,10 +870,12 @@ async function ingestAiCodingDocs() {
   return docs
 }
 
-/* ---------------- Python snippet bank (07-python/00-index) ---------------- */
+/* ---------------- Snippet banks (07-python/00-index, 08-java/00-index) ---------------- */
 
 /** Predict-the-output drills. Each answer is a `<details>` toggle in the Markdown; the site keeps it closed. */
 const PYTHON_DOCS = [{ slug: 'snippet-questions', file: '07-python/00-index/00-python-questions.md' }]
+/** The Java twin, written from `08-java/00-index/java_snippet_questions_prompt_v1.md` in the same format. */
+const JAVA_DOCS = [{ slug: 'snippet-questions', file: '08-java/00-index/00-java-questions.md' }]
 
 /** A toggle's kind from its title: the answer is `success`, a 🔍 Go deeper block is `example`. */
 const toggleKind = (title) => (/go deeper/i.test(title) ? 'example' : 'success')
@@ -930,9 +932,9 @@ function renderCallouts(md) {
   return inner(body).replace(/<p>CALLOUTBLOCK(\d+)<\/p>/g, (_, k) => blocks[Number(k)])
 }
 
-async function ingestPythonDocs() {
+async function ingestSnippetDocs(list, outFile) {
   const docs = []
-  for (const { slug, file } of PYTHON_DOCS) {
+  for (const { slug, file } of list) {
     const md = await readFile(path.join(VAULT, file), 'utf8')
     const h1 = /^# (.*)$/m.exec(md)
     const { icon, title } = prettifyTitle(h1[1])
@@ -967,7 +969,7 @@ async function ingestPythonDocs() {
     docs.push({ slug, icon, title, meta, headings, html: inner(body) })
     console.log(`  parsed ${file} (${headings.length} headings, ${body.find('details.callout-success').length} answers)`)
   }
-  await write('python-docs.json', { docs })
+  await write(outFile, { docs })
   return docs
 }
 
@@ -1970,7 +1972,7 @@ async function ingestAgenticDecisions() {
 
 /* ---------------- Manifest (nav + search, kept small for the main bundle) ---------------- */
 
-async function writeManifest(dsa, caseStudies, webrtc, utils, aiSystems, gameDay, agentic, networking, voice, python, prompt, llm, practice, aiCoding, pythonDocs, lld, sdDocs) {
+async function writeManifest(dsa, caseStudies, webrtc, utils, aiSystems, gameDay, agentic, networking, voice, python, prompt, llm, practice, aiCoding, pythonDocs, javaDocs, lld, sdDocs) {
   const practiceProblems = practice.families.flatMap((f) => f.groups.flatMap((g) => g.problems))
   await write('manifest.json', {
     dsaPractice: { total: practiceProblems.length, l1: practiceProblems.filter((p) => p.l1).length },
@@ -2079,6 +2081,10 @@ async function writeManifest(dsa, caseStudies, webrtc, utils, aiSystems, gameDay
       ...d,
       headings: d.headings.filter((h) => h.level === 2),
     })),
+    javaDocs: javaDocs.map(({ html: _html, ...d }) => ({
+      ...d,
+      headings: d.headings.filter((h) => h.level === 2),
+    })),
     lld: lld.flatMap((ch) =>
       ch.notes.map((n) => ({
         slug: n.slug,
@@ -2131,7 +2137,8 @@ await writeManifest(
   llm,
   await ingestPractice(dsa),
   await ingestAiCodingDocs(),
-  await ingestPythonDocs(),
+  await ingestSnippetDocs(PYTHON_DOCS, 'python-docs.json'),
+  await ingestSnippetDocs(JAVA_DOCS, 'java-docs.json'),
   lld,
   sdDocs,
 )

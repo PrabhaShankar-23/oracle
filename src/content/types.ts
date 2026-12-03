@@ -244,6 +244,7 @@ export type Manifest = {
   gameDayDocs: (Omit<GameDayDoc, 'html'> & { headings: Heading[] })[]
   aiCodingDocs: (Omit<AiCodingDoc, 'html'> & { headings: Heading[] })[]
   pythonDocs: (Omit<AiCodingDoc, 'html'> & { headings: Heading[] })[]
+  javaDocs: (Omit<AiCodingDoc, 'html'> & { headings: Heading[] })[]
   lld: NoteSummary[]
   sdDocs: (Omit<SdDoc, 'html'> & { headings: Heading[] })[]
   agenticDecisions: NoteSummary[]

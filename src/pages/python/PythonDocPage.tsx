@@ -6,7 +6,7 @@ import ToggleButtonGroup from '@mui/material/ToggleButtonGroup'
 import Typography from '@mui/material/Typography'
 import { useEffect, useRef, useState } from 'react'
 import VaultDocArticle from '../../components/content/VaultDocArticle'
-import { PYTHON_DOC_SUBTITLES, manifest } from '../../content/sections'
+import { JAVA_DOC_SUBTITLES, PYTHON_DOC_SUBTITLES, manifest } from '../../content/sections'
 import type { AiCodingDoc, PythonDocs } from '../../content/types'
 import { HEADER_HEIGHT } from '../../theme/theme'
 import NotFoundPage from '../NotFoundPage'
@@ -18,8 +18,27 @@ const LEVELS: [Level, string][] = [
   ['low', '🟢 Low'],
 ]
 
-/** A Python drill page that isn't a topic note: the predict-the-output snippet bank. */
-export default function PythonDocPage({ slug }: { slug: string }) {
+type Lang = 'python' | 'java'
+
+/** Per language: where the summaries and the page JSON live, and the breadcrumb. */
+const SOURCES: Record<Lang, { label: string; path: string; subtitles: Record<string, string>; load: () => Promise<{ default: unknown }> }> = {
+  python: {
+    label: 'Python',
+    path: '/python',
+    subtitles: PYTHON_DOC_SUBTITLES,
+    load: () => import('../../content/generated/python-docs.json'),
+  },
+  java: {
+    label: 'Java',
+    path: '/java',
+    subtitles: JAVA_DOC_SUBTITLES,
+    load: () => import('../../content/generated/java-docs.json'),
+  },
+}
+
+/** A drill page that isn't a topic note: the predict-the-output snippet bank (Python or Java). */
+export default function PythonDocPage({ slug, lang = 'python' }: { slug: string; lang?: Lang }) {
+  const source = SOURCES[lang]
   const [doc, setDoc] = useState<AiCodingDoc | null>(null)
   // Both off by default: every answer stays closed until you open it, one at a time or all at once.
   const [answers, setAnswers] = useState(false)
@@ -29,18 +48,18 @@ export default function PythonDocPage({ slug }: { slug: string }) {
   const [shown, setShown] = useState<number | null>(null)
   const body = useRef<HTMLDivElement>(null)
 
-  const summary = manifest.pythonDocs.find((d) => d.slug === slug)
+  const summary = (lang === 'java' ? manifest.javaDocs : manifest.pythonDocs).find((d) => d.slug === slug)
 
   useEffect(() => {
     if (!summary) return
     let live = true
-    void import('../../content/generated/python-docs.json').then((m) => {
+    void source.load().then((m) => {
       if (live) setDoc((m.default as PythonDocs).docs.find((d) => d.slug === slug) ?? null)
     })
     return () => {
       live = false
     }
-  }, [slug, summary])
+  }, [slug, summary, source])
 
   // The switches set every toggle at once; single toggles still open and close by hand afterwards.
   useEffect(() => {
@@ -142,9 +161,9 @@ export default function PythonDocPage({ slug }: { slug: string }) {
 
   return (
     <VaultDocArticle
-      crumbs={[{ label: 'Python', to: '/python' }, { label: summary.title }]}
+      crumbs={[{ label: source.label, to: source.path }, { label: summary.title }]}
       title={`${summary.icon} ${summary.title}`.trim()}
-      subtitle={PYTHON_DOC_SUBTITLES[slug] ?? ''}
+      subtitle={source.subtitles[slug] ?? ''}
       headings={summary.headings}
       doc={doc}
       toolbar={doc ? toolbar : null}
