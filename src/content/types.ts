@@ -245,6 +245,7 @@ export type Manifest = {
   aiCodingDocs: (Omit<AiCodingDoc, 'html'> & { headings: Heading[] })[]
   pythonDocs: (Omit<AiCodingDoc, 'html'> & { headings: Heading[] })[]
   javaDocs: (Omit<AiCodingDoc, 'html'> & { headings: Heading[] })[]
+  springDocs: (Omit<AiCodingDoc, 'html'> & { headings: Heading[] })[]
   lld: NoteSummary[]
   sdDocs: (Omit<SdDoc, 'html'> & { headings: Heading[] })[]
   agenticDecisions: NoteSummary[]
@@ -253,6 +254,8 @@ export type Manifest = {
   python: NoteSummary[]
   promptEngineering: NoteSummary[]
   llmProduction: NoteSummary[]
+  javaNotes: NoteSummary[]
+  springNotes: NoteSummary[]
 }
 
 /** The row a note contributes to the manifest: enough for nav, search and the page header. */
@@ -508,6 +511,13 @@ export type PythonChapter = {
 
 /** One prompt-engineering note: the same series shape, from `05-AI-ML/08-Prompt-engineering`. */
 export type PromptChapter = {
+  id: string
+  title: string
+  notes: AgenticDecision[]
+}
+
+/** One Java or Spring chapter: the same series shape, from `08-java` or `09-spring`. */
+export type JvmChapter = {
   id: string
   title: string
   notes: AgenticDecision[]

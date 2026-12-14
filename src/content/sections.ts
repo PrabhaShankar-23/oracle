@@ -88,6 +88,12 @@ export const AI_CODING_SUBTITLES: Record<string, string> = {
 /** Subtitles for the Java drill pages. */
 export const JAVA_DOC_SUBTITLES: Record<string, string> = {
   'snippet-questions': '129 predict-the-output questions, every output run on JDK 25. Answers and the 🔍 Go deeper explanations stay closed until you open them.',
+  'section-map': 'The twelve sections, what each owns across Java and Spring, every note by tier, content gaps and open corrections.',
+}
+
+/** Subtitles for the Spring pages that aren't topic notes. */
+export const SPRING_DOC_SUBTITLES: Record<string, string> = {
+  'section-map': 'The nine sections, what each owns across Spring and Java, every note by tier, content gaps and open corrections.',
 }
 
 /** Subtitles for the Python drill pages that aren't topic notes. */
@@ -309,17 +315,48 @@ export const sections: Section[] = [
     id: 'java',
     title: 'Java',
     path: '/java',
-    description: 'Core Java, collections and concurrency.',
+    description: 'Object model, JVM internals, GC, the memory model, concurrency and collections.',
     icon: CoffeeOutlined,
-    pages: manifest.javaDocs.map((d, i) => ({
-      title: d.title,
-      path: `/java/${d.slug}`,
-      description: JAVA_DOC_SUBTITLES[d.slug] ?? '',
-      group: '00 Java questions',
-      order: String(i).padStart(2, '0'),
-    })),
+    pages: [
+      ...manifest.javaDocs.map((d, i) => ({
+        title: d.title,
+        path: `/java/${d.slug}`,
+        description: JAVA_DOC_SUBTITLES[d.slug] ?? '',
+        group: '00 Java questions & section map',
+        order: String(i).padStart(2, '0'),
+      })),
+      ...manifest.javaNotes.map((n) => ({
+        title: n.title,
+        path: `/java/${n.slug}`,
+        description: n.tier === 'MAP' ? 'Concept map, reading order and how the notes connect.' : `${n.tier} · ${n.relevance ?? 'Senior'} level.`,
+        group: numbered(n.section, n.sectionTitle),
+        order: n.order,
+      })),
+    ],
   },
-  { id: 'spring', title: 'Spring', path: '/spring', description: 'Spring Boot, data and security.', icon: BoltOutlined, pages: [] },
+  {
+    id: 'spring',
+    title: 'Spring',
+    path: '/spring',
+    description: 'Container, proxies, Boot, MVC, security, data, Hibernate and Spring AI.',
+    icon: BoltOutlined,
+    pages: [
+      ...manifest.springDocs.map((d, i) => ({
+        title: d.title,
+        path: `/spring/${d.slug}`,
+        description: SPRING_DOC_SUBTITLES[d.slug] ?? '',
+        group: '00 Section map',
+        order: String(i).padStart(2, '0'),
+      })),
+      ...manifest.springNotes.map((n) => ({
+        title: n.title,
+        path: `/spring/${n.slug}`,
+        description: n.tier === 'MAP' ? 'Concept map, reading order and how the notes connect.' : `${n.tier} · ${n.relevance ?? 'Senior'} level.`,
+        group: numbered(n.section, n.sectionTitle),
+        order: n.order,
+      })),
+    ],
+  },
   { id: 'fastapi', title: 'FastAPI', path: '/fastapi', description: 'FastAPI services end to end.', icon: HubOutlined, pages: [] },
   { id: 'dbms', title: 'DBMS', path: '/dbms', description: 'Databases, indexing and transactions.', icon: StorageOutlined, pages: [] },
   { id: 'devops', title: 'DevOps', path: '/devops', description: 'Containers, CI/CD and cloud.', icon: CloudOutlined, pages: [] },

@@ -875,7 +875,12 @@ async function ingestAiCodingDocs() {
 /** Predict-the-output drills. Each answer is a `<details>` toggle in the Markdown; the site keeps it closed. */
 const PYTHON_DOCS = [{ slug: 'snippet-questions', file: '07-python/00-index/00-python-questions.md' }]
 /** The Java twin, written from `08-java/00-index/java_snippet_questions_prompt_v1.md` in the same format. */
-const JAVA_DOCS = [{ slug: 'snippet-questions', file: '08-java/00-index/00-java-questions.md' }]
+const JAVA_DOCS = [
+  { slug: 'snippet-questions', file: '08-java/00-index/00-java-questions.md' },
+  { slug: 'section-map', file: '08-java/00-index/java_index_v3.md' },
+]
+/** The Spring pillar's section map (owners, per-note table, gaps, open corrections). */
+const SPRING_DOCS = [{ slug: 'section-map', file: '09-spring/00-index/spring_index_v2.md' }]
 
 /** A toggle's kind from its title: the answer is `success`, a 🔍 Go deeper block is `example`. */
 const toggleKind = (title) => (/go deeper/i.test(title) ? 'example' : 'success')
@@ -886,7 +891,7 @@ const toggleKind = (title) => (/go deeper/i.test(title) ? 'example' : 'success')
  * callouts (`> [!success]- Answer`). marked doesn't nest a details body reliably, so each body is
  * rendered on its own and dropped back in through a placeholder paragraph.
  */
-function renderCallouts(md) {
+function renderCallouts(md, resolve) {
   const blocks = []
   const lines = md.split('\n')
   const out = []
@@ -906,7 +911,7 @@ function renderCallouts(md) {
       }
       const title = html[1].trim()
       blocks.push(
-        `<details class="callout callout-${toggleKind(title)}"><summary>${escapeHtml(title)}</summary>${renderCallouts(body.join('\n'))}</details>`,
+        `<details class="callout callout-${toggleKind(title)}"><summary>${escapeHtml(title)}</summary>${renderCallouts(body.join('\n'), resolve)}</details>`,
       )
       out.push('', `CALLOUTBLOCK${blocks.length - 1}`, '')
       continue
@@ -920,19 +925,24 @@ function renderCallouts(md) {
     while (i + 1 < lines.length && lines[i + 1].startsWith('>')) body.push(lines[++i].replace(/^> ?/, ''))
     const [, kind, title] = head
     blocks.push(
-      `<details class="callout callout-${kind}"><summary>${escapeHtml(title || kind)}</summary>${renderCallouts(body.join('\n'))}</details>`,
+      `<details class="callout callout-${kind}"><summary>${escapeHtml(title || kind)}</summary>${renderCallouts(body.join('\n'), resolve)}</details>`,
     )
     out.push('', `CALLOUTBLOCK${blocks.length - 1}`, '')
   }
   const $ = cheerio.load(marked.parse(out.join('\n'), { gfm: true, mangle: false, headerIds: false }))
   const body = $('body')
   promoteMermaidFences($, body)
-  flattenVaultRefsWithin($, body)
+  // `[alias](note.md)` links (from linkMarkdownAliases) resolve to site routes before rewriteLinks flattens them.
+  if (resolve) body.find('a[href$=".md"]').each((_, node) => {
+    const target = resolve($(node).attr('href') ?? '')
+    if (target) $(node).attr('href', target)
+  })
+  flattenVaultRefsWithin($, body, resolve)
   rewriteLinks($, body)
   return inner(body).replace(/<p>CALLOUTBLOCK(\d+)<\/p>/g, (_, k) => blocks[Number(k)])
 }
 
-async function ingestSnippetDocs(list, outFile) {
+async function ingestSnippetDocs(list, outFile, resolve) {
   const docs = []
   for (const { slug, file } of list) {
     const md = await readFile(path.join(VAULT, file), 'utf8')
@@ -948,7 +958,9 @@ async function ingestSnippetDocs(list, outFile) {
           .filter(Boolean)
           .map((l) => marked.parseInline(l))
       : []
-    const $ = cheerio.load(renderCallouts(lead ? rest.slice(lead[0].length) : rest))
+    // Aliases holding code (`[[…|`equals`]]`) need the same rewrite the note series get, or marked splits them.
+    const src = lead ? rest.slice(lead[0].length) : rest
+    const $ = cheerio.load(renderCallouts(resolve ? linkMarkdownAliases(src) : src, resolve))
     const body = $('body')
     const headings = collectHeadings($, body)
     // Questions are `######` headings, too small to read as question titles: show them as h4 with an id
@@ -1889,6 +1901,80 @@ const ingestLlm = () =>
     strictRefs: true,
   })
 
+/* ---------------- Java & Spring (08-java, 09-spring; template java_notes_prompt_v3) ---------------- */
+
+const JAVA_DIR = '08-java'
+const JAVA_ROUTE = '/java'
+const JAVA_CHAPTERS = {
+  '01-Core-language & Object Model': 'Core language & object model',
+  '02-Generics': 'Generics',
+  '03-JVM-Internals': 'JVM internals',
+  '04-Garbage-Collection': 'Garbage collection',
+  '05-jmm': 'Java memory model',
+  '06-Concurrency': 'Concurrency',
+  '07-Collections': 'Collections',
+  '08-Streams-and-Functional': 'Streams & functional',
+  '09-Modern-Java': 'Modern Java',
+  '10-Performance-and-Profiling': 'Performance & profiling',
+  '11-Exception-Handling': 'Exception handling',
+  '12-Frameworks': 'Frameworks (the JVM under Spring)',
+  '14-deep-dives': 'Deep dives (pointers)',
+}
+const SPRING_DIR = '09-spring'
+const SPRING_ROUTE = '/spring'
+const SPRING_CHAPTERS = {
+  '01-container': 'Container',
+  '02-aop': 'AOP & proxies',
+  '03-mvc': 'Spring MVC',
+  '04-boot': 'Spring Boot',
+  '05-data': 'Data & transactions',
+  '06-security': 'Security',
+  '07-comparatives': 'Spring vs Micronaut vs Quarkus',
+  '08-ai-mcp': 'Spring AI & MCP',
+  '09-hibernate': 'Hibernate',
+}
+/** Section maps and the snippet bank: one page each, linked from the notes. */
+const JVM_DOCS = {
+  '08-java/00-index/00-java-questions': `${JAVA_ROUTE}/snippet-questions`,
+  '08-java/00-index/java_index_v3': `${JAVA_ROUTE}/section-map`,
+  '09-spring/00-index/spring_index_v2': `${SPRING_ROUTE}/section-map`,
+}
+
+/**
+ * Java and Spring notes link to each other (`[[09-spring/02-aop/09-proxy-mechanics|…]]`), so both
+ * pillars' routes are known before either is parsed: a note's slug is its filename without the
+ * number, and a chapter map's is `<chapter>-map`, the same rule ingestNoteSeries applies.
+ */
+async function jvmRoutes() {
+  const { readdir } = await import('node:fs/promises')
+  const routes = new Map(Object.entries(JVM_DOCS))
+  for (const [dir, chapters, route] of [[JAVA_DIR, JAVA_CHAPTERS, JAVA_ROUTE], [SPRING_DIR, SPRING_CHAPTERS, SPRING_ROUTE]]) {
+    for (const chapterDir of Object.keys(chapters)) {
+      let files = []
+      try { files = await readdir(path.join(VAULT, dir, chapterDir)) } catch { continue }
+      for (const f of files.filter((x) => x.endsWith('.md'))) {
+        const stem = f.replace(/\.md$/, '')
+        const slug = stem === '00-chapter-map' ? `${slugify(chapterDir).replace(/^\d+-/, '')}-map` : agenticSlug(f)
+        routes.set(`${dir}/${chapterDir}/${stem}`, `${route}/${slug}`)
+      }
+    }
+  }
+  return (ref) => {
+    if (!ref || /^[a-z]+:\/\//i.test(ref)) return null
+    const key = decodeURIComponent(ref.split('#')[0].split('|')[0]).replace(/\.md$/, '').trim()
+    const parts = key.split('/').filter((x) => x && x !== '.' && x !== '..')
+    return routes.get(parts.slice(-3).join('/')) ?? null
+  }
+}
+
+const ingestJvm = async () => {
+  const resolve = await jvmRoutes()
+  const common = { header: undefined, mapHeader: 'Chapter Map', chapterId: slugify, strictRefs: true, extraResolve: resolve }
+  const java = await ingestNoteSeries({ ...common, dir: JAVA_DIR, chapters: JAVA_CHAPTERS, route: JAVA_ROUTE, header: 'Java Topic', prefix: 'java' })
+  const spring = await ingestNoteSeries({ ...common, dir: SPRING_DIR, chapters: SPRING_CHAPTERS, route: SPRING_ROUTE, header: 'Spring Topic', prefix: 'spring' })
+  return { java, spring, resolve }
+}
+
 async function ingestAgenticDecisions() {
   const { readdir } = await import('node:fs/promises')
   const parsed = []
@@ -1972,7 +2058,7 @@ async function ingestAgenticDecisions() {
 
 /* ---------------- Manifest (nav + search, kept small for the main bundle) ---------------- */
 
-async function writeManifest(dsa, caseStudies, webrtc, utils, aiSystems, gameDay, agentic, networking, voice, python, prompt, llm, practice, aiCoding, pythonDocs, javaDocs, lld, sdDocs) {
+async function writeManifest(dsa, caseStudies, webrtc, utils, aiSystems, gameDay, agentic, networking, voice, python, prompt, llm, practice, aiCoding, pythonDocs, javaDocs, jvm, springDocs, lld, sdDocs) {
   const practiceProblems = practice.families.flatMap((f) => f.groups.flatMap((g) => g.problems))
   await write('manifest.json', {
     dsaPractice: { total: practiceProblems.length, l1: practiceProblems.filter((p) => p.l1).length },
@@ -2085,6 +2171,32 @@ async function writeManifest(dsa, caseStudies, webrtc, utils, aiSystems, gameDay
       ...d,
       headings: d.headings.filter((h) => h.level === 2),
     })),
+    springDocs: springDocs.map(({ html: _html, ...d }) => ({
+      ...d,
+      headings: d.headings.filter((h) => h.level === 2),
+    })),
+    javaNotes: jvm.java.flatMap((ch) =>
+      ch.notes.map((n) => ({
+        slug: n.slug,
+        order: n.order,
+        title: n.title,
+        tier: n.tier,
+        relevance: n.relevance,
+        section: ch.id,
+        sectionTitle: ch.title,
+      })),
+    ),
+    springNotes: jvm.spring.flatMap((ch) =>
+      ch.notes.map((n) => ({
+        slug: n.slug,
+        order: n.order,
+        title: n.title,
+        tier: n.tier,
+        relevance: n.relevance,
+        section: ch.id,
+        sectionTitle: ch.title,
+      })),
+    ),
     lld: lld.flatMap((ch) =>
       ch.notes.map((n) => ({
         slug: n.slug,
@@ -2121,6 +2233,7 @@ const voice = await ingestVoice()
 const python = await ingestPython()
 const prompt = await ingestPrompt()
 const llm = await ingestLlm()
+const jvm = await ingestJvm()
 const dsa = await ingestColdRecall()
 await writeManifest(
   dsa,
@@ -2138,7 +2251,9 @@ await writeManifest(
   await ingestPractice(dsa),
   await ingestAiCodingDocs(),
   await ingestSnippetDocs(PYTHON_DOCS, 'python-docs.json'),
-  await ingestSnippetDocs(JAVA_DOCS, 'java-docs.json'),
+  await ingestSnippetDocs(JAVA_DOCS, 'java-docs.json', jvm.resolve),
+  jvm,
+  await ingestSnippetDocs(SPRING_DOCS, 'spring-docs.json', jvm.resolve),
   lld,
   sdDocs,
 )

@@ -6,7 +6,7 @@ import ToggleButtonGroup from '@mui/material/ToggleButtonGroup'
 import Typography from '@mui/material/Typography'
 import { useEffect, useRef, useState } from 'react'
 import VaultDocArticle from '../../components/content/VaultDocArticle'
-import { JAVA_DOC_SUBTITLES, PYTHON_DOC_SUBTITLES, manifest } from '../../content/sections'
+import { JAVA_DOC_SUBTITLES, PYTHON_DOC_SUBTITLES, SPRING_DOC_SUBTITLES, manifest } from '../../content/sections'
 import type { AiCodingDoc, PythonDocs } from '../../content/types'
 import { HEADER_HEIGHT } from '../../theme/theme'
 import NotFoundPage from '../NotFoundPage'
@@ -18,7 +18,7 @@ const LEVELS: [Level, string][] = [
   ['low', '🟢 Low'],
 ]
 
-type Lang = 'python' | 'java'
+type Lang = 'python' | 'java' | 'spring'
 
 /** Per language: where the summaries and the page JSON live, and the breadcrumb. */
 const SOURCES: Record<Lang, { label: string; path: string; subtitles: Record<string, string>; load: () => Promise<{ default: unknown }> }> = {
@@ -34,9 +34,15 @@ const SOURCES: Record<Lang, { label: string; path: string; subtitles: Record<str
     subtitles: JAVA_DOC_SUBTITLES,
     load: () => import('../../content/generated/java-docs.json'),
   },
+  spring: {
+    label: 'Spring',
+    path: '/spring',
+    subtitles: SPRING_DOC_SUBTITLES,
+    load: () => import('../../content/generated/spring-docs.json'),
+  },
 }
 
-/** A drill page that isn't a topic note: the predict-the-output snippet bank (Python or Java). */
+/** A page that isn't a topic note: a predict-the-output snippet bank (Python or Java), or a pillar's section map. */
 export default function PythonDocPage({ slug, lang = 'python' }: { slug: string; lang?: Lang }) {
   const source = SOURCES[lang]
   const [doc, setDoc] = useState<AiCodingDoc | null>(null)
@@ -48,7 +54,7 @@ export default function PythonDocPage({ slug, lang = 'python' }: { slug: string;
   const [shown, setShown] = useState<number | null>(null)
   const body = useRef<HTMLDivElement>(null)
 
-  const summary = (lang === 'java' ? manifest.javaDocs : manifest.pythonDocs).find((d) => d.slug === slug)
+  const summary = { python: manifest.pythonDocs, java: manifest.javaDocs, spring: manifest.springDocs }[lang].find((d) => d.slug === slug)
 
   useEffect(() => {
     if (!summary) return
@@ -166,7 +172,8 @@ export default function PythonDocPage({ slug, lang = 'python' }: { slug: string;
       subtitle={source.subtitles[slug] ?? ''}
       headings={summary.headings}
       doc={doc}
-      toolbar={doc ? toolbar : null}
+      // Only a snippet bank has answers to toggle; a section map is a plain page.
+      toolbar={doc && count ? toolbar : null}
       bodyRef={body}
     />
   )

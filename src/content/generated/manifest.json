@@ -9599,6 +9599,1253 @@
           "level": 2
         }
       ]
+    },
+    {
+      "slug": "section-map",
+      "icon": "",
+      "title": "Java — Section Map (v3)",
+      "meta": [
+        "Section map · Java · 12 sections, notes 00–59 · Created 13 Dec 2026 · Revised 13 Dec 2026 · Facts as of Dec 2026 · Template: [[08-java/00-index/java_notes_prompt_v3]] · Replaces <code>java_index_v2.md</code> (kept for reference) · Spring twin: [[09-spring/00-index/spring_index_v2]]"
+      ],
+      "headings": [
+        {
+          "id": "pillar-map",
+          "text": "🗺️ Pillar map",
+          "level": 2
+        },
+        {
+          "id": "owners-across-sections-and-pillars",
+          "text": "🏠 Owners across sections and pillars",
+          "level": 2
+        },
+        {
+          "id": "notes-by-section",
+          "text": "📋 Notes by section",
+          "level": 2
+        },
+        {
+          "id": "merges-and-pointers",
+          "text": "🔀 Merges and pointers",
+          "level": 2
+        },
+        {
+          "id": "content-gaps",
+          "text": "🕳️ Content gaps",
+          "level": 2
+        },
+        {
+          "id": "open-corrections-outside-this-pillar",
+          "text": "🩹 Open corrections (outside this pillar)",
+          "level": 2
+        },
+        {
+          "id": "migration-status",
+          "text": "✅ Migration status",
+          "level": 2
+        }
+      ]
+    }
+  ],
+  "springDocs": [
+    {
+      "slug": "section-map",
+      "icon": "",
+      "title": "Spring — Section Map (v2)",
+      "meta": [
+        "Section map · Spring · 9 sections, notes 01–45 · Created 13 Dec 2026 · Revised 13 Dec 2026 · Facts as of Dec 2026 · Template: [[08-java/00-index/java_notes_prompt_v3]] · Replaces <code>spring_index_v1.md</code> (kept for reference) · Java twin: [[08-java/00-index/java_index_v3]]"
+      ],
+      "headings": [
+        {
+          "id": "pillar-map",
+          "text": "🗺️ Pillar map",
+          "level": 2
+        },
+        {
+          "id": "owners-across-sections-and-pillars",
+          "text": "🏠 Owners across sections and pillars",
+          "level": 2
+        },
+        {
+          "id": "notes-by-section",
+          "text": "📋 Notes by section",
+          "level": 2
+        },
+        {
+          "id": "tier-changes-merges-and-pointers",
+          "text": "🔀 Tier changes, merges and pointers",
+          "level": 2
+        },
+        {
+          "id": "content-gaps",
+          "text": "🕳️ Content gaps",
+          "level": 2
+        },
+        {
+          "id": "open-corrections-outside-this-pillar",
+          "text": "🩹 Open corrections (outside this pillar)",
+          "level": 2
+        },
+        {
+          "id": "migration-status",
+          "text": "✅ Migration status",
+          "level": 2
+        }
+      ]
+    }
+  ],
+  "javaNotes": [
+    {
+      "slug": "core-language-object-model-map",
+      "title": "Chapter map: Core language & object model",
+      "tier": "MAP",
+      "section": "01-core-language-object-model",
+      "sectionTitle": "Core language & object model"
+    },
+    {
+      "slug": "java-fundamentals-refresher",
+      "order": "00",
+      "title": "Java Fundamentals Refresher: JDK, Bytecode, Pass-by-Value",
+      "tier": "BREADTH",
+      "relevance": "Senior",
+      "section": "01-core-language-object-model",
+      "sectionTitle": "Core language & object model"
+    },
+    {
+      "slug": "equals-hashcode-compareto-contracts",
+      "order": "01",
+      "title": "equals, hashCode and compareTo: Which Collection Trusts Which Method",
+      "tier": "CORE",
+      "relevance": "Senior",
+      "section": "01-core-language-object-model",
+      "sectionTitle": "Core language & object model"
+    },
+    {
+      "slug": "oop-pillars-and-dispatch-traps",
+      "order": "01a",
+      "title": "Dispatch Traps: Overload by Declared Type, Override by Object, Fields Never",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "01-core-language-object-model",
+      "sectionTitle": "Core language & object model"
+    },
+    {
+      "slug": "object-initialization-order",
+      "order": "02",
+      "title": "Object Initialization Order: <clinit> Once per Class, <init> per Object",
+      "tier": "CORE",
+      "relevance": "Senior",
+      "section": "01-core-language-object-model",
+      "sectionTitle": "Core language & object model"
+    },
+    {
+      "slug": "overridable-methods-in-constructors",
+      "order": "03",
+      "title": "Overridable Methods in Constructors: Dispatch Into a Half-Built Object",
+      "tier": "CORE",
+      "relevance": "Senior",
+      "section": "01-core-language-object-model",
+      "sectionTitle": "Core language & object model"
+    },
+    {
+      "slug": "string-internals",
+      "order": "04",
+      "title": "String Internals: Immutability, the Pool, intern() and Compact Strings",
+      "tier": "CORE",
+      "relevance": "Senior",
+      "section": "01-core-language-object-model",
+      "sectionTitle": "Core language & object model"
+    },
+    {
+      "slug": "designing-an-immutable-class",
+      "order": "05",
+      "title": "Designing an Immutable Class: Final Isn't Enough, Copy In and Copy Out",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "01-core-language-object-model",
+      "sectionTitle": "Core language & object model"
+    },
+    {
+      "slug": "constructors-and-keywords",
+      "order": "06",
+      "title": "Constructors, this(...) / super(...), final and static",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "01-core-language-object-model",
+      "sectionTitle": "Core language & object model"
+    },
+    {
+      "slug": "composition-vs-inheritance-and-solid",
+      "order": "07",
+      "title": "Composition vs Inheritance: Self-Use Plus Dispatch Is the Fragile Base Class",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "01-core-language-object-model",
+      "sectionTitle": "Core language & object model"
+    },
+    {
+      "slug": "abstract-class-vs-interface",
+      "order": "08",
+      "title": "Abstract Class vs Interface: State, Arity and the Default-Method Diamond",
+      "tier": "CORE",
+      "relevance": "Senior",
+      "section": "01-core-language-object-model",
+      "sectionTitle": "Core language & object model"
+    },
+    {
+      "slug": "generics-map",
+      "title": "Chapter map: Generics",
+      "tier": "MAP",
+      "section": "02-generics",
+      "sectionTitle": "Generics"
+    },
+    {
+      "slug": "type-erasure",
+      "order": "09",
+      "title": "Type Erasure: Generics Are Checked by javac, Then Erased",
+      "tier": "CORE",
+      "relevance": "Senior",
+      "section": "02-generics",
+      "sectionTitle": "Generics"
+    },
+    {
+      "slug": "bounded-types-wildcards-pecs",
+      "order": "10",
+      "title": "Bounded Types and Wildcards: PECS, Capture and Invariance",
+      "tier": "CORE",
+      "relevance": "Senior",
+      "section": "02-generics",
+      "sectionTitle": "Generics"
+    },
+    {
+      "slug": "generic-inference-and-var",
+      "order": "11",
+      "title": "Generic Inference and var: Diamond Looks Left, var Looks Right",
+      "tier": "BREADTH",
+      "relevance": "Senior",
+      "section": "02-generics",
+      "sectionTitle": "Generics"
+    },
+    {
+      "slug": "jvm-internals-map",
+      "title": "Chapter map: JVM internals",
+      "tier": "MAP",
+      "section": "03-jvm-internals",
+      "sectionTitle": "JVM internals"
+    },
+    {
+      "slug": "jvm-architecture-and-runtime-areas",
+      "order": "12",
+      "title": "JVM Architecture and Runtime Data Areas",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "03-jvm-internals",
+      "sectionTitle": "JVM internals"
+    },
+    {
+      "slug": "classloading-lifecycle-and-delegation",
+      "order": "13",
+      "title": "Classloading: Lifecycle and Delegation",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "03-jvm-internals",
+      "sectionTitle": "JVM internals"
+    },
+    {
+      "slug": "bytecode-fundamentals",
+      "order": "14",
+      "title": "Bytecode Fundamentals: the Stack Machine and the Five Invokes",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "03-jvm-internals",
+      "sectionTitle": "JVM internals"
+    },
+    {
+      "slug": "jit-compilation",
+      "order": "15",
+      "title": "JIT Compilation: Tiers, Speculation and Deoptimization",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "03-jvm-internals",
+      "sectionTitle": "JVM internals"
+    },
+    {
+      "slug": "escape-analysis",
+      "order": "16",
+      "title": "Escape Analysis: Scalar Replacement and Lock Elision",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "03-jvm-internals",
+      "sectionTitle": "JVM internals"
+    },
+    {
+      "slug": "reflection-annotations-and-dynamic-proxies",
+      "order": "16a",
+      "title": "Reflection, Annotations and Dynamic Proxies",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "03-jvm-internals",
+      "sectionTitle": "JVM internals"
+    },
+    {
+      "slug": "garbage-collection-map",
+      "title": "Chapter map: Garbage collection",
+      "tier": "MAP",
+      "section": "04-garbage-collection",
+      "sectionTitle": "Garbage collection"
+    },
+    {
+      "slug": "generational-gc-model",
+      "order": "17",
+      "title": "The Generational GC Model: Most Objects Die Young",
+      "tier": "CORE",
+      "relevance": "Senior",
+      "section": "04-garbage-collection",
+      "sectionTitle": "Garbage collection"
+    },
+    {
+      "slug": "g1-garbage-collector",
+      "order": "18",
+      "title": "G1: Regions, a Pause Goal and Garbage First",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "04-garbage-collection",
+      "sectionTitle": "Garbage collection"
+    },
+    {
+      "slug": "low-pause-collectors-zgc-and-shenandoah",
+      "order": "19",
+      "title": "ZGC and Shenandoah: Moving Objects While the Application Runs",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "04-garbage-collection",
+      "sectionTitle": "Garbage collection"
+    },
+    {
+      "slug": "gc-tuning-and-diagnosis",
+      "order": "20",
+      "title": "GC Tuning and Diagnosis: Read the Log, Then Usually Add Memory",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "04-garbage-collection",
+      "sectionTitle": "Garbage collection"
+    },
+    {
+      "slug": "jmm-map",
+      "title": "Chapter map: Java memory model",
+      "tier": "MAP",
+      "section": "05-jmm",
+      "sectionTitle": "Java memory model"
+    },
+    {
+      "slug": "happens-before-and-the-jmm",
+      "order": "21",
+      "title": "Happens-Before and the Java Memory Model",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "05-jmm",
+      "sectionTitle": "Java memory model"
+    },
+    {
+      "slug": "volatile-semantics",
+      "order": "22",
+      "title": "volatile: Visibility and Ordering, Not Atomicity",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "05-jmm",
+      "sectionTitle": "Java memory model"
+    },
+    {
+      "slug": "final-field-safe-publication",
+      "order": "23",
+      "title": "final-Field Safe Publication: the Constructor-Exit Freeze",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "05-jmm",
+      "sectionTitle": "Java memory model"
+    },
+    {
+      "slug": "synchronized-semantics-and-lock-escalation",
+      "order": "24",
+      "title": "synchronized: Monitor Semantics and Lock Escalation",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "05-jmm",
+      "sectionTitle": "Java memory model"
+    },
+    {
+      "slug": "concurrency-map",
+      "title": "Chapter map: Concurrency",
+      "tier": "MAP",
+      "section": "06-concurrency",
+      "sectionTitle": "Concurrency"
+    },
+    {
+      "slug": "threads-foundation",
+      "order": "25",
+      "title": "Threads Foundation: Six States and Two Task Types",
+      "tier": "BREADTH",
+      "relevance": "Senior",
+      "section": "06-concurrency",
+      "sectionTitle": "Concurrency"
+    },
+    {
+      "slug": "reentrantlock-and-aqs",
+      "order": "26",
+      "title": "ReentrantLock and AQS: One int, One Queue, Every Synchronizer",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "06-concurrency",
+      "sectionTitle": "Concurrency"
+    },
+    {
+      "slug": "atomics-and-cas",
+      "order": "27",
+      "title": "Atomics and CAS: One Indivisible Update, and What It Can't See",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "06-concurrency",
+      "sectionTitle": "Concurrency"
+    },
+    {
+      "slug": "executors-and-thread-pools",
+      "order": "28",
+      "title": "Executors and Thread Pools: Queue First, Threads Second, Then Reject",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "06-concurrency",
+      "sectionTitle": "Concurrency"
+    },
+    {
+      "slug": "concurrenthashmap-internals",
+      "order": "29",
+      "title": "ConcurrentHashMap Internals: Lock the Bin, Never the Map, Never the Reader",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "06-concurrency",
+      "sectionTitle": "Concurrency"
+    },
+    {
+      "slug": "completablefuture",
+      "order": "30",
+      "title": "CompletableFuture: A Dependency Graph, Not a Thread, and Not a Cancel Button",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "06-concurrency",
+      "sectionTitle": "Concurrency"
+    },
+    {
+      "slug": "concurrency-hazards",
+      "order": "31",
+      "title": "Concurrency Hazards: Deadlock, Livelock, Starvation and the Lost Wake-up",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "06-concurrency",
+      "sectionTitle": "Concurrency"
+    },
+    {
+      "slug": "forkjoin-and-work-stealing",
+      "order": "32",
+      "title": "Fork/Join and Work-Stealing: The JVM-Wide Pool for CPU Work",
+      "tier": "BREADTH",
+      "relevance": "Senior",
+      "section": "06-concurrency",
+      "sectionTitle": "Concurrency"
+    },
+    {
+      "slug": "collections-map",
+      "title": "Chapter map: Collections",
+      "tier": "MAP",
+      "section": "07-collections",
+      "sectionTitle": "Collections"
+    },
+    {
+      "slug": "collection-framework-map",
+      "order": "33",
+      "title": "Collection Framework Map: Two Trees and the Sequenced Layer",
+      "tier": "BREADTH",
+      "relevance": "Senior",
+      "section": "07-collections",
+      "sectionTitle": "Collections"
+    },
+    {
+      "slug": "hashmap-internals",
+      "order": "34",
+      "title": "HashMap Internals: Spread, Mask, Chain, Treeify, Split",
+      "tier": "CORE",
+      "relevance": "Senior",
+      "section": "07-collections",
+      "sectionTitle": "Collections"
+    },
+    {
+      "slug": "hashset-internals",
+      "order": "34a",
+      "title": "HashSet Internals: a HashMap with a Dummy Value",
+      "tier": "BREADTH",
+      "relevance": "Senior",
+      "section": "07-collections",
+      "sectionTitle": "Collections"
+    },
+    {
+      "slug": "sorted-and-linked-maps",
+      "order": "35",
+      "title": "TreeMap, NavigableMap and LinkedHashMap: Ordered Maps",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "07-collections",
+      "sectionTitle": "Collections"
+    },
+    {
+      "slug": "arraylist-vs-linkedlist",
+      "order": "36",
+      "title": "ArrayList vs LinkedList (and Why ArrayDeque Wins the Queue)",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "07-collections",
+      "sectionTitle": "Collections"
+    },
+    {
+      "slug": "fail-fast-vs-fail-safe-iteration",
+      "order": "37",
+      "title": "Fail-Fast vs Weakly Consistent vs Snapshot Iteration",
+      "tier": "CORE",
+      "relevance": "Senior",
+      "section": "07-collections",
+      "sectionTitle": "Collections"
+    },
+    {
+      "slug": "streams-and-functional-map",
+      "title": "Chapter map: Streams & functional",
+      "tier": "MAP",
+      "section": "08-streams-and-functional",
+      "sectionTitle": "Streams & functional"
+    },
+    {
+      "slug": "lambdas-and-functional-interfaces",
+      "order": "38",
+      "title": "Lambdas and Functional Interfaces: invokedynamic, Not Anonymous Classes",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "08-streams-and-functional",
+      "sectionTitle": "Streams & functional"
+    },
+    {
+      "slug": "stream-pipeline-mechanics",
+      "order": "39",
+      "title": "Stream Pipeline Mechanics: Lazy Stages, Fused Sinks, One Pass",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "08-streams-and-functional",
+      "sectionTitle": "Streams & functional"
+    },
+    {
+      "slug": "collectors",
+      "order": "40",
+      "title": "Collectors: Five Functions, Downstream Composition and the toMap Traps",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "08-streams-and-functional",
+      "sectionTitle": "Streams & functional"
+    },
+    {
+      "slug": "parallel-streams",
+      "order": "41",
+      "title": "Parallel Streams: One Shared Pool, Split Quality and N × Q",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "08-streams-and-functional",
+      "sectionTitle": "Streams & functional"
+    },
+    {
+      "slug": "optional-done-right",
+      "order": "42",
+      "title": "Optional Done Right: a Return Type, and the orElse Eager-Evaluation Trap",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "08-streams-and-functional",
+      "sectionTitle": "Streams & functional"
+    },
+    {
+      "slug": "modern-java-map",
+      "title": "Chapter map: Modern Java",
+      "tier": "MAP",
+      "section": "09-modern-java",
+      "sectionTitle": "Modern Java"
+    },
+    {
+      "slug": "records",
+      "order": "43",
+      "title": "Records: Transparent Carriers, Compact Constructors and Spec'd Equality",
+      "tier": "CORE",
+      "relevance": "Senior",
+      "section": "09-modern-java",
+      "sectionTitle": "Modern Java"
+    },
+    {
+      "slug": "sealed-types-and-pattern-matching",
+      "order": "44",
+      "title": "Sealed Types and Pattern Matching: Exhaustiveness the Compiler Proves",
+      "tier": "CORE",
+      "relevance": "Senior",
+      "section": "09-modern-java",
+      "sectionTitle": "Modern Java"
+    },
+    {
+      "slug": "virtual-threads",
+      "order": "45",
+      "title": "Virtual Threads: Carriers, Unmounting, Pinning and What Replaced the Pool",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "09-modern-java",
+      "sectionTitle": "Modern Java"
+    },
+    {
+      "slug": "text-blocks-var-switch-expressions",
+      "order": "46",
+      "title": "Text Blocks, var and Switch Expressions",
+      "tier": "BREADTH",
+      "relevance": "Senior",
+      "section": "09-modern-java",
+      "sectionTitle": "Modern Java"
+    },
+    {
+      "slug": "performance-and-profiling-map",
+      "title": "Chapter map: Performance & profiling",
+      "tier": "MAP",
+      "section": "10-performance-and-profiling",
+      "sectionTitle": "Performance & profiling"
+    },
+    {
+      "slug": "stringbuilder-vs-stringbuffer-and-string-performance",
+      "order": "47",
+      "title": "StringBuilder, StringBuffer and the Cost of String Concatenation",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "10-performance-and-profiling",
+      "sectionTitle": "Performance & profiling"
+    },
+    {
+      "slug": "autoboxing-traps",
+      "order": "48",
+      "title": "Autoboxing Traps: Identity, Null and Allocation Hidden by javac",
+      "tier": "CORE",
+      "relevance": "Senior",
+      "section": "10-performance-and-profiling",
+      "sectionTitle": "Performance & profiling"
+    },
+    {
+      "slug": "object-creation-cost-and-allocation",
+      "order": "49",
+      "title": "Object Creation Cost: TLABs, Allocation Rate and When new Disappears",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "10-performance-and-profiling",
+      "sectionTitle": "Performance & profiling"
+    },
+    {
+      "slug": "jmh-and-benchmarking-correctly",
+      "order": "50",
+      "title": "JMH: Benchmarking Code the JIT Is Trying to Delete",
+      "tier": "CORE",
+      "relevance": "Senior",
+      "section": "10-performance-and-profiling",
+      "sectionTitle": "Performance & profiling"
+    },
+    {
+      "slug": "diagnosing-a-live-jvm",
+      "order": "51",
+      "title": "Diagnosing a Live JVM: jcmd, Thread Dumps, Heap Histograms and JFR",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "10-performance-and-profiling",
+      "sectionTitle": "Performance & profiling"
+    },
+    {
+      "slug": "exception-handling-map",
+      "title": "Chapter map: Exception handling",
+      "tier": "MAP",
+      "section": "11-exception-handling",
+      "sectionTitle": "Exception handling"
+    },
+    {
+      "slug": "exception-model-and-try-catch-finally-order",
+      "order": "52",
+      "title": "The Exception Model and try/catch/finally Order",
+      "tier": "CORE",
+      "relevance": "Senior",
+      "section": "11-exception-handling",
+      "sectionTitle": "Exception handling"
+    },
+    {
+      "slug": "try-with-resources",
+      "order": "53",
+      "title": "Try-With-Resources: Reverse Close and Suppressed Exceptions",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "11-exception-handling",
+      "sectionTitle": "Exception handling"
+    },
+    {
+      "slug": "custom-exceptions-and-design",
+      "order": "54",
+      "title": "Custom Exceptions and Exception Design: Checked or Unchecked, Wrap With the Cause",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "11-exception-handling",
+      "sectionTitle": "Exception handling"
+    },
+    {
+      "slug": "frameworks-map",
+      "title": "Chapter map: Frameworks (the JVM under Spring)",
+      "tier": "MAP",
+      "section": "12-frameworks",
+      "sectionTitle": "Frameworks (the JVM under Spring)"
+    },
+    {
+      "slug": "spring-bean-lifecycle-and-proxies",
+      "order": "55",
+      "title": "Spring Bean Lifecycle and Proxies (pointer to the Spring pillar)",
+      "tier": "BREADTH",
+      "relevance": "Senior",
+      "section": "12-frameworks",
+      "sectionTitle": "Frameworks (the JVM under Spring)"
+    },
+    {
+      "slug": "jpa-hibernate-performance",
+      "order": "56",
+      "title": "JPA and Hibernate Performance (pointer to the Spring pillar)",
+      "tier": "BREADTH",
+      "relevance": "Senior",
+      "section": "12-frameworks",
+      "sectionTitle": "Frameworks (the JVM under Spring)"
+    },
+    {
+      "slug": "connection-pooling",
+      "order": "57",
+      "title": "Connection Pooling (pointer to the Spring pillar)",
+      "tier": "BREADTH",
+      "relevance": "Senior",
+      "section": "12-frameworks",
+      "sectionTitle": "Frameworks (the JVM under Spring)"
+    },
+    {
+      "slug": "reactive-vs-virtual-threads",
+      "order": "58",
+      "title": "Reactive vs Virtual Threads: Cheap Blocking Is Not Backpressure",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "12-frameworks",
+      "sectionTitle": "Frameworks (the JVM under Spring)"
+    },
+    {
+      "slug": "resilience-patterns-on-the-jvm",
+      "order": "59",
+      "title": "Resilience on the JVM: Resilience4j Decorators and Bulkheads",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "12-frameworks",
+      "sectionTitle": "Frameworks (the JVM under Spring)"
+    },
+    {
+      "slug": "deep-dive-final-field-safe-publication",
+      "title": "final-Field Safe Publication (pointer)",
+      "tier": "BREADTH",
+      "relevance": "Senior",
+      "section": "14-deep-dives",
+      "sectionTitle": "Deep dives (pointers)"
+    },
+    {
+      "slug": "deep-dive-happens-before-jmm",
+      "title": "Happens-Before and the JMM (pointer)",
+      "tier": "BREADTH",
+      "relevance": "Senior",
+      "section": "14-deep-dives",
+      "sectionTitle": "Deep dives (pointers)"
+    },
+    {
+      "slug": "deep-dive-synchronized-lock-escalation",
+      "title": "synchronized and Lock Escalation (pointer)",
+      "tier": "BREADTH",
+      "relevance": "Senior",
+      "section": "14-deep-dives",
+      "sectionTitle": "Deep dives (pointers)"
+    },
+    {
+      "slug": "deep-dive-volatile",
+      "title": "volatile Semantics (pointer)",
+      "tier": "BREADTH",
+      "relevance": "Senior",
+      "section": "14-deep-dives",
+      "sectionTitle": "Deep dives (pointers)"
+    }
+  ],
+  "springNotes": [
+    {
+      "slug": "container-map",
+      "title": "Chapter map: Container",
+      "tier": "MAP",
+      "section": "01-container",
+      "sectionTitle": "Container"
+    },
+    {
+      "slug": "ioc-dependency-injection",
+      "order": "01",
+      "title": "IoC and Dependency Injection: Definitions In, Wired Objects Out",
+      "tier": "CORE",
+      "relevance": "Senior",
+      "section": "01-container",
+      "sectionTitle": "Container"
+    },
+    {
+      "slug": "bean-lifecycle",
+      "order": "02",
+      "title": "Bean Lifecycle: Instantiate, Populate, Initialise, Wrap, Destroy",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "01-container",
+      "sectionTitle": "Container"
+    },
+    {
+      "slug": "beanfactorypostprocessor-vs-beanpostprocessor",
+      "order": "03",
+      "title": "BeanFactoryPostProcessor vs BeanPostProcessor: Edit the Recipe or Edit the Object",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "01-container",
+      "sectionTitle": "Container"
+    },
+    {
+      "slug": "bean-scopes",
+      "order": "04",
+      "title": "Bean Scopes and the Scope-Mismatch Trap",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "01-container",
+      "sectionTitle": "Container"
+    },
+    {
+      "slug": "circular-dependencies",
+      "order": "05",
+      "title": "Circular Dependencies: the Three-Level Cache and Why Boot Says No",
+      "tier": "CORE",
+      "relevance": "Senior",
+      "section": "01-container",
+      "sectionTitle": "Container"
+    },
+    {
+      "slug": "configuration-model",
+      "order": "06",
+      "title": "The Configuration Model: @Configuration, proxyBeanMethods and Component Scanning",
+      "tier": "CORE",
+      "relevance": "Senior",
+      "section": "01-container",
+      "sectionTitle": "Container"
+    },
+    {
+      "slug": "conditional-wiring-bean-selection",
+      "order": "07",
+      "title": "Conditional Wiring and Bean Selection: Should It Exist, and Which One Wins",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "01-container",
+      "sectionTitle": "Container"
+    },
+    {
+      "slug": "context-events-and-spel",
+      "order": "08",
+      "title": "Context Events and SpEL",
+      "tier": "BREADTH",
+      "relevance": "Senior",
+      "section": "01-container",
+      "sectionTitle": "Container"
+    },
+    {
+      "slug": "aop-map",
+      "title": "Chapter map: AOP & proxies",
+      "tier": "MAP",
+      "section": "02-aop",
+      "sectionTitle": "AOP & proxies"
+    },
+    {
+      "slug": "proxy-mechanics",
+      "order": "09",
+      "title": "Proxy Mechanics: Which Proxy Spring Picks and Why Self-Invocation Skips It",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "02-aop",
+      "sectionTitle": "AOP & proxies"
+    },
+    {
+      "slug": "aop-concepts",
+      "order": "10",
+      "title": "AOP Concepts: Join Points, Pointcuts, Advice and When Weaving Happens",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "02-aop",
+      "sectionTitle": "AOP & proxies"
+    },
+    {
+      "slug": "transactional-internals",
+      "order": "11",
+      "title": "@Transactional Internals: the Interceptor, Rollback Rules and the Rollback-Only Mark",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "02-aop",
+      "sectionTitle": "AOP & proxies"
+    },
+    {
+      "slug": "mvc-map",
+      "title": "Chapter map: Spring MVC",
+      "tier": "MAP",
+      "section": "03-mvc",
+      "sectionTitle": "Spring MVC"
+    },
+    {
+      "slug": "dispatcherservlet-request-flow",
+      "order": "12",
+      "title": "DispatcherServlet Request Flow: Mapping, Adapter, and the Commit Point",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "03-mvc",
+      "sectionTitle": "Spring MVC"
+    },
+    {
+      "slug": "filters-vs-interceptors",
+      "order": "13",
+      "title": "Filters vs Interceptors: Two Layers Around the Controller",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "03-mvc",
+      "sectionTitle": "Spring MVC"
+    },
+    {
+      "slug": "rest-controller-toolkit",
+      "order": "14",
+      "title": "REST Controller Toolkit: Converters, Validation, ResponseEntity and API Versions",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "03-mvc",
+      "sectionTitle": "Spring MVC"
+    },
+    {
+      "slug": "exception-handling",
+      "order": "15",
+      "title": "Exception Handling: Resolver Order, @ControllerAdvice and ProblemDetail",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "03-mvc",
+      "sectionTitle": "Spring MVC"
+    },
+    {
+      "slug": "async-streaming-mvc",
+      "order": "16",
+      "title": "Async and Streaming MVC: DeferredResult, Callable and SseEmitter",
+      "tier": "BREADTH",
+      "relevance": "Senior",
+      "section": "03-mvc",
+      "sectionTitle": "Spring MVC"
+    },
+    {
+      "slug": "boot-map",
+      "title": "Chapter map: Spring Boot",
+      "tier": "MAP",
+      "section": "04-boot",
+      "sectionTitle": "Spring Boot"
+    },
+    {
+      "slug": "auto-configuration-internals",
+      "order": "17",
+      "title": "Auto-configuration Internals: the Imports File, Conditions and Back-off",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "04-boot",
+      "sectionTitle": "Spring Boot"
+    },
+    {
+      "slug": "starters-and-custom-starter",
+      "order": "18",
+      "title": "Starters and Writing a Custom Starter: a POM, an Autoconfigure Module and a Namespace",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "04-boot",
+      "sectionTitle": "Spring Boot"
+    },
+    {
+      "slug": "externalized-configuration",
+      "order": "19",
+      "title": "Externalized Configuration: the Precedence Ladder, Relaxed Binding and @ConfigurationProperties",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "04-boot",
+      "sectionTitle": "Spring Boot"
+    },
+    {
+      "slug": "startup-and-embedded-server",
+      "order": "20",
+      "title": "Startup and the Embedded Server: the SpringApplication.run Sequence",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "04-boot",
+      "sectionTitle": "Spring Boot"
+    },
+    {
+      "slug": "actuator-and-observability",
+      "order": "21",
+      "title": "Actuator and Observability: Probes, Micrometer Observations and Safe Exposure",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "04-boot",
+      "sectionTitle": "Spring Boot"
+    },
+    {
+      "slug": "boot-testing-strategy",
+      "order": "22",
+      "title": "Boot Testing Strategy: Slices, the Context Cache and Real Dependencies",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "04-boot",
+      "sectionTitle": "Spring Boot"
+    },
+    {
+      "slug": "spring-boot-4-framework-7",
+      "order": "23",
+      "title": "Spring Boot 4 and Framework 7: What the Generation Changed and How to Upgrade",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "04-boot",
+      "sectionTitle": "Spring Boot"
+    },
+    {
+      "slug": "virtual-threads-aot-native",
+      "order": "24",
+      "title": "Virtual Threads, AOT and Native Image in Boot: One Property and Two Build-time Bets",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "04-boot",
+      "sectionTitle": "Spring Boot"
+    },
+    {
+      "slug": "data-map",
+      "title": "Chapter map: Data & transactions",
+      "tier": "MAP",
+      "section": "05-data",
+      "sectionTitle": "Data & transactions"
+    },
+    {
+      "slug": "spring-data-jpa",
+      "order": "25",
+      "title": "Spring Data JPA: Repository Proxies, Derived Queries and Projections",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "05-data",
+      "sectionTitle": "Data & transactions"
+    },
+    {
+      "slug": "transaction-boundary-session-boundary",
+      "order": "26",
+      "title": "Transaction Boundary = Session Boundary: Propagation, OSIV and Where Lazy Loading Dies",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "05-data",
+      "sectionTitle": "Data & transactions"
+    },
+    {
+      "slug": "jdbc-and-pooling",
+      "order": "27",
+      "title": "JDBC and Connection Pooling: JdbcClient, HikariCP Sizing and Pool Exhaustion",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "05-data",
+      "sectionTitle": "Data & transactions"
+    },
+    {
+      "slug": "security-map",
+      "title": "Chapter map: Security",
+      "tier": "MAP",
+      "section": "06-security",
+      "sectionTitle": "Security"
+    },
+    {
+      "slug": "security-filter-chain",
+      "order": "28",
+      "title": "The Security Filter Chain: DelegatingFilterProxy, FilterChainProxy and First-Match Chains",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "06-security",
+      "sectionTitle": "Security"
+    },
+    {
+      "slug": "oauth2-jwt-method-security",
+      "order": "29",
+      "title": "OAuth2 Resource Server, JWT Validation and Method Security",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "06-security",
+      "sectionTitle": "Security"
+    },
+    {
+      "slug": "comparatives-map",
+      "title": "Chapter map: Spring vs Micronaut vs Quarkus",
+      "tier": "MAP",
+      "section": "07-comparatives",
+      "sectionTitle": "Spring vs Micronaut vs Quarkus"
+    },
+    {
+      "slug": "compile-time-vs-runtime-di",
+      "order": "30",
+      "title": "Compile-time vs Runtime DI: When the Wiring Is Decided",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "07-comparatives",
+      "sectionTitle": "Spring vs Micronaut vs Quarkus"
+    },
+    {
+      "slug": "quarkus-build-time-augmentation",
+      "order": "31",
+      "title": "Quarkus Build-time Augmentation: Spring's refresh() Moved Into the Build",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "07-comparatives",
+      "sectionTitle": "Spring vs Micronaut vs Quarkus"
+    },
+    {
+      "slug": "choosing-spring-micronaut-quarkus",
+      "order": "32",
+      "title": "Choosing Spring, Micronaut or Quarkus: Measure the Cold Share First",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "07-comparatives",
+      "sectionTitle": "Spring vs Micronaut vs Quarkus"
+    },
+    {
+      "slug": "ai-mcp-map",
+      "title": "Chapter map: Spring AI & MCP",
+      "tier": "MAP",
+      "section": "08-ai-mcp",
+      "sectionTitle": "Spring AI & MCP"
+    },
+    {
+      "slug": "spring-ai-core-model",
+      "order": "33",
+      "title": "Spring AI Core Model: ChatClient, ChatModel and the Advisor Chain",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "08-ai-mcp",
+      "sectionTitle": "Spring AI & MCP"
+    },
+    {
+      "slug": "tool-function-calling",
+      "order": "34",
+      "title": "Tool Calling in Spring AI: @Tool, ToolCallingAdvisor and the Recursive Loop",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "08-ai-mcp",
+      "sectionTitle": "Spring AI & MCP"
+    },
+    {
+      "slug": "rag-and-vector-stores",
+      "order": "35",
+      "title": "RAG in Spring AI: VectorStore, QuestionAnswerAdvisor and RetrievalAugmentationAdvisor",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "08-ai-mcp",
+      "sectionTitle": "Spring AI & MCP"
+    },
+    {
+      "slug": "advisors-and-chat-memory",
+      "order": "36",
+      "title": "Advisors and Memory: Writing an Advisor, ChatMemory and Session Memory",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "08-ai-mcp",
+      "sectionTitle": "Spring AI & MCP"
+    },
+    {
+      "slug": "mcp-fundamentals",
+      "order": "37",
+      "title": "MCP Fundamentals (pointer to the Agentic pillar)",
+      "tier": "BREADTH",
+      "relevance": "Senior",
+      "section": "08-ai-mcp",
+      "sectionTitle": "Spring AI & MCP"
+    },
+    {
+      "slug": "building-mcp-servers-and-clients",
+      "order": "38",
+      "title": "Building MCP Servers and Clients with Spring AI: Starters, @McpTool, Legacy and Modern",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "08-ai-mcp",
+      "sectionTitle": "Spring AI & MCP"
+    },
+    {
+      "slug": "agentic-patterns",
+      "order": "39",
+      "title": "Agentic Patterns on Spring AI (pointer to the Agentic pillar)",
+      "tier": "BREADTH",
+      "relevance": "Senior",
+      "section": "08-ai-mcp",
+      "sectionTitle": "Spring AI & MCP"
+    },
+    {
+      "slug": "hibernate-map",
+      "title": "Chapter map: Hibernate",
+      "tier": "MAP",
+      "section": "09-hibernate",
+      "sectionTitle": "Hibernate"
+    },
+    {
+      "slug": "persistence-context-and-dirty-checking",
+      "order": "40",
+      "title": "Persistence Context: Identity Map, Entity States, Dirty Checking and Flush Order",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "09-hibernate",
+      "sectionTitle": "Hibernate"
+    },
+    {
+      "slug": "fetching-strategies-and-entity-graphs",
+      "order": "41",
+      "title": "Fetching Strategies and Entity Graphs: N+1, Join Fetch, Batch Size and Projections",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "09-hibernate",
+      "sectionTitle": "Hibernate"
+    },
+    {
+      "slug": "entity-mapping-and-relationships",
+      "order": "42",
+      "title": "Entity Mapping and Relationships: Owning Side, Cascades, Orphan Removal and Entity Equality",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "09-hibernate",
+      "sectionTitle": "Hibernate"
+    },
+    {
+      "slug": "caching-layers",
+      "order": "43",
+      "title": "Caching Layers: First-Level, Second-Level and the Query Cache",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "09-hibernate",
+      "sectionTitle": "Hibernate"
+    },
+    {
+      "slug": "optimistic-vs-pessimistic-locking",
+      "order": "44",
+      "title": "Optimistic vs Pessimistic Locking in JPA: @Version, FOR UPDATE and Where the Failure Lands",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "09-hibernate",
+      "sectionTitle": "Hibernate"
+    },
+    {
+      "slug": "batching-identifiers-and-bulk-operations",
+      "order": "45",
+      "title": "Batching, Identifier Generation and Bulk Operations: IDENTITY, Sequences and Stale Contexts",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "09-hibernate",
+      "sectionTitle": "Hibernate"
     }
   ],
   "lld": [

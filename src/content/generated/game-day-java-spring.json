@@ -7,7 +7,7 @@
     "<strong>This is a trigger file, not study material.</strong> Question visible → answer OUT LOUD → <em>then</em> expand → grade what you missed.",
     "Bullets are <strong>keywords and flows</strong>, not explanations. If you need the explanation, you're in the wrong file — go to the note.",
     "<svg class=\"md-icon\" viewBox=\"0 0 24 24\" width=\"1.15em\" height=\"1.15em\" fill=\"currentColor\" aria-hidden=\"true\" style=\"vertical-align:-0.2em;flex-shrink:0\"><path d=\"m12 17.27 4.15 2.51c.76.46 1.69-.22 1.49-1.08l-1.1-4.72 3.67-3.18c.67-.58.31-1.68-.57-1.75l-4.83-.41-1.89-4.46c-.34-.81-1.5-.81-1.84 0L9.19 8.63l-4.83.41c-.88.07-1.24 1.17-.57 1.75l3.67 3.18-1.1 4.72c-.2.86.73 1.54 1.49 1.08z\"></path></svg> = decides the round. <svg class=\"md-icon\" viewBox=\"0 0 24 24\" width=\"1.15em\" height=\"1.15em\" fill=\"currentColor\" aria-hidden=\"true\" style=\"vertical-align:-0.2em;flex-shrink:0\"><path d=\"m16 6-.44.55c-.42.52-.98.75-1.54.75C13 7.3 12 6.52 12 5.3V2S4 6 4 13c0 4.42 3.58 8 8 8s8-3.58 8-8c0-2.96-1.61-5.62-4-7m-4 13c-1.1 0-2-.87-2-1.94 0-.51.2-.99.58-1.36L12 14.3l1.43 1.4c.37.37.57.85.57 1.36 0 1.07-.9 1.94-2 1.94m3.96-1.5c.04-.36.22-1.89-1.13-3.22L12 11.5l-2.83 2.78C7.81 15.62 8 17.16 8.04 17.5 6.79 16.4 6 14.79 6 13c0-3.16 2.13-5.65 4.03-7.25.23 1.99 1.93 3.55 3.99 3.55.78 0 1.54-.23 2.18-.66C17.34 9.78 18 11.35 18 13c0 1.79-.79 3.4-2.04 4.5\"></path></svg> = trending 2026. <svg class=\"md-icon\" viewBox=\"0 0 24 24\" width=\"1.15em\" height=\"1.15em\" fill=\"currentColor\" aria-hidden=\"true\" style=\"vertical-align:-0.2em;flex-shrink:0\"><path d=\"M12 12c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2m6-1.8C18 6.57 15.35 4 12 4s-6 2.57-6 6.2c0 2.34 1.95 5.44 6 9.14 4.05-3.7 6-6.8 6-9.14M12 2c4.2 0 8 3.22 8 8.2 0 3.32-2.67 7.25-8 11.8-5.33-4.55-8-8.48-8-11.8C4 5.22 7.8 2 12 2\"></path></svg> = <em>you</em> were asked this. 🏢 = reported asked in a named real loop (not yours — see [[TREND-SCAN-2026-08]]). <svg class=\"md-icon\" viewBox=\"0 0 24 24\" width=\"1.15em\" height=\"1.15em\" fill=\"currentColor\" aria-hidden=\"true\" style=\"vertical-align:-0.2em;flex-shrink:0\"><path d=\"M3 10h11v2H3zm0-2h11V6H3zm0 8h7v-2H3zm15.01-3.13.71-.71c.39-.39 1.02-.39 1.41 0l.71.71c.39.39.39 1.02 0 1.41l-.71.71zm-.71.71-5.3 5.3V21h2.12l5.3-5.3z\"></path></svg> = no vault note yet.",
-    "<strong>Trend-scanned:</strong> Aug 2026 · <strong>Depth:</strong> <code>05-java/</code> + <code>06-spring/</code> · <strong>Bank:</strong> [[POPULAR-QUESTIONS]] · <strong>Scan:</strong> [[TREND-SCAN-2026-08]]"
+    "<strong>Trend-scanned:</strong> Aug 2026 · <strong>Depth:</strong> <code>08-java/</code> + <code>09-spring/</code> · <strong>Bank:</strong> [[POPULAR-QUESTIONS]] · <strong>Scan:</strong> [[TREND-SCAN-2026-08]]"
   ],
   "bands": [
     {
@@ -32,7 +32,7 @@
           "links": [
             {
               "label": "HashMap Internals",
-              "target": "05-java/07-Collections/34-HashMap-Internals"
+              "target": "08-java/07-Collections/34-HashMap-Internals"
             }
           ],
           "flow": "hash → spread → bucket → list → tree at 8 → resize at 0.75",
@@ -63,7 +63,7 @@
           "links": [
             {
               "label": "equals hashCode compareTo Contracts",
-              "target": "05-java/01-Core-language &amp; Object Model/01-equals-hashCode-compareTo-Contracts"
+              "target": "08-java/01-Core-language &amp; Object Model/01-equals-hashCode-compareTo-Contracts"
             }
           ],
           "flow": "hash captured at insert → mutation moves the true hash → lookup probes wrong bucket → stranded entry",
@@ -94,7 +94,7 @@
           "links": [
             {
               "label": "Fail Fast vs Fail Safe Iteration",
-              "target": "05-java/07-Collections/37-Fail-Fast-vs-Fail-Safe-Iteration"
+              "target": "08-java/07-Collections/37-Fail-Fast-vs-Fail-Safe-Iteration"
             }
           ],
           "flow": "modCount → CME (best effort) · snapshot/weakly-consistent → no CME but stale",
@@ -127,7 +127,7 @@
           "links": [
             {
               "label": "ioc dependency injection",
-              "target": "06-spring/01-container/01-ioc-dependency-injection"
+              "target": "09-spring/01-container/01-ioc-dependency-injection"
             }
           ],
           "flow": "definitions registered → graph resolved → instantiate → inject → post-process → ready",
@@ -158,7 +158,7 @@
           "links": [
             {
               "label": "bean scopes",
-              "target": "06-spring/01-container/04-bean-scopes"
+              "target": "09-spring/01-container/04-bean-scopes"
             }
           ],
           "flow": "singleton default → prototype injected once → use provider or scoped proxy",
@@ -189,7 +189,7 @@
           "links": [
             {
               "label": "Abstract Class vs Interface",
-              "target": "05-java/01-Core-language &amp; Object Model/08-Abstract-Class-vs-Interface"
+              "target": "08-java/01-Core-language &amp; Object Model/08-Abstract-Class-vs-Interface"
             }
           ],
           "flow": "ambiguous → compile error → override → <code>X.super.method()</code> · class beats interface",
@@ -229,7 +229,7 @@
           "links": [
             {
               "label": "bean lifecycle",
-              "target": "06-spring/01-container/02-bean-lifecycle"
+              "target": "09-spring/01-container/02-bean-lifecycle"
             }
           ],
           "flow": "instantiate → inject → aware → BPP.before → init → <strong>BPP.after = proxy</strong> → ready → destroy",
@@ -262,7 +262,7 @@
           "links": [
             {
               "label": "transactional internals",
-              "target": "06-spring/02-aop/11-transactional-internals"
+              "target": "09-spring/02-aop/11-transactional-internals"
             }
           ],
           "flow": "internal call → <code>this</code>, not proxy → no advice → move it to another bean",
@@ -293,7 +293,7 @@
           "links": [
             {
               "label": "proxy mechanics",
-              "target": "06-spring/02-aop/09-proxy-mechanics"
+              "target": "09-spring/02-aop/09-proxy-mechanics"
             }
           ],
           "flow": "interface → JDK · else → CGLIB subclass → final/private = no advice → AspectJ to escape",
@@ -324,7 +324,7 @@
           "links": [
             {
               "label": "auto configuration internals",
-              "target": "06-spring/04-boot/17-auto-configuration-internals"
+              "target": "09-spring/04-boot/17-auto-configuration-internals"
             }
           ],
           "flow": "imports listed → conditions evaluated → back off if you defined it → debug report tells you why",
@@ -357,7 +357,7 @@
           "links": [
             {
               "label": "volatile semantics",
-              "target": "05-java/05-jmm/22-volatile-semantics"
+              "target": "08-java/05-jmm/22-volatile-semantics"
             }
           ],
           "flow": "visibility + ordering → but not atomic → compound ops still need CAS or a lock",
@@ -388,7 +388,7 @@
           "links": [
             {
               "label": "ConcurrentHashMap Internals",
-              "target": "05-java/06-Concurrency/29-ConcurrentHashMap-Internals"
+              "target": "08-java/06-Concurrency/29-ConcurrentHashMap-Internals"
             }
           ],
           "flow": "volatile reads → per-bin write lock → cooperative resize → use atomic compound methods",
@@ -419,7 +419,7 @@
           "links": [
             {
               "label": "CompletableFuture",
-              "target": "05-java/06-Concurrency/30-CompletableFuture"
+              "target": "08-java/06-Concurrency/30-CompletableFuture"
             }
           ],
           "flow": "independent? → parallel futures on a dedicated pool → allOf → max not sum → per-call timeout",
@@ -451,7 +451,7 @@
           "links": [
             {
               "label": "dispatcherservlet request flow",
-              "target": "06-spring/03-mvc/12-dispatcherservlet-request-flow"
+              "target": "09-spring/03-mvc/12-dispatcherservlet-request-flow"
             }
           ],
           "flow": "filters → dispatcher → mapping → adapter → resolvers → handler → converters → advice on error",
@@ -482,7 +482,7 @@
           "links": [
             {
               "label": "security filter chain",
-              "target": "06-spring/06-security/28-security-filter-chain"
+              "target": "09-spring/06-security/28-security-filter-chain"
             }
           ],
           "flow": "filter chain → authenticate → context (ThreadLocal) → authorise → method security by proxy",
@@ -522,7 +522,7 @@
           "links": [
             {
               "label": "ReentrantLock and AQS",
-              "target": "05-java/06-Concurrency/26-ReentrantLock-and-AQS"
+              "target": "08-java/06-Concurrency/26-ReentrantLock-and-AQS"
             }
           ],
           "flow": "default synchronized → need timeout/interrupt/fairness/conditions → ReentrantLock in try-finally",
@@ -555,7 +555,7 @@
           "links": [
             {
               "label": "transaction boundary session boundary",
-              "target": "06-spring/05-data/26-transaction-boundary-session-boundary"
+              "target": "09-spring/05-data/26-transaction-boundary-session-boundary"
             }
           ],
           "flow": "join → REQUIRED · must survive outer rollback → REQUIRES_NEW → but two connections held",
@@ -589,7 +589,7 @@
           "links": [
             {
               "label": "Reactive vs Virtual Threads",
-              "target": "05-java/12-Frameworks/58-Reactive-vs-Virtual-Threads"
+              "target": "08-java/12-Frameworks/58-Reactive-vs-Virtual-Threads"
             }
           ],
           "flow": "blocking + high concurrency → VT · backpressure/streaming → reactive · CPU-bound → neither",
@@ -620,7 +620,7 @@
           "links": [
             {
               "label": "circular dependencies",
-              "target": "06-spring/01-container/05-circular-dependencies"
+              "target": "09-spring/01-container/05-circular-dependencies"
             }
           ],
           "flow": "constructor → hard fail · field → silently resolves → real fix is extracting the shared piece",
@@ -652,7 +652,7 @@
           "links": [
             {
               "label": "Parallel Streams",
-              "target": "05-java/08-Streams-and-Functional/41-Parallel-Streams"
+              "target": "08-java/08-Streams-and-Functional/41-Parallel-Streams"
             }
           ],
           "flow": "large N + splittable + CPU-bound + independent → maybe · blocking or shared state → no",
@@ -683,7 +683,7 @@
           "links": [
             {
               "label": "Collectors",
-              "target": "05-java/08-Streams-and-Functional/40-Collectors"
+              "target": "08-java/08-Streams-and-Functional/40-Collectors"
             }
           ],
           "flow": "group by identity → count → filter &gt;1 → keys · or seen-set single pass",
@@ -714,7 +714,7 @@
           "links": [
             {
               "label": "filters vs interceptors",
-              "target": "06-spring/03-mvc/13-filters-vs-interceptors"
+              "target": "09-spring/03-mvc/13-filters-vs-interceptors"
             }
           ],
           "flow": "protocol-level → filter · handler-aware → interceptor · method-level → aspect",
@@ -745,7 +745,7 @@
           "links": [
             {
               "label": "Custom Exceptions and Design",
-              "target": "05-java/11-Exception-Handling/54-Custom-Exceptions-and-Design"
+              "target": "08-java/11-Exception-Handling/54-Custom-Exceptions-and-Design"
             }
           ],
           "flow": "domain → unchecked hierarchy → mapped at the edge → rollback semantics follow",
@@ -776,7 +776,7 @@
           "links": [
             {
               "label": "configuration model",
-              "target": "06-spring/01-container/06-configuration-model"
+              "target": "09-spring/01-container/06-configuration-model"
             }
           ],
           "flow": "constructor → final + valid + testable → long arg list is a design signal, not a DI one",
@@ -807,7 +807,7 @@
           "links": [
             {
               "label": "Records",
-              "target": "05-java/09-Modern-Java/43-Records"
+              "target": "08-java/09-Modern-Java/43-Records"
             }
           ],
           "flow": "immutable data carrier → DTO/event/value → compact constructor for invariants → sealed + switch",
@@ -838,7 +838,7 @@
           "links": [
             {
               "label": "compile time vs runtime di",
-              "target": "06-spring/07-comparatives/30-compile-time-vs-runtime-di"
+              "target": "09-spring/07-comparatives/30-compile-time-vs-runtime-di"
             }
           ],
           "flow": "startup/memory critical (serverless) → compile-time DI · else Spring · Boot AOT narrows it",
@@ -869,7 +869,7 @@
           "links": [
             {
               "label": "caching layers",
-              "target": "06-spring/09-hibernate/43-caching-layers"
+              "target": "09-spring/09-hibernate/43-caching-layers"
             }
           ],
           "flow": "L1 always → L2 for read-mostly reference data → query cache last and carefully",
@@ -909,7 +909,7 @@
           "links": [
             {
               "label": "fetching strategies and entity graphs",
-              "target": "06-spring/09-hibernate/41-fetching-strategies-and-entity-graphs"
+              "target": "09-spring/09-hibernate/41-fetching-strategies-and-entity-graphs"
             }
           ],
           "flow": "lazy association in a loop → N+1 → EntityGraph / JOIN FETCH / batch size → assert query count in tests",
@@ -943,7 +943,7 @@
           "links": [
             {
               "label": "Diagnosing a Live JVM",
-              "target": "05-java/10-Performance-and-Profiling/51-Diagnosing-a-Live-JVM"
+              "target": "08-java/10-Performance-and-Profiling/51-Diagnosing-a-Live-JVM"
             }
           ],
           "flow": "identify the OOM kind → heap dump → dominator tree → find the GC root holding it",
@@ -975,7 +975,7 @@
           "links": [
             {
               "label": "GC Tuning and Diagnosis",
-              "target": "05-java/04-Garbage-Collection/20-GC-Tuning-and-Diagnosis"
+              "target": "08-java/04-Garbage-Collection/20-GC-Tuning-and-Diagnosis"
             }
           ],
           "flow": "measure allocation + pauses → G1 default → ZGC for large-heap latency → tune size/target, not flags",
@@ -1006,7 +1006,7 @@
           "links": [
             {
               "label": "jdbc and pooling",
-              "target": "06-spring/05-data/27-jdbc-and-pooling"
+              "target": "09-spring/05-data/27-jdbc-and-pooling"
             }
           ],
           "flow": "size to DB capacity → multiply by pods → fail-fast timeout → narrow the hold time",
@@ -1038,7 +1038,7 @@
           "links": [
             {
               "label": "persistence context and dirty checking",
-              "target": "06-spring/09-hibernate/40-persistence-context-and-dirty-checking"
+              "target": "09-spring/09-hibernate/40-persistence-context-and-dirty-checking"
             }
           ],
           "flow": "context closed → lazy touched later → fetch inside the boundary → return DTOs → disable OSIV",
@@ -1070,7 +1070,7 @@
           "links": [
             {
               "label": "Executors and Thread Pools",
-              "target": "05-java/06-Concurrency/28-Executors-and-Thread-Pools"
+              "target": "08-java/06-Concurrency/28-Executors-and-Thread-Pools"
             }
           ],
           "flow": "measure wait/service → size → bounded queue → explicit rejection → bulkhead per dependency",
@@ -1102,7 +1102,7 @@
           "links": [
             {
               "label": "actuator and observability",
-              "target": "06-spring/04-boot/21-actuator-and-observability"
+              "target": "09-spring/04-boot/21-actuator-and-observability"
             }
           ],
           "flow": "traceparent at edge → propagate every hop → MDC into logs → carry context across async/queue",
@@ -1143,7 +1143,7 @@
           "links": [
             {
               "label": "Resilience Patterns on the JVM",
-              "target": "05-java/12-Frameworks/59-Resilience-Patterns-on-the-JVM"
+              "target": "08-java/12-Frameworks/59-Resilience-Patterns-on-the-JVM"
             }
           ],
           "flow": "local txn + compensations → orchestrate for visibility → outbox for atomicity → idempotent consumers",
@@ -1177,7 +1177,7 @@
           "links": [
             {
               "label": "Resilience Patterns on the JVM",
-              "target": "05-java/12-Frameworks/59-Resilience-Patterns-on-the-JVM"
+              "target": "08-java/12-Frameworks/59-Resilience-Patterns-on-the-JVM"
             }
           ],
           "flow": "timeout → breaker → bulkhead → jittered bounded retry → explicit fallback",
@@ -1212,7 +1212,7 @@
           "links": [
             {
               "label": "rag and vector stores",
-              "target": "06-spring/08-ai-mcp/35-rag-and-vector-stores"
+              "target": "09-spring/08-ai-mcp/35-rag-and-vector-stores"
             },
             {
               "label": "RAG",
@@ -1251,11 +1251,11 @@
           "links": [
             {
               "label": "mcp fundamentals",
-              "target": "06-spring/08-ai-mcp/37-mcp-fundamentals"
+              "target": "09-spring/08-ai-mcp/37-mcp-fundamentals"
             },
             {
               "label": "building mcp servers and clients",
-              "target": "06-spring/08-ai-mcp/38-building-mcp-servers-and-clients"
+              "target": "09-spring/08-ai-mcp/38-building-mcp-servers-and-clients"
             }
           ],
           "flow": "expose intention-shaped tools → schema from types → authz per call → approve destructive → idempotent",
@@ -1289,7 +1289,7 @@
           "links": [
             {
               "label": "advisors and chat memory",
-              "target": "06-spring/08-ai-mcp/36-advisors-and-chat-memory"
+              "target": "09-spring/08-ai-mcp/36-advisors-and-chat-memory"
             }
           ],
           "flow": "advisor chain → memory store keyed by tenant+conversation → window/summarise → guardrails both sides",
