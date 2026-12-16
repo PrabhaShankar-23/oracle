@@ -247,6 +247,8 @@ export type Manifest = {
   javaDocs: (Omit<AiCodingDoc, 'html'> & { headings: Heading[] })[]
   springDocs: (Omit<AiCodingDoc, 'html'> & { headings: Heading[] })[]
   lld: NoteSummary[]
+  /** Design pagers past `draft` (restructure v1, Dec 2026); `section` is `04-hld-06-reliability`. */
+  pagers: (NoteSummary & { priority?: string; status?: string })[]
   sdDocs: (Omit<SdDoc, 'html'> & { headings: Heading[] })[]
   agenticDecisions: NoteSummary[]
   networking: NoteSummary[]

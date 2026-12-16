@@ -14,7 +14,7 @@ const VAULT =
   path.join(homedir(), 'Builders-Handbook')
 const OUT = path.resolve(import.meta.dirname, '../src/content/generated')
 
-const CASE_STUDIES_DIR = '01-System Design/07-Design-problems/html'
+const CASE_STUDIES_DIR = '01-System Design/07-case-studies/html'
 const AI_SYSTEMS_DIR = '01-System Design/06-ai-systems'
 const GAME_DAY_DIR = '02-Game-Day'
 const CASE_STUDY_ROUTE = '/system-design/case-studies'
@@ -116,6 +116,8 @@ function iconiseHtml(html) {
 const CHAIN_SPLIT = /\s*─([^─▶<]{1,24})─▶\s*|\s*─▶\s*/
 function chainHtml(segment) {
   const labelled = /^\s*(<strong>[^<]{1,40}:<\/strong>)\s*/.exec(segment)
+  // a design pager's `Scope:` line names its sibling owners with arrows; it is prose, not a sequence
+  if (labelled && /<strong>Scope:<\/strong>/.test(labelled[1])) return null
   // two arrows make a chain on their own; a labelled line ("**Fix:** a ─▶ b") is one with a single arrow
   const bars = (segment.match(/─▶/g) ?? []).length
   const usesBar = bars >= 2 || (bars === 1 && Boolean(labelled))
@@ -481,7 +483,7 @@ async function ingestCaseStudies() {
 /* ---------------- WebRTC revision cards ---------------- */
 
 async function ingestWebRtc() {
-  const $ = await load('01-System Design/03-hld/webRTC.html')
+  const $ = await load('01-System Design/04-hld/08-networking/deep/webRTC.html')
 
   const cards = $('.deck > .card')
     .toArray()
@@ -1362,9 +1364,11 @@ function parseDecisionMeta(blockquoteText) {
     category: fields['category'],
     relevance:
       fields['round relevance'] ?? fields['architect relevance'] ?? fields['seniority relevance'],
-    tier: (fields['depth tier'] ?? '').toUpperCase(),
+    tier: (fields['depth tier'] ?? (/^(CORE|SUPPORTING|BREADTH)$/i.test(fields['tier'] ?? '') ? fields['tier'] : '')).toUpperCase(),
     created: fields['created'],
     index: fields['index'],
+    priority: fields['priority'],
+    status: fields['status'],
   }
 }
 
@@ -1484,24 +1488,42 @@ const NETWORKING_CHAPTERS = {
 }
 
 /** A vault series is one folder of chapters, each holding notes that share a header prefix. */
-async function ingestNoteSeries({ dir, chapters, route, header, prefix, mapHeader, chapterId = (d) => d, strictRefs = false, demote = false, extraResolve = () => null }) {
+async function ingestNoteSeries({
+  dir, chapters, route, header, prefix, mapHeader, chapterId = (d) => d, strictRefs = false, demote = false, extraResolve = () => null,
+  // `chapterFiles[chapter]`: explicit file paths (relative to `dir`) instead of reading the chapter folder,
+  // for a series whose notes no longer share one folder (the legacy LLD series after the Dec 2026 restructure).
+  chapterFiles = {},
+  // What separates the header from the title: `# Networking Topic: …` uses ': ', a design pager `# 04 — …` uses ' — '.
+  sep = ': ',
+  // Leave a note out of the site (design pagers that are still stubs).
+  skip = () => false,
+  // Keep the meta box's `Scope:` line as the note's first block (design pagers).
+  keepScope = false,
+}) {
   const { readdir } = await import('node:fs/promises')
-  const headerRe = new RegExp(`^# ${header}: `)
-  const stripRe = new RegExp(`^${header}:\\s*`, 'i')
+  const headerRe = new RegExp(`^# ${header}${sep}`)
+  const stripRe = new RegExp(`^${header}${sep.replace(/\s+$/, '')}\\s*`, 'i')
   const parsed = []
 
   for (const [chapterDir, chapterTitle] of Object.entries(chapters)) {
     const abs = path.join(VAULT, dir, chapterDir)
-    let files
-    try {
-      files = (await readdir(abs)).filter((f) => f.endsWith('.md') && f !== 'README.md').sort(numericSort)
-    } catch {
-      console.log(`  skipped ${chapterDir} (not present)`)
-      continue
+    let paths
+    if (chapterFiles[chapterDir]) {
+      paths = [...chapterFiles[chapterDir]]
+        .sort((a, b) => numericSort(path.basename(a), path.basename(b)))
+        .map((f) => path.join(VAULT, dir, f))
+    } else {
+      try {
+        paths = (await readdir(abs)).filter((f) => f.endsWith('.md') && f !== 'README.md').sort(numericSort).map((f) => path.join(abs, f))
+      } catch {
+        console.log(`  skipped ${chapterDir} (not present)`)
+        continue
+      }
     }
 
-    for (const file of files) {
-      const raw = await readFile(path.join(abs, file), 'utf8')
+    for (const full of paths) {
+      const file = path.basename(full)
+      const raw = await readFile(full, 'utf8')
       // A chapter's `00-chapter-map.md` (concept map, reading order, decision tree) becomes the
       // chapter's first page, rendered and link-resolved like any note.
       if (mapHeader && file === '00-chapter-map.md' && raw.startsWith(`# ${mapHeader}: `)) {
@@ -1529,8 +1551,12 @@ async function ingestNoteSeries({ dir, chapters, route, header, prefix, mapHeade
         body.find('h1').first().remove()
 
         const lead = body.find('blockquote').first()
-        const meta = parseDecisionMeta(text(lead))
+        // A pager's meta box also holds its Scope line, which isn't metadata.
+        const meta = parseDecisionMeta(keepScope ? text(lead).split(/Scope:/)[0] : text(lead))
+        if (skip(meta)) continue
+        const scope = keepScope ? (inner(lead).split('\n').find((l) => /<strong>Scope:<\/strong>/.test(l)) ?? '').replace(/<\/?p>/g, '').trim() : ''
         lead.remove()
+        if (scope) body.prepend(`<blockquote><p>${scope}</p></blockquote>`)
         // Older templates put every section under a `#` heading; shift them so the page TOC sees them.
         if (demote) demoteHeadings($, body)
 
@@ -1566,15 +1592,22 @@ async function ingestNoteSeries({ dir, chapters, route, header, prefix, mapHeade
   const byFile = new Map(parsed.map((n) => [`${n.dir}/${n.number}`, n.slug]))
   // Exact file stems first: `04-…` and `04a-…` share a number, so the number alone can pick the wrong note.
   const byStem = new Map(parsed.map((n) => [`${n.dir}/${n.stem}`, n.slug]))
+  // A stem that only one note in the series has resolves alone, wherever the link says it lives
+  // (the legacy LLD notes now sit in topic `deep/` folders the series' chapter names don't match).
+  const stemCount = new Map()
+  for (const n of parsed) stemCount.set(n.stem, (stemCount.get(n.stem) ?? 0) + 1)
+  const byLeaf = new Map(parsed.filter((n) => stemCount.get(n.stem) === 1).map((n) => [n.stem, n.slug]))
   const resolveNote = (ref, fromDir) => {
     const leaf = decodeURIComponent(ref.split('/').pop() ?? '').replace(/\.md$/, '').trim()
     // Folder names with capitals and spaces can't match the pattern below, so they're looked up.
     // In a strict series a folder outside it is another pillar, never a same-numbered note here.
     const parent = decodeURIComponent(ref.split('/').slice(-2, -1)[0] ?? '')
-    if (strictRefs && parent && !(parent in chapters)) return null
-    const dir = (parent in chapters ? parent : /(?:^|\/)(\d{2}-[a-z-]+)\/[^/]*$/.exec(ref)?.[1]) ?? fromDir
+    // Chapter keys can be two folders deep (`04-hld/06-reliability` for design pagers).
+    const parent2 = decodeURIComponent(ref.split('/').slice(-3, -1).join('/'))
+    if (strictRefs && parent && !(parent in chapters) && !(parent2 in chapters)) return null
+    const dir = (parent2 in chapters ? parent2 : parent in chapters ? parent : /(?:^|\/)(\d{2}-[a-z-]+)\/[^/]*$/.exec(ref)?.[1]) ?? fromDir
     const n = /^(\d+)[a-z]?-/.exec(leaf)
-    const slug = byStem.get(`${dir}/${leaf}`) ?? (n ? byFile.get(`${dir}/${Number(n[1])}`) : undefined)
+    const slug = byStem.get(`${dir}/${leaf}`) ?? byLeaf.get(leaf) ?? (n ? byFile.get(`${dir}/${Number(n[1])}`) : undefined)
     return slug && published.has(slug) ? slug : null
   }
   const out = []
@@ -1610,6 +1643,8 @@ async function ingestNoteSeries({ dir, chapters, route, header, prefix, mapHeade
       category: note.category,
       relevance: note.relevance,
       tier: note.tier,
+      priority: note.priority,
+      status: note.status,
       created: note.created,
       section: id,
       sectionTitle: note.chapterTitle,
@@ -1655,23 +1690,29 @@ const SD_DIR = '01-System Design'
 const SD_DOC_ROUTE = '/system-design/docs'
 /** Stand-alone articles: one page each, grouped in the sidebar the way the vault folders are. */
 const SD_DOCS = [
-  { slug: 'lld-reference-index', file: '02-lld/LLD-Interview-Reference-Index.md', group: '02 LLD', title: 'LLD reference index', description: 'Every LLD topic by section, tier and what a strong answer shows.' },
-  { slug: 'pattern-catalogue', file: '02-lld/03-design-patterns/catalogue/README.md', group: '02 LLD', subgroup: 'Pattern catalogue', title: 'Pattern catalogue index', description: 'The GoF and enterprise patterns at a glance, and how to pick one.' },
-  { slug: 'pattern-decision-tree', file: '02-lld/03-design-patterns/catalogue/decision-tree.md', group: '02 LLD', subgroup: 'Pattern catalogue', title: 'Pattern selection decision tree', description: 'From the problem in front of you to the pattern that fits it.' },
-  { slug: 'creational-patterns', file: '02-lld/03-design-patterns/catalogue/creational.md', group: '02 LLD', subgroup: 'Pattern catalogue', title: 'Creational patterns', description: 'Factory, builder, singleton, prototype: who creates objects, and how.' },
-  { slug: 'structural-patterns', file: '02-lld/03-design-patterns/catalogue/structural.md', group: '02 LLD', subgroup: 'Pattern catalogue', title: 'Structural patterns', description: 'Adapter, decorator, facade, proxy, composite: how objects fit together.' },
-  { slug: 'behavioral-patterns', file: '02-lld/03-design-patterns/catalogue/behavioral.md', group: '02 LLD', subgroup: 'Pattern catalogue', title: 'Behavioral patterns', description: 'Strategy, observer, state, command, chain: how objects share work.' },
-  { slug: 'anti-patterns', file: '02-lld/03-design-patterns/catalogue/anti-patterns.md', group: '02 LLD', subgroup: 'Pattern catalogue', title: 'Anti-patterns', description: 'When the pattern is the problem.' },
-  { slug: 'industry-problem-playbook', file: '02-lld/03-design-patterns/catalogue/industry-problem-playbook.md', group: '02 LLD', subgroup: 'Pattern catalogue', title: 'Industry problem → pattern playbook', description: 'Real product problems mapped to the patterns that solve them.' },
-  { slug: 'hld-reference-index', file: '03-hld/HLD-Interview-Reference-Index.md', group: '03 HLD', title: 'HLD reference index', description: 'Every HLD topic by section and tier, and where each is covered.' },
-  { slug: 'core-concepts', file: '00-design-basics/28-core-system-design-concepts.md', group: '03 HLD', title: '28 core system design concepts', description: 'The building blocks along a request’s path, and the failure each one prevents.' },
-  { slug: 'bloom-filters-and-sketches', file: '00-design-basics/29-bloom-filters-and-sketches.md', group: '03 HLD', title: 'Bloom filters & probabilistic sketches', description: 'Trading a small, bounded error for huge memory savings.' },
-  { slug: 'dev-prod-parity', file: '03-hld/dev-prod-parity.md', group: '03 HLD', title: 'Dev/prod parity', description: 'Why it works locally but breaks in production.' },
-  { slug: 'distributed-systems', file: '05-distributed-systems/README.md', group: '05 Distributed systems', title: 'Distributed systems index', description: 'Resilience, communication, data and operations across services.' },
-  { slug: 'resilience-patterns', file: '05-distributed-systems/resilience.md', group: '05 Distributed systems', title: 'Resilience patterns', description: 'Timeouts, retries, circuit breakers, bulkheads, rate limits.' },
-  { slug: 'communication-patterns', file: '05-distributed-systems/communication.md', group: '05 Distributed systems', title: 'Communication patterns', description: 'Sync vs async, API gateway, messaging, service discovery.' },
-  { slug: 'data-patterns', file: '05-distributed-systems/data.md', group: '05 Distributed systems', title: 'Data patterns', description: 'Database per service, sagas, outbox, CQRS, event sourcing.' },
-  { slug: 'deployment-observability-patterns', file: '05-distributed-systems/deployment-observability.md', group: '05 Distributed systems', title: 'Deployment & observability patterns', description: 'Rollouts, sidecars, tracing, health checks.' },
+  // The design index: the restructure's maps (one concept, one home), read before the pagers.
+  { slug: 'design-index', file: '00-Index/design_index_v1.md', group: '00 Design index', title: 'Design index v1', description: 'Every pager by folder, with its tier, priority and status, and where the deep tracks live.' },
+  { slug: 'dedup-ledger', file: '00-Index/dedup-ledger.md', group: '00 Design index', title: 'Dedup ledger', description: 'Concepts that appeared in more than one place, and the one pager that owns each.' },
+  { slug: 'architecture-pattern-catalogue', file: '00-Index/pattern-catalog.md', group: '00 Design index', title: 'Architecture pattern catalogue', description: 'Every resilience, communication, data, deployment and observability pattern → its owner pager.' },
+  { slug: 'microservices-pattern-map', file: '00-Index/microservices-pattern-map.md', group: '00 Design index', title: 'Microservices pattern map', description: 'Split, data, communication, edge, deployment, reliability patterns → owner pager.' },
+  // Legacy: the pre-restructure articles, kept at their old URLs. Files moved to deep/ and reference/ folders.
+  { slug: 'lld-reference-index', file: '00-Index/reference/LLD-Interview-Reference-Index.md', group: 'Legacy (before Dec 2026)', subgroup: 'LLD', title: 'LLD reference index', description: 'Every LLD topic by section, tier and what a strong answer shows.' },
+  { slug: 'pattern-catalogue', file: '02-lld/03-design-patterns/catalogue/README.md', group: 'Legacy (before Dec 2026)', subgroup: 'Pattern catalogue', title: 'Pattern catalogue index', description: 'The GoF and enterprise patterns at a glance, and how to pick one.' },
+  { slug: 'pattern-decision-tree', file: '02-lld/03-design-patterns/catalogue/decision-tree.md', group: 'Legacy (before Dec 2026)', subgroup: 'Pattern catalogue', title: 'Pattern selection decision tree', description: 'From the problem in front of you to the pattern that fits it.' },
+  { slug: 'creational-patterns', file: '02-lld/03-design-patterns/catalogue/creational.md', group: 'Legacy (before Dec 2026)', subgroup: 'Pattern catalogue', title: 'Creational patterns', description: 'Factory, builder, singleton, prototype: who creates objects, and how.' },
+  { slug: 'structural-patterns', file: '02-lld/03-design-patterns/catalogue/structural.md', group: 'Legacy (before Dec 2026)', subgroup: 'Pattern catalogue', title: 'Structural patterns', description: 'Adapter, decorator, facade, proxy, composite: how objects fit together.' },
+  { slug: 'behavioral-patterns', file: '02-lld/03-design-patterns/catalogue/behavioral.md', group: 'Legacy (before Dec 2026)', subgroup: 'Pattern catalogue', title: 'Behavioral patterns', description: 'Strategy, observer, state, command, chain: how objects share work.' },
+  { slug: 'anti-patterns', file: '02-lld/03-design-patterns/catalogue/anti-patterns.md', group: 'Legacy (before Dec 2026)', subgroup: 'Pattern catalogue', title: 'Anti-patterns', description: 'When the pattern is the problem.' },
+  { slug: 'industry-problem-playbook', file: '02-lld/03-design-patterns/catalogue/industry-problem-playbook.md', group: 'Legacy (before Dec 2026)', subgroup: 'Pattern catalogue', title: 'Industry problem → pattern playbook', description: 'Real product problems mapped to the patterns that solve them.' },
+  { slug: 'hld-reference-index', file: '00-Index/reference/HLD-Interview-Reference-Index.md', group: 'Legacy (before Dec 2026)', subgroup: 'HLD', title: 'HLD reference index', description: 'Every HLD topic by section and tier, and where each is covered.' },
+  { slug: 'core-concepts', file: '00-Index/reference/28-core-system-design-concepts.md', group: 'Legacy (before Dec 2026)', subgroup: 'HLD', title: '28 core system design concepts', description: 'The building blocks along a request’s path, and the failure each one prevents.' },
+  { slug: 'bloom-filters-and-sketches', file: '04-hld/03-data-architecture/deep/29-bloom-filters-and-sketches.md', group: 'Legacy (before Dec 2026)', subgroup: 'HLD', title: 'Bloom filters & probabilistic sketches', description: 'Trading a small, bounded error for huge memory savings.' },
+  { slug: 'dev-prod-parity', file: '04-hld/09-cloud-infra/deep/dev-prod-parity.md', group: 'Legacy (before Dec 2026)', subgroup: 'HLD', title: 'Dev/prod parity', description: 'Why it works locally but breaks in production.' },
+  { slug: 'distributed-systems', file: '00-Index/reference/distributed-systems-index.md', group: 'Legacy (before Dec 2026)', subgroup: 'Distributed systems', title: 'Distributed systems index', description: 'Resilience, communication, data and operations across services.' },
+  { slug: 'resilience-patterns', file: '00-Index/reference/resilience.md', group: 'Legacy (before Dec 2026)', subgroup: 'Distributed systems', title: 'Resilience patterns', description: 'Timeouts, retries, circuit breakers, bulkheads, rate limits.' },
+  { slug: 'communication-patterns', file: '00-Index/reference/communication.md', group: 'Legacy (before Dec 2026)', subgroup: 'Distributed systems', title: 'Communication patterns', description: 'Sync vs async, API gateway, messaging, service discovery.' },
+  { slug: 'data-patterns', file: '00-Index/reference/data.md', group: 'Legacy (before Dec 2026)', subgroup: 'Distributed systems', title: 'Data patterns', description: 'Database per service, sagas, outbox, CQRS, event sourcing.' },
+  { slug: 'deployment-observability-patterns', file: '00-Index/reference/deployment-observability.md', group: 'Legacy (before Dec 2026)', subgroup: 'Distributed systems', title: 'Deployment & observability patterns', description: 'Rollouts, sidecars, tracing, health checks.' },
 ]
 
 /** A link's file key: the last two path parts (`catalogue/README`), so two READMEs never collide. */
@@ -1686,11 +1727,13 @@ const SD_DOC_STEMS = new Map(
 )
 /** Filled once the LLD series is parsed, so docs can link to LLD notes too. */
 const LLD_STEMS = new Map()
+/** Filled once the design pagers are parsed: `folder/stem` (`06-reliability/02-resilience-patterns`) → route. */
+const PAGER_KEYS = new Map()
 function resolveSdDoc(ref) {
   if (!ref || /^[a-z]+:\/\//i.test(ref)) return null
   const key = sdKey(ref)
   const stem = key.split('/').pop()
-  return SD_DOC_ROUTES.get(key) ?? SD_DOC_STEMS.get(stem) ?? LLD_STEMS.get(stem) ?? null
+  return SD_DOC_ROUTES.get(key) ?? PAGER_KEYS.get(key) ?? SD_DOC_STEMS.get(stem) ?? LLD_STEMS.get(stem) ?? null
 }
 
 /** The first `# 🗂️ Note Metadata` section is bookkeeping (dates, sources): drop it and what follows up to the next `#`. */
@@ -1751,9 +1794,12 @@ async function ingestSdDocs() {
   return docs
 }
 
-/* ---------------- LLD (01-System Design/02-lld) ---------------- */
+/* ---------------- Legacy LLD series (pre-Dec 2026 chapters) ---------------- */
 
-const LLD_DIR = '01-System Design/02-lld'
+// The design notes were restructured on 15 Dec 2026 ("one concept, one home"): the LLD items now sit in
+// `deep/` folders under the topic that owns them, and the old chapter maps are in `_archive/`. The site keeps
+// the old series, at its old URLs, as the Legacy group; each chapter lists its files at their new paths.
+const LLD_DIR = '01-System Design'
 const LLD_ROUTE = '/system-design/lld'
 const LLD_CHAPTERS = {
   '01-foundations': 'Foundations',
@@ -1763,20 +1809,141 @@ const LLD_CHAPTERS = {
   '04-concurrency-in-lld': 'Concurrency in LLD',
   '05-modeling-craft': 'Modeling craft',
 }
+const LLD_LEGACY_FILES = {
+  '01-foundations': [
+    '_archive/02-lld/01-foundations/00-chapter-map.md',
+    '02-lld/02-oop/deep/01-oop-four-pillars.md',
+    '02-lld/01-principles/deep/02-solid-principles.md',
+    '02-lld/01-principles/deep/03-dry-kiss-yagni.md',
+    '02-lld/03-design-patterns/deep/04-pattern-selector.md',
+  ],
+  '01-requirements-and-scoping': [
+    '_archive/02-lld/01-requirements-and-scoping/00-chapter-map.md',
+    '07-case-studies/lld/approach/01-functional-vs-nonfunctional-split.md',
+    '07-case-studies/lld/approach/02-deliberate-scope-cuts.md',
+    '07-case-studies/lld/approach/03-nouns-to-classes-verbs-to-methods.md',
+    '07-case-studies/lld/approach/04-api-first-sketch.md',
+    '07-case-studies/lld/approach/05-in-memory-first-rule.md',
+  ],
+  '02-oo-design-principles': [
+    '_archive/02-lld/02-oo-design-principles/00-chapter-map.md',
+    '02-lld/01-principles/deep/06-solid-with-a-violation-each.md',
+    '02-lld/01-principles/deep/07-open-closed-as-the-scoring-rubric.md',
+    '02-lld/02-oop/deep/08-composition-over-inheritance.md',
+    '02-lld/01-principles/deep/09-law-of-demeter-tell-dont-ask.md',
+    '02-lld/01-principles/deep/10-encapsulation-of-invariants.md',
+    '02-lld/08-code-smells-refactoring/deep/11-anemic-domain-model.md',
+    '02-lld/01-principles/deep/12-interface-segregation-for-extension-points.md',
+    '02-lld/02-oop/deep/13-constructor-dependency-injection.md',
+  ],
+  '03-design-patterns': [
+    '_archive/02-lld/03-design-patterns/00-chapter-map.md',
+    '02-lld/03-design-patterns/deep/14-strategy.md',
+    '02-lld/03-design-patterns/deep/15-factory-and-abstract-factory.md',
+    '02-lld/03-design-patterns/deep/16-singleton-done-correctly.md',
+    '02-lld/03-design-patterns/deep/17-observer-pub-sub.md',
+    '02-lld/03-design-patterns/deep/18-state.md',
+    '02-lld/03-design-patterns/deep/19-command.md',
+    '02-lld/03-design-patterns/deep/20-decorator.md',
+    '02-lld/03-design-patterns/deep/21-builder.md',
+    '02-lld/03-design-patterns/deep/22-template-method.md',
+    '02-lld/03-design-patterns/deep/23-chain-of-responsibility.md',
+    '02-lld/03-design-patterns/deep/24-adapter-and-facade.md',
+    '02-lld/03-design-patterns/deep/25-repository-and-unit-of-work.md',
+    '02-lld/03-design-patterns/deep/26-pattern-overuse.md',
+  ],
+  '04-concurrency-in-lld': [
+    '_archive/02-lld/04-concurrency-in-lld/00-chapter-map.md',
+    '02-lld/04-concurrency/deep/27-identify-the-contended-resource.md',
+    '02-lld/04-concurrency/deep/28-optimistic-vs-pessimistic-locking.md',
+    '02-lld/04-concurrency/deep/29-lock-granularity.md',
+    '02-lld/04-concurrency/deep/30-concurrenthashmap-atomics.md',
+    '02-lld/04-concurrency/deep/31-deadlock-avoidance-by-lock-ordering.md',
+    '03-boundaries/03-api-contracts/deep/32-idempotency-keys.md',
+    '02-lld/04-concurrency/deep/33-reservation-with-ttl-hold-then-confirm.md',
+    '02-lld/04-concurrency/deep/34-background-schedulers.md',
+  ],
+  '05-modeling-craft': [
+    '_archive/02-lld/05-modeling-craft/00-chapter-map.md',
+    '02-lld/02-oop/deep/35-enum-with-behavior.md',
+    '02-lld/02-oop/deep/36-value-objects-vs-entities.md',
+    '02-lld/02-oop/deep/37-never-use-double-for-money.md',
+    '02-lld/05-testability/deep/38-time-as-an-injected-dependency.md',
+    '02-lld/06-error-handling/deep/39-null-handling-and-validation-placement.md',
+    '02-lld/06-error-handling/deep/40-custom-exceptions-for-domain-failures.md',
+    '02-lld/05-testability/deep/41-testability-and-a-couple-of-tests.md',
+    '09-communication/deep/42-uml-you-actually-need.md',
+  ],
+}
 
 async function ingestLld() {
   const out = await ingestNoteSeries({
     dir: LLD_DIR,
     chapters: LLD_CHAPTERS,
+    chapterFiles: LLD_LEGACY_FILES,
     route: LLD_ROUTE,
     header: '(?:LLD Item \\d+|LLD Foundations)',
     prefix: 'lld',
     mapHeader: 'Chapter Map',
-    // Two vault folders start `01-`; foundations reads first, so it takes 00 on the site.
+    // Two old chapters start `01-`; foundations reads first, so it takes 00 on the site.
     chapterId: (d) => (d === '01-foundations' ? '00-foundations' : d),
     demote: true,
     extraResolve: (ref) => resolveSdDoc(ref),
   })
+  return out
+}
+
+/* ---------------- Design pagers (restructure v1, 15 Dec 2026) ---------------- */
+
+// One chapter per topic folder; only pagers past `draft` are published (stubs stay in the vault).
+const PAGER_DIR = '01-System Design'
+const PAGER_ROUTE = '/system-design/pagers'
+const PAGER_ROOTS = {
+  '02-lld': 'LLD',
+  '03-boundaries': 'Boundaries',
+  '04-hld': 'HLD',
+  '05-security': 'Security',
+  '09-communication': 'Communication',
+}
+
+async function pagerChapters() {
+  const { readdir } = await import('node:fs/promises')
+  const chapters = {}
+  const files = {}
+  const title = (d) => d.replace(/^\d+-/, '').replace(/-/g, ' ').replace(/\b(lld|hld|ai|ddd)\b/gi, (m) => m.toUpperCase()).replace(/^./, (c) => c.toUpperCase())
+  for (const root of Object.keys(PAGER_ROOTS)) {
+    const entries = await readdir(path.join(VAULT, PAGER_DIR, root), { withFileTypes: true })
+    const flat = entries.filter((e) => e.isFile() && /^\d\d-.+\.md$/.test(e.name)).map((e) => e.name)
+    if (flat.length) {
+      chapters[root] = PAGER_ROOTS[root]
+      files[root] = flat.map((f) => `${root}/${f}`)
+    }
+    for (const d of entries.filter((e) => e.isDirectory() && /^\d\d-/.test(e.name)).map((e) => e.name).sort()) {
+      const pagers = (await readdir(path.join(VAULT, PAGER_DIR, root, d))).filter((f) => /^\d\d-.+\.md$/.test(f))
+      if (!pagers.length) continue
+      chapters[`${root}/${d}`] = title(d)
+      files[`${root}/${d}`] = pagers.map((f) => `${root}/${d}/${f}`)
+    }
+  }
+  return { chapters, files }
+}
+
+async function ingestPagers() {
+  const { chapters, files } = await pagerChapters()
+  const out = await ingestNoteSeries({
+    dir: PAGER_DIR,
+    chapters,
+    chapterFiles: files,
+    route: PAGER_ROUTE,
+    header: '\\d\\d',
+    sep: ' — ',
+    prefix: 'pager',
+    chapterId: (d) => d.replace('/', '-'),
+    skip: (meta) => !meta.status || meta.status === 'draft',
+    keepScope: true,
+    extraResolve: (ref) => resolveSdDoc(ref),
+  })
+  for (const ch of out) for (const n of ch.notes) PAGER_KEYS.set(`${ch.id.replace(/^\d+-[a-z]+-/, '')}/${n.stem}`, `${PAGER_ROUTE}/${n.slug}`)
   return out
 }
 
@@ -2058,7 +2225,7 @@ async function ingestAgenticDecisions() {
 
 /* ---------------- Manifest (nav + search, kept small for the main bundle) ---------------- */
 
-async function writeManifest(dsa, caseStudies, webrtc, utils, aiSystems, gameDay, agentic, networking, voice, python, prompt, llm, practice, aiCoding, pythonDocs, javaDocs, jvm, springDocs, lld, sdDocs) {
+async function writeManifest(dsa, caseStudies, webrtc, utils, aiSystems, gameDay, agentic, networking, voice, python, prompt, llm, practice, aiCoding, pythonDocs, javaDocs, jvm, springDocs, lld, sdDocs, pagers) {
   const practiceProblems = practice.families.flatMap((f) => f.groups.flatMap((g) => g.problems))
   await write('manifest.json', {
     dsaPractice: { total: practiceProblems.length, l1: practiceProblems.filter((p) => p.l1).length },
@@ -2208,6 +2375,18 @@ async function writeManifest(dsa, caseStudies, webrtc, utils, aiSystems, gameDay
         sectionTitle: ch.title,
       })),
     ),
+    pagers: pagers.flatMap((ch) =>
+      ch.notes.map((n) => ({
+        slug: n.slug,
+        order: n.order,
+        title: n.title,
+        tier: n.tier,
+        priority: n.priority,
+        status: n.status,
+        section: ch.id,
+        sectionTitle: ch.title,
+      })),
+    ),
     sdDocs: sdDocs.map(({ html: _html, ...d }) => ({
       ...d,
       headings: d.headings.filter((h) => h.level === 2),
@@ -2227,6 +2406,7 @@ for (const u of UTILS) utils.push(await ingestUtils(u))
 const agentic = await ingestAgenticDecisions()
 const lld = await ingestLld()
 for (const ch of lld) for (const n of ch.notes) LLD_STEMS.set(n.stem ?? '', `${LLD_ROUTE}/${n.slug}`)
+const pagers = await ingestPagers()
 const sdDocs = await ingestSdDocs()
 const networking = await ingestNetworking()
 const voice = await ingestVoice()
@@ -2256,4 +2436,5 @@ await writeManifest(
   await ingestSnippetDocs(SPRING_DOCS, 'spring-docs.json', jvm.resolve),
   lld,
   sdDocs,
+  pagers,
 )

@@ -108,21 +108,41 @@ function sdDocPages(group: string): NavPage[] {
     .map((d) => ({ title: d.title, path: `/system-design/docs/${d.slug}`, description: d.description, group: d.group, subgroup: d.subgroup }))
 }
 
-/** LLD chapters in reading order, with the pattern catalogue right after the design-patterns chapter. */
+const LEGACY = 'Legacy (before Dec 2026)'
+
+/** The pre-restructure LLD series, its pattern catalogue right after the design-patterns chapter. Kept as the Legacy group. */
 function lldPages(): NavPage[] {
   const notes: NavPage[] = manifest.lld.map((n) => ({
     title: n.title,
     path: `/system-design/lld/${n.slug}`,
     description: n.tier === 'MAP' ? 'Concept map, reading order and how the notes connect.' : `${n.tier} · ${n.relevance ?? 'Medium'} architect relevance.`,
-    group: '02 LLD',
-    subgroup: numbered(n.section, n.sectionTitle),
+    group: LEGACY,
+    subgroup: `LLD · ${numbered(n.section, n.sectionTitle)}`,
     order: n.order,
   }))
-  const catalogue = sdDocPages('02 LLD')
-    .filter((p) => p.subgroup)
-    .map((p) => ({ ...p, subgroup: '03 Pattern catalogue' }))
-  const at = notes.map((p) => p.subgroup).lastIndexOf(numbered('03-design-patterns', 'Design patterns'))
+  const catalogue = sdDocPages(LEGACY)
+    .filter((p) => p.subgroup === 'Pattern catalogue')
+    .map((p) => ({ ...p, subgroup: 'LLD · 03 Pattern catalogue' }))
+  const at = notes.map((p) => p.subgroup).lastIndexOf(`LLD · ${numbered('03-design-patterns', 'Design patterns')}`)
   return at < 0 ? [...notes, ...catalogue] : [...notes.slice(0, at + 1), ...catalogue, ...notes.slice(at + 1)]
+}
+
+/** Design pagers (restructure v1): one sidebar group per vault folder (`04 HLD`), one subgroup per topic. */
+const PAGER_ROOTS: Record<string, string> = { '02-lld': 'LLD', '03-boundaries': 'Boundaries', '04-hld': 'HLD', '05-security': 'Security', '09-communication': 'Communication' }
+function pagerPages(root: string): NavPage[] {
+  return manifest.pagers
+    .filter((n) => n.section.startsWith(root))
+    .map((n) => {
+      const topic = n.section.slice(root.length + 1)
+      return {
+        title: n.title.replace(/:.*$/, ''),
+        path: `/system-design/pagers/${n.slug}`,
+        description: `${n.tier} · ${n.priority ?? ''} · ${n.title}`,
+        group: numbered(root, PAGER_ROOTS[root]),
+        subgroup: topic ? numbered(topic, n.sectionTitle) : undefined,
+        order: n.order,
+      }
+    })
 }
 
 export const sections: Section[] = [
@@ -169,10 +189,11 @@ export const sections: Section[] = [
     id: 'system-design',
     title: 'System Design',
     path: '/system-design',
-    description: 'Networking, LLD, HLD, distributed systems, agentic design, case studies and voice AI, in the vault’s order.',
+    description: 'Design pagers (one concept, one home) for LLD, boundaries, HLD, security and communication, plus networking, agentic design, case studies and voice AI.',
     icon: AccountTreeOutlined,
-    // Groups carry the vault folder's number (01-Networking, 02-lld, 03-hld, 05-distributed-systems…).
+    // Groups carry the vault folder's number (01-Networking, 03-boundaries, 04-hld…); the pre-Dec 2026 pages sit in Legacy, last.
     pages: [
+      ...sdDocPages('00 Design index'),
       ...manifest.networking.map((n) => ({
         title: n.title,
         path: `/system-design/networking/${n.slug}`,
@@ -181,16 +202,10 @@ export const sections: Section[] = [
         subgroup: numbered(n.section, n.sectionTitle),
         order: n.order,
       })),
-      ...sdDocPages('02 LLD').filter((p) => !p.subgroup),
-      ...lldPages(),
-      ...sdDocPages('03 HLD'),
-      {
-        title: 'WebRTC revision cards',
-        path: '/system-design/webrtc',
-        description: 'Sixteen cards: signaling, ICE, DTLS/SRTP, SFUs and scaling tiers.',
-        group: '03 HLD',
-      },
-      ...sdDocPages('05 Distributed systems'),
+      ...pagerPages('02-lld'),
+      ...pagerPages('03-boundaries'),
+      ...pagerPages('04-hld'),
+      ...pagerPages('05-security'),
       ...manifest.aiSystems.map((d) => ({
         title: 'Index — all 15 sections',
         path: `/system-design/ai-systems/${d.slug}`,
@@ -225,6 +240,16 @@ export const sections: Section[] = [
         subgroup: numbered(n.section, n.sectionTitle),
         order: n.order,
       })),
+      ...pagerPages('09-communication'),
+      ...lldPages(),
+      ...sdDocPages(LEGACY).filter((p) => p.subgroup !== 'Pattern catalogue').map((p) => ({ ...p, subgroup: p.subgroup === 'LLD' ? 'LLD · reference' : p.subgroup })),
+      {
+        title: 'WebRTC revision cards',
+        path: '/system-design/webrtc',
+        description: 'Sixteen cards: signaling, ICE, DTLS/SRTP, SFUs and scaling tiers.',
+        group: LEGACY,
+        subgroup: 'HLD',
+      },
     ],
   },
   {
@@ -490,8 +515,15 @@ export const searchIndex: SearchItem[] = [
   ...manifest.lld.map((n) => ({
     key: `lld:${n.slug}`,
     label: n.title,
-    secondary: `LLD · ${n.sectionTitle} · ${n.tier}`,
+    secondary: `Legacy LLD · ${n.sectionTitle} · ${n.tier}`,
     path: `/system-design/lld/${n.slug}`,
+    group: 'System Design',
+  })),
+  ...manifest.pagers.map((n) => ({
+    key: `pager:${n.slug}`,
+    label: n.title,
+    secondary: `Design pager · ${n.sectionTitle} · ${n.tier} · ${n.priority ?? ''}`,
+    path: `/system-design/pagers/${n.slug}`,
     group: 'System Design',
   })),
   ...manifest.sdDocs.flatMap((d) => [

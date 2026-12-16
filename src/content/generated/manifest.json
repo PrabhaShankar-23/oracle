@@ -2227,7 +2227,7 @@
         "The <strong>design-round</strong> view of agents: the decisions, budgets and failure stories that turn agent components into a design you can defend under questioning. Same shape as <code>05-AI-ML/00-Index/ml_index_v2.md</code>: related topics collapsed into single lines, <strong>15 sections</strong>.",
         "<strong>Scope: agentic design decisions only.</strong> Concept depth is owned elsewhere and is pointed to, not re-covered — each section ends with one <strong>Depth →</strong> line.",
         "Owned elsewhere: agent concepts &amp; mechanics → <code>05-AI-ML/03-Agentic-AI</code> (item numbers below = <code>index_agentic_v2.md</code>) · retrieval pipeline → <code>RAG-and-AI-Systems-Reference-Index.md</code> · LLM serving internals → <code>05-AI-ML/05-LLM-Production</code> · runtime debugging → <code>AI-Failure-Modes-and-Debugging-Reference-Index.md</code> · distributed-systems physics → <code>03-hld</code>",
-        "🧭 Router: System Design — Master Index"
+        "🧭 Router: System Design — Design Index v1"
       ],
       "headings": [
         {
@@ -11276,14 +11276,386 @@
       "sectionTitle": "Modeling craft"
     }
   ],
+  "pagers": [
+    {
+      "slug": "layered-clean-hexagonal",
+      "order": "01",
+      "title": "Layered / Clean / Hexagonal / Onion: dependency direction",
+      "tier": "CORE",
+      "priority": "P0",
+      "status": "written",
+      "section": "03-boundaries-02-architecture-styles",
+      "sectionTitle": "Architecture styles"
+    },
+    {
+      "slug": "monolith-to-microservices",
+      "order": "02",
+      "title": "Monolith → modular monolith → microservices: when NOT to split",
+      "tier": "CORE",
+      "priority": "P0",
+      "status": "written",
+      "section": "03-boundaries-02-architecture-styles",
+      "sectionTitle": "Architecture styles"
+    },
+    {
+      "slug": "idempotency",
+      "order": "02",
+      "title": "Idempotency: keys, dedupe, \"the payment timed out after charging\"",
+      "tier": "CORE",
+      "priority": "P0",
+      "status": "written",
+      "section": "03-boundaries-03-api-contracts",
+      "sectionTitle": "Api contracts"
+    },
+    {
+      "slug": "versioning-and-deprecation",
+      "order": "05",
+      "title": "Versioning, compatibility & deprecation",
+      "tier": "CORE",
+      "priority": "P0",
+      "status": "written",
+      "section": "03-boundaries-03-api-contracts",
+      "sectionTitle": "Api contracts"
+    },
+    {
+      "slug": "cap-and-pacelc",
+      "order": "01",
+      "title": "CAP + PACELC",
+      "tier": "CORE",
+      "priority": "P0",
+      "status": "written",
+      "section": "04-hld-01-distributed-fundamentals",
+      "sectionTitle": "Distributed fundamentals"
+    },
+    {
+      "slug": "consistency-models",
+      "order": "02",
+      "title": "Consistency models: linearizable → eventual, read-your-writes",
+      "tier": "CORE",
+      "priority": "P0",
+      "status": "written",
+      "section": "04-hld-01-distributed-fundamentals",
+      "sectionTitle": "Distributed fundamentals"
+    },
+    {
+      "slug": "2pc-vs-saga",
+      "order": "06",
+      "title": "Distributed transactions: 2PC vs Saga",
+      "tier": "CORE",
+      "priority": "P0",
+      "status": "written",
+      "section": "04-hld-01-distributed-fundamentals",
+      "sectionTitle": "Distributed fundamentals"
+    },
+    {
+      "slug": "partitioning-and-sharding",
+      "order": "03",
+      "title": "Partitioning & sharding, consistent hashing, hot partitions",
+      "tier": "CORE",
+      "priority": "P0",
+      "status": "written",
+      "section": "04-hld-02-scalability",
+      "sectionTitle": "Scalability"
+    },
+    {
+      "slug": "replication",
+      "order": "04",
+      "title": "Replication: leader-follower, multi-leader, leaderless, lag",
+      "tier": "CORE",
+      "priority": "P0",
+      "status": "written",
+      "section": "04-hld-02-scalability",
+      "sectionTitle": "Scalability"
+    },
+    {
+      "slug": "overload-control",
+      "order": "05",
+      "title": "Overload control: rate limiting, backpressure, load shedding",
+      "tier": "CORE",
+      "priority": "P0",
+      "status": "written",
+      "section": "04-hld-02-scalability",
+      "sectionTitle": "Scalability"
+    },
+    {
+      "slug": "acid-isolation-mvcc",
+      "order": "01",
+      "title": "ACID, isolation levels, MVCC, DB-level locking",
+      "tier": "CORE",
+      "priority": "P0",
+      "status": "written",
+      "section": "04-hld-03-data-architecture",
+      "sectionTitle": "Data architecture"
+    },
+    {
+      "slug": "store-selection",
+      "order": "03",
+      "title": "Store selection: SQL vs document vs wide-column vs time-series",
+      "tier": "CORE",
+      "priority": "P0",
+      "status": "written",
+      "section": "04-hld-03-data-architecture",
+      "sectionTitle": "Data architecture"
+    },
+    {
+      "slug": "probabilistic-data-structures",
+      "order": "06",
+      "title": "Probabilistic data structures: Bloom, Count-Min, HyperLogLog, t-digest, MinHash",
+      "tier": "CORE",
+      "priority": "P0",
+      "status": "written",
+      "section": "04-hld-03-data-architecture",
+      "sectionTitle": "Data architecture"
+    },
+    {
+      "slug": "queues-vs-pubsub",
+      "order": "01",
+      "title": "Queues vs pub/sub; Kafka vs RabbitMQ vs SQS",
+      "tier": "CORE",
+      "priority": "P0",
+      "status": "written",
+      "section": "04-hld-04-messaging-events",
+      "sectionTitle": "Messaging events"
+    },
+    {
+      "slug": "delivery-semantics-retries-dlq",
+      "order": "03",
+      "title": "Delivery semantics, retries, DLQ, inbox dedupe",
+      "tier": "CORE",
+      "priority": "P0",
+      "status": "written",
+      "section": "04-hld-04-messaging-events",
+      "sectionTitle": "Messaging events"
+    },
+    {
+      "slug": "outbox",
+      "order": "04",
+      "title": "Transactional outbox",
+      "tier": "CORE",
+      "priority": "P0",
+      "status": "written",
+      "section": "04-hld-04-messaging-events",
+      "sectionTitle": "Messaging events"
+    },
+    {
+      "slug": "sli-slo-sla",
+      "order": "01",
+      "title": "SLI / SLO / SLA, error budgets, availability math",
+      "tier": "CORE",
+      "priority": "P0",
+      "status": "written",
+      "section": "04-hld-06-reliability",
+      "sectionTitle": "Reliability"
+    },
+    {
+      "slug": "resilience-patterns",
+      "order": "02",
+      "title": "Resilience patterns: timeout, retry + backoff + jitter, circuit breaker, bulkhead",
+      "tier": "CORE",
+      "priority": "P0",
+      "status": "written",
+      "section": "04-hld-06-reliability",
+      "sectionTitle": "Reliability"
+    },
+    {
+      "slug": "graceful-degradation",
+      "order": "03",
+      "title": "Graceful degradation & dependency loss (\"Redis is down\")",
+      "tier": "CORE",
+      "priority": "P0",
+      "status": "written",
+      "section": "04-hld-06-reliability",
+      "sectionTitle": "Reliability"
+    },
+    {
+      "slug": "cache-strategies",
+      "order": "01",
+      "title": "Cache strategies: cache-aside, read-through, write-through, write-behind, write-around",
+      "tier": "CORE",
+      "priority": "P0",
+      "status": "written",
+      "section": "04-hld-07-caching",
+      "sectionTitle": "Caching"
+    },
+    {
+      "slug": "cache-failure-modes",
+      "order": "03",
+      "title": "Cache failure modes: stampede, penetration, avalanche",
+      "tier": "CORE",
+      "priority": "P0",
+      "status": "written",
+      "section": "04-hld-07-caching",
+      "sectionTitle": "Caching"
+    },
+    {
+      "slug": "back-of-envelope",
+      "order": "01",
+      "title": "Back-of-envelope method: DAU → QPS → peak, numbers to know",
+      "tier": "CORE",
+      "priority": "P0",
+      "status": "written",
+      "section": "04-hld-11-estimation",
+      "sectionTitle": "Estimation"
+    },
+    {
+      "slug": "llm-gateway",
+      "order": "01",
+      "title": "LLM gateway: routing, fallback, rate limits, key rotation",
+      "tier": "CORE",
+      "priority": "P0",
+      "status": "written",
+      "section": "04-hld-12-ai-systems",
+      "sectionTitle": "AI systems"
+    },
+    {
+      "slug": "rag-platform-at-scale",
+      "order": "02",
+      "title": "RAG platform at scale: ingestion, index lifecycle, multi-tenant retrieval",
+      "tier": "CORE",
+      "priority": "P0",
+      "status": "written",
+      "section": "04-hld-12-ai-systems",
+      "sectionTitle": "AI systems"
+    },
+    {
+      "slug": "secure-by-design-threat-modeling",
+      "order": "01",
+      "title": "Secure by design, threat modeling (STRIDE), zero trust",
+      "tier": "CORE",
+      "priority": "P0",
+      "status": "written",
+      "section": "05-security",
+      "sectionTitle": "Security"
+    },
+    {
+      "slug": "authn-authz-oauth-oidc-jwt",
+      "order": "02",
+      "title": "AuthN vs AuthZ: OAuth 2.0, OIDC, JWT",
+      "tier": "CORE",
+      "priority": "P0",
+      "status": "written",
+      "section": "05-security",
+      "sectionTitle": "Security"
+    },
+    {
+      "slug": "trade-off-reasoning",
+      "order": "02",
+      "title": "Trade-off reasoning: \"why X over Y\"",
+      "tier": "CORE",
+      "priority": "P0",
+      "status": "written",
+      "section": "09-communication",
+      "sectionTitle": "Communication"
+    },
+    {
+      "slug": "adrs",
+      "order": "03",
+      "title": "Architecture Decision Records",
+      "tier": "CORE",
+      "priority": "P0",
+      "status": "written",
+      "section": "09-communication",
+      "sectionTitle": "Communication"
+    },
+    {
+      "slug": "challenging-over-engineering",
+      "order": "06",
+      "title": "Challenging over-engineering",
+      "tier": "CORE",
+      "priority": "P0",
+      "status": "written",
+      "section": "09-communication",
+      "sectionTitle": "Communication"
+    }
+  ],
   "sdDocs": [
+    {
+      "slug": "design-index",
+      "title": "Design index v1",
+      "description": "Every pager by folder, with its tier, priority and status, and where the deep tracks live.",
+      "group": "00 Design index",
+      "meta": [
+        "<strong>Created:</strong> 15 Dec 2026 · <strong>Revised:</strong> 15 Dec 2026 · Replaces <code>00-system-design-master-index.md</code> (now in <code>_archive/</code>).",
+        "<strong>The rule:</strong> one concept, one home (<span class=\"vault-ref\" title=\"00-Index/design_repo_restructure_v1\">restructure brief</span> R1–R6). Every concept is owned by one <strong>pager</strong>: a 1–3 page revision note (~500–1,500 words) you can revise in five minutes. Everything else links to the owner."
+      ],
+      "headings": [
+        {
+          "id": "restructure-v1-applied-15-dec-2026",
+          "text": "✅ Restructure v1 applied (15 Dec 2026)",
+          "level": 2
+        },
+        {
+          "id": "how-to-use-it",
+          "text": "How to use it",
+          "level": 2
+        },
+        {
+          "id": "pagers",
+          "text": "Pagers",
+          "level": 2
+        },
+        {
+          "id": "deep-tracks-linked-not-copied",
+          "text": "Deep tracks (linked, not copied)",
+          "level": 2
+        },
+        {
+          "id": "templates-and-prompts-in-00-index",
+          "text": "Templates and prompts in 00-Index/",
+          "level": 2
+        },
+        {
+          "id": "changelog",
+          "text": "Changelog",
+          "level": 2
+        }
+      ]
+    },
+    {
+      "slug": "dedup-ledger",
+      "title": "Dedup ledger",
+      "description": "Concepts that appeared in more than one place, and the one pager that owns each.",
+      "group": "00 Design index",
+      "meta": [
+        "<strong>Restructure v1 (15 Dec 2026), rules R1–R3.</strong> For each concept that appeared in more than one place: the one pager that owns it. Everything else links to the owner. \"Split\" rows have two owners with a <code>Scope:</code> line on each side. From <span class=\"vault-ref\" title=\"00-Index/design_repo_restructure_v1\">design_repo_restructure_v1</span> §5, renumbered. <code>L§</code> / <code>H§</code> are the sections of the original LLD and HLD maps the brief was built from."
+      ],
+      "headings": [
+        {
+          "id": "owners-outside-this-pillar-link-dont-copy",
+          "text": "Owners outside this pillar (link, don't copy)",
+          "level": 2
+        }
+      ]
+    },
+    {
+      "slug": "architecture-pattern-catalogue",
+      "title": "Architecture pattern catalogue",
+      "description": "Every resilience, communication, data, deployment and observability pattern → its owner pager.",
+      "group": "00 Design index",
+      "meta": [
+        "<strong>Restructure v1 (15 Dec 2026), rule R4:</strong> pattern catalogues are index pages, not notes. Each architectural pattern is owned by one pager; the long write-ups in <code>00-Index/reference/</code> (the old <code>05-distributed-systems/</code> files) are the source the pager condenses. GoF patterns live in <code>02-lld/03-design-patterns/</code> and its <a href=\"/system-design/docs/pattern-catalogue\">catalogue</a>; microservices patterns are also listed in <a href=\"/system-design/docs/microservices-pattern-map\">microservices-pattern-map</a>."
+      ],
+      "headings": []
+    },
+    {
+      "slug": "microservices-pattern-map",
+      "title": "Microservices pattern map",
+      "description": "Split, data, communication, edge, deployment, reliability patterns → owner pager.",
+      "group": "00 Design index",
+      "meta": [
+        "<strong>Restructure v1 (15 Dec 2026), rule R4:</strong> a lookup, not a note. Every microservices pattern has exactly one owner pager; read it there. From <span class=\"vault-ref\" title=\"00-Index/design_repo_restructure_v1\">design_repo_restructure_v1</span> §4b, renumbered to this vault's folders."
+      ],
+      "headings": []
+    },
     {
       "slug": "lld-reference-index",
       "title": "LLD reference index",
       "description": "Every LLD topic by section, tier and what a strong answer shows.",
-      "group": "02 LLD",
+      "group": "Legacy (before Dec 2026)",
+      "subgroup": "LLD",
       "meta": [
-        "<svg class=\"md-icon\" viewBox=\"0 0 24 24\" width=\"1.15em\" height=\"1.15em\" fill=\"currentColor\" aria-hidden=\"true\" style=\"vertical-align:-0.2em;flex-shrink:0\"><path d=\"M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2m0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8m-5.5-2.5 7.51-3.49L17.5 6.5 9.99 9.99zm5.5-6.6c.61 0 1.1.49 1.1 1.1s-.49 1.1-1.1 1.1-1.1-.49-1.1-1.1.49-1.1 1.1-1.1\"></path></svg> <strong>Start here:</strong> System Design — Master Index routes LLD · HLD · AI systems · RAG in one file; this index is the depth layer for its section.",
+        "<svg class=\"md-icon\" viewBox=\"0 0 24 24\" width=\"1.15em\" height=\"1.15em\" fill=\"currentColor\" aria-hidden=\"true\" style=\"vertical-align:-0.2em;flex-shrink:0\"><path d=\"M12 5.99 19.53 19H4.47zM12 2 1 21h22zm1 14h-2v2h2zm0-6h-2v4h2z\"></path></svg> <strong>Restructured 15 Dec 2026:</strong> the LLD sections below were redistributed by concept; the folder column says where each one went. The pager tables in <a href=\"/system-design/docs/design-index\">design_index_v1</a> are the current map.",
+        "<svg class=\"md-icon\" viewBox=\"0 0 24 24\" width=\"1.15em\" height=\"1.15em\" fill=\"currentColor\" aria-hidden=\"true\" style=\"vertical-align:-0.2em;flex-shrink:0\"><path d=\"M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2m0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8m-5.5-2.5 7.51-3.49L17.5 6.5 9.99 9.99zm5.5-6.6c.61 0 1.1.49 1.1 1.1s-.49 1.1-1.1 1.1-1.1-.49-1.1-1.1.49-1.1 1.1-1.1\"></path></svg> <strong>Start here:</strong> <a href=\"/system-design/docs/design-index\">System Design — Design Index v1</a> maps every design pager, tier and status; this index is the depth layer for its section.",
         "<strong>Created:</strong> 28 Jul 2026 · Clean topic reference for the <strong>machine-coding / object-design round</strong> on a Senior → Staff/Principal track.",
         "A pure study index: every line is a topic with a one-line \"why it matters.\" Companion to <em>Java — Core &amp; Advanced Reference Index (v2)</em> and <em>HLD — Interview Reference Index</em>.",
         "Scope: the 45–90 minute round where you produce compiling, extensible classes — not boxes-and-arrows (that's HLD)."
@@ -11340,11 +11712,11 @@
       "slug": "pattern-catalogue",
       "title": "Pattern catalogue index",
       "description": "The GoF and enterprise patterns at a glance, and how to pick one.",
-      "group": "02 LLD",
+      "group": "Legacy (before Dec 2026)",
       "subgroup": "Pattern catalogue",
       "meta": [
         "<strong>Created:</strong> 28 Jul 2026 · The GoF catalogue, filtered to what actually earns points and what you actually ship.",
-        "Sibling folders: <code>02-lld</code> uses these in the machine-coding round · <code>05-distributed-systems</code> is the distributed-systems counterpart · <code>06-ai-systems</code> applies several to orchestration."
+        "Sibling folders: <code>02-lld</code> uses these in the machine-coding round · <a href=\"/system-design/docs/architecture-pattern-catalogue\"><code>pattern catalogue</code></a> is the distributed-systems counterpart · <code>06-ai-systems</code> applies several to orchestration."
       ],
       "headings": [
         {
@@ -11388,11 +11760,11 @@
       "slug": "pattern-decision-tree",
       "title": "Pattern selection decision tree",
       "description": "From the problem in front of you to the pattern that fits it.",
-      "group": "02 LLD",
+      "group": "Legacy (before Dec 2026)",
       "subgroup": "Pattern catalogue",
       "meta": [
         "<strong>Created:</strong> 7 Aug 2026 · Don't memorize the catalogue. Name the friction, then let the tree hand you a shortlist.",
-        "Parent: <a href=\"/system-design/docs/pattern-catalogue\"><code>README.md</code></a> · Catalogue: <a href=\"/system-design/docs/creational-patterns\"><code>creational.md</code></a> · <a href=\"/system-design/docs/structural-patterns\"><code>structural.md</code></a> · <a href=\"/system-design/docs/behavioral-patterns\"><code>behavioral.md</code></a> · Failure modes: <a href=\"/system-design/docs/anti-patterns\"><code>anti-patterns.md</code></a> · Applied: <a href=\"/system-design/docs/industry-problem-playbook\"><code>industry-problem-playbook.md</code></a>",
+        "Parent: <a href=\"/system-design/docs/pattern-catalogue\"><code>./README.md</code></a> · Catalogue: <a href=\"/system-design/docs/creational-patterns\"><code>./creational.md</code></a> · <a href=\"/system-design/docs/structural-patterns\"><code>./structural.md</code></a> · <a href=\"/system-design/docs/behavioral-patterns\"><code>./behavioral.md</code></a> · Failure modes: <a href=\"/system-design/docs/anti-patterns\"><code>./anti-patterns.md</code></a> · Applied: <a href=\"/system-design/docs/industry-problem-playbook\"><code>./industry-problem-playbook.md</code></a>",
         "<em>Adapted from Alina Kovtun, \"Stop Memorizing Design Patterns: Use This Decision Tree Instead\" (Women in Technology, Jan 2026). The article is member-only; the three-branch framing is hers, the tree below is built out from it.</em>"
       ],
       "headings": [
@@ -11457,11 +11829,11 @@
       "slug": "creational-patterns",
       "title": "Creational patterns",
       "description": "Factory, builder, singleton, prototype: who creates objects, and how.",
-      "group": "02 LLD",
+      "group": "Legacy (before Dec 2026)",
       "subgroup": "Pattern catalogue",
       "meta": [
         "Object creation: decoupling <em>what</em> gets created from <em>who</em> asks for it.",
-        "Parent: <a href=\"/system-design/docs/pattern-catalogue\"><code>README.md</code></a> · Applied in: <a href=\"/system-design/docs/lld-reference-index\"><code>02-lld</code></a>"
+        "Parent: <a href=\"/system-design/docs/pattern-catalogue\"><code>./README.md</code></a> · Applied in: <a href=\"/system-design/docs/lld-reference-index\"><code>02-lld</code></a>"
       ],
       "headings": [
         {
@@ -11515,11 +11887,11 @@
       "slug": "structural-patterns",
       "title": "Structural patterns",
       "description": "Adapter, decorator, facade, proxy, composite: how objects fit together.",
-      "group": "02 LLD",
+      "group": "Legacy (before Dec 2026)",
       "subgroup": "Pattern catalogue",
       "meta": [
         "Composing objects and classes into larger structures without rigid coupling.",
-        "Parent: <a href=\"/system-design/docs/pattern-catalogue\"><code>README.md</code></a> · The four wrappers (Adapter/Facade/Decorator/Proxy) are the highest-yield group in this folder — the exam question is the <em>distinction</em>, not the definition."
+        "Parent: <a href=\"/system-design/docs/pattern-catalogue\"><code>./README.md</code></a> · The four wrappers (Adapter/Facade/Decorator/Proxy) are the highest-yield group in this folder — the exam question is the <em>distinction</em>, not the definition."
       ],
       "headings": [
         {
@@ -11573,11 +11945,11 @@
       "slug": "behavioral-patterns",
       "title": "Behavioral patterns",
       "description": "Strategy, observer, state, command, chain: how objects share work.",
-      "group": "02 LLD",
+      "group": "Legacy (before Dec 2026)",
       "subgroup": "Pattern catalogue",
       "meta": [
         "How responsibility is assigned and how objects communicate.",
-        "Parent: <a href=\"/system-design/docs/pattern-catalogue\"><code>README.md</code></a> · <strong>Strategy, Observer, and State carry most of the LLD round</strong> — over-invest in those three."
+        "Parent: <a href=\"/system-design/docs/pattern-catalogue\"><code>./README.md</code></a> · <strong>Strategy, Observer, and State carry most of the LLD round</strong> — over-invest in those three."
       ],
       "headings": [
         {
@@ -11656,11 +12028,11 @@
       "slug": "anti-patterns",
       "title": "Anti-patterns",
       "description": "When the pattern is the problem.",
-      "group": "02 LLD",
+      "group": "Legacy (before Dec 2026)",
       "subgroup": "Pattern catalogue",
       "meta": [
-        "<strong>Created:</strong> 7 Aug 2026 · The counterpart to <a href=\"/system-design/docs/pattern-decision-tree\"><code>decision-tree.md</code></a>. Knowing when <em>not</em> to apply a pattern is the harder half of the skill.",
-        "Parent: <a href=\"/system-design/docs/pattern-catalogue\"><code>README.md</code></a> · Catalogue: <a href=\"/system-design/docs/creational-patterns\"><code>creational.md</code></a> · <a href=\"/system-design/docs/structural-patterns\"><code>structural.md</code></a> · <a href=\"/system-design/docs/behavioral-patterns\"><code>behavioral.md</code></a> · Applied: <a href=\"/system-design/docs/industry-problem-playbook\"><code>industry-problem-playbook.md</code></a>"
+        "<strong>Created:</strong> 7 Aug 2026 · The counterpart to <a href=\"/system-design/docs/pattern-decision-tree\"><code>./decision-tree.md</code></a>. Knowing when <em>not</em> to apply a pattern is the harder half of the skill.",
+        "Parent: <a href=\"/system-design/docs/pattern-catalogue\"><code>./README.md</code></a> · Catalogue: <a href=\"/system-design/docs/creational-patterns\"><code>./creational.md</code></a> · <a href=\"/system-design/docs/structural-patterns\"><code>./structural.md</code></a> · <a href=\"/system-design/docs/behavioral-patterns\"><code>./behavioral.md</code></a> · Applied: <a href=\"/system-design/docs/industry-problem-playbook\"><code>./industry-problem-playbook.md</code></a>"
       ],
       "headings": [
         {
@@ -11739,11 +12111,11 @@
       "slug": "industry-problem-playbook",
       "title": "Industry problem → pattern playbook",
       "description": "Real product problems mapped to the patterns that solve them.",
-      "group": "02 LLD",
+      "group": "Legacy (before Dec 2026)",
       "subgroup": "Pattern catalogue",
       "meta": [
         "<strong>Created:</strong> 7 Aug 2026 · Real recurring problems from production codebases, each mapped to the pattern stack that actually ships — and the simpler thing to try first.",
-        "Parent: <a href=\"/system-design/docs/pattern-catalogue\"><code>README.md</code></a> · Selection logic: <a href=\"/system-design/docs/pattern-decision-tree\"><code>decision-tree.md</code></a> · Failure modes: <a href=\"/system-design/docs/anti-patterns\"><code>anti-patterns.md</code></a> · Distributed counterpart: <code>../../../05-distributed-systems/</code>"
+        "Parent: <a href=\"/system-design/docs/pattern-catalogue\"><code>./README.md</code></a> · Selection logic: <a href=\"/system-design/docs/pattern-decision-tree\"><code>./decision-tree.md</code></a> · Failure modes: <a href=\"/system-design/docs/anti-patterns\"><code>./anti-patterns.md</code></a> · Distributed counterpart: <a href=\"/system-design/docs/architecture-pattern-catalogue\"><code>../../../05-distributed-systems/</code></a>"
       ],
       "headings": [
         {
@@ -11797,9 +12169,10 @@
       "slug": "hld-reference-index",
       "title": "HLD reference index",
       "description": "Every HLD topic by section and tier, and where each is covered.",
-      "group": "03 HLD",
+      "group": "Legacy (before Dec 2026)",
+      "subgroup": "HLD",
       "meta": [
-        "<svg class=\"md-icon\" viewBox=\"0 0 24 24\" width=\"1.15em\" height=\"1.15em\" fill=\"currentColor\" aria-hidden=\"true\" style=\"vertical-align:-0.2em;flex-shrink:0\"><path d=\"M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2m0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8m-5.5-2.5 7.51-3.49L17.5 6.5 9.99 9.99zm5.5-6.6c.61 0 1.1.49 1.1 1.1s-.49 1.1-1.1 1.1-1.1-.49-1.1-1.1.49-1.1 1.1-1.1\"></path></svg> <strong>Start here:</strong> System Design — Master Index routes LLD · HLD · AI systems · RAG in one file; this index is the depth layer for its section.",
+        "<svg class=\"md-icon\" viewBox=\"0 0 24 24\" width=\"1.15em\" height=\"1.15em\" fill=\"currentColor\" aria-hidden=\"true\" style=\"vertical-align:-0.2em;flex-shrink:0\"><path d=\"M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2m0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8m-5.5-2.5 7.51-3.49L17.5 6.5 9.99 9.99zm5.5-6.6c.61 0 1.1.49 1.1 1.1s-.49 1.1-1.1 1.1-1.1-.49-1.1-1.1.49-1.1 1.1-1.1\"></path></svg> <strong>Start here:</strong> <a href=\"/system-design/docs/design-index\">System Design — Design Index v1</a> maps every design pager, tier and status; this index is the depth layer for its section.",
         "<strong>Created:</strong> 28 Jul 2026 · Clean topic reference for the <strong>system design round</strong> on a Senior → Staff/Principal · Architect track.",
         "A pure study index: every line is a topic with a one-line \"why it matters.\" Companion to <em>LLD — Interview Reference Index</em> and <em>Java — Core &amp; Advanced Reference Index (v2)</em>.",
         "Scope: the 45–60 minute round where you scope requirements, estimate, draw the architecture, and defend the trade-offs."
@@ -11846,7 +12219,8 @@
       "slug": "core-concepts",
       "title": "28 core system design concepts",
       "description": "The building blocks along a request’s path, and the failure each one prevents.",
-      "group": "03 HLD",
+      "group": "Legacy (before Dec 2026)",
+      "subgroup": "HLD",
       "meta": [
         "<strong>Thesis</strong>: most outages are not caused by missing a clever technique. They are caused by skipping a basic one.",
         "Knowing <strong>that</strong> a concept exists is table stakes. Knowing <strong>when</strong> it applies — and what it charges you in return — is the senior signal. Nothing in distributed systems is free: every technique that buys performance, availability, or scale bills you somewhere else, usually in consistency, operational complexity, or debuggability."
@@ -11928,7 +12302,8 @@
       "slug": "bloom-filters-and-sketches",
       "title": "Bloom filters & probabilistic sketches",
       "description": "Trading a small, bounded error for huge memory savings.",
-      "group": "03 HLD",
+      "group": "Legacy (before Dec 2026)",
+      "subgroup": "HLD",
       "meta": [
         "<strong>Category:</strong> HLD — Foundations · <strong>Architect Relevance:</strong> High · <strong>Depth Tier:</strong> CORE · <strong>Created:</strong> 24 Oct 2026 · <strong>Last revised:</strong> 24 Oct 2026",
         "<svg class=\"md-icon\" viewBox=\"0 0 24 24\" width=\"1.15em\" height=\"1.15em\" fill=\"currentColor\" aria-hidden=\"true\" style=\"vertical-align:-0.2em;flex-shrink:0\"><path d=\"M16.5 6v11.5c0 2.21-1.79 4-4 4s-4-1.79-4-4V5c0-1.38 1.12-2.5 2.5-2.5s2.5 1.12 2.5 2.5v10.5c0 .55-.45 1-1 1s-1-.45-1-1V6H10v9.5c0 1.38 1.12 2.5 2.5 2.5s2.5-1.12 2.5-2.5V5c0-2.21-1.79-4-4-4S7 2.79 7 5v12.5c0 3.04 2.46 5.5 5.5 5.5s5.5-2.46 5.5-5.5V6z\"></path></svg> <strong>This note has one job:</strong> know when an exact answer is too expensive and a nearly exact one is enough. A <strong>Bloom filter</strong> answers \"have I seen this?\" with no false negatives. A <strong>count-min sketch</strong> answers \"how often?\" and only ever over-counts. <strong>HyperLogLog</strong> answers \"how many distinct?\" within about 1–2%. Each uses kilobytes where an exact structure would use gigabytes. This is HLD index item 40, and it recurs in item 60 (dedupe), item 82 (web crawler) and the LSM read path."
@@ -12000,7 +12375,8 @@
       "slug": "dev-prod-parity",
       "title": "Dev/prod parity",
       "description": "Why it works locally but breaks in production.",
-      "group": "03 HLD",
+      "group": "Legacy (before Dec 2026)",
+      "subgroup": "HLD",
       "meta": [
         "<strong>Category:</strong> System Design / MLOps · <strong>Architect Relevance:</strong> High"
       ],
@@ -12106,7 +12482,8 @@
       "slug": "distributed-systems",
       "title": "Distributed systems index",
       "description": "Resilience, communication, data and operations across services.",
-      "group": "05 Distributed systems",
+      "group": "Legacy (before Dec 2026)",
+      "subgroup": "Distributed systems",
       "meta": [
         "<strong>Created:</strong> 28 Jul 2026 · Renamed from <code>05-microservices-patterns</code> on 24 Nov 2026 · Distributed-systems patterns: resilience, communication, data, and operations.",
         "Sibling folders: <code>02-lld/03-design-patterns/catalogue</code> is the in-process counterpart · <a href=\"/system-design/docs/hld-reference-index\"><code>03-hld</code></a> is where these get applied to whole designs · <code>06-ai-systems</code> is what happens when they're missing."
@@ -12158,10 +12535,11 @@
       "slug": "resilience-patterns",
       "title": "Resilience patterns",
       "description": "Timeouts, retries, circuit breakers, bulkheads, rate limits.",
-      "group": "05 Distributed systems",
+      "group": "Legacy (before Dec 2026)",
+      "subgroup": "Distributed systems",
       "meta": [
         "Keeping a system useful when its dependencies are slow, broken, or lying.",
-        "Parent: <a href=\"/system-design/docs/distributed-systems\"><code>README.md</code></a> · Incidents these prevent: <code>../06-ai-systems/AI-Failure-Modes-and-Debugging-Reference-Index.md</code>",
+        "Parent: <a href=\"/system-design/docs/distributed-systems\"><code>./distributed-systems-index.md</code></a> · Incidents these prevent: <code>../../06-ai-systems/AI-Failure-Modes-and-Debugging-Reference-Index.md</code>",
         "Reference implementation throughout: <strong>Resilience4j</strong> (Spring Boot 3.x). Envoy/Istio does several of these at the mesh layer instead."
       ],
       "headings": [
@@ -12251,10 +12629,11 @@
       "slug": "communication-patterns",
       "title": "Communication patterns",
       "description": "Sync vs async, API gateway, messaging, service discovery.",
-      "group": "05 Distributed systems",
+      "group": "Legacy (before Dec 2026)",
+      "subgroup": "Distributed systems",
       "meta": [
         "How services find each other, talk, and coordinate multi-step work.",
-        "Parent: <a href=\"/system-design/docs/distributed-systems\"><code>README.md</code></a> · Transactional side: <a href=\"/system-design/docs/data-patterns\"><code>data.md</code></a> · Failure side: <a href=\"/system-design/docs/resilience-patterns\"><code>resilience.md</code></a>"
+        "Parent: <a href=\"/system-design/docs/distributed-systems\"><code>./distributed-systems-index.md</code></a> · Transactional side: <a href=\"/system-design/docs/data-patterns\"><code>./data.md</code></a> · Failure side: <a href=\"/system-design/docs/resilience-patterns\"><code>./resilience.md</code></a>"
       ],
       "headings": [
         {
@@ -12328,10 +12707,11 @@
       "slug": "data-patterns",
       "title": "Data patterns",
       "description": "Database per service, sagas, outbox, CQRS, event sourcing.",
-      "group": "05 Distributed systems",
+      "group": "Legacy (before Dec 2026)",
+      "subgroup": "Distributed systems",
       "meta": [
         "Consistency without distributed transactions. Where microservice architectures actually go wrong.",
-        "Parent: <a href=\"/system-design/docs/distributed-systems\"><code>README.md</code></a> · Storage mechanics: <a href=\"/system-design/docs/hld-reference-index\"><code>../03-hld</code></a> · Failure symptoms: <code>../06-ai-systems/AI-Failure-Modes-and-Debugging-Reference-Index.md</code>"
+        "Parent: <a href=\"/system-design/docs/distributed-systems\"><code>./distributed-systems-index.md</code></a> · Storage mechanics: <a href=\"/system-design/docs/hld-reference-index\"><code>../03-hld</code></a> · Failure symptoms: <code>../../06-ai-systems/AI-Failure-Modes-and-Debugging-Reference-Index.md</code>"
       ],
       "headings": [
         {
@@ -12410,10 +12790,11 @@
       "slug": "deployment-observability-patterns",
       "title": "Deployment & observability patterns",
       "description": "Rollouts, sidecars, tracing, health checks.",
-      "group": "05 Distributed systems",
+      "group": "Legacy (before Dec 2026)",
+      "subgroup": "Distributed systems",
       "meta": [
         "Shipping safely, and knowing what's happening after you do.",
-        "Parent: <a href=\"/system-design/docs/distributed-systems\"><code>README.md</code></a> · Incident practice: <code>../06-ai-systems/AI-Failure-Modes-and-Debugging-Reference-Index.md</code>"
+        "Parent: <a href=\"/system-design/docs/distributed-systems\"><code>./distributed-systems-index.md</code></a> · Incident practice: <code>../../06-ai-systems/AI-Failure-Modes-and-Debugging-Reference-Index.md</code>"
       ],
       "headings": [
         {
