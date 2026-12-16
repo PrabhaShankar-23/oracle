@@ -20,6 +20,7 @@ const AgenticDecisionPage = lazy(() => import('./pages/system-design/AgenticDeci
 const NetworkingNotePage = lazy(() => import('./pages/system-design/NetworkingNotePage'))
 const LldNotePage = lazy(() => import('./pages/system-design/LldNotePage'))
 const PagerNotePage = lazy(() => import('./pages/system-design/PagerNotePage'))
+const ProjectDocPage = lazy(() => import('./pages/projects/ProjectDocPage'))
 const SdDocPage = lazy(() => import('./pages/system-design/SdDocPage'))
 const VoiceNotePage = lazy(() => import('./pages/system-design/VoiceNotePage'))
 const PythonNotePage = lazy(() => import('./pages/python/PythonNotePage'))
@@ -54,6 +55,7 @@ export default function App() {
           <Route path="system-design/networking/:slug" element={<NetworkingNotePage />} />
           <Route path="system-design/lld/:slug" element={<LldNotePage />} />
           <Route path="system-design/pagers/:slug" element={<PagerNotePage />} />
+          <Route path="projects/utkarsh/:slug" element={<ProjectDocPage />} />
           <Route path="system-design/docs/:slug" element={<SdDocPage />} />
           <Route path="system-design/voice/:slug" element={<VoiceNotePage />} />
           <Route path="python/snippet-questions" element={<PythonDocPage slug="snippet-questions" />} />

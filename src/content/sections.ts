@@ -6,6 +6,7 @@
 import type { SvgIconComponent } from '@mui/icons-material'
 import AccountTreeOutlined from '@mui/icons-material/AccountTreeOutlined'
 import AutoAwesomeOutlined from '@mui/icons-material/AutoAwesomeOutlined'
+import RocketLaunchOutlined from '@mui/icons-material/RocketLaunchOutlined'
 import BoltOutlined from '@mui/icons-material/BoltOutlined'
 import CloudOutlined from '@mui/icons-material/CloudOutlined'
 import CoffeeOutlined from '@mui/icons-material/CoffeeOutlined'
@@ -251,6 +252,19 @@ export const sections: Section[] = [
         subgroup: 'HLD',
       },
     ],
+  },
+  {
+    id: 'projects',
+    title: 'Projects',
+    path: '/projects',
+    description: 'What I built and why: Utkarsh, the multi-agent voice interviewer (agent graph, voice pipeline, decisions), and the calling agent next.',
+    icon: RocketLaunchOutlined,
+    pages: manifest.projectDocs.map((d) => ({
+      title: d.title,
+      path: `/projects/utkarsh/${d.slug}`,
+      description: d.description,
+      group: `Utkarsh · ${d.group}`,
+    })),
   },
   {
     id: 'game-day',
@@ -519,6 +533,16 @@ export const searchIndex: SearchItem[] = [
     path: `/system-design/lld/${n.slug}`,
     group: 'System Design',
   })),
+  ...manifest.projectDocs.flatMap((d) => [
+    { key: `project:${d.slug}`, label: d.title, secondary: `Projects · Utkarsh · ${d.group.replace(/^\d+\s+/, '')}`, path: `/projects/utkarsh/${d.slug}`, group: 'Projects' },
+    ...d.headings.map((h) => ({
+      key: `project:${d.slug}:${h.id}`,
+      label: h.text.replace(/^[^\p{Letter}\p{Number}]+/u, ''),
+      secondary: d.title,
+      path: `/projects/utkarsh/${d.slug}#${h.id}`,
+      group: 'Projects',
+    })),
+  ]),
   ...manifest.pagers.map((n) => ({
     key: `pager:${n.slug}`,
     label: n.title,

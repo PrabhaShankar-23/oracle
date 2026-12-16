@@ -1749,13 +1749,31 @@ function dropMetadataSection($, body) {
   first.remove()
 }
 
-async function ingestSdDocs() {
+const ingestSdDocs = () => ingestDocList({ list: SD_DOCS, dir: SD_DIR, out: 'sd-docs.json', resolve: resolveSdDoc })
+
+/**
+ * Stand-alone articles from a list: one page each. `assets` copies images the docs embed (`![](x.svg)`)
+ * into `public/<assets>/…` and points the `<img>` there.
+ */
+async function ingestDocList({ list, dir, out, resolve, assets }) {
+  const { mkdir: mk, copyFile } = await import('node:fs/promises')
   const docs = []
-  for (const d of SD_DOCS) {
-    const md = await readFile(path.join(VAULT, SD_DIR, d.file), 'utf8')
+  for (const d of list) {
+    const md = await readFile(path.join(VAULT, dir, d.file), 'utf8')
     chartSource = d.file
     const $ = cheerio.load(marked.parse(linkMarkdownAliases(md), { gfm: true, mangle: false, headerIds: false }))
     const body = $('body')
+    if (assets) {
+      for (const node of body.find('img[src]').toArray()) {
+        const src = $(node).attr('src') ?? ''
+        if (/^[a-z]+:\/\//i.test(src) || src.startsWith('/')) continue
+        const rel = path.posix.normalize(path.posix.join(path.posix.dirname(d.file), decodeURIComponent(src)))
+        const dest = path.resolve(import.meta.dirname, '../public', assets, rel)
+        await mk(path.dirname(dest), { recursive: true })
+        await copyFile(path.join(VAULT, dir, rel), dest)
+        $(node).attr('src', `/${assets}/${rel.split('/').map(encodeURIComponent).join('/')}`)
+      }
+    }
     dropMetadataSection($, body)
     body.find('h1').first().remove()
 
@@ -1765,7 +1783,7 @@ async function ingestSdDocs() {
       root.find('a[href$=".md"], a[href*=".md#"]').each((_, node) => {
         const a = $(node)
         const href = a.attr('href') ?? ''
-        const target = /^[a-z]+:\/\//i.test(href) ? null : (resolveSdDoc(path.posix.normalize(path.posix.join(here, href))) ?? resolveSdDoc(href))
+        const target = /^[a-z]+:\/\//i.test(href) ? null : (resolve(path.posix.normalize(path.posix.join(here, href))) ?? resolve(href))
         if (target) a.attr('href', target)
       })
 
@@ -1790,9 +1808,81 @@ async function ingestSdDocs() {
     docs.push({ slug: d.slug, title: d.title, description: d.description, group: d.group, subgroup: d.subgroup, meta, headings, html: inner(body) })
     console.log(`  parsed ${d.file} (${headings.length} headings)`)
   }
-  await write('sd-docs.json', { docs })
+  await write(out, { docs })
   return docs
 }
+
+/* ---------------- Projects: Utkarsh, the AI interviewer (16-projects) ---------------- */
+
+const PROJECT_DIR = '16-projects'
+const PROJECT_ROUTE = '/projects/utkarsh'
+const U = '01-utkarsh-interviewer/'
+const AI = `${U}ADR/Agentic Interview/`
+const VP = `${U}ADR/voice_pipeline/`
+const IP = `${U}interview_prep/`
+const PLAN = `${U}Implementation Plan/`
+/** Reading order (START_HERE.md): the system in words, the agent graph, the voice pipeline, how to say it, the decisions. */
+const PROJECT_DOCS = [
+  ['start-here', `${U}START_HERE.md`, '00 Start here', 'Start here', 'The order to revise the interviewer in, and what is still to write.'],
+  ['understanding-utkarsh', `${U}UNDERSTANDING_UTKARSH.md`, '00 Start here', 'Understanding Utkarsh', 'The whole system in plain words before any diagram.'],
+  ['flow-walkthroughs', `${U}FLOW_WALKTHROUGHS.md`, '00 Start here', 'Flow walkthroughs', 'One mechanism at a time, traced through the system.'],
+  ['architecture', `${U}utkarsh_architecture.md`, '00 Start here', 'Architecture (the ADD)', 'The parent design: latency tiers, agent roster, one artifact with two modes.'],
+  ['getting-started', `${U}GETTING_STARTED.md`, '00 Start here', 'Repo map', 'A one-screen map of the documentation.'],
+  ['multi-agent-graph', `${AI}multi_agent_graph.md`, '01 Agent graph', 'Multi-agent graph (as built)', 'Every agent as a node, every interaction as an edge: T0, T1, T2, Chair’s rules, invariants.'],
+  ['langgraph-orchestration', `${AI}langgraph_orchestration.md`, '01 Agent graph', 'LangGraph orchestration', 'The roster as three LangGraph graphs, one per latency tier.'],
+  ['interview-round', `${AI}interview_round.md`, '01 Agent graph', 'The interview round', 'What is planned, asked and reviewed; the session_questions ledger.'],
+  ['jd-question-tree', `${AI}jd_question_tree.md`, '01 Agent graph', 'JD question tree', 'A job description as rounds of main questions and follow-ups.'],
+  ['rubric-compiler', `${AI}rubric_compiler.md`, '01 Agent graph', 'Rubric compiler', 'Job description → expected questions → mock interview.'],
+  ['jobs-jd-parsing', `${AI}jobs_jd_parsing.md`, '01 Agent graph', 'JD parsing and the question bank', 'The parsing agent, its judge and the weighted question bank.'],
+  ['harness-and-loop', `${AI}harness_and_loop_engineering.md`, '01 Agent graph', 'Harness & loop engineering', 'How the loop is run, evaluated and hardened.'],
+  ['agentic-interview-minimal', `${AI}index.md`, '01 Agent graph', 'Agentic interview: minimal loop', 'The smallest agent loop that still behaves like an interview.'],
+  ['voice-as-built', `${VP}as_built.md`, '02 Voice pipeline', 'Voice pipeline as built', 'The 12-stage signal path, measured latency, and the enterprise target.'],
+  ['voice-pipeline-index', `${VP}index.md`, '02 Voice pipeline', 'Voice pipeline reading index', 'The voice docs and curated external reading.'],
+  ['voice-pipeline-design', `${VP}voice_pipeline_design.md`, '02 Voice pipeline', 'Voice pipeline design (v0.2)', 'Echo, STT vocabulary, turn detection, TTS adapter, degradation.'],
+  ['voice-capacity', `${VP}voice_pipeline_capacity.md`, '02 Voice pipeline', 'Latency budget & scale model', 'The per-stage budget and the 500 / 1,000 concurrent model.'],
+  ['scaling-1k', `${VP}scaling_1k.md`, '02 Voice pipeline', 'Scaling to 500 / 1,000', 'Control plane, SFU, one worker per interview, the real ceiling.'],
+  ['voice-quality-goldens', `${VP}voice_quality_goldens.md`, '02 Voice pipeline', 'Voice quality goldens', 'How STT and TTS are measured, gated and improved.'],
+  ['transcript-quality', `${VP}transcript_quality.md`, '02 Voice pipeline', 'Transcript quality', 'Why transcripts lose words, and what each layer does about it.'],
+  ['voice-hld-status', `${VP}voice_pipeline_hld_STATUS.md`, '02 Voice pipeline', 'Voice HLD status', 'What is final in the HLD and what is open.'],
+  ['livekit-decision', `${U}ADR/media_transport/livekit_decision.md`, '02 Voice pipeline', 'LiveKit over hand-rolled WebRTC', 'The transport decision and the LangGraph seam.'],
+  ['prep-readme', `${IP}README.md`, '03 Explaining the voice pipeline', 'How to use these explainers', 'The voice ideas as you would say them out loud.'],
+  ['prep-stt', `${IP}01-stt.md`, '03 Explaining the voice pipeline', 'Speech-to-text', 'Streaming ASR, interim results, keyterms.'],
+  ['prep-tts', `${IP}02-tts.md`, '03 Explaining the voice pipeline', 'Text-to-speech', 'Streaming synthesis and time to first audio.'],
+  ['prep-vad', `${IP}03-vad-turn-detection.md`, '03 Explaining the voice pipeline', 'VAD & turn detection', 'Endpointing: when the candidate has finished.'],
+  ['prep-barge-in', `${IP}04-barge-in.md`, '03 Explaining the voice pipeline', 'Barge-in', 'Interruptions and what counts as asked.'],
+  ['prep-echo', `${IP}05-echo-cancellation.md`, '03 Explaining the voice pipeline', 'Echo cancellation', 'AEC and the echo guard.'],
+  ['prep-transport', `${IP}06-transport.md`, '03 Explaining the voice pipeline', 'Transport', 'WebRTC, SFU, TURN.'],
+  ['prep-backchannel', `${IP}07-backchannel-overlap.md`, '03 Explaining the voice pipeline', 'Backchannel & overlap', 'Overlapping speech and listener cues.'],
+  ['prep-key-terms', `${IP}08-key-terms.md`, '03 Explaining the voice pipeline', 'Key terms, said briefly', 'The vocabulary with our numbers.'],
+  ['adr-index', `${U}ADR/README.md`, '04 Decisions & data', 'ADR index & gap register', 'Every design doc, and what was missing before it could be built.'],
+  ['decision-rationale', `${U}ADR/decision_rationale.md`, '04 Decisions & data', 'Decision rationale', 'Why each decision holds, and where the answer is weak.'],
+  ['runtime-topology', `${U}ADR/runtime_topology.md`, '04 Decisions & data', 'Runtime topology', 'Repo split and the three runtime shapes.'],
+  ['rubric-schema', `${U}ADR/rubric_and_scorecard_schema.md`, '04 Decisions & data', 'Rubric & scorecard schema', 'CompetencyMatrix, weights, anchors, the rubric table.'],
+  ['schema', `${U}ADR/Data/schema.md`, '04 Decisions & data', 'Database schema', 'Every table (Supabase Postgres).'],
+  ['lld', `${U}ADR/LLD/lld.md`, '04 Decisions & data', 'Low-level design', 'Classes, entities and the patterns behind them.'],
+  ['evals-and-security', `${U}ADR/evals_and_security/evals_and_security.md`, '04 Decisions & data', 'Evals & security', 'The evals map and the threat model T1–T10.'],
+  ['plan', `${PLAN}README.md`, '05 Implementation plan', 'Implementation plan', 'The phases and what each proves.'],
+  ...['phase-0-foundations', 'phase-1-hot-path', 'phase-2-scoring-and-eval', 'phase-3-durability', 'phase-4-adaptive-loop', 'phase-5-coverage-planning', 'phase-6-integrity-compliance'].map((f, i) => [
+    f, `${PLAN}${f}.md`, '05 Implementation plan', `Phase ${i}`, 'A phase of the build plan.',
+  ]),
+  ['components', `${PLAN}components/README.md`, '05 Implementation plan', 'Component build guides', 'Client, control plane, agent worker, gateway.'],
+  ...['client-livekit-react', 'fastapi-control-plane', 'livekit-agents-worker', 'spring-graphql-gateway'].map((f) => [
+    `build-${f}`, `${PLAN}components/${f}.md`, '05 Implementation plan', `Build guide: ${f.replace(/-/g, ' ')}`, 'A component build guide.',
+  ]),
+  ['calling-agent', '02-calling-agent/README.md', '06 Calling agent', 'Calling agent (in progress)', 'Reserved for the outbound calling agent.'],
+].map(([slug, file, group, title, description]) => ({ slug, file, group, title, description }))
+
+const PROJECT_ROUTES = new Map(PROJECT_DOCS.map((d) => [d.file.replace(/\.md$/, ''), `${PROJECT_ROUTE}/${d.slug}`]))
+/** A link inside the project docs: relative (`../voice_pipeline/as_built.md`) or a vault wikilink (`16-projects/01-…`). */
+function resolveProjectDoc(ref) {
+  if (!ref || /^[a-z]+:\/\//i.test(ref)) return null
+  const clean = decodeURIComponent(ref.split('#')[0]).replace(/\.md$/, '').replace(/^\/?16-projects\//, '')
+  if (PROJECT_ROUTES.has(clean)) return PROJECT_ROUTES.get(clean)
+  for (const [file, route] of PROJECT_ROUTES) if (file.endsWith('/' + clean) || clean.endsWith('/' + file)) return route
+  return null
+}
+const ingestProjectDocs = () =>
+  ingestDocList({ list: PROJECT_DOCS, dir: PROJECT_DIR, out: 'project-docs.json', resolve: resolveProjectDoc, assets: 'projects-assets' })
 
 /* ---------------- Legacy LLD series (pre-Dec 2026 chapters) ---------------- */
 
@@ -2225,7 +2315,7 @@ async function ingestAgenticDecisions() {
 
 /* ---------------- Manifest (nav + search, kept small for the main bundle) ---------------- */
 
-async function writeManifest(dsa, caseStudies, webrtc, utils, aiSystems, gameDay, agentic, networking, voice, python, prompt, llm, practice, aiCoding, pythonDocs, javaDocs, jvm, springDocs, lld, sdDocs, pagers) {
+async function writeManifest(dsa, caseStudies, webrtc, utils, aiSystems, gameDay, agentic, networking, voice, python, prompt, llm, practice, aiCoding, pythonDocs, javaDocs, jvm, springDocs, lld, sdDocs, pagers, projectDocs) {
   const practiceProblems = practice.families.flatMap((f) => f.groups.flatMap((g) => g.problems))
   await write('manifest.json', {
     dsaPractice: { total: practiceProblems.length, l1: practiceProblems.filter((p) => p.l1).length },
@@ -2387,6 +2477,10 @@ async function writeManifest(dsa, caseStudies, webrtc, utils, aiSystems, gameDay
         sectionTitle: ch.title,
       })),
     ),
+    projectDocs: projectDocs.map(({ html: _html, ...d }) => ({
+      ...d,
+      headings: d.headings.filter((h) => h.level === 2),
+    })),
     sdDocs: sdDocs.map(({ html: _html, ...d }) => ({
       ...d,
       headings: d.headings.filter((h) => h.level === 2),
@@ -2408,6 +2502,7 @@ const lld = await ingestLld()
 for (const ch of lld) for (const n of ch.notes) LLD_STEMS.set(n.stem ?? '', `${LLD_ROUTE}/${n.slug}`)
 const pagers = await ingestPagers()
 const sdDocs = await ingestSdDocs()
+const projectDocs = await ingestProjectDocs()
 const networking = await ingestNetworking()
 const voice = await ingestVoice()
 const python = await ingestPython()
@@ -2437,4 +2532,5 @@ await writeManifest(
   lld,
   sdDocs,
   pagers,
+  projectDocs,
 )

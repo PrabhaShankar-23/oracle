@@ -11568,6 +11568,2058 @@
       "sectionTitle": "Communication"
     }
   ],
+  "projectDocs": [
+    {
+      "slug": "start-here",
+      "title": "Start here",
+      "description": "The order to revise the interviewer in, and what is still to write.",
+      "group": "00 Start here",
+      "meta": [
+        "<strong>Copied 16 Dec 2026</strong> from <code>~/Projects/tech_documentation</code> at commit <code>2ce2bb2</code> (code snapshot <code>utkarsh_engine</code> 6015dac). From here on this copy is where the revision work happens: the hybrid speech-to-speech ADR, \"how I'd explain it\" pages, corrections. The source repo stays the record for the engineering team; when it changes, re-copy the changed files and note it below. Draw.io sources were not copied (edit them in the source repo)."
+      ],
+      "headings": [
+        {
+          "id": "the-order-to-revise-it-in",
+          "text": "The order to revise it in",
+          "level": 2
+        },
+        {
+          "id": "still-to-write-here",
+          "text": "Still to write here",
+          "level": 2
+        },
+        {
+          "id": "change-log",
+          "text": "Change log",
+          "level": 2
+        }
+      ]
+    },
+    {
+      "slug": "understanding-utkarsh",
+      "title": "Understanding Utkarsh",
+      "description": "The whole system in plain words before any diagram.",
+      "group": "00 Start here",
+      "meta": [],
+      "headings": [
+        {
+          "id": "1-the-mental-model-one-call-three-clocks",
+          "text": "1. The mental model: one call, three clocks",
+          "level": 2
+        },
+        {
+          "id": "2-the-voice-pipeline-follow-one-turn",
+          "text": "2. The voice pipeline: follow one turn",
+          "level": 2
+        },
+        {
+          "id": "3-the-agentic-flow-who-decides-who-speaks",
+          "text": "3. The agentic flow: who decides, who speaks",
+          "level": 2
+        },
+        {
+          "id": "4-see-it-run",
+          "text": "4. See it run",
+          "level": 2
+        },
+        {
+          "id": "5-reading-path-with-the-diagrams-open",
+          "text": "5. Reading path, with the diagrams open",
+          "level": 2
+        },
+        {
+          "id": "6-where-a-document-says-one-thing-and-the-code-does-another",
+          "text": "6. Where a document says one thing and the code does another",
+          "level": 2
+        },
+        {
+          "id": "7-test-yourself",
+          "text": "7. Test yourself",
+          "level": 2
+        },
+        {
+          "id": "8-saying-it-in-an-interview",
+          "text": "8. Saying it in an interview",
+          "level": 2
+        }
+      ]
+    },
+    {
+      "slug": "flow-walkthroughs",
+      "title": "Flow walkthroughs",
+      "description": "One mechanism at a time, traced through the system.",
+      "group": "00 Start here",
+      "meta": [],
+      "headings": [
+        {
+          "id": "1-end-of-turn",
+          "text": "1. End of turn",
+          "level": 2
+        },
+        {
+          "id": "2-barge-in",
+          "text": "2. Barge-in",
+          "level": 2
+        },
+        {
+          "id": "3-preemptive-generation",
+          "text": "3. Preemptive generation",
+          "level": 2
+        },
+        {
+          "id": "4-the-gatekeeper-draft-and-hold",
+          "text": "4. The Gatekeeper: draft and hold",
+          "level": 2
+        },
+        {
+          "id": "5-t1-feeding-chair",
+          "text": "5. T1 feeding Chair",
+          "level": 2
+        },
+        {
+          "id": "6-asking-for-time",
+          "text": "6. Asking for time",
+          "level": 2
+        },
+        {
+          "id": "7-pause-end-and-feedback",
+          "text": "7. Pause, end and feedback",
+          "level": 2
+        },
+        {
+          "id": "8-limits",
+          "text": "8. Limits",
+          "level": 2
+        },
+        {
+          "id": "9-silence",
+          "text": "9. Silence",
+          "level": 2
+        },
+        {
+          "id": "10-the-database-connection-pool",
+          "text": "10. The database connection pool",
+          "level": 2
+        },
+        {
+          "id": "seeing-a-flow-for-yourself",
+          "text": "Seeing a flow for yourself",
+          "level": 2
+        },
+        {
+          "id": "still-to-check-on-a-spoken-call",
+          "text": "Still to check on a spoken call",
+          "level": 2
+        }
+      ]
+    },
+    {
+      "slug": "architecture",
+      "title": "Architecture (the ADD)",
+      "description": "The parent design: latency tiers, agent roster, one artifact with two modes.",
+      "group": "00 Start here",
+      "meta": [],
+      "headings": [
+        {
+          "id": "1-scope-requirements",
+          "text": "1. Scope & Requirements",
+          "level": 2
+        },
+        {
+          "id": "2-core-architecture-latency-tiered-agent-graph-single-process",
+          "text": "2. Core Architecture: Latency-Tiered Agent Graph, Single Process",
+          "level": 2
+        },
+        {
+          "id": "3-agent-roster",
+          "text": "3. Agent Roster",
+          "level": 2
+        },
+        {
+          "id": "4-deployment-architecture",
+          "text": "4. Deployment Architecture",
+          "level": 2
+        },
+        {
+          "id": "5-data-model",
+          "text": "5. Data Model",
+          "level": 2
+        },
+        {
+          "id": "6-hot-path-turn-level-sequence",
+          "text": "6. Hot Path: Turn-Level Sequence",
+          "level": 2
+        },
+        {
+          "id": "7-cold-path-panel-deliberation-worker",
+          "text": "7. Cold Path: Panel Deliberation (worker)",
+          "level": 2
+        },
+        {
+          "id": "8-failure-modes-degradation",
+          "text": "8. Failure Modes & Degradation",
+          "level": 2
+        },
+        {
+          "id": "9-prompt-injection-integrity",
+          "text": "9. Prompt Injection & Integrity",
+          "level": 2
+        },
+        {
+          "id": "10-observability",
+          "text": "10. Observability",
+          "level": 2
+        },
+        {
+          "id": "11-fairness-compliance",
+          "text": "11. Fairness & Compliance",
+          "level": 2
+        },
+        {
+          "id": "12-trade-offs-made-explicit",
+          "text": "12. Trade-offs Made Explicit",
+          "level": 2
+        },
+        {
+          "id": "13-build-sequence",
+          "text": "13. Build Sequence",
+          "level": 2
+        },
+        {
+          "id": "14-what-to-revisit-at-scale",
+          "text": "14. What to Revisit at Scale",
+          "level": 2
+        },
+        {
+          "id": "appendix-a-chairs-selection-logic-reference-implementation",
+          "text": "Appendix A — Chair's Selection Logic (reference implementation)",
+          "level": 2
+        },
+        {
+          "id": "appendix-b-agent-naming-rationale",
+          "text": "Appendix B — Agent Naming Rationale",
+          "level": 2
+        },
+        {
+          "id": "appendix-c-open-questions",
+          "text": "Appendix C — Open Questions",
+          "level": 2
+        }
+      ]
+    },
+    {
+      "slug": "getting-started",
+      "title": "Repo map",
+      "description": "A one-screen map of the documentation.",
+      "group": "00 Start here",
+      "meta": [],
+      "headings": [
+        {
+          "id": "fast-path-read-in-this-order",
+          "text": "Fast path (read in this order)",
+          "level": 2
+        },
+        {
+          "id": "the-map-by-area",
+          "text": "The map (by area)",
+          "level": 2
+        },
+        {
+          "id": "diagram-conventions-so-the-pictures-make-sense",
+          "text": "Diagram conventions (so the pictures make sense)",
+          "level": 2
+        },
+        {
+          "id": "the-story-in-one-paragraph",
+          "text": "The story in one paragraph",
+          "level": 2
+        }
+      ]
+    },
+    {
+      "slug": "multi-agent-graph",
+      "title": "Multi-agent graph (as built)",
+      "description": "Every agent as a node, every interaction as an edge: T0, T1, T2, Chair’s rules, invariants.",
+      "group": "01 Agent graph",
+      "meta": [
+        "<strong>Update 2026-10-13: the T0 section (§3) is out of date.</strong> The hot path is now",
+        "<code>intent_guard → Chair → respond</code>. <code>respond</code> drafts the reply while a small model (the Gatekeeper,",
+        "<code>brain/gate.py</code>) labels the turn, then releases the draft or asks Chair again; Chair gained the",
+        "moves <code>caution</code>, <code>meta</code> and <code>wait</code>; invariant 2 is now \"only <code>respond</code> speaks\". The current T0",
+        "diagram and move table are in <a href=\"/projects/utkarsh/understanding-utkarsh\"><code>UNDERSTANDING_UTKARSH.md</code> §3.2</a>.",
+        "PREP, T1 and T2 below are unchanged. The <code>.mmd</code> and <code>.drawio</code> have not been redrawn."
+      ],
+      "headings": [
+        {
+          "id": "1-how-to-read-the-diagrams",
+          "text": "1. How to read the diagrams",
+          "level": 2
+        },
+        {
+          "id": "2-the-whole-system-overview",
+          "text": "2. The whole system (overview)",
+          "level": 2
+        },
+        {
+          "id": "3-t0-the-hot-path-one-run-per-turn",
+          "text": "3. T0: the hot path (one run per turn)",
+          "level": 2
+        },
+        {
+          "id": "4-t1-background-analysis-fan-out-fan-in",
+          "text": "4. T1: background analysis (fan-out / fan-in)",
+          "level": 2
+        },
+        {
+          "id": "5-t2-after-the-call-two-independent-branches",
+          "text": "5. T2: after the call (two independent branches)",
+          "level": 2
+        },
+        {
+          "id": "6-node-catalogue",
+          "text": "6. Node catalogue",
+          "level": 2
+        },
+        {
+          "id": "7-edge-catalogue",
+          "text": "7. Edge catalogue",
+          "level": 2
+        },
+        {
+          "id": "8-invariants-dont-break-these",
+          "text": "8. Invariants (don't break these)",
+          "level": 2
+        }
+      ]
+    },
+    {
+      "slug": "langgraph-orchestration",
+      "title": "LangGraph orchestration",
+      "description": "The roster as three LangGraph graphs, one per latency tier.",
+      "group": "01 Agent graph",
+      "meta": [
+        "<strong>Superseded for the current system</strong> by <a href=\"/projects/utkarsh/multi-agent-graph\"><code>multi_agent_graph.md</code></a> (2026-09-26).",
+        "This page predates Postgres, the renamed packages (<code>agent/</code> → <code>meghdootam/</code>, <code>token_server/</code> →",
+        "<code>aditya/</code>), the Panel wiring, the Reviewer, topic mocks and revision sessions. It's kept for the",
+        "harness/brain reasoning in §1, which still holds."
+      ],
+      "headings": [
+        {
+          "id": "1-two-layers-harness-and-brain",
+          "text": "1. Two layers: harness and brain",
+          "level": 2
+        },
+        {
+          "id": "2-three-graphs-one-per-latency-tier-add-2",
+          "text": "2. Three graphs, one per latency tier (ADD §2)",
+          "level": 2
+        },
+        {
+          "id": "3-state-and-why-every-write-is-keyed-by-turn",
+          "text": "3. State, and why every write is keyed by turn",
+          "level": 2
+        },
+        {
+          "id": "4-deviations-from-the-add-deliberate-for-the-prototype",
+          "text": "4. Deviations from the ADD (deliberate, for the prototype)",
+          "level": 2
+        },
+        {
+          "id": "5-observing-it",
+          "text": "5. Observing it",
+          "level": 2
+        }
+      ]
+    },
+    {
+      "slug": "interview-round",
+      "title": "The interview round",
+      "description": "What is planned, asked and reviewed; the session_questions ledger.",
+      "group": "01 Agent graph",
+      "meta": [],
+      "headings": [
+        {
+          "id": "context-what-went-wrong",
+          "text": "Context: what went wrong",
+          "level": 2
+        },
+        {
+          "id": "decision",
+          "text": "Decision",
+          "level": 2
+        },
+        {
+          "id": "why-not-generate-every-question-dynamically-or-all-of-them-up-front",
+          "text": "Why not generate every question dynamically, or all of them up front?",
+          "level": 2
+        },
+        {
+          "id": "pause-and-continue-2026-09-27-migration-014",
+          "text": "Pause and continue (2026-09-27, migration 014)",
+          "level": 2
+        },
+        {
+          "id": "invariants",
+          "text": "Invariants",
+          "level": 2
+        },
+        {
+          "id": "consequences",
+          "text": "Consequences",
+          "level": 2
+        },
+        {
+          "id": "tests",
+          "text": "Tests",
+          "level": 2
+        }
+      ]
+    },
+    {
+      "slug": "jd-question-tree",
+      "title": "JD question tree",
+      "description": "A job description as rounds of main questions and follow-ups.",
+      "group": "01 Agent graph",
+      "meta": [],
+      "headings": [
+        {
+          "id": "1-what-exists-and-what-is-new",
+          "text": "1. What exists and what is new",
+          "level": 2
+        },
+        {
+          "id": "2-entities",
+          "text": "2. Entities",
+          "level": 2
+        },
+        {
+          "id": "3-one-round-per-jd-at-most-two-sections",
+          "text": "3. One round per JD, at most two sections",
+          "level": 2
+        },
+        {
+          "id": "4-the-tree",
+          "text": "4. The tree",
+          "level": 2
+        },
+        {
+          "id": "5-when-things-happen",
+          "text": "5. When things happen",
+          "level": 2
+        },
+        {
+          "id": "6-repeating-across-jds",
+          "text": "6. Repeating across JDs",
+          "level": 2
+        },
+        {
+          "id": "7-limits-that-a-4550-minute-round-breaks",
+          "text": "7. Limits that a 45–50 minute round breaks",
+          "level": 2
+        },
+        {
+          "id": "8-evaluating-the-system-while-rehearsing",
+          "text": "8. Evaluating the system while rehearsing",
+          "level": 2
+        },
+        {
+          "id": "9-build-order",
+          "text": "9. Build order",
+          "level": 2
+        },
+        {
+          "id": "10-open-questions",
+          "text": "10. Open questions",
+          "level": 2
+        },
+        {
+          "id": "11-as-built-2026-10-14",
+          "text": "11. As built (2026-10-14)",
+          "level": 2
+        }
+      ]
+    },
+    {
+      "slug": "rubric-compiler",
+      "title": "Rubric compiler",
+      "description": "Job description → expected questions → mock interview.",
+      "group": "01 Agent graph",
+      "meta": [],
+      "headings": [
+        {
+          "id": "1-what-happens",
+          "text": "1. What happens",
+          "level": 2
+        },
+        {
+          "id": "2-decisions",
+          "text": "2. Decisions",
+          "level": 2
+        },
+        {
+          "id": "3-security-threat-model-t3",
+          "text": "3. Security (threat model T3)",
+          "level": 2
+        },
+        {
+          "id": "4-evals",
+          "text": "4. Evals",
+          "level": 2
+        },
+        {
+          "id": "5-known-limits-and-follow-ups",
+          "text": "5. Known limits and follow-ups",
+          "level": 2
+        }
+      ]
+    },
+    {
+      "slug": "jobs-jd-parsing",
+      "title": "JD parsing and the question bank",
+      "description": "The parsing agent, its judge and the weighted question bank.",
+      "group": "01 Agent graph",
+      "meta": [],
+      "headings": [
+        {
+          "id": "1-what-it-does",
+          "text": "1. What it does",
+          "level": 2
+        },
+        {
+          "id": "2-the-workflow-langgraph",
+          "text": "2. The workflow (LangGraph)",
+          "level": 2
+        },
+        {
+          "id": "3-parse-quality-evaluator-judge",
+          "text": "3. Parse quality: evaluator + judge",
+          "level": 2
+        },
+        {
+          "id": "4-weightage",
+          "text": "4. Weightage",
+          "level": 2
+        },
+        {
+          "id": "5-hot-jobs-and-recurrence",
+          "text": "5. Hot jobs and recurrence",
+          "level": 2
+        },
+        {
+          "id": "6-schema-jobs-schema-migration-008",
+          "text": "6. Schema (jobs schema, migration 008)",
+          "level": 2
+        },
+        {
+          "id": "7-security",
+          "text": "7. Security",
+          "level": 2
+        },
+        {
+          "id": "8-goldens-uv-run-python-m-goldensjdparsingrun-runs-2-questions",
+          "text": "8. Goldens (uv run python -m goldens.jd_parsing.run [--runs 2] [--questions])",
+          "level": 2
+        }
+      ]
+    },
+    {
+      "slug": "harness-and-loop",
+      "title": "Harness & loop engineering",
+      "description": "How the loop is run, evaluated and hardened.",
+      "group": "01 Agent graph",
+      "meta": [],
+      "headings": [
+        {
+          "id": "1-production-hardening-roadmap-folding-in-the-gaps",
+          "text": "1. Production hardening roadmap (folding in the gaps)",
+          "level": 2
+        },
+        {
+          "id": "2-the-harness",
+          "text": "2. The Harness",
+          "level": 2
+        },
+        {
+          "id": "3-loop-engineering",
+          "text": "3. Loop Engineering",
+          "level": 2
+        },
+        {
+          "id": "4-build-sequence-risk-ordered",
+          "text": "4. Build sequence (risk-ordered)",
+          "level": 2
+        },
+        {
+          "id": "5-open-questions",
+          "text": "5. Open questions",
+          "level": 2
+        }
+      ]
+    },
+    {
+      "slug": "agentic-interview-minimal",
+      "title": "Agentic interview: minimal loop",
+      "description": "The smallest agent loop that still behaves like an interview.",
+      "group": "01 Agent graph",
+      "meta": [
+        "<strong>New design (2026-10-14):</strong> <a href=\"/projects/utkarsh/jd-question-tree\">JD question tree</a> — a job description broken into rounds, each with main questions and follow-ups written ahead as a tree, rehearsed as 45–50 minute rounds."
+      ],
+      "headings": [
+        {
+          "id": "the-roster-4-agents",
+          "text": "The roster (4 agents)",
+          "level": 2
+        },
+        {
+          "id": "is-this-production-grade",
+          "text": "Is this production grade?",
+          "level": 2
+        },
+        {
+          "id": "appendix-agentic-interviewer-terminology",
+          "text": "Appendix — Agentic / interviewer terminology",
+          "level": 2
+        }
+      ]
+    },
+    {
+      "slug": "voice-as-built",
+      "title": "Voice pipeline as built",
+      "description": "The 12-stage signal path, measured latency, and the enterprise target.",
+      "group": "02 Voice pipeline",
+      "meta": [],
+      "headings": [
+        {
+          "id": "1-the-system-in-one-paragraph",
+          "text": "1. The system in one paragraph",
+          "level": 2
+        },
+        {
+          "id": "2-signal-path-stage-by-stage",
+          "text": "2. Signal path, stage by stage",
+          "level": 2
+        },
+        {
+          "id": "3-latency",
+          "text": "3. Latency",
+          "level": 2
+        },
+        {
+          "id": "4-budgets-tokens-calls-and-time",
+          "text": "4. Budgets: tokens, calls and time",
+          "level": 2
+        },
+        {
+          "id": "5-evals",
+          "text": "5. Evals",
+          "level": 2
+        },
+        {
+          "id": "6-guardrails",
+          "text": "6. Guardrails",
+          "level": 2
+        },
+        {
+          "id": "7-observability",
+          "text": "7. Observability",
+          "level": 2
+        },
+        {
+          "id": "8-reliability-and-data",
+          "text": "8. Reliability and data",
+          "level": 2
+        },
+        {
+          "id": "9-decisions-i-made-and-what-each-cost",
+          "text": "9. Decisions I made, and what each cost",
+          "level": 2
+        },
+        {
+          "id": "10-where-this-differs-from-the-v02-design",
+          "text": "10. Where this differs from the v0.2 design",
+          "level": 2
+        },
+        {
+          "id": "addendum-2026-10-14",
+          "text": "Addendum, 2026-10-14",
+          "level": 2
+        }
+      ]
+    },
+    {
+      "slug": "voice-pipeline-index",
+      "title": "Voice pipeline reading index",
+      "description": "The voice docs and curated external reading.",
+      "group": "02 Voice pipeline",
+      "meta": [],
+      "headings": [
+        {
+          "id": "start-here",
+          "text": "Start here",
+          "level": 2
+        },
+        {
+          "id": "turn-detection-and-vad",
+          "text": "Turn detection and VAD",
+          "level": 2
+        },
+        {
+          "id": "echo-and-barge-in",
+          "text": "Echo and barge-in",
+          "level": 2
+        },
+        {
+          "id": "transport-sfu-and-turn",
+          "text": "Transport, SFU, and TURN",
+          "level": 2
+        },
+        {
+          "id": "latency-budgets-and-pipeline-architecture",
+          "text": "Latency budgets and pipeline architecture",
+          "level": 2
+        },
+        {
+          "id": "introductory-and-hands-on",
+          "text": "Introductory and hands-on",
+          "level": 2
+        },
+        {
+          "id": "findings-that-challenge-our-current-docs",
+          "text": "Findings that challenge our current docs",
+          "level": 2
+        },
+        {
+          "id": "cross-reference-reading-by-open-question",
+          "text": "Cross-reference: reading by open question",
+          "level": 2
+        }
+      ]
+    },
+    {
+      "slug": "voice-pipeline-design",
+      "title": "Voice pipeline design (v0.2)",
+      "description": "Echo, STT vocabulary, turn detection, TTS adapter, degradation.",
+      "group": "02 Voice pipeline",
+      "meta": [],
+      "headings": [
+        {
+          "id": "0-scope",
+          "text": "0. Scope",
+          "level": 2
+        },
+        {
+          "id": "1-requirements-inherited",
+          "text": "1. Requirements Inherited",
+          "level": 2
+        },
+        {
+          "id": "2-signal-path",
+          "text": "2. Signal Path",
+          "level": 2
+        },
+        {
+          "id": "3-media-transport",
+          "text": "3. Media Transport",
+          "level": 2
+        },
+        {
+          "id": "4-capture-echo-control-d2",
+          "text": "4. Capture & Echo Control (D2)",
+          "level": 2
+        },
+        {
+          "id": "5-speech-to-text",
+          "text": "5. Speech-to-Text",
+          "level": 2
+        },
+        {
+          "id": "6-turn-detection-d1-revised",
+          "text": "6. Turn Detection (D1 — revised)",
+          "level": 2
+        },
+        {
+          "id": "7-barge-in",
+          "text": "7. Barge-in",
+          "level": 2
+        },
+        {
+          "id": "8-text-to-speech-d3",
+          "text": "8. Text-to-Speech (D3)",
+          "level": 2
+        },
+        {
+          "id": "9-degradation-ladder-d4",
+          "text": "9. Degradation Ladder (D4)",
+          "level": 2
+        },
+        {
+          "id": "10-latency-budget",
+          "text": "10. Latency Budget",
+          "level": 2
+        },
+        {
+          "id": "11-observability",
+          "text": "11. Observability",
+          "level": 2
+        },
+        {
+          "id": "12-ownership-boundary",
+          "text": "12. Ownership Boundary",
+          "level": 2
+        },
+        {
+          "id": "13-build-sequence",
+          "text": "13. Build Sequence",
+          "level": 2
+        },
+        {
+          "id": "appendix-a-open-questions",
+          "text": "Appendix A — Open Questions",
+          "level": 2
+        },
+        {
+          "id": "appendix-b-voice-terminology",
+          "text": "Appendix B — Voice terminology",
+          "level": 2
+        }
+      ]
+    },
+    {
+      "slug": "voice-capacity",
+      "title": "Latency budget & scale model",
+      "description": "The per-stage budget and the 500 / 1,000 concurrent model.",
+      "group": "02 Voice pipeline",
+      "meta": [],
+      "headings": [
+        {
+          "id": "part-a-latency-budget-one-turn",
+          "text": "Part A — Latency Budget (one turn)",
+          "level": 2
+        },
+        {
+          "id": "part-b-scale-model-500-1000-concurrent-interviews",
+          "text": "Part B — Scale Model (500 & 1000 concurrent interviews)",
+          "level": 2
+        }
+      ]
+    },
+    {
+      "slug": "scaling-1k",
+      "title": "Scaling to 500 / 1,000",
+      "description": "Control plane, SFU, one worker per interview, the real ceiling.",
+      "group": "02 Voice pipeline",
+      "meta": [],
+      "headings": [
+        {
+          "id": "1-the-four-tiers-and-why-theyre-separate",
+          "text": "1. The four tiers (and why they're separate)",
+          "level": 2
+        },
+        {
+          "id": "2-per-tier-scaling-reasoning",
+          "text": "2. Per-tier scaling + reasoning",
+          "level": 2
+        },
+        {
+          "id": "3-the-real-bottleneck-vendors-cost-ranked",
+          "text": "3. The real bottleneck: vendors + cost (ranked)",
+          "level": 2
+        },
+        {
+          "id": "4-setup-checklist-for-1000-concurrent-in-order",
+          "text": "4. Setup checklist for 1000 concurrent (in order)",
+          "level": 2
+        },
+        {
+          "id": "5-open-questions-this-plan-depends-on",
+          "text": "5. Open questions this plan depends on",
+          "level": 2
+        }
+      ]
+    },
+    {
+      "slug": "voice-quality-goldens",
+      "title": "Voice quality goldens",
+      "description": "How STT and TTS are measured, gated and improved.",
+      "group": "02 Voice pipeline",
+      "meta": [],
+      "headings": [
+        {
+          "id": "1-why-goldens-not-it-sounded-fine",
+          "text": "1. Why goldens, not \"it sounded fine\"",
+          "level": 2
+        },
+        {
+          "id": "2-the-parameters-that-matter",
+          "text": "2. The parameters that matter",
+          "level": 2
+        },
+        {
+          "id": "3-how-each-metric-is-measured",
+          "text": "3. How each metric is measured",
+          "level": 2
+        },
+        {
+          "id": "4-baseline-2026-09-24",
+          "text": "4. Baseline — 2026-09-24",
+          "level": 2
+        },
+        {
+          "id": "5-how-to-improve-a-parameter-the-loop",
+          "text": "5. How to improve a parameter (the loop)",
+          "level": 2
+        },
+        {
+          "id": "6-decisions",
+          "text": "6. Decisions",
+          "level": 2
+        },
+        {
+          "id": "7-known-limits",
+          "text": "7. Known limits",
+          "level": 2
+        },
+        {
+          "id": "voice-change-2026-10-14-sienna-flux-athena-aura-2",
+          "text": "Voice change, 2026-10-14: Sienna (Flux) → Athena (Aura-2)",
+          "level": 2
+        },
+        {
+          "id": "latency-pass-2026-11-04-transcripts-voice-gatekeeper-long-wait",
+          "text": "Latency pass, 2026-11-04: transcripts, voice, Gatekeeper, long wait",
+          "level": 2
+        }
+      ]
+    },
+    {
+      "slug": "transcript-quality",
+      "title": "Transcript quality",
+      "description": "Why transcripts lose words, and what each layer does about it.",
+      "group": "02 Voice pipeline",
+      "meta": [],
+      "headings": [
+        {
+          "id": "1-browser-dsp-webrtc-audio-processing-before-audio-leaves-the-laptop",
+          "text": "1. Browser DSP (WebRTC audio processing), before audio leaves the laptop",
+          "level": 2
+        },
+        {
+          "id": "2-krisp-bvc-server-side-before-anything-listens",
+          "text": "2. Krisp BVC, server-side, before anything listens",
+          "level": 2
+        },
+        {
+          "id": "3-silero-vad-is-someone-speaking-it-doesnt-clean-anything",
+          "text": "3. Silero VAD: is someone speaking (it doesn't clean anything)",
+          "level": 2
+        },
+        {
+          "id": "4-deepgram-nova-3-keyterm-prompting-sound-into-words",
+          "text": "4. Deepgram Nova-3 + keyterm prompting: sound into words",
+          "level": 2
+        },
+        {
+          "id": "5-turn-detector-finished-or-pausing-to-think",
+          "text": "5. Turn detector: finished, or pausing to think?",
+          "level": 2
+        },
+        {
+          "id": "6-the-llm-side-reading-past-recognition-slips",
+          "text": "6. The LLM side: reading past recognition slips",
+          "level": 2
+        },
+        {
+          "id": "7-measurements",
+          "text": "7. Measurements",
+          "level": 2
+        },
+        {
+          "id": "8-what-the-candidate-can-do-highest-impact-first",
+          "text": "8. What the candidate can do (highest impact first)",
+          "level": 2
+        },
+        {
+          "id": "9-next-steps-not-done",
+          "text": "9. Next steps (not done)",
+          "level": 2
+        }
+      ]
+    },
+    {
+      "slug": "voice-hld-status",
+      "title": "Voice HLD status",
+      "description": "What is final in the HLD and what is open.",
+      "group": "02 Voice pipeline",
+      "meta": [],
+      "headings": [
+        {
+          "id": "1-what-the-diagram-shows",
+          "text": "1. What the diagram shows",
+          "level": 2
+        },
+        {
+          "id": "2-progress",
+          "text": "2. Progress",
+          "level": 2
+        },
+        {
+          "id": "3-open-decisions-to-finalize-blockers",
+          "text": "3. Open decisions to finalize (blockers)",
+          "level": 2
+        },
+        {
+          "id": "4-known-caveats",
+          "text": "4. Known caveats",
+          "level": 2
+        },
+        {
+          "id": "5-sign-off",
+          "text": "5. Sign-off",
+          "level": 2
+        }
+      ]
+    },
+    {
+      "slug": "livekit-decision",
+      "title": "LiveKit over hand-rolled WebRTC",
+      "description": "The transport decision and the LangGraph seam.",
+      "group": "02 Voice pipeline",
+      "meta": [],
+      "headings": [
+        {
+          "id": "context",
+          "text": "Context",
+          "level": 2
+        },
+        {
+          "id": "decision",
+          "text": "Decision",
+          "level": 2
+        },
+        {
+          "id": "consequences",
+          "text": "Consequences",
+          "level": 2
+        },
+        {
+          "id": "the-langgraph-seam",
+          "text": "The LangGraph seam",
+          "level": 2
+        },
+        {
+          "id": "plugin-coverage-verify-before-phase-1",
+          "text": "Plugin coverage — verify before Phase 1",
+          "level": 2
+        },
+        {
+          "id": "options-considered",
+          "text": "Options considered",
+          "level": 2
+        },
+        {
+          "id": "open-questions",
+          "text": "Open questions",
+          "level": 2
+        }
+      ]
+    },
+    {
+      "slug": "prep-readme",
+      "title": "How to use these explainers",
+      "description": "The voice ideas as you would say them out loud.",
+      "group": "03 Explaining the voice pipeline",
+      "meta": [],
+      "headings": [
+        {
+          "id": "the-framework-every-doc-uses-these-headings",
+          "text": "The framework (every doc uses these headings)",
+          "level": 2
+        },
+        {
+          "id": "topics",
+          "text": "Topics",
+          "level": 2
+        }
+      ]
+    },
+    {
+      "slug": "prep-stt",
+      "title": "Speech-to-text",
+      "description": "Streaming ASR, interim results, keyterms.",
+      "group": "03 Explaining the voice pipeline",
+      "meta": [],
+      "headings": [
+        {
+          "id": "1-what-it-is",
+          "text": "1. What it is",
+          "level": 2
+        },
+        {
+          "id": "2-the-problem-it-solves",
+          "text": "2. The problem it solves",
+          "level": 2
+        },
+        {
+          "id": "3-how-it-works-under-the-hood",
+          "text": "3. How it works under the hood",
+          "level": 2
+        },
+        {
+          "id": "4-how-we-implement-it",
+          "text": "4. How we implement it",
+          "level": 2
+        },
+        {
+          "id": "5-metrics-measured",
+          "text": "5. Metrics measured",
+          "level": 2
+        },
+        {
+          "id": "6-interview-framing",
+          "text": "6. Interview framing",
+          "level": 2
+        }
+      ]
+    },
+    {
+      "slug": "prep-tts",
+      "title": "Text-to-speech",
+      "description": "Streaming synthesis and time to first audio.",
+      "group": "03 Explaining the voice pipeline",
+      "meta": [],
+      "headings": [
+        {
+          "id": "1-what-it-is",
+          "text": "1. What it is",
+          "level": 2
+        },
+        {
+          "id": "2-the-problem-it-solves",
+          "text": "2. The problem it solves",
+          "level": 2
+        },
+        {
+          "id": "3-how-it-works-under-the-hood",
+          "text": "3. How it works under the hood",
+          "level": 2
+        },
+        {
+          "id": "4-how-we-implement-it",
+          "text": "4. How we implement it",
+          "level": 2
+        },
+        {
+          "id": "5-metrics-measured",
+          "text": "5. Metrics measured",
+          "level": 2
+        },
+        {
+          "id": "6-interview-framing",
+          "text": "6. Interview framing",
+          "level": 2
+        }
+      ]
+    },
+    {
+      "slug": "prep-vad",
+      "title": "VAD & turn detection",
+      "description": "Endpointing: when the candidate has finished.",
+      "group": "03 Explaining the voice pipeline",
+      "meta": [],
+      "headings": [
+        {
+          "id": "1-what-it-is",
+          "text": "1. What it is",
+          "level": 2
+        },
+        {
+          "id": "2-the-problem-it-solves",
+          "text": "2. The problem it solves",
+          "level": 2
+        },
+        {
+          "id": "3-how-it-works-under-the-hood",
+          "text": "3. How it works under the hood",
+          "level": 2
+        },
+        {
+          "id": "4-how-we-implement-it",
+          "text": "4. How we implement it",
+          "level": 2
+        },
+        {
+          "id": "5-metrics-measured",
+          "text": "5. Metrics measured",
+          "level": 2
+        },
+        {
+          "id": "6-interview-framing",
+          "text": "6. Interview framing",
+          "level": 2
+        }
+      ]
+    },
+    {
+      "slug": "prep-barge-in",
+      "title": "Barge-in",
+      "description": "Interruptions and what counts as asked.",
+      "group": "03 Explaining the voice pipeline",
+      "meta": [],
+      "headings": [
+        {
+          "id": "1-what-it-is",
+          "text": "1. What it is",
+          "level": 2
+        },
+        {
+          "id": "2-the-problem-it-solves",
+          "text": "2. The problem it solves",
+          "level": 2
+        },
+        {
+          "id": "3-how-it-works-under-the-hood",
+          "text": "3. How it works under the hood",
+          "level": 2
+        },
+        {
+          "id": "4-how-we-implement-it",
+          "text": "4. How we implement it",
+          "level": 2
+        },
+        {
+          "id": "5-metrics-measured",
+          "text": "5. Metrics measured",
+          "level": 2
+        },
+        {
+          "id": "6-interview-framing",
+          "text": "6. Interview framing",
+          "level": 2
+        }
+      ]
+    },
+    {
+      "slug": "prep-echo",
+      "title": "Echo cancellation",
+      "description": "AEC and the echo guard.",
+      "group": "03 Explaining the voice pipeline",
+      "meta": [],
+      "headings": [
+        {
+          "id": "1-what-it-is",
+          "text": "1. What it is",
+          "level": 2
+        },
+        {
+          "id": "2-the-problem-it-solves",
+          "text": "2. The problem it solves",
+          "level": 2
+        },
+        {
+          "id": "3-how-it-works-under-the-hood",
+          "text": "3. How it works under the hood",
+          "level": 2
+        },
+        {
+          "id": "4-how-we-implement-it",
+          "text": "4. How we implement it",
+          "level": 2
+        },
+        {
+          "id": "5-metrics-measured",
+          "text": "5. Metrics measured",
+          "level": 2
+        },
+        {
+          "id": "6-interview-framing",
+          "text": "6. Interview framing",
+          "level": 2
+        }
+      ]
+    },
+    {
+      "slug": "prep-transport",
+      "title": "Transport",
+      "description": "WebRTC, SFU, TURN.",
+      "group": "03 Explaining the voice pipeline",
+      "meta": [],
+      "headings": [
+        {
+          "id": "1-what-it-is",
+          "text": "1. What it is",
+          "level": 2
+        },
+        {
+          "id": "2-the-problem-it-solves",
+          "text": "2. The problem it solves",
+          "level": 2
+        },
+        {
+          "id": "3-how-it-works-under-the-hood",
+          "text": "3. How it works under the hood",
+          "level": 2
+        },
+        {
+          "id": "4-how-we-implement-it",
+          "text": "4. How we implement it",
+          "level": 2
+        },
+        {
+          "id": "5-metrics-measured",
+          "text": "5. Metrics measured",
+          "level": 2
+        },
+        {
+          "id": "6-interview-framing",
+          "text": "6. Interview framing",
+          "level": 2
+        }
+      ]
+    },
+    {
+      "slug": "prep-backchannel",
+      "title": "Backchannel & overlap",
+      "description": "Overlapping speech and listener cues.",
+      "group": "03 Explaining the voice pipeline",
+      "meta": [],
+      "headings": [
+        {
+          "id": "1-what-it-is",
+          "text": "1. What it is",
+          "level": 2
+        },
+        {
+          "id": "2-the-problem-it-solves",
+          "text": "2. The problem it solves",
+          "level": 2
+        },
+        {
+          "id": "3-how-it-works-under-the-hood",
+          "text": "3. How it works under the hood",
+          "level": 2
+        },
+        {
+          "id": "4-how-we-implement-it",
+          "text": "4. How we implement it",
+          "level": 2
+        },
+        {
+          "id": "5-metrics-measured",
+          "text": "5. Metrics measured",
+          "level": 2
+        },
+        {
+          "id": "6-interview-framing",
+          "text": "6. Interview framing",
+          "level": 2
+        }
+      ]
+    },
+    {
+      "slug": "prep-key-terms",
+      "title": "Key terms, said briefly",
+      "description": "The vocabulary with our numbers.",
+      "group": "03 Explaining the voice pipeline",
+      "meta": [],
+      "headings": [
+        {
+          "id": "the-shape-of-the-system",
+          "text": "The shape of the system",
+          "level": 2
+        },
+        {
+          "id": "latency",
+          "text": "Latency",
+          "level": 2
+        },
+        {
+          "id": "listening",
+          "text": "Listening",
+          "level": 2
+        },
+        {
+          "id": "speaking-and-interrupting",
+          "text": "Speaking and interrupting",
+          "level": 2
+        },
+        {
+          "id": "control-and-safety",
+          "text": "Control and safety",
+          "level": 2
+        },
+        {
+          "id": "measuring",
+          "text": "Measuring",
+          "level": 2
+        },
+        {
+          "id": "three-sentences-worth-having-ready",
+          "text": "Three sentences worth having ready",
+          "level": 2
+        },
+        {
+          "id": "enterprise-terms-to-recognise-not-claim",
+          "text": "Enterprise terms to recognise, not claim",
+          "level": 2
+        }
+      ]
+    },
+    {
+      "slug": "adr-index",
+      "title": "ADR index & gap register",
+      "description": "Every design doc, and what was missing before it could be built.",
+      "group": "04 Decisions & data",
+      "meta": [],
+      "headings": [
+        {
+          "id": "gap-register",
+          "text": "Gap Register",
+          "level": 2
+        }
+      ]
+    },
+    {
+      "slug": "decision-rationale",
+      "title": "Decision rationale",
+      "description": "Why each decision holds, and where the answer is weak.",
+      "group": "04 Decisions & data",
+      "meta": [],
+      "headings": [
+        {
+          "id": "1-one-deployable-artifact-two-modes",
+          "text": "1. One deployable artifact, two modes",
+          "level": 2
+        },
+        {
+          "id": "2-latency-tiers-with-t0-and-t1-in-one-process",
+          "text": "2. Latency tiers, with T0 and T1 in one process",
+          "level": 2
+        },
+        {
+          "id": "3-speculative-pre-generation",
+          "text": "3. Speculative pre-generation",
+          "level": 2
+        },
+        {
+          "id": "4-socrates-and-assessor-stay-separate",
+          "text": "4. Socrates and Assessor stay separate",
+          "level": 2
+        },
+        {
+          "id": "5-real-scoring-happens-after-the-call",
+          "text": "5. Real scoring happens after the call",
+          "level": 2
+        },
+        {
+          "id": "6-self-hosted-livekit",
+          "text": "6. Self-hosted LiveKit",
+          "level": 2
+        },
+        {
+          "id": "7-model-based-turn-detection",
+          "text": "7. Model-based turn detection",
+          "level": 2
+        },
+        {
+          "id": "8-client-side-aec-is-primary-the-echo-guard-is-secondary",
+          "text": "8. Client-side AEC is primary, the echo guard is secondary",
+          "level": 2
+        },
+        {
+          "id": "9-text-fallback-instead-of-rescheduling",
+          "text": "9. Text fallback instead of rescheduling",
+          "level": 2
+        },
+        {
+          "id": "10-fairness-is-a-measurement-problem-not-a-policy-one",
+          "text": "10. Fairness is a measurement problem, not a policy one",
+          "level": 2
+        },
+        {
+          "id": "11-the-gaps-are-known-and-sequenced",
+          "text": "11. The gaps are known and sequenced",
+          "level": 2
+        },
+        {
+          "id": "12-english-only-speech-recognition-not-multilingual",
+          "text": "12. English-only speech recognition, not multilingual",
+          "level": 2
+        },
+        {
+          "id": "questions-worth-asking-yourself",
+          "text": "Questions worth asking yourself",
+          "level": 2
+        },
+        {
+          "id": "before-you-start-coding",
+          "text": "Before you start coding",
+          "level": 2
+        }
+      ]
+    },
+    {
+      "slug": "runtime-topology",
+      "title": "Runtime topology",
+      "description": "Repo split and the three runtime shapes.",
+      "group": "04 Decisions & data",
+      "meta": [],
+      "headings": [
+        {
+          "id": "context",
+          "text": "Context",
+          "level": 2
+        },
+        {
+          "id": "decision-1-separate-repos-for-client-and-server-accepted",
+          "text": "Decision 1 — Separate repos for client and server: accepted",
+          "level": 2
+        },
+        {
+          "id": "decision-2-fastapi-is-not-the-agent-runtime",
+          "text": "Decision 2 — FastAPI is not the agent runtime",
+          "level": 2
+        },
+        {
+          "id": "decision-3-scope-utkarsh-is-the-voice-backend-and-its-own-frontend",
+          "text": "Decision 3 — Scope: Utkarsh is the voice backend and its own frontend",
+          "level": 2
+        },
+        {
+          "id": "decision-4-local-first",
+          "text": "Decision 4 — Local first",
+          "level": 2
+        },
+        {
+          "id": "resulting-layout",
+          "text": "Resulting layout",
+          "level": 2
+        },
+        {
+          "id": "consequences",
+          "text": "Consequences",
+          "level": 2
+        },
+        {
+          "id": "open-questions",
+          "text": "Open questions",
+          "level": 2
+        }
+      ]
+    },
+    {
+      "slug": "rubric-schema",
+      "title": "Rubric & scorecard schema",
+      "description": "CompetencyMatrix, weights, anchors, the rubric table.",
+      "group": "04 Decisions & data",
+      "meta": [],
+      "headings": [
+        {
+          "id": "1-competency-id-scheme",
+          "text": "1. Competency ID scheme",
+          "level": 2
+        },
+        {
+          "id": "2-the-schema-dataclasses",
+          "text": "2. The schema (dataclasses)",
+          "level": 2
+        },
+        {
+          "id": "3-two-scales-dont-conflate-them",
+          "text": "3. Two scales — don't conflate them",
+          "level": 2
+        },
+        {
+          "id": "4-invariants-enforced-at-compile",
+          "text": "4. Invariants (enforced at compile)",
+          "level": 2
+        },
+        {
+          "id": "5-scorecard-graphql-gateway-facing",
+          "text": "5. Scorecard (GraphQL — gateway-facing)",
+          "level": 2
+        },
+        {
+          "id": "6-persistence",
+          "text": "6. Persistence",
+          "level": 2
+        },
+        {
+          "id": "7-immutability-versioning",
+          "text": "7. Immutability & versioning",
+          "level": 2
+        },
+        {
+          "id": "8-rationale-trade-offs",
+          "text": "8. Rationale & trade-offs",
+          "level": 2
+        },
+        {
+          "id": "9-open-questions",
+          "text": "9. Open questions",
+          "level": 2
+        }
+      ]
+    },
+    {
+      "slug": "schema",
+      "title": "Database schema",
+      "description": "Every table (Supabase Postgres).",
+      "group": "04 Decisions & data",
+      "meta": [],
+      "headings": [
+        {
+          "id": "how-to-read-it",
+          "text": "How to read it",
+          "level": 2
+        },
+        {
+          "id": "domains",
+          "text": "Domains",
+          "level": 2
+        },
+        {
+          "id": "conventions-and-where-theyre-inconsistent",
+          "text": "Conventions (and where they're inconsistent)",
+          "level": 2
+        }
+      ]
+    },
+    {
+      "slug": "lld",
+      "title": "Low-level design",
+      "description": "Classes, entities and the patterns behind them.",
+      "group": "04 Decisions & data",
+      "meta": [],
+      "headings": [
+        {
+          "id": "layers",
+          "text": "Layers",
+          "level": 2
+        },
+        {
+          "id": "design-patterns-in-use",
+          "text": "Design patterns in use",
+          "level": 2
+        },
+        {
+          "id": "recommended-next-from-the-schema-and-the-lld-together",
+          "text": "Recommended next (from the schema and the LLD together)",
+          "level": 2
+        }
+      ]
+    },
+    {
+      "slug": "evals-and-security",
+      "title": "Evals & security",
+      "description": "The evals map and the threat model T1–T10.",
+      "group": "04 Decisions & data",
+      "meta": [],
+      "headings": [
+        {
+          "id": "1-vocabulary",
+          "text": "1. Vocabulary",
+          "level": 2
+        },
+        {
+          "id": "2-evals-map",
+          "text": "2. Evals map",
+          "level": 2
+        },
+        {
+          "id": "3-security",
+          "text": "3. Security",
+          "level": 2
+        },
+        {
+          "id": "4-order-of-work-risk-first",
+          "text": "4. Order of work (risk-first)",
+          "level": 2
+        }
+      ]
+    },
+    {
+      "slug": "plan",
+      "title": "Implementation plan",
+      "description": "The phases and what each proves.",
+      "group": "05 Implementation plan",
+      "meta": [],
+      "headings": [
+        {
+          "id": "how-to-use-this",
+          "text": "How to use this",
+          "level": 2
+        },
+        {
+          "id": "phase-map",
+          "text": "Phase map",
+          "level": 2
+        },
+        {
+          "id": "dependency-graph",
+          "text": "Dependency graph",
+          "level": 2
+        },
+        {
+          "id": "status-tracker",
+          "text": "Status tracker",
+          "level": 2
+        }
+      ]
+    },
+    {
+      "slug": "phase-0-foundations",
+      "title": "Phase 0",
+      "description": "A phase of the build plan.",
+      "group": "05 Implementation plan",
+      "meta": [],
+      "headings": [
+        {
+          "id": "steps",
+          "text": "Steps",
+          "level": 2
+        },
+        {
+          "id": "exit-gate",
+          "text": "Exit gate",
+          "level": 2
+        },
+        {
+          "id": "references",
+          "text": "References",
+          "level": 2
+        },
+        {
+          "id": "risks",
+          "text": "Risks",
+          "level": 2
+        }
+      ]
+    },
+    {
+      "slug": "phase-1-hot-path",
+      "title": "Phase 1",
+      "description": "A phase of the build plan.",
+      "group": "05 Implementation plan",
+      "meta": [],
+      "headings": [
+        {
+          "id": "steps",
+          "text": "Steps",
+          "level": 2
+        },
+        {
+          "id": "exit-gate",
+          "text": "Exit gate",
+          "level": 2
+        },
+        {
+          "id": "references",
+          "text": "References",
+          "level": 2
+        },
+        {
+          "id": "risks",
+          "text": "Risks",
+          "level": 2
+        }
+      ]
+    },
+    {
+      "slug": "phase-2-scoring-and-eval",
+      "title": "Phase 2",
+      "description": "A phase of the build plan.",
+      "group": "05 Implementation plan",
+      "meta": [],
+      "headings": [
+        {
+          "id": "steps",
+          "text": "Steps",
+          "level": 2
+        },
+        {
+          "id": "exit-gate",
+          "text": "Exit gate",
+          "level": 2
+        },
+        {
+          "id": "references",
+          "text": "References",
+          "level": 2
+        },
+        {
+          "id": "risks",
+          "text": "Risks",
+          "level": 2
+        }
+      ]
+    },
+    {
+      "slug": "phase-3-durability",
+      "title": "Phase 3",
+      "description": "A phase of the build plan.",
+      "group": "05 Implementation plan",
+      "meta": [],
+      "headings": [
+        {
+          "id": "steps",
+          "text": "Steps",
+          "level": 2
+        },
+        {
+          "id": "exit-gate",
+          "text": "Exit gate",
+          "level": 2
+        },
+        {
+          "id": "references",
+          "text": "References",
+          "level": 2
+        },
+        {
+          "id": "risks",
+          "text": "Risks",
+          "level": 2
+        }
+      ]
+    },
+    {
+      "slug": "phase-4-adaptive-loop",
+      "title": "Phase 4",
+      "description": "A phase of the build plan.",
+      "group": "05 Implementation plan",
+      "meta": [],
+      "headings": [
+        {
+          "id": "steps",
+          "text": "Steps",
+          "level": 2
+        },
+        {
+          "id": "exit-gate",
+          "text": "Exit gate",
+          "level": 2
+        },
+        {
+          "id": "references",
+          "text": "References",
+          "level": 2
+        },
+        {
+          "id": "risks",
+          "text": "Risks",
+          "level": 2
+        }
+      ]
+    },
+    {
+      "slug": "phase-5-coverage-planning",
+      "title": "Phase 5",
+      "description": "A phase of the build plan.",
+      "group": "05 Implementation plan",
+      "meta": [],
+      "headings": [
+        {
+          "id": "steps",
+          "text": "Steps",
+          "level": 2
+        },
+        {
+          "id": "exit-gate",
+          "text": "Exit gate",
+          "level": 2
+        },
+        {
+          "id": "references",
+          "text": "References",
+          "level": 2
+        },
+        {
+          "id": "risks",
+          "text": "Risks",
+          "level": 2
+        }
+      ]
+    },
+    {
+      "slug": "phase-6-integrity-compliance",
+      "title": "Phase 6",
+      "description": "A phase of the build plan.",
+      "group": "05 Implementation plan",
+      "meta": [],
+      "headings": [
+        {
+          "id": "steps",
+          "text": "Steps",
+          "level": 2
+        },
+        {
+          "id": "exit-gate",
+          "text": "Exit gate",
+          "level": 2
+        },
+        {
+          "id": "references",
+          "text": "References",
+          "level": 2
+        },
+        {
+          "id": "risks",
+          "text": "Risks",
+          "level": 2
+        }
+      ]
+    },
+    {
+      "slug": "components",
+      "title": "Component build guides",
+      "description": "Client, control plane, agent worker, gateway.",
+      "group": "05 Implementation plan",
+      "meta": [],
+      "headings": [
+        {
+          "id": "how-the-repos-talk-to-each-other-the-seams",
+          "text": "How the repos talk to each other (the seams)",
+          "level": 2
+        },
+        {
+          "id": "suggested-build-order",
+          "text": "Suggested build order",
+          "level": 2
+        }
+      ]
+    },
+    {
+      "slug": "build-client-livekit-react",
+      "title": "Build guide: client livekit react",
+      "description": "A component build guide.",
+      "group": "05 Implementation plan",
+      "meta": [],
+      "headings": [
+        {
+          "id": "steps",
+          "text": "Steps",
+          "level": 2
+        },
+        {
+          "id": "integration-contract",
+          "text": "Integration contract",
+          "level": 2
+        },
+        {
+          "id": "done-when",
+          "text": "Done when",
+          "level": 2
+        },
+        {
+          "id": "references",
+          "text": "References",
+          "level": 2
+        }
+      ]
+    },
+    {
+      "slug": "build-fastapi-control-plane",
+      "title": "Build guide: fastapi control plane",
+      "description": "A component build guide.",
+      "group": "05 Implementation plan",
+      "meta": [],
+      "headings": [
+        {
+          "id": "steps",
+          "text": "Steps",
+          "level": 2
+        },
+        {
+          "id": "integration-contract",
+          "text": "Integration contract",
+          "level": 2
+        },
+        {
+          "id": "done-when",
+          "text": "Done when",
+          "level": 2
+        },
+        {
+          "id": "references",
+          "text": "References",
+          "level": 2
+        }
+      ]
+    },
+    {
+      "slug": "build-livekit-agents-worker",
+      "title": "Build guide: livekit agents worker",
+      "description": "A component build guide.",
+      "group": "05 Implementation plan",
+      "meta": [],
+      "headings": [
+        {
+          "id": "steps",
+          "text": "Steps",
+          "level": 2
+        },
+        {
+          "id": "integration-contract",
+          "text": "Integration contract",
+          "level": 2
+        },
+        {
+          "id": "done-when",
+          "text": "Done when",
+          "level": 2
+        },
+        {
+          "id": "tutorials-livekit-room-agents-worker",
+          "text": "Tutorials (LiveKit room / Agents worker)",
+          "level": 2
+        },
+        {
+          "id": "references",
+          "text": "References",
+          "level": 2
+        }
+      ]
+    },
+    {
+      "slug": "build-spring-graphql-gateway",
+      "title": "Build guide: spring graphql gateway",
+      "description": "A component build guide.",
+      "group": "05 Implementation plan",
+      "meta": [],
+      "headings": [
+        {
+          "id": "steps",
+          "text": "Steps",
+          "level": 2
+        },
+        {
+          "id": "integration-contract",
+          "text": "Integration contract",
+          "level": 2
+        },
+        {
+          "id": "done-when",
+          "text": "Done when",
+          "level": 2
+        },
+        {
+          "id": "references",
+          "text": "References",
+          "level": 2
+        }
+      ]
+    },
+    {
+      "slug": "calling-agent",
+      "title": "Calling agent (in progress)",
+      "description": "Reserved for the outbound calling agent.",
+      "group": "06 Calling agent",
+      "meta": [
+        "Reserved 16 Dec 2026. The outbound calling agent the owner is building now; its architecture, voice budget and evaluation go here in a couple of weeks. A health calling agent built earlier is a useful reference for evaluation and the voice budget; its location is still to be added."
+      ],
+      "headings": []
+    }
+  ],
   "sdDocs": [
     {
       "slug": "design-index",

@@ -250,6 +250,8 @@ export type Manifest = {
   /** Design pagers past `draft` (restructure v1, Dec 2026); `section` is `04-hld-06-reliability`. */
   pagers: (NoteSummary & { priority?: string; status?: string })[]
   sdDocs: (Omit<SdDoc, 'html'> & { headings: Heading[] })[]
+  /** Project write-ups (vault 16-projects): same shape as the System Design articles. */
+  projectDocs: (Omit<SdDoc, 'html'> & { headings: Heading[] })[]
   agenticDecisions: NoteSummary[]
   networking: NoteSummary[]
   voice: (NoteSummary & { category?: string })[]

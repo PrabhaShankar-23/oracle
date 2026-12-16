@@ -1,0 +1,611 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2762" height="1984" viewBox="0 0 2762 1984" font-family="Menlo, Consolas, monospace" font-size="11">
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#333"/></marker><marker id="open" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10" fill="none" stroke="#555"/></marker><marker id="hollow" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="10" markerHeight="10" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#fff" stroke="#555"/></marker><marker id="one" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="10" markerHeight="10" orient="auto-start-reverse"><path d="M6,0 L6,10 M9,0 L9,10" stroke="#7d8aa6"/></marker><marker id="diamond" viewBox="0 0 12 10" refX="0" refY="5" markerWidth="12" markerHeight="10" orient="auto-start-reverse"><path d="M0,5 L6,0 L12,5 L6,10 z" fill="#555"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="20" y="28" font-size="16" font-weight="bold" font-family="Helvetica, Arial, sans-serif">Utkarsh database schema · 41 tables · 61 foreign keys (generated from the migrations)</text>
+<rect x="26" y="56" width="328" height="838" rx="8" fill="none" stroke="#b0b8c8" stroke-dasharray="6 4"/>
+<text x="36" y="76" font-size="13" font-weight="bold" font-family="Helvetica, Arial, sans-serif" fill="#445">Accounts &amp; profile</text>
+<rect x="386" y="56" width="328" height="414" rx="8" fill="none" stroke="#b0b8c8" stroke-dasharray="6 4"/>
+<text x="396" y="76" font-size="13" font-weight="bold" font-family="Helvetica, Arial, sans-serif" fill="#445">Plans &amp; shared questions (the registry, 015/016)</text>
+<rect x="746" y="56" width="654" height="902" rx="8" fill="none" stroke="#b0b8c8" stroke-dasharray="6 4"/>
+<text x="756" y="76" font-size="13" font-weight="bold" font-family="Helvetica, Arial, sans-serif" fill="#445">Interviews (sessions: one per call, parts of a paused interview; what the call produced)</text>
+<rect x="1432" y="56" width="654" height="910" rx="8" fill="none" stroke="#b0b8c8" stroke-dasharray="6 4"/>
+<text x="1442" y="76" font-size="13" font-weight="bold" font-family="Helvetica, Arial, sans-serif" fill="#445">Revision &amp; topics</text>
+<rect x="2118" y="56" width="604" height="934" rx="8" fill="none" stroke="#b0b8c8" stroke-dasharray="6 4"/>
+<text x="2128" y="76" font-size="13" font-weight="bold" font-family="Helvetica, Arial, sans-serif" fill="#445">Jobs (schema jobs)</text>
+<rect x="26" y="1002" width="626" height="902" rx="8" fill="none" stroke="#b0b8c8" stroke-dasharray="6 4"/>
+<text x="36" y="1022" font-size="13" font-weight="bold" font-family="Helvetica, Arial, sans-serif" fill="#445">Game Day (schema gameday)</text>
+<rect x="684" y="1002" width="328" height="242" rx="8" fill="none" stroke="#b0b8c8" stroke-dasharray="6 4"/>
+<text x="694" y="1022" font-size="13" font-weight="bold" font-family="Helvetica, Arial, sans-serif" fill="#445">Resume practice</text>
+<rect x="1044" y="1002" width="328" height="770" rx="8" fill="none" stroke="#b0b8c8" stroke-dasharray="6 4"/>
+<text x="1054" y="1022" font-size="13" font-weight="bold" font-family="Helvetica, Arial, sans-serif" fill="#445">DSA practice list</text>
+<rect x="1404" y="1002" width="292" height="494" rx="8" fill="none" stroke="#b0b8c8" stroke-dasharray="6 4"/>
+<text x="1414" y="1022" font-size="13" font-weight="bold" font-family="Helvetica, Arial, sans-serif" fill="#445">Legacy Job prep (read-only)</text>
+<rect x="1728" y="1002" width="328" height="130" rx="8" fill="none" stroke="#b0b8c8" stroke-dasharray="6 4"/>
+<text x="1738" y="1022" font-size="13" font-weight="bold" font-family="Helvetica, Arial, sans-serif" fill="#445">System</text>
+<path d="M1543,1272 C1543,1259 1550,1259 1550,1246" fill="none" stroke="#7d8aa6" stroke-width="1.2" marker-end="url(#one)"/>
+<text x="1546" y="1255" font-size="10" fill="#556" text-anchor="middle" paint-order="stroke" stroke="#fff" stroke-width="3">jd_id</text>
+<path d="M1024,130 C1024,603 1418,603 1418,1076" fill="none" stroke="#7d8aa6" stroke-width="1.2" marker-end="url(#one)"/>
+<text x="1221" y="599" font-size="10" fill="#556" text-anchor="middle" paint-order="stroke" stroke="#fff" stroke-width="3">jd_id</text>
+<path d="M892,374 C892,361 892,361 892,348" fill="none" stroke="#7d8aa6" stroke-width="1.2" marker-end="url(#one)"/>
+<text x="892" y="357" font-size="10" fill="#556" text-anchor="middle" paint-order="stroke" stroke="#fff" stroke-width="3">session_id</text>
+<path d="M896,562 C896,455 892,455 892,348" fill="none" stroke="#7d8aa6" stroke-width="1.2" marker-end="url(#one)"/>
+<text x="894" y="451" font-size="10" fill="#556" text-anchor="middle" paint-order="stroke" stroke="#fff" stroke-width="3">session_id</text>
+<path d="M1086,130 C1055,130 1055,130 1024,130" fill="none" stroke="#7d8aa6" stroke-width="1.2" marker-end="url(#one)"/>
+<text x="1055" y="126" font-size="10" fill="#556" text-anchor="middle" paint-order="stroke" stroke="#fff" stroke-width="3">session_id</text>
+<path d="M190,262 C190,249 190,249 190,236" fill="none" stroke="#7d8aa6" stroke-width="1.2" marker-end="url(#one)"/>
+<text x="190" y="245" font-size="10" fill="#556" text-anchor="middle" paint-order="stroke" stroke="#fff" stroke-width="3">candidate_id</text>
+<path d="M1596,198 C1596,185 1571,185 1571,172" fill="none" stroke="#7d8aa6" stroke-width="1.2" marker-end="url(#one)"/>
+<text x="1584" y="181" font-size="10" fill="#556" text-anchor="middle" paint-order="stroke" stroke="#fff" stroke-width="3">section_id</text>
+<path d="M1596,354 C1596,341 1596,341 1596,328" fill="none" stroke="#7d8aa6" stroke-width="1.2" marker-end="url(#one)"/>
+<text x="1596" y="337" font-size="10" fill="#556" text-anchor="middle" paint-order="stroke" stroke="#fff" stroke-width="3">topic_id</text>
+<path d="M1596,494 C1596,411 1596,411 1596,328" fill="none" stroke="#7d8aa6" stroke-width="1.2" marker-end="url(#one)"/>
+<text x="1596" y="407" font-size="10" fill="#556" text-anchor="middle" paint-order="stroke" stroke="#fff" stroke-width="3">topic_id</text>
+<path d="M1596,650 C1596,489 1596,489 1596,328" fill="none" stroke="#7d8aa6" stroke-width="1.2" marker-end="url(#one)"/>
+<text x="1596" y="485" font-size="10" fill="#556" text-anchor="middle" paint-order="stroke" stroke="#fff" stroke-width="3">topic_id</text>
+<path d="M1596,806 C1596,567 1596,567 1596,328" fill="none" stroke="#7d8aa6" stroke-width="1.2" marker-end="url(#one)"/>
+<text x="1596" y="563" font-size="10" fill="#556" text-anchor="middle" paint-order="stroke" stroke="#fff" stroke-width="3">topic_id</text>
+<path d="M1446,846 C1446,488 1024,488 1024,130" fill="none" stroke="#7d8aa6" stroke-width="1.2" marker-end="url(#one)"/>
+<text x="1235" y="484" font-size="10" fill="#556" text-anchor="middle" paint-order="stroke" stroke="#fff" stroke-width="3">session_id</text>
+<path d="M190,574 C190,405 190,405 190,236" fill="none" stroke="#7d8aa6" stroke-width="1.2" marker-end="url(#one)"/>
+<text x="190" y="401" font-size="10" fill="#556" text-anchor="middle" paint-order="stroke" stroke="#fff" stroke-width="3">candidate_id</text>
+<path d="M1772,130 C1772,184 1746,184 1746,238" fill="none" stroke="#7d8aa6" stroke-width="1.2" marker-end="url(#one)"/>
+<text x="1759" y="180" font-size="10" fill="#556" text-anchor="middle" paint-order="stroke" stroke="#fff" stroke-width="3">topic_id</text>
+<path d="M1772,130 C1398,130 1398,130 1024,130" fill="none" stroke="#7d8aa6" stroke-width="1.2" marker-end="url(#one)"/>
+<text x="1398" y="126" font-size="10" fill="#556" text-anchor="middle" paint-order="stroke" stroke="#fff" stroke-width="3">session_id</text>
+<path d="M1922,294 C1922,281 1922,281 1922,268" fill="none" stroke="#7d8aa6" stroke-width="1.2" marker-end="url(#one)"/>
+<text x="1922" y="277" font-size="10" fill="#556" text-anchor="middle" paint-order="stroke" stroke="#fff" stroke-width="3">revision_id</text>
+<path d="M1183,1144 C1183,1131 1183,1131 1183,1118" fill="none" stroke="#7d8aa6" stroke-width="1.2" marker-end="url(#one)"/>
+<text x="1183" y="1127" font-size="10" fill="#556" text-anchor="middle" paint-order="stroke" stroke="#fff" stroke-width="3">family_id</text>
+<path d="M1190,1268 C1190,1255 1183,1255 1183,1242" fill="none" stroke="#7d8aa6" stroke-width="1.2" marker-end="url(#one)"/>
+<text x="1186" y="1251" font-size="10" fill="#556" text-anchor="middle" paint-order="stroke" stroke="#fff" stroke-width="3">pattern_id</text>
+<path d="M1208,1440 C1208,1427 1190,1427 1190,1414" fill="none" stroke="#7d8aa6" stroke-width="1.2" marker-end="url(#one)"/>
+<text x="1199" y="1423" font-size="10" fill="#556" text-anchor="middle" paint-order="stroke" stroke="#fff" stroke-width="3">problem_id</text>
+<path d="M1208,1612 C1208,1513 1190,1513 1190,1414" fill="none" stroke="#7d8aa6" stroke-width="1.2" marker-end="url(#one)"/>
+<text x="1199" y="1509" font-size="10" fill="#556" text-anchor="middle" paint-order="stroke" stroke="#fff" stroke-width="3">problem_id</text>
+<path d="M1086,270 C1086,200 1024,200 1024,130" fill="none" stroke="#7d8aa6" stroke-width="1.2" marker-end="url(#one)"/>
+<text x="1055" y="196" font-size="10" fill="#556" text-anchor="middle" paint-order="stroke" stroke="#fff" stroke-width="3">session_id</text>
+<path d="M1086,394 C1086,262 1024,262 1024,130" fill="none" stroke="#7d8aa6" stroke-width="1.2" marker-end="url(#one)"/>
+<text x="1055" y="258" font-size="10" fill="#556" text-anchor="middle" paint-order="stroke" stroke="#fff" stroke-width="3">session_id</text>
+<path d="M1086,550 C1086,340 1024,340 1024,130" fill="none" stroke="#7d8aa6" stroke-width="1.2" marker-end="url(#one)"/>
+<text x="1055" y="336" font-size="10" fill="#556" text-anchor="middle" paint-order="stroke" stroke="#fff" stroke-width="3">session_id</text>
+<path d="M2132,286 C2132,681 1682,681 1682,1076" fill="none" stroke="#7d8aa6" stroke-width="1.2" marker-end="url(#one)"/>
+<text x="1907" y="677" font-size="10" fill="#556" text-anchor="middle" paint-order="stroke" stroke="#fff" stroke-width="3">legacy_jd_id</text>
+<path d="M2282,626 C2282,613 2282,613 2282,600" fill="none" stroke="#7d8aa6" stroke-width="1.2" marker-end="url(#one)"/>
+<text x="2282" y="609" font-size="10" fill="#556" text-anchor="middle" paint-order="stroke" stroke="#fff" stroke-width="3">posting_id</text>
+<path d="M2268,830 C2268,715 2282,715 2282,600" fill="none" stroke="#7d8aa6" stroke-width="1.2" marker-end="url(#one)"/>
+<text x="2275" y="711" font-size="10" fill="#556" text-anchor="middle" paint-order="stroke" stroke="#fff" stroke-width="3">posting_id</text>
+<path d="M2458,130 C2458,208 2432,208 2432,286" fill="none" stroke="#7d8aa6" stroke-width="1.2" marker-end="url(#one)"/>
+<text x="2445" y="204" font-size="10" fill="#556" text-anchor="middle" paint-order="stroke" stroke="#fff" stroke-width="3">posting_id</text>
+<path d="M190,1224 C190,1211 190,1211 190,1198" fill="none" stroke="#7d8aa6" stroke-width="1.2" marker-end="url(#one)"/>
+<text x="190" y="1207" font-size="10" fill="#556" text-anchor="middle" paint-order="stroke" stroke="#fff" stroke-width="3">section_id</text>
+<path d="M176,1588 C176,1575 190,1575 190,1562" fill="none" stroke="#7d8aa6" stroke-width="1.2" marker-end="url(#one)"/>
+<text x="183" y="1571" font-size="10" fill="#556" text-anchor="middle" paint-order="stroke" stroke="#fff" stroke-width="3">question_id</text>
+<path d="M312,1628 C312,933 1446,933 1446,238" fill="none" stroke="#7d8aa6" stroke-width="1.2" marker-end="url(#one)"/>
+<text x="879" y="929" font-size="10" fill="#556" text-anchor="middle" paint-order="stroke" stroke="#fff" stroke-width="3">topic_id</text>
+<path d="M190,1712 C190,1637 190,1637 190,1562" fill="none" stroke="#7d8aa6" stroke-width="1.2" marker-end="url(#one)"/>
+<text x="190" y="1633" font-size="10" fill="#556" text-anchor="middle" paint-order="stroke" stroke="#fff" stroke-width="3">question_id</text>
+<path d="M340,1752 C340,941 760,941 760,130" fill="none" stroke="#7d8aa6" stroke-width="1.2" marker-end="url(#one)"/>
+<text x="550" y="937" font-size="10" fill="#556" text-anchor="middle" paint-order="stroke" stroke="#fff" stroke-width="3">session_id</text>
+<path d="M366,1076 C366,1170 340,1170 340,1264" fill="none" stroke="#7d8aa6" stroke-width="1.2" marker-end="url(#one)"/>
+<text x="353" y="1166" font-size="10" fill="#556" text-anchor="middle" paint-order="stroke" stroke="#fff" stroke-width="3">question_id</text>
+<path d="M910,782 C910,565 892,565 892,348" fill="none" stroke="#7d8aa6" stroke-width="1.2" marker-end="url(#one)"/>
+<text x="901" y="561" font-size="10" fill="#556" text-anchor="middle" paint-order="stroke" stroke="#fff" stroke-width="3">session_id</text>
+<path d="M892,348 C892,219 892,219 892,90" fill="none" stroke="#7d8aa6" stroke-width="1.2" marker-end="url(#one)"/>
+<text x="892" y="215" font-size="10" fill="#556" text-anchor="middle" paint-order="stroke" stroke="#fff" stroke-width="3">resumed_from</text>
+<path d="M2458,130 C1579,130 1579,350 700,350" fill="none" stroke="#7d8aa6" stroke-width="1.2" marker-end="url(#one)"/>
+<text x="1579" y="236" font-size="10" fill="#556" text-anchor="middle" paint-order="stroke" stroke="#fff" stroke-width="3">question_id</text>
+<path d="M340,1264 C340,807 400,807 400,350" fill="none" stroke="#7d8aa6" stroke-width="1.2" marker-end="url(#one)"/>
+<text x="370" y="803" font-size="10" fill="#556" text-anchor="middle" paint-order="stroke" stroke="#fff" stroke-width="3">question_id</text>
+<path d="M848,1036 C848,746 550,746 550,456" fill="none" stroke="#7d8aa6" stroke-width="1.2" marker-end="url(#one)"/>
+<text x="699" y="742" font-size="10" fill="#556" text-anchor="middle" paint-order="stroke" stroke="#fff" stroke-width="3">question_id</text>
+<path d="M1446,690 C1073,690 1073,350 700,350" fill="none" stroke="#7d8aa6" stroke-width="1.2" marker-end="url(#one)"/>
+<text x="1073" y="516" font-size="10" fill="#556" text-anchor="middle" paint-order="stroke" stroke="#fff" stroke-width="3">question_id</text>
+<path d="M760,822 C760,586 700,586 700,350" fill="none" stroke="#7d8aa6" stroke-width="1.2" marker-end="url(#one)"/>
+<text x="730" y="582" font-size="10" fill="#556" text-anchor="middle" paint-order="stroke" stroke="#fff" stroke-width="3">question_id</text>
+<path d="M700,130 C1416,130 1416,286 2132,286" fill="none" stroke="#7d8aa6" stroke-width="1.2" marker-end="url(#one)"/>
+<text x="1416" y="204" font-size="10" fill="#556" text-anchor="middle" paint-order="stroke" stroke="#fff" stroke-width="3">job_id</text>
+<path d="M760,130 C730,130 730,130 700,130" fill="none" stroke="#7d8aa6" stroke-width="1.2" marker-end="url(#one)"/>
+<text x="730" y="126" font-size="10" fill="#556" text-anchor="middle" paint-order="stroke" stroke="#fff" stroke-width="3">plan_id</text>
+<path d="M1772,130 C1236,130 1236,130 700,130" fill="none" stroke="#7d8aa6" stroke-width="1.2" marker-end="url(#one)"/>
+<text x="1236" y="126" font-size="10" fill="#556" text-anchor="middle" paint-order="stroke" stroke="#fff" stroke-width="3">plan_id</text>
+<g><rect x="40" y="90" width="300" height="146" rx="5" fill="#ffffff" stroke="#5b6b8c" stroke-width="1.3"/>
+<rect x="40" y="90" width="300" height="26" rx="5" fill="#e8edf7" stroke="#5b6b8c" stroke-width="1.3"/>
+<text x="48" y="107" font-weight="bold" font-size="12">candidates</text>
+<text x="48" y="129" font-weight="bold" fill="#222">id                 uuid        PK</text>
+<text x="48" y="145" fill="#222">phone              text  not null</text>
+<text x="48" y="161" fill="#222">name               text  not null</text>
+<text x="48" y="177" fill="#222">password_hash      text  not null</text>
+<text x="48" y="193" fill="#222">is_admin           bool  not null</text>
+<text x="48" y="209" fill="#222">created_at         timestamptz  not null</text>
+<text x="48" y="225" fill="#222">last_login_at      timestamptz</text>
+</g>
+<g><rect x="40" y="262" width="300" height="146" rx="5" fill="#ffffff" stroke="#5b6b8c" stroke-width="1.3"/>
+<rect x="40" y="262" width="300" height="26" rx="5" fill="#e8edf7" stroke="#5b6b8c" stroke-width="1.3"/>
+<text x="48" y="279" font-weight="bold" font-size="12">auth_sessions</text>
+<text x="48" y="301" font-weight="bold" fill="#222">token_sha256       text        PK</text>
+<text x="48" y="317" fill="#222">candidate_id       uuid        FK</text>
+<text x="48" y="333" fill="#222">created_at         timestamptz  not null</text>
+<text x="48" y="349" fill="#222">expires_at         timestamptz  not null</text>
+<text x="48" y="365" fill="#222">last_seen_at       timestamptz  not null</text>
+<text x="48" y="381" fill="#222">user_agent         text</text>
+<text x="48" y="397" fill="#222">revoked_at         timestamptz</text>
+</g>
+<g><rect x="40" y="434" width="300" height="114" rx="5" fill="#ffffff" stroke="#5b6b8c" stroke-width="1.3"/>
+<rect x="40" y="434" width="300" height="26" rx="5" fill="#e8edf7" stroke="#5b6b8c" stroke-width="1.3"/>
+<text x="48" y="451" font-weight="bold" font-size="12">login_attempts</text>
+<text x="48" y="473" font-weight="bold" fill="#222">id                 bigint      PK</text>
+<text x="48" y="489" fill="#222">phone              text  not null</text>
+<text x="48" y="505" fill="#222">ip                 text  not null</text>
+<text x="48" y="521" fill="#222">ok                 bool  not null</text>
+<text x="48" y="537" fill="#222">at                 timestamptz  not null</text>
+</g>
+<g><rect x="40" y="574" width="300" height="306" rx="5" fill="#ffffff" stroke="#5b6b8c" stroke-width="1.3"/>
+<rect x="40" y="574" width="300" height="26" rx="5" fill="#e8edf7" stroke="#5b6b8c" stroke-width="1.3"/>
+<text x="48" y="591" font-weight="bold" font-size="12">candidate_profiles</text>
+<text x="48" y="613" font-weight="bold" fill="#222">candidate_id       uuid        PK FK</text>
+<text x="48" y="629" fill="#222">years_experience   numeric</text>
+<text x="48" y="645" fill="#222">current_title      text</text>
+<text x="48" y="661" fill="#222">target_role        text</text>
+<text x="48" y="677" fill="#222">target_level       text  not null</text>
+<text x="48" y="693" fill="#222">stack              text</text>
+<text x="48" y="709" fill="#222">updated_at         timestamptz  not null</text>
+<text x="48" y="725" fill="#222">resume_file_name   text</text>
+<text x="48" y="741" fill="#222">resume_text        text</text>
+<text x="48" y="757" fill="#222">resume             jsonb</text>
+<text x="48" y="773" fill="#222">resume_parsed_at   timestamptz</text>
+<text x="48" y="789" fill="#222">resume_version     text</text>
+<text x="48" y="805" fill="#222">resume_quality     int</text>
+<text x="48" y="821" fill="#222">resume_grade       text</text>
+<text x="48" y="837" fill="#222">resume_checks      jsonb</text>
+<text x="48" y="853" fill="#222">resume_judge       jsonb</text>
+<text x="48" y="869" fill="#222">resume_edited_at   timestamptz</text>
+</g>
+<g><rect x="400" y="90" width="300" height="194" rx="5" fill="#ffffff" stroke="#5b6b8c" stroke-width="1.3"/>
+<rect x="400" y="90" width="300" height="26" rx="5" fill="#e8edf7" stroke="#5b6b8c" stroke-width="1.3"/>
+<text x="408" y="107" font-weight="bold" font-size="12">interview_plans</text>
+<text x="408" y="129" font-weight="bold" fill="#222">id                 text        PK</text>
+<text x="408" y="145" fill="#222">candidate_id       uuid        FK</text>
+<text x="408" y="161" fill="#222">kind               text  not null</text>
+<text x="408" y="177" fill="#222">title              text  not null</text>
+<text x="408" y="193" fill="#222">job_id             text        FK</text>
+<text x="408" y="209" fill="#222">source_ref         text</text>
+<text x="408" y="225" fill="#222">plan_json          jsonb  not null</text>
+<text x="408" y="241" fill="#222">plan_hash          text  not null</text>
+<text x="408" y="257" fill="#222">question_ids       int8[]  not null</text>
+<text x="408" y="273" fill="#222">created_at         timestamptz  not null</text>
+</g>
+<g><rect x="400" y="310" width="300" height="146" rx="5" fill="#ffffff" stroke="#5b6b8c" stroke-width="1.3"/>
+<rect x="400" y="310" width="300" height="26" rx="5" fill="#e8edf7" stroke="#5b6b8c" stroke-width="1.3"/>
+<text x="408" y="327" font-weight="bold" font-size="12">questions</text>
+<text x="408" y="349" font-weight="bold" fill="#222">id                 bigint      PK</text>
+<text x="408" y="365" fill="#222">source             text  not null</text>
+<text x="408" y="381" fill="#222">owner_id           uuid        FK</text>
+<text x="408" y="397" fill="#222">question           text  not null</text>
+<text x="408" y="413" fill="#222">points             jsonb  not null</text>
+<text x="408" y="429" fill="#222">embedding          vector</text>
+<text x="408" y="445" fill="#222">created_at         timestamptz  not null</text>
+</g>
+<g><rect x="760" y="90" width="264" height="258" rx="5" fill="#ffffff" stroke="#5b6b8c" stroke-width="1.3"/>
+<rect x="760" y="90" width="264" height="26" rx="5" fill="#e8edf7" stroke="#5b6b8c" stroke-width="1.3"/>
+<text x="768" y="107" font-weight="bold" font-size="12">sessions</text>
+<text x="768" y="129" font-weight="bold" fill="#222">id                 text        PK</text>
+<text x="768" y="145" fill="#222">room               text  not null</text>
+<text x="768" y="161" fill="#222">candidate          text</text>
+<text x="768" y="177" fill="#222">started_at         float8  not null</text>
+<text x="768" y="193" fill="#222">ended_at           float8</text>
+<text x="768" y="209" fill="#222">end_reason         text</text>
+<text x="768" y="225" fill="#222">prompt_version     text  not null</text>
+<text x="768" y="241" fill="#222">model_config       text  not null</text>
+<text x="768" y="257" fill="#222">jd_id              text        FK</text>
+<text x="768" y="273" fill="#222">candidate_id       uuid        FK</text>
+<text x="768" y="289" fill="#222">status             text  not null</text>
+<text x="768" y="305" fill="#222">part               int  not null</text>
+<text x="768" y="321" fill="#222">resumed_from       text        FK</text>
+<text x="768" y="337" fill="#222">plan_id            text        FK</text>
+</g>
+<g><rect x="760" y="374" width="264" height="162" rx="5" fill="#ffffff" stroke="#5b6b8c" stroke-width="1.3"/>
+<rect x="760" y="374" width="264" height="26" rx="5" fill="#e8edf7" stroke="#5b6b8c" stroke-width="1.3"/>
+<text x="768" y="391" font-weight="bold" font-size="12">turns</text>
+<text x="768" y="413" font-weight="bold" fill="#222">id                 bigint      PK</text>
+<text x="768" y="429" fill="#222">session_id         text        FK</text>
+<text x="768" y="445" fill="#222">role               text  not null</text>
+<text x="768" y="461" fill="#222">text               text  not null</text>
+<text x="768" y="477" fill="#222">interrupted        bool  not null</text>
+<text x="768" y="493" fill="#222">created_at         float8  not null</text>
+<text x="768" y="509" fill="#222">e2e_ms             float8</text>
+<text x="768" y="525" fill="#222">metrics            text  not null</text>
+</g>
+<g><rect x="760" y="562" width="272" height="194" rx="5" fill="#ffffff" stroke="#5b6b8c" stroke-width="1.3"/>
+<rect x="760" y="562" width="272" height="26" rx="5" fill="#e8edf7" stroke="#5b6b8c" stroke-width="1.3"/>
+<text x="768" y="579" font-weight="bold" font-size="12">insights</text>
+<text x="768" y="601" font-weight="bold" fill="#222">session_id         text        PK FK</text>
+<text x="768" y="617" font-weight="bold" fill="#222">turn               int         PK</text>
+<text x="768" y="633" fill="#222">q                  int  not null</text>
+<text x="768" y="649" fill="#222">competency         text  not null</text>
+<text x="768" y="665" fill="#222">score              int</text>
+<text x="768" y="681" fill="#222">evidence           text</text>
+<text x="768" y="697" fill="#222">needs_probe        bool</text>
+<text x="768" y="713" fill="#222">probe_hint         text</text>
+<text x="768" y="729" fill="#222">flags              text</text>
+<text x="768" y="745" fill="#222">answer             text</text>
+</g>
+<g><rect x="760" y="782" width="300" height="162" rx="5" fill="#ffffff" stroke="#5b6b8c" stroke-width="1.3"/>
+<rect x="760" y="782" width="300" height="26" rx="5" fill="#e8edf7" stroke="#5b6b8c" stroke-width="1.3"/>
+<text x="768" y="799" font-weight="bold" font-size="12">session_questions</text>
+<text x="768" y="821" font-weight="bold" fill="#222">session_id         text        PK FK</text>
+<text x="768" y="837" font-weight="bold" fill="#222">seq                int         PK</text>
+<text x="768" y="853" fill="#222">plan_index         int  not null</text>
+<text x="768" y="869" fill="#222">kind               text  not null</text>
+<text x="768" y="885" fill="#222">question           text  not null</text>
+<text x="768" y="901" fill="#222">answer             text  not null</text>
+<text x="768" y="917" fill="#222">asked_at           timestamptz  not null</text>
+<text x="768" y="933" fill="#222">question_id        bigint      FK</text>
+</g>
+<g><rect x="1086" y="90" width="272" height="114" rx="5" fill="#ffffff" stroke="#5b6b8c" stroke-width="1.3"/>
+<rect x="1086" y="90" width="272" height="26" rx="5" fill="#e8edf7" stroke="#5b6b8c" stroke-width="1.3"/>
+<text x="1094" y="107" font-weight="bold" font-size="12">scorecards</text>
+<text x="1094" y="129" font-weight="bold" fill="#222">session_id         text        PK FK</text>
+<text x="1094" y="145" fill="#222">created_at         float8  not null</text>
+<text x="1094" y="161" fill="#222">recommendation     text  not null</text>
+<text x="1094" y="177" fill="#222">scorecard          text  not null</text>
+<text x="1094" y="193" fill="#222">opinions           text  not null</text>
+</g>
+<g><rect x="1086" y="230" width="300" height="98" rx="5" fill="#ffffff" stroke="#5b6b8c" stroke-width="1.3"/>
+<rect x="1086" y="230" width="300" height="26" rx="5" fill="#e8edf7" stroke="#5b6b8c" stroke-width="1.3"/>
+<text x="1094" y="247" font-weight="bold" font-size="12">session_reviews</text>
+<text x="1094" y="269" font-weight="bold" fill="#222">session_id         text        PK FK</text>
+<text x="1094" y="285" fill="#222">items              text  not null</text>
+<text x="1094" y="301" fill="#222">summary            text  not null</text>
+<text x="1094" y="317" fill="#222">created_at         timestamptz  not null</text>
+</g>
+<g><rect x="1086" y="354" width="272" height="130" rx="5" fill="#ffffff" stroke="#5b6b8c" stroke-width="1.3"/>
+<rect x="1086" y="354" width="272" height="26" rx="5" fill="#e8edf7" stroke="#5b6b8c" stroke-width="1.3"/>
+<text x="1094" y="371" font-weight="bold" font-size="12">answer_scores</text>
+<text x="1094" y="393" font-weight="bold" fill="#222">session_id         text        PK FK</text>
+<text x="1094" y="409" font-weight="bold" fill="#222">q_index            int         PK</text>
+<text x="1094" y="425" fill="#222">question           text  not null</text>
+<text x="1094" y="441" fill="#222">answer             text  not null</text>
+<text x="1094" y="457" fill="#222">score              numeric  not null</text>
+<text x="1094" y="473" fill="#222">criteria           text  not null</text>
+</g>
+<g><rect x="1086" y="510" width="300" height="178" rx="5" fill="#ffffff" stroke="#5b6b8c" stroke-width="1.3"/>
+<rect x="1086" y="510" width="300" height="26" rx="5" fill="#e8edf7" stroke="#5b6b8c" stroke-width="1.3"/>
+<text x="1094" y="527" font-weight="bold" font-size="12">interview_scores</text>
+<text x="1094" y="549" font-weight="bold" fill="#222">id                 bigint      PK</text>
+<text x="1094" y="565" fill="#222">session_id         text        FK</text>
+<text x="1094" y="581" fill="#222">candidate_id       uuid        FK</text>
+<text x="1094" y="597" fill="#222">score              int  not null</text>
+<text x="1094" y="613" fill="#222">band               text  not null</text>
+<text x="1094" y="629" fill="#222">answers            int  not null</text>
+<text x="1094" y="645" fill="#222">plan_source        text</text>
+<text x="1094" y="661" fill="#222">scorer_version     text  not null</text>
+<text x="1094" y="677" fill="#222">created_at         timestamptz  not null</text>
+</g>
+<g><rect x="1446" y="90" width="250" height="82" rx="5" fill="#ffffff" stroke="#8a7a3a" stroke-width="1.3"/>
+<rect x="1446" y="90" width="250" height="26" rx="5" fill="#f6efd6" stroke="#8a7a3a" stroke-width="1.3"/>
+<text x="1454" y="107" font-weight="bold" font-size="12">sections</text>
+<text x="1454" y="129" font-weight="bold" fill="#222">id                 text        PK</text>
+<text x="1454" y="145" fill="#222">name               text  not null</text>
+<text x="1454" y="161" fill="#222">sort               int  not null</text>
+</g>
+<g><rect x="1446" y="198" width="300" height="130" rx="5" fill="#ffffff" stroke="#8a7a3a" stroke-width="1.3"/>
+<rect x="1446" y="198" width="300" height="26" rx="5" fill="#f6efd6" stroke="#8a7a3a" stroke-width="1.3"/>
+<text x="1454" y="215" font-weight="bold" font-size="12">topics</text>
+<text x="1454" y="237" font-weight="bold" fill="#222">id                 bigint      PK</text>
+<text x="1454" y="253" fill="#222">section_id         text        FK</text>
+<text x="1454" y="269" fill="#222">name               text  not null</text>
+<text x="1454" y="285" fill="#222">sort               int  not null</text>
+<text x="1454" y="301" fill="#222">owner_id           uuid        FK</text>
+<text x="1454" y="317" fill="#222">created_at         timestamptz  not null</text>
+</g>
+<g><rect x="1446" y="354" width="300" height="114" rx="5" fill="#ffffff" stroke="#5b6b8c" stroke-width="1.3"/>
+<rect x="1446" y="354" width="300" height="26" rx="5" fill="#e8edf7" stroke="#5b6b8c" stroke-width="1.3"/>
+<text x="1454" y="371" font-weight="bold" font-size="12">candidate_topics</text>
+<text x="1454" y="393" font-weight="bold" fill="#222">candidate_id       uuid        PK FK</text>
+<text x="1454" y="409" font-weight="bold" fill="#222">topic_id           bigint      PK FK</text>
+<text x="1454" y="425" fill="#222">status             text  not null</text>
+<text x="1454" y="441" fill="#222">added_at           timestamptz  not null</text>
+<text x="1454" y="457" fill="#222">updated_at         timestamptz  not null</text>
+</g>
+<g><rect x="1446" y="494" width="300" height="130" rx="5" fill="#ffffff" stroke="#5b6b8c" stroke-width="1.3"/>
+<rect x="1446" y="494" width="300" height="26" rx="5" fill="#e8edf7" stroke="#5b6b8c" stroke-width="1.3"/>
+<text x="1454" y="511" font-weight="bold" font-size="12">topic_events</text>
+<text x="1454" y="533" font-weight="bold" fill="#222">id                 bigint      PK</text>
+<text x="1454" y="549" fill="#222">candidate_id       uuid        FK</text>
+<text x="1454" y="565" fill="#222">topic_id           bigint      FK</text>
+<text x="1454" y="581" fill="#222">from_status        text</text>
+<text x="1454" y="597" fill="#222">to_status          text</text>
+<text x="1454" y="613" fill="#222">at                 timestamptz  not null</text>
+</g>
+<g><rect x="1446" y="650" width="300" height="130" rx="5" fill="#ffffff" stroke="#5b6b8c" stroke-width="1.3"/>
+<rect x="1446" y="650" width="300" height="26" rx="5" fill="#e8edf7" stroke="#5b6b8c" stroke-width="1.3"/>
+<text x="1454" y="667" font-weight="bold" font-size="12">topic_questions</text>
+<text x="1454" y="689" font-weight="bold" fill="#222">id                 bigint      PK</text>
+<text x="1454" y="705" fill="#222">topic_id           bigint      FK</text>
+<text x="1454" y="721" fill="#222">rubric             text  not null</text>
+<text x="1454" y="737" fill="#222">keyterms           text  not null</text>
+<text x="1454" y="753" fill="#222">created_at         timestamptz  not null</text>
+<text x="1454" y="769" fill="#222">question_id        bigint      FK</text>
+</g>
+<g><rect x="1446" y="806" width="300" height="146" rx="5" fill="#ffffff" stroke="#5b6b8c" stroke-width="1.3"/>
+<rect x="1446" y="806" width="300" height="26" rx="5" fill="#e8edf7" stroke="#5b6b8c" stroke-width="1.3"/>
+<text x="1454" y="823" font-weight="bold" font-size="12">topic_scores</text>
+<text x="1454" y="845" font-weight="bold" fill="#222">id                 bigint      PK</text>
+<text x="1454" y="861" fill="#222">candidate_id       uuid        FK</text>
+<text x="1454" y="877" fill="#222">topic_id           bigint      FK</text>
+<text x="1454" y="893" fill="#222">session_id         text        FK</text>
+<text x="1454" y="909" fill="#222">score              int  not null</text>
+<text x="1454" y="925" fill="#222">evidence           text</text>
+<text x="1454" y="941" fill="#222">created_at         timestamptz  not null</text>
+</g>
+<g><rect x="1772" y="90" width="300" height="178" rx="5" fill="#ffffff" stroke="#5b6b8c" stroke-width="1.3"/>
+<rect x="1772" y="90" width="300" height="26" rx="5" fill="#e8edf7" stroke="#5b6b8c" stroke-width="1.3"/>
+<text x="1780" y="107" font-weight="bold" font-size="12">revision_sessions</text>
+<text x="1780" y="129" font-weight="bold" fill="#222">id                 text        PK</text>
+<text x="1780" y="145" fill="#222">candidate_id       uuid        FK</text>
+<text x="1780" y="161" fill="#222">topic_id           bigint      FK</text>
+<text x="1780" y="177" fill="#222">level              text  not null</text>
+<text x="1780" y="193" fill="#222">session_id         text        FK</text>
+<text x="1780" y="209" fill="#222">status             text  not null</text>
+<text x="1780" y="225" fill="#222">created_at         timestamptz  not null</text>
+<text x="1780" y="241" fill="#222">reviewed_at        timestamptz</text>
+<text x="1780" y="257" fill="#222">plan_id            text        FK</text>
+</g>
+<g><rect x="1772" y="294" width="300" height="146" rx="5" fill="#ffffff" stroke="#5b6b8c" stroke-width="1.3"/>
+<rect x="1772" y="294" width="300" height="26" rx="5" fill="#e8edf7" stroke="#5b6b8c" stroke-width="1.3"/>
+<text x="1780" y="311" font-weight="bold" font-size="12">revision_reviews</text>
+<text x="1780" y="333" font-weight="bold" fill="#222">revision_id        text        PK FK</text>
+<text x="1780" y="349" fill="#222">items              text  not null</text>
+<text x="1780" y="365" fill="#222">summary            text  not null</text>
+<text x="1780" y="381" fill="#222">ai_rating          int  not null</text>
+<text x="1780" y="397" fill="#222">user_rating        int</text>
+<text x="1780" y="413" fill="#222">user_rated_at      timestamptz</text>
+<text x="1780" y="429" fill="#222">created_at         timestamptz  not null</text>
+</g>
+<g><rect x="2132" y="90" width="272" height="130" rx="5" fill="#ffffff" stroke="#8a7a3a" stroke-width="1.3"/>
+<rect x="2132" y="90" width="272" height="26" rx="5" fill="#f6efd6" stroke="#8a7a3a" stroke-width="1.3"/>
+<text x="2140" y="107" font-weight="bold" font-size="12">jobs.market_priors</text>
+<text x="2140" y="129" font-weight="bold" fill="#222">role_family        text        PK</text>
+<text x="2140" y="145" font-weight="bold" fill="#222">seniority          text        PK</text>
+<text x="2140" y="161" font-weight="bold" fill="#222">section            text        PK</text>
+<text x="2140" y="177" fill="#222">share              numeric  not null</text>
+<text x="2140" y="193" fill="#222">source             text  not null</text>
+<text x="2140" y="209" fill="#222">as_of              date  not null</text>
+</g>
+<g><rect x="2132" y="246" width="300" height="354" rx="5" fill="#ffffff" stroke="#5b6b8c" stroke-width="1.3"/>
+<rect x="2132" y="246" width="300" height="26" rx="5" fill="#e8edf7" stroke="#5b6b8c" stroke-width="1.3"/>
+<text x="2140" y="263" font-weight="bold" font-size="12">jobs.postings</text>
+<text x="2140" y="285" font-weight="bold" fill="#222">id                 text        PK</text>
+<text x="2140" y="301" fill="#222">candidate_id       uuid        FK</text>
+<text x="2140" y="317" fill="#222">created_at         timestamptz  not null</text>
+<text x="2140" y="333" fill="#222">updated_at         timestamptz  not null</text>
+<text x="2140" y="349" fill="#222">source_name        text</text>
+<text x="2140" y="365" fill="#222">text_sha           text  not null</text>
+<text x="2140" y="381" fill="#222">jd_text            text  not null</text>
+<text x="2140" y="397" fill="#222">company            text</text>
+<text x="2140" y="413" fill="#222">title              text</text>
+<text x="2140" y="429" fill="#222">role_family        text</text>
+<text x="2140" y="445" fill="#222">seniority          text</text>
+<text x="2140" y="461" fill="#222">location           text</text>
+<text x="2140" y="477" fill="#222">work_mode          text</text>
+<text x="2140" y="493" fill="#222">apply_url          text</text>
+<text x="2140" y="509" fill="#222">skills             text[]  not null</text>
+<text x="2140" y="525" fill="#222">keyterms           text  not null</text>
+<text x="2140" y="541" fill="#222">status             text  not null</text>
+<text x="2140" y="557" fill="#222">pipeline           text  not null</text>
+<text x="2140" y="573" fill="#222">pipeline_error     text</text>
+<text x="2140" y="589" fill="#222">legacy_jd_id       text        FK</text>
+</g>
+<g><rect x="2132" y="626" width="300" height="178" rx="5" fill="#ffffff" stroke="#5b6b8c" stroke-width="1.3"/>
+<rect x="2132" y="626" width="300" height="26" rx="5" fill="#e8edf7" stroke="#5b6b8c" stroke-width="1.3"/>
+<text x="2140" y="643" font-weight="bold" font-size="12">jobs.parses</text>
+<text x="2140" y="665" font-weight="bold" fill="#222">id                 bigint      PK</text>
+<text x="2140" y="681" fill="#222">posting_id         text        FK</text>
+<text x="2140" y="697" fill="#222">created_at         timestamptz  not null</text>
+<text x="2140" y="713" fill="#222">parser_version     text  not null</text>
+<text x="2140" y="729" fill="#222">parsed             jsonb  not null</text>
+<text x="2140" y="745" fill="#222">checks             jsonb  not null</text>
+<text x="2140" y="761" fill="#222">judge              jsonb</text>
+<text x="2140" y="777" fill="#222">quality            int  not null</text>
+<text x="2140" y="793" fill="#222">grade              text  not null</text>
+</g>
+<g><rect x="2132" y="830" width="272" height="146" rx="5" fill="#ffffff" stroke="#5b6b8c" stroke-width="1.3"/>
+<rect x="2132" y="830" width="272" height="26" rx="5" fill="#e8edf7" stroke="#5b6b8c" stroke-width="1.3"/>
+<text x="2140" y="847" font-weight="bold" font-size="12">jobs.sections</text>
+<text x="2140" y="869" font-weight="bold" fill="#222">posting_id         text        PK FK</text>
+<text x="2140" y="885" font-weight="bold" fill="#222">section            text        PK</text>
+<text x="2140" y="901" fill="#222">jd_emphasis        numeric  not null</text>
+<text x="2140" y="917" fill="#222">market_share       numeric  not null</text>
+<text x="2140" y="933" fill="#222">weight             numeric  not null</text>
+<text x="2140" y="949" fill="#222">questions          int  not null</text>
+<text x="2140" y="965" fill="#222">focus              text  not null</text>
+</g>
+<g><rect x="2458" y="90" width="250" height="178" rx="5" fill="#ffffff" stroke="#5b6b8c" stroke-width="1.3"/>
+<rect x="2458" y="90" width="250" height="26" rx="5" fill="#e8edf7" stroke="#5b6b8c" stroke-width="1.3"/>
+<text x="2466" y="107" font-weight="bold" font-size="12">jobs.questions</text>
+<text x="2466" y="129" font-weight="bold" fill="#222">id                 bigint      PK</text>
+<text x="2466" y="145" fill="#222">posting_id         text        FK</text>
+<text x="2466" y="161" fill="#222">section            text  not null</text>
+<text x="2466" y="177" fill="#222">rank               int  not null</text>
+<text x="2466" y="193" fill="#222">kind               text  not null</text>
+<text x="2466" y="209" fill="#222">likelihood         int  not null</text>
+<text x="2466" y="225" fill="#222">why_expected       text  not null</text>
+<text x="2466" y="241" fill="#222">seen_in            int  not null</text>
+<text x="2466" y="257" fill="#222">question_id        bigint      FK</text>
+</g>
+<g><rect x="40" y="1036" width="300" height="162" rx="5" fill="#ffffff" stroke="#5b6b8c" stroke-width="1.3"/>
+<rect x="40" y="1036" width="300" height="26" rx="5" fill="#e8edf7" stroke="#5b6b8c" stroke-width="1.3"/>
+<text x="48" y="1053" font-weight="bold" font-size="12">gameday.sections</text>
+<text x="48" y="1075" font-weight="bold" fill="#222">id                 text        PK</text>
+<text x="48" y="1091" fill="#222">name               text  not null</text>
+<text x="48" y="1107" fill="#222">emoji              text</text>
+<text x="48" y="1123" fill="#222">sort               int  not null</text>
+<text x="48" y="1139" fill="#222">vault_file         text</text>
+<text x="48" y="1155" fill="#222">blurb              text</text>
+<text x="48" y="1171" fill="#222">created_by         uuid        FK</text>
+<text x="48" y="1187" fill="#222">created_at         timestamptz  not null</text>
+</g>
+<g><rect x="40" y="1224" width="300" height="338" rx="5" fill="#ffffff" stroke="#5b6b8c" stroke-width="1.3"/>
+<rect x="40" y="1224" width="300" height="26" rx="5" fill="#e8edf7" stroke="#5b6b8c" stroke-width="1.3"/>
+<text x="48" y="1241" font-weight="bold" font-size="12">gameday.questions</text>
+<text x="48" y="1263" font-weight="bold" fill="#222">id                 bigint      PK</text>
+<text x="48" y="1279" fill="#222">section_id         text        FK</text>
+<text x="48" y="1295" fill="#222">origin             text  not null</text>
+<text x="48" y="1311" fill="#222">vault_key          text</text>
+<text x="48" y="1327" fill="#222">number             int</text>
+<text x="48" y="1343" fill="#222">band               text</text>
+<text x="48" y="1359" fill="#222">band_label         text</text>
+<text x="48" y="1375" fill="#222">tags               text[]  not null</text>
+<text x="48" y="1391" fill="#222">flow               text</text>
+<text x="48" y="1407" fill="#222">trap               text</text>
+<text x="48" y="1423" fill="#222">hint               text</text>
+<text x="48" y="1439" fill="#222">one_liner          text</text>
+<text x="48" y="1455" fill="#222">follow_up          text</text>
+<text x="48" y="1471" fill="#222">note_links         text[]  not null</text>
+<text x="48" y="1487" fill="#222">status             text  not null</text>
+<text x="48" y="1503" fill="#222">created_by         uuid        FK</text>
+<text x="48" y="1519" fill="#222">created_at         timestamptz  not null</text>
+<text x="48" y="1535" fill="#222">updated_at         timestamptz  not null</text>
+<text x="48" y="1551" fill="#222">question_id        bigint      FK</text>
+</g>
+<g><rect x="40" y="1588" width="272" height="98" rx="5" fill="#ffffff" stroke="#5b6b8c" stroke-width="1.3"/>
+<rect x="40" y="1588" width="272" height="26" rx="5" fill="#e8edf7" stroke="#5b6b8c" stroke-width="1.3"/>
+<text x="48" y="1605" font-weight="bold" font-size="12">gameday.question_topics</text>
+<text x="48" y="1627" font-weight="bold" fill="#222">question_id        bigint      PK FK</text>
+<text x="48" y="1643" font-weight="bold" fill="#222">topic_id           bigint      PK FK</text>
+<text x="48" y="1659" fill="#222">source             text  not null</text>
+<text x="48" y="1675" fill="#222">similarity         numeric</text>
+</g>
+<g><rect x="40" y="1712" width="300" height="178" rx="5" fill="#ffffff" stroke="#5b6b8c" stroke-width="1.3"/>
+<rect x="40" y="1712" width="300" height="26" rx="5" fill="#e8edf7" stroke="#5b6b8c" stroke-width="1.3"/>
+<text x="48" y="1729" font-weight="bold" font-size="12">gameday.attempts</text>
+<text x="48" y="1751" font-weight="bold" fill="#222">id                 bigint      PK</text>
+<text x="48" y="1767" fill="#222">candidate_id       uuid        FK</text>
+<text x="48" y="1783" fill="#222">question_id        bigint      FK</text>
+<text x="48" y="1799" fill="#222">mode               text  not null</text>
+<text x="48" y="1815" fill="#222">rating             text</text>
+<text x="48" y="1831" fill="#222">ai_score           numeric</text>
+<text x="48" y="1847" fill="#222">session_id         text        FK</text>
+<text x="48" y="1863" fill="#222">note               text</text>
+<text x="48" y="1879" fill="#222">created_at         timestamptz  not null</text>
+</g>
+<g><rect x="366" y="1036" width="272" height="258" rx="5" fill="#ffffff" stroke="#5b6b8c" stroke-width="1.3"/>
+<rect x="366" y="1036" width="272" height="26" rx="5" fill="#e8edf7" stroke="#5b6b8c" stroke-width="1.3"/>
+<text x="374" y="1053" font-weight="bold" font-size="12">gameday.progress</text>
+<text x="374" y="1075" font-weight="bold" fill="#222">candidate_id       uuid        PK FK</text>
+<text x="374" y="1091" font-weight="bold" fill="#222">question_id        bigint      PK FK</text>
+<text x="374" y="1107" fill="#222">attempts           int  not null</text>
+<text x="374" y="1123" fill="#222">last_rating        text</text>
+<text x="374" y="1139" fill="#222">last_ai_score      numeric</text>
+<text x="374" y="1155" fill="#222">last_practised_at  timestamptz</text>
+<text x="374" y="1171" fill="#222">green_days         int  not null</text>
+<text x="374" y="1187" fill="#222">last_green_day     date</text>
+<text x="374" y="1203" fill="#222">in_weak_queue      bool  not null</text>
+<text x="374" y="1219" fill="#222">weak_since         timestamptz</text>
+<text x="374" y="1235" fill="#222">weak_note          text</text>
+<text x="374" y="1251" fill="#222">clears             int  not null</text>
+<text x="374" y="1267" fill="#222">last_clear_at      timestamptz</text>
+<text x="374" y="1283" fill="#222">retired            bool  not null</text>
+</g>
+<g><rect x="698" y="1036" width="300" height="194" rx="5" fill="#ffffff" stroke="#5b6b8c" stroke-width="1.3"/>
+<rect x="698" y="1036" width="300" height="26" rx="5" fill="#e8edf7" stroke="#5b6b8c" stroke-width="1.3"/>
+<text x="706" y="1053" font-weight="bold" font-size="12">resume_questions</text>
+<text x="706" y="1075" font-weight="bold" fill="#222">id                 bigint      PK</text>
+<text x="706" y="1091" fill="#222">candidate_id       uuid        FK</text>
+<text x="706" y="1107" fill="#222">resume_hash        text  not null</text>
+<text x="706" y="1123" fill="#222">anchor_type        text  not null</text>
+<text x="706" y="1139" fill="#222">anchor             text  not null</text>
+<text x="706" y="1155" fill="#222">kind               text  not null</text>
+<text x="706" y="1171" fill="#222">rank               int  not null</text>
+<text x="706" y="1187" fill="#222">why                text  not null</text>
+<text x="706" y="1203" fill="#222">created_at         timestamptz  not null</text>
+<text x="706" y="1219" fill="#222">question_id        bigint      FK</text>
+</g>
+<g><rect x="1058" y="1036" width="250" height="82" rx="5" fill="#ffffff" stroke="#8a7a3a" stroke-width="1.3"/>
+<rect x="1058" y="1036" width="250" height="26" rx="5" fill="#f6efd6" stroke="#8a7a3a" stroke-width="1.3"/>
+<text x="1066" y="1053" font-weight="bold" font-size="12">dsa_families</text>
+<text x="1066" y="1075" font-weight="bold" fill="#222">id                 text        PK</text>
+<text x="1066" y="1091" fill="#222">name               text  not null</text>
+<text x="1066" y="1107" fill="#222">sort               int  not null</text>
+</g>
+<g><rect x="1058" y="1144" width="250" height="98" rx="5" fill="#ffffff" stroke="#8a7a3a" stroke-width="1.3"/>
+<rect x="1058" y="1144" width="250" height="26" rx="5" fill="#f6efd6" stroke="#8a7a3a" stroke-width="1.3"/>
+<text x="1066" y="1161" font-weight="bold" font-size="12">dsa_patterns</text>
+<text x="1066" y="1183" font-weight="bold" fill="#222">id                 text        PK</text>
+<text x="1066" y="1199" fill="#222">family_id          text        FK</text>
+<text x="1066" y="1215" fill="#222">name               text  not null</text>
+<text x="1066" y="1231" fill="#222">sort               int  not null</text>
+</g>
+<g><rect x="1058" y="1268" width="264" height="146" rx="5" fill="#ffffff" stroke="#8a7a3a" stroke-width="1.3"/>
+<rect x="1058" y="1268" width="264" height="26" rx="5" fill="#f6efd6" stroke="#8a7a3a" stroke-width="1.3"/>
+<text x="1066" y="1285" font-weight="bold" font-size="12">dsa_problems</text>
+<text x="1066" y="1307" font-weight="bold" fill="#222">id                 int         PK</text>
+<text x="1066" y="1323" fill="#222">pattern_id         text        FK</text>
+<text x="1066" y="1339" fill="#222">title              text  not null</text>
+<text x="1066" y="1355" fill="#222">url                text  not null</text>
+<text x="1066" y="1371" fill="#222">difficulty         text  not null</text>
+<text x="1066" y="1387" fill="#222">l1                 bool  not null</text>
+<text x="1066" y="1403" fill="#222">marks              text[]  not null</text>
+</g>
+<g><rect x="1058" y="1440" width="300" height="146" rx="5" fill="#ffffff" stroke="#5b6b8c" stroke-width="1.3"/>
+<rect x="1058" y="1440" width="300" height="26" rx="5" fill="#e8edf7" stroke="#5b6b8c" stroke-width="1.3"/>
+<text x="1066" y="1457" font-weight="bold" font-size="12">candidate_dsa</text>
+<text x="1066" y="1479" font-weight="bold" fill="#222">candidate_id       uuid        PK FK</text>
+<text x="1066" y="1495" font-weight="bold" fill="#222">problem_id         int         PK FK</text>
+<text x="1066" y="1511" fill="#222">attempts           int  not null</text>
+<text x="1066" y="1527" fill="#222">solved             bool  not null</text>
+<text x="1066" y="1543" fill="#222">confidence         int</text>
+<text x="1066" y="1559" fill="#222">last_attempted_at  timestamptz</text>
+<text x="1066" y="1575" fill="#222">updated_at         timestamptz  not null</text>
+</g>
+<g><rect x="1058" y="1612" width="300" height="146" rx="5" fill="#ffffff" stroke="#5b6b8c" stroke-width="1.3"/>
+<rect x="1058" y="1612" width="300" height="26" rx="5" fill="#e8edf7" stroke="#5b6b8c" stroke-width="1.3"/>
+<text x="1066" y="1629" font-weight="bold" font-size="12">dsa_attempts</text>
+<text x="1066" y="1651" font-weight="bold" fill="#222">id                 bigint      PK</text>
+<text x="1066" y="1667" fill="#222">candidate_id       uuid        FK</text>
+<text x="1066" y="1683" fill="#222">problem_id         int         FK</text>
+<text x="1066" y="1699" fill="#222">solved             bool  not null</text>
+<text x="1066" y="1715" fill="#222">confidence         int  not null</text>
+<text x="1066" y="1731" fill="#222">note               text</text>
+<text x="1066" y="1747" fill="#222">at                 timestamptz  not null</text>
+</g>
+<g><rect x="1418" y="1036" width="264" height="210" rx="5" fill="#ffffff" stroke="#5b6b8c" stroke-width="1.3"/>
+<rect x="1418" y="1036" width="264" height="26" rx="5" fill="#e8edf7" stroke="#5b6b8c" stroke-width="1.3"/>
+<text x="1426" y="1053" font-weight="bold" font-size="12">jds</text>
+<text x="1426" y="1075" font-weight="bold" fill="#222">id                 text        PK</text>
+<text x="1426" y="1091" fill="#222">created_at         float8  not null</text>
+<text x="1426" y="1107" fill="#222">source_name        text</text>
+<text x="1426" y="1123" fill="#222">text_sha           text  not null</text>
+<text x="1426" y="1139" fill="#222">jd_text            text  not null</text>
+<text x="1426" y="1155" fill="#222">role               text  not null</text>
+<text x="1426" y="1171" fill="#222">seniority          text</text>
+<text x="1426" y="1187" fill="#222">rubric             text  not null</text>
+<text x="1426" y="1203" fill="#222">competencies       text  not null</text>
+<text x="1426" y="1219" fill="#222">keyterms           text  not null</text>
+<text x="1426" y="1235" fill="#222">candidate_id       uuid        FK</text>
+</g>
+<g><rect x="1418" y="1272" width="250" height="210" rx="5" fill="#ffffff" stroke="#5b6b8c" stroke-width="1.3"/>
+<rect x="1418" y="1272" width="250" height="26" rx="5" fill="#e8edf7" stroke="#5b6b8c" stroke-width="1.3"/>
+<text x="1426" y="1289" font-weight="bold" font-size="12">jd_questions</text>
+<text x="1426" y="1311" font-weight="bold" fill="#222">id                 bigint      PK</text>
+<text x="1426" y="1327" fill="#222">jd_id              text        FK</text>
+<text x="1426" y="1343" fill="#222">rank               int  not null</text>
+<text x="1426" y="1359" fill="#222">competency         text  not null</text>
+<text x="1426" y="1375" fill="#222">question           text  not null</text>
+<text x="1426" y="1391" fill="#222">likelihood         int  not null</text>
+<text x="1426" y="1407" fill="#222">why_expected       text  not null</text>
+<text x="1426" y="1423" fill="#222">strong_answer      text  not null</text>
+<text x="1426" y="1439" fill="#222">seen_in            int  not null</text>
+<text x="1426" y="1455" fill="#222">origin             text  not null</text>
+<text x="1426" y="1471" fill="#222">embedding          vector</text>
+</g>
+<g><rect x="1742" y="1036" width="300" height="82" rx="5" fill="#ffffff" stroke="#8a7a3a" stroke-width="1.3"/>
+<rect x="1742" y="1036" width="300" height="26" rx="5" fill="#f6efd6" stroke="#8a7a3a" stroke-width="1.3"/>
+<text x="1750" y="1053" font-weight="bold" font-size="12">schema_migrations</text>
+<text x="1750" y="1075" font-weight="bold" fill="#222">version            text        PK</text>
+<text x="1750" y="1091" fill="#222">checksum           text  not null</text>
+<text x="1750" y="1107" fill="#222">applied_at         timestamptz  not null</text>
+</g>
+<text x="40" y="1906" font-size="11" fill="#555" font-family="Helvetica, Arial, sans-serif">Not drawn: the 18 foreign keys candidate_id → candidates(id) (every per-candidate table has one, ON DELETE CASCADE: deleting a candidate deletes everything of theirs).</text>
+<text x="40" y="1924" font-size="11" fill="#555" font-family="Helvetica, Arial, sans-serif">PK primary key · FK foreign key (arrow points to the referenced table) · amber = reference data (seeded, not per candidate) · every table has row level security on and no policies</text>
+</svg>

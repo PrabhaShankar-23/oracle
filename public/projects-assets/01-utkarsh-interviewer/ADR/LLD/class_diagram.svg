@@ -1,0 +1,749 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="3852" height="2738" viewBox="0 0 3852 2738" font-family="Menlo, Consolas, monospace" font-size="11">
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#333"/></marker><marker id="open" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10" fill="none" stroke="#555"/></marker><marker id="hollow" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="10" markerHeight="10" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#fff" stroke="#555"/></marker><marker id="one" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="10" markerHeight="10" orient="auto-start-reverse"><path d="M6,0 L6,10 M9,0 L9,10" stroke="#7d8aa6"/></marker><marker id="diamond" viewBox="0 0 12 10" refX="0" refY="5" markerWidth="12" markerHeight="10" orient="auto-start-reverse"><path d="M0,5 L6,0 L12,5 L6,10 z" fill="#555"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="20" y="28" font-size="16" font-weight="bold" font-family="Helvetica, Arial, sans-serif">Utkarsh low-level design · classes, their attributes and methods, and how they relate (generated from the code)</text>
+<rect x="26" y="56" width="764" height="1340" rx="8" fill="none" stroke="#b0b8c8" stroke-dasharray="6 4"/>
+<text x="36" y="76" font-size="13" font-weight="bold" font-family="Helvetica, Arial, sans-serif" fill="#445">Agent brain (meghdootam/brain) · one interview</text>
+<rect x="832" y="56" width="399" height="696" rx="8" fill="none" stroke="#b0b8c8" stroke-dasharray="6 4"/>
+<text x="842" y="76" font-size="13" font-weight="bold" font-family="Helvetica, Arial, sans-serif" fill="#445">Plans &amp; questions (plans.py, question_bank.py)</text>
+<rect x="1274" y="56" width="477" height="852" rx="8" fill="none" stroke="#b0b8c8" stroke-dasharray="6 4"/>
+<text x="1284" y="76" font-size="13" font-weight="bold" font-family="Helvetica, Arial, sans-serif" fill="#445">Resilience (meghdootam/resilience.py, brain/llms.py)</text>
+<rect x="1793" y="56" width="807" height="1160" rx="8" fill="none" stroke="#b0b8c8" stroke-dasharray="6 4"/>
+<text x="1803" y="76" font-size="13" font-weight="bold" font-family="Helvetica, Arial, sans-serif" fill="#445">Jobs (meghdootam/jobs)</text>
+<rect x="2642" y="56" width="729" height="1232" rx="8" fill="none" stroke="#b0b8c8" stroke-dasharray="6 4"/>
+<text x="2652" y="76" font-size="13" font-weight="bold" font-family="Helvetica, Arial, sans-serif" fill="#445">Resume (meghdootam/resume)</text>
+<rect x="3413" y="56" width="399" height="1094" rx="8" fill="none" stroke="#b0b8c8" stroke-dasharray="6 4"/>
+<text x="3423" y="76" font-size="13" font-weight="bold" font-family="Helvetica, Arial, sans-serif" fill="#445">Game Day (meghdootam/gameday)</text>
+<rect x="26" y="1418" width="442" height="1240" rx="8" fill="none" stroke="#b0b8c8" stroke-dasharray="6 4"/>
+<text x="36" y="1438" font-size="13" font-weight="bold" font-family="Helvetica, Arial, sans-serif" fill="#445">API (aditya): controller → service → repository, per feature</text>
+<path d="M158,288 C158,300 158,300 158,312" fill="none" stroke="#555555" stroke-width="1.2" marker-start="url(#diamond)"/>
+<text x="158" y="296" font-size="10" fill="#556" text-anchor="middle" paint-order="stroke" stroke="#fff" stroke-width="3">questions 1..*</text>
+<path d="M162,496 C162,392 158,392 158,288" fill="none" stroke="#555555" stroke-width="1.2" marker-end="url(#open)"/>
+<text x="160" y="388" font-size="10" fill="#556" text-anchor="middle" paint-order="stroke" stroke="#fff" stroke-width="3">plan</text>
+<path d="M162,694 C162,834 176,834 176,974" fill="none" stroke="#555555" stroke-width="1.2" marker-start="url(#diamond)"/>
+<text x="169" y="830" font-size="10" fill="#556" text-anchor="middle" paint-order="stroke" stroke="#fff" stroke-width="3">insights[turn]</text>
+<path d="M176,830 C176,842 176,842 176,854" fill="none" stroke="#555555" stroke-width="1.2" marker-start="url(#diamond)"/>
+<text x="176" y="838" font-size="10" fill="#556" text-anchor="middle" paint-order="stroke" stroke="#fff" stroke-width="3">moves[turn]</text>
+<path d="M201,1174 C201,1002 176,1002 176,830" fill="none" stroke="#888888" stroke-width="1.2" stroke-dasharray="5 4" marker-end="url(#open)"/>
+<text x="188" y="998" font-size="10" fill="#556" text-anchor="middle" paint-order="stroke" stroke="#fff" stroke-width="3">reads/writes</text>
+<path d="M201,1174 C201,934 162,934 162,694" fill="none" stroke="#888888" stroke-width="1.2" stroke-dasharray="5 4" marker-end="url(#open)"/>
+<text x="181" y="930" font-size="10" fill="#556" text-anchor="middle" paint-order="stroke" stroke="#fff" stroke-width="3">reads spoken, decisions</text>
+<path d="M513,202 C513,214 513,214 513,226" fill="none" stroke="#555555" stroke-width="1.2" marker-start="url(#diamond)"/>
+<text x="513" y="210" font-size="10" fill="#556" text-anchor="middle" paint-order="stroke" stroke="#fff" stroke-width="3">rows *</text>
+<path d="M391,130 C334,130 334,130 276,130" fill="none" stroke="#555555" stroke-width="1.2" marker-end="url(#open)"/>
+<text x="334" y="126" font-size="10" fill="#556" text-anchor="middle" paint-order="stroke" stroke="#fff" stroke-width="3">plan</text>
+<path d="M391,130 C391,672 361,672 361,1214" fill="none" stroke="#888888" stroke-width="1.2" stroke-dasharray="5 4" marker-end="url(#open)"/>
+<text x="376" y="668" font-size="10" fill="#556" text-anchor="middle" paint-order="stroke" stroke="#fff" stroke-width="3">delivered()</text>
+<path d="M391,456 C337,456 337,536 283,536" fill="none" stroke="#555555" stroke-width="1.2" marker-end="url(#open)"/>
+<text x="337" y="492" font-size="10" fill="#556" text-anchor="middle" paint-order="stroke" stroke="#fff" stroke-width="3">writes insights</text>
+<path d="M691,456 C989,456 989,298 1288,298" fill="none" stroke="#555555" stroke-width="1.2" marker-end="url(#open)"/>
+<text x="989" y="373" font-size="10" fill="#556" text-anchor="middle" paint-order="stroke" stroke="#fff" stroke-width="3">T1 budget</text>
+<path d="M391,584 C391,357 276,357 276,130" fill="none" stroke="#888888" stroke-width="1.2" stroke-dasharray="5 4" marker-end="url(#open)"/>
+<text x="334" y="353" font-size="10" fill="#556" text-anchor="middle" paint-order="stroke" stroke="#fff" stroke-width="3">writes</text>
+<path d="M573,640 C573,421 513,421 513,202" fill="none" stroke="#888888" stroke-width="1.2" stroke-dasharray="5 4" marker-end="url(#open)"/>
+<text x="543" y="417" font-size="10" fill="#556" text-anchor="middle" paint-order="stroke" stroke="#fff" stroke-width="3">answers by question</text>
+<path d="M1512,512 C1512,373 1427,373 1427,234" fill="none" stroke="#888888" stroke-width="1.2" stroke-dasharray="5 4" marker-end="url(#open)"/>
+<text x="1469" y="369" font-size="10" fill="#556" text-anchor="middle" paint-order="stroke" stroke="#fff" stroke-width="3">before/success/failure</text>
+<path d="M1512,512 C1484,512 1484,488 1455,488" fill="none" stroke="#888888" stroke-width="1.2" stroke-dasharray="5 4" marker-end="url(#open)"/>
+<text x="1484" y="496" font-size="10" fill="#556" text-anchor="middle" paint-order="stroke" stroke="#fff" stroke-width="3">charge</text>
+<path d="M1406,742 C1406,730 1391,730 1391,718" fill="none" stroke="#555555" stroke-width="1.2" marker-end="url(#hollow)"/>
+<path d="M1406,830 C1406,774 1391,774 1391,718" fill="none" stroke="#555555" stroke-width="1.2" marker-end="url(#hollow)"/>
+<path d="M1989,394 C1989,406 1989,406 1989,418" fill="none" stroke="#555555" stroke-width="1.2" marker-start="url(#diamond)"/>
+<text x="1989" y="402" font-size="10" fill="#556" text-anchor="middle" paint-order="stroke" stroke="#fff" stroke-width="3">requirements *</text>
+<path d="M1989,394 C1989,482 1989,482 1989,570" fill="none" stroke="#555555" stroke-width="1.2" marker-start="url(#diamond)"/>
+<text x="1989" y="478" font-size="10" fill="#556" text-anchor="middle" paint-order="stroke" stroke="#fff" stroke-width="3">responsibilities *</text>
+<path d="M1932,890 C1932,642 1989,642 1989,394" fill="none" stroke="#555555" stroke-width="1.2" marker-end="url(#open)"/>
+<text x="1960" y="638" font-size="10" fill="#556" text-anchor="middle" paint-order="stroke" stroke="#fff" stroke-width="3">parsed</text>
+<path d="M1932,890 C1958,890 1958,866 1985,866" fill="none" stroke="#555555" stroke-width="1.2" marker-end="url(#open)"/>
+<text x="1958" y="874" font-size="10" fill="#556" text-anchor="middle" paint-order="stroke" stroke="#fff" stroke-width="3">judge</text>
+<path d="M2200,402 C2200,666 2057,666 2057,930" fill="none" stroke="#888888" stroke-width="1.2" stroke-dasharray="5 4" marker-end="url(#open)"/>
+<path d="M2200,402 C2200,750 2071,750 2071,1098" fill="none" stroke="#888888" stroke-width="1.2" stroke-dasharray="5 4" marker-end="url(#open)"/>
+<text x="2136" y="746" font-size="10" fill="#556" text-anchor="middle" paint-order="stroke" stroke="#fff" stroke-width="3">weigh</text>
+<path d="M2326,362 C2326,290 2365,290 2365,218" fill="none" stroke="#888888" stroke-width="1.2" stroke-dasharray="5 4" marker-end="url(#open)"/>
+<text x="2345" y="286" font-size="10" fill="#556" text-anchor="middle" paint-order="stroke" stroke="#fff" stroke-width="3">write × section</text>
+<path d="M2326,362 C2326,350 2329,350 2329,338" fill="none" stroke="#888888" stroke-width="1.2" stroke-dasharray="5 4" marker-end="url(#open)"/>
+<text x="2327" y="346" font-size="10" fill="#556" text-anchor="middle" paint-order="stroke" stroke="#fff" stroke-width="3">runtime context</text>
+<path d="M2200,602 C2200,366 2170,366 2170,130" fill="none" stroke="#888888" stroke-width="1.2" stroke-dasharray="5 4" marker-end="url(#open)"/>
+<text x="2186" y="362" font-size="10" fill="#556" text-anchor="middle" paint-order="stroke" stroke="#fff" stroke-width="3">checks</text>
+<path d="M2792,362 C2792,374 2792,374 2792,386" fill="none" stroke="#555555" stroke-width="1.2" marker-start="url(#diamond)"/>
+<text x="2792" y="370" font-size="10" fill="#556" text-anchor="middle" paint-order="stroke" stroke="#fff" stroke-width="3">experience *</text>
+<path d="M2792,362 C2792,466 2792,466 2792,570" fill="none" stroke="#555555" stroke-width="1.2" marker-start="url(#diamond)"/>
+<text x="2792" y="462" font-size="10" fill="#556" text-anchor="middle" paint-order="stroke" stroke="#fff" stroke-width="3">projects *</text>
+<path d="M2792,362 C2792,534 2792,534 2792,706" fill="none" stroke="#555555" stroke-width="1.2" marker-start="url(#diamond)"/>
+<text x="2792" y="530" font-size="10" fill="#556" text-anchor="middle" paint-order="stroke" stroke="#fff" stroke-width="3">education *</text>
+<path d="M2792,362 C2792,602 2792,602 2792,842" fill="none" stroke="#555555" stroke-width="1.2" marker-start="url(#diamond)"/>
+<text x="2792" y="598" font-size="10" fill="#556" text-anchor="middle" paint-order="stroke" stroke="#fff" stroke-width="3">skills *</text>
+<path d="M2760,946 C2760,654 2792,654 2792,362" fill="none" stroke="#555555" stroke-width="1.2" marker-end="url(#open)"/>
+<text x="2776" y="650" font-size="10" fill="#556" text-anchor="middle" paint-order="stroke" stroke="#fff" stroke-width="3">resume</text>
+<path d="M2760,1090 C2790,1090 2790,1114 2820,1114" fill="none" stroke="#555555" stroke-width="1.2" marker-end="url(#open)"/>
+<text x="2790" y="1098" font-size="10" fill="#556" text-anchor="middle" paint-order="stroke" stroke="#fff" stroke-width="3">judge</text>
+<path d="M3014,314 C3014,222 2927,222 2927,130" fill="none" stroke="#888888" stroke-width="1.2" stroke-dasharray="5 4" marker-end="url(#open)"/>
+<text x="2971" y="218" font-size="10" fill="#556" text-anchor="middle" paint-order="stroke" stroke="#fff" stroke-width="3">evaluate</text>
+<path d="M3150,394 C3150,322 3185,322 3185,250" fill="none" stroke="#888888" stroke-width="1.2" stroke-dasharray="5 4" marker-end="url(#open)"/>
+<text x="3168" y="318" font-size="10" fill="#556" text-anchor="middle" paint-order="stroke" stroke="#fff" stroke-width="3">write</text>
+<path d="M3555,250 C3555,262 3555,262 3555,274" fill="none" stroke="#555555" stroke-width="1.2" marker-start="url(#diamond)"/>
+<text x="3555" y="258" font-size="10" fill="#556" text-anchor="middle" paint-order="stroke" stroke="#fff" stroke-width="3">questions *</text>
+<path d="M3562,992 C3562,621 3555,621 3555,250" fill="none" stroke="#888888" stroke-width="1.2" stroke-dasharray="5 4" marker-end="url(#open)"/>
+<text x="3559" y="617" font-size="10" fill="#556" text-anchor="middle" paint-order="stroke" stroke="#fff" stroke-width="3">read_folder</text>
+<path d="M3612,824 C3600,824 3600,800 3587,800" fill="none" stroke="#888888" stroke-width="1.2" stroke-dasharray="5 4" marker-end="url(#open)"/>
+<text x="3600" y="808" font-size="10" fill="#556" text-anchor="middle" paint-order="stroke" stroke="#fff" stroke-width="3">apply / pick</text>
+<path d="M333,1492 C333,1254 391,1254 391,1016" fill="none" stroke="#888888" stroke-width="1.2" stroke-dasharray="5 4" marker-end="url(#open)"/>
+<text x="362" y="1250" font-size="10" fill="#556" text-anchor="middle" paint-order="stroke" stroke="#fff" stroke-width="3">token dispatch</text>
+<path d="M333,1492 C333,963 846,963 846,434" fill="none" stroke="#888888" stroke-width="1.2" stroke-dasharray="5 4" marker-end="url(#open)"/>
+<text x="590" y="959" font-size="10" fill="#556" text-anchor="middle" paint-order="stroke" stroke="#fff" stroke-width="3">owns(plan_id)</text>
+<path d="M1025,394 C1025,330 947,330 947,266" fill="none" stroke="#888888" stroke-width="1.2" stroke-dasharray="5 4" marker-end="url(#open)"/>
+<text x="986" y="326" font-size="10" fill="#556" text-anchor="middle" paint-order="stroke" stroke="#fff" stroke-width="3">save / load</text>
+<path d="M1025,394 C1025,382 1007,382 1007,370" fill="none" stroke="#555555" stroke-width="1.2" marker-start="url(#diamond)"/>
+<text x="1016" y="378" font-size="10" fill="#556" text-anchor="middle" paint-order="stroke" stroke="#fff" stroke-width="3">HOOKS[kind]</text>
+<path d="M846,130 C561,130 561,130 276,130" fill="none" stroke="#555555" stroke-width="1.2" marker-end="url(#open)"/>
+<text x="561" y="126" font-size="10" fill="#556" text-anchor="middle" paint-order="stroke" stroke="#fff" stroke-width="3">plan</text>
+<path d="M613,1016 C613,573 846,573 846,130" fill="none" stroke="#555555" stroke-width="1.2" marker-end="url(#open)"/>
+<text x="730" y="569" font-size="10" fill="#556" text-anchor="middle" paint-order="stroke" stroke="#fff" stroke-width="3">plan_id · continue_from</text>
+<path d="M454,1676 C454,1055 846,1055 846,434" fill="none" stroke="#888888" stroke-width="1.2" stroke-dasharray="5 4" marker-end="url(#open)"/>
+<text x="650" y="1051" font-size="10" fill="#556" text-anchor="middle" paint-order="stroke" stroke="#fff" stroke-width="3">save</text>
+<path d="M425,1956 C425,1195 846,1195 846,434" fill="none" stroke="#888888" stroke-width="1.2" stroke-dasharray="5 4" marker-end="url(#open)"/>
+<text x="636" y="1191" font-size="10" fill="#556" text-anchor="middle" paint-order="stroke" stroke="#fff" stroke-width="3">save</text>
+<path d="M340,2452 C340,1443 846,1443 846,434" fill="none" stroke="#888888" stroke-width="1.2" stroke-dasharray="5 4" marker-end="url(#open)"/>
+<text x="593" y="1439" font-size="10" fill="#556" text-anchor="middle" paint-order="stroke" stroke="#fff" stroke-width="3">save</text>
+<path d="M454,1676 C454,1163 846,1163 846,650" fill="none" stroke="#888888" stroke-width="1.2" stroke-dasharray="5 4" marker-end="url(#open)"/>
+<text x="650" y="1159" font-size="10" fill="#556" text-anchor="middle" paint-order="stroke" stroke="#fff" stroke-width="3">bank rows</text>
+<path d="M283,536 C283,333 391,333 391,130" fill="none" stroke="#888888" stroke-width="1.2" stroke-dasharray="5 4" marker-end="url(#open)"/>
+<text x="337" y="329" font-size="10" fill="#556" text-anchor="middle" paint-order="stroke" stroke="#fff" stroke-width="3">done: earlier parts</text>
+<path d="M454,1676 C1327,1676 1327,402 2200,402" fill="none" stroke="#888888" stroke-width="1.2" stroke-dasharray="5 4" marker-end="url(#open)"/>
+<text x="1327" y="1035" font-size="10" fill="#556" text-anchor="middle" paint-order="stroke" stroke="#fff" stroke-width="3">pipeline.run</text>
+<path d="M425,1956 C1926,1956 1926,864 3427,864" fill="none" stroke="#888888" stroke-width="1.2" stroke-dasharray="5 4" marker-end="url(#open)"/>
+<text x="1926" y="1406" font-size="10" fill="#556" text-anchor="middle" paint-order="stroke" stroke="#fff" stroke-width="3">record / pick</text>
+<path d="M354,2236 C1505,2236 1505,986 2656,986" fill="none" stroke="#888888" stroke-width="1.2" stroke-dasharray="5 4" marker-end="url(#open)"/>
+<text x="1505" y="1607" font-size="10" fill="#556" text-anchor="middle" paint-order="stroke" stroke="#fff" stroke-width="3">parse_and_grade</text>
+<path d="M340,2452 C1677,2452 1677,434 3014,434" fill="none" stroke="#888888" stroke-width="1.2" stroke-dasharray="5 4" marker-end="url(#open)"/>
+<text x="1677" y="1439" font-size="10" fill="#556" text-anchor="middle" paint-order="stroke" stroke="#fff" stroke-width="3">write</text>
+<path d="M190,2412 C190,1350 158,1350 158,288" fill="none" stroke="#888888" stroke-width="1.2" stroke-dasharray="5 4" marker-end="url(#open)"/>
+<text x="174" y="1346" font-size="10" fill="#556" text-anchor="middle" paint-order="stroke" stroke="#fff" stroke-width="3">builds</text>
+<path d="M247,1636 C247,962 158,962 158,288" fill="none" stroke="#888888" stroke-width="1.2" stroke-dasharray="5 4" marker-end="url(#open)"/>
+<text x="202" y="958" font-size="10" fill="#556" text-anchor="middle" paint-order="stroke" stroke="#fff" stroke-width="3">builds</text>
+<g><rect x="40" y="90" width="236" height="198" rx="5" fill="#ffffff" stroke="#4f6f00" stroke-width="1.3"/>
+<rect x="40" y="90" width="236" height="40" rx="5" fill="#eaf3d2" stroke="#4f6f00" stroke-width="1.3"/>
+<text x="48" y="107" font-weight="bold" font-size="12">InterviewPlan</text>
+<text x="48" y="122" font-size="10" fill="#666" font-style="italic">«class» · meghdootam.brain.plan</text>
+<text x="48" y="143" fill="#222">role: str</text>
+<text x="48" y="159" fill="#222">questions: tuple</text>
+<text x="48" y="175" fill="#222">rubric: dict</text>
+<text x="48" y="191" fill="#222">keyterms: tuple</text>
+<text x="48" y="207" fill="#222">source: str</text>
+<text x="48" y="223" fill="#222">mode: str</text>
+<text x="48" y="239" fill="#222">subject: str</text>
+<line x1="40" y1="246" x2="276" y2="246" stroke="#4f6f00" stroke-width="0.6"/>
+<text x="48" y="261" fill="#222">to_json()</text>
+<text x="48" y="277" fill="#222">version (property)</text>
+</g>
+<g><rect x="40" y="312" width="236" height="160" rx="5" fill="#ffffff" stroke="#4f6f00" stroke-width="1.3"/>
+<rect x="40" y="312" width="236" height="40" rx="5" fill="#eaf3d2" stroke="#4f6f00" stroke-width="1.3"/>
+<text x="48" y="329" font-weight="bold" font-size="12">PlannedQuestion</text>
+<text x="48" y="344" font-size="10" fill="#666" font-style="italic">«class» · meghdootam.brain.plan</text>
+<text x="48" y="365" fill="#222">competency: str</text>
+<text x="48" y="381" fill="#222">question: str</text>
+<text x="48" y="397" fill="#222">max_probes: int</text>
+<text x="48" y="413" fill="#222">why_expected: str</text>
+<text x="48" y="429" fill="#222">strong_answer: tuple</text>
+<text x="48" y="445" fill="#222">topic_id: int | None</text>
+<text x="48" y="461" fill="#222">question_id: int | None</text>
+</g>
+<g><rect x="40" y="496" width="243" height="198" rx="5" fill="#ffffff" stroke="#4f6f00" stroke-width="1.3"/>
+<rect x="40" y="496" width="243" height="40" rx="5" fill="#eaf3d2" stroke="#4f6f00" stroke-width="1.3"/>
+<text x="48" y="513" font-weight="bold" font-size="12">InterviewContext</text>
+<text x="48" y="528" font-size="10" fill="#666" font-style="italic">«class» · meghdootam.brain.state</text>
+<text x="48" y="549" fill="#222">session_id: str</text>
+<text x="48" y="565" fill="#222">insights: dict</text>
+<text x="48" y="581" fill="#222">plan: InterviewPlan</text>
+<text x="48" y="597" fill="#222">spoken: dict</text>
+<text x="48" y="613" fill="#222">started_at: float | None</text>
+<text x="48" y="629" fill="#222">decisions: dict</text>
+<text x="48" y="645" fill="#222">done: frozenset</text>
+<text x="48" y="661" fill="#222">prior_elapsed_s: float</text>
+<line x1="40" y1="668" x2="283" y2="668" stroke="#4f6f00" stroke-width="0.6"/>
+<text x="48" y="683" fill="#222">resumed (property)</text>
+</g>
+<g><rect x="40" y="718" width="272" height="112" rx="5" fill="#ffffff" stroke="#4f6f00" stroke-width="1.3"/>
+<rect x="40" y="718" width="272" height="40" rx="5" fill="#eaf3d2" stroke="#4f6f00" stroke-width="1.3"/>
+<text x="48" y="735" font-weight="bold" font-size="12">InterviewState</text>
+<text x="48" y="750" font-size="10" fill="#666" font-style="italic">«TypedDict» · meghdootam.brain.state</text>
+<text x="48" y="771" fill="#222">messages: list</text>
+<text x="48" y="787" fill="#222">turn: int</text>
+<text x="48" y="803" fill="#222">intent: Literal</text>
+<text x="48" y="819" fill="#222">moves: dict</text>
+</g>
+<g><rect x="40" y="854" width="272" height="96" rx="5" fill="#ffffff" stroke="#4f6f00" stroke-width="1.3"/>
+<rect x="40" y="854" width="272" height="40" rx="5" fill="#eaf3d2" stroke="#4f6f00" stroke-width="1.3"/>
+<text x="48" y="871" font-weight="bold" font-size="12">Move</text>
+<text x="48" y="886" font-size="10" fill="#666" font-style="italic">«TypedDict» · meghdootam.brain.state</text>
+<text x="48" y="907" fill="#222">kind: Literal</text>
+<text x="48" y="923" fill="#222">q: int</text>
+<text x="48" y="939" fill="#222">reason: str</text>
+</g>
+<g><rect x="40" y="974" width="272" height="176" rx="5" fill="#ffffff" stroke="#4f6f00" stroke-width="1.3"/>
+<rect x="40" y="974" width="272" height="40" rx="5" fill="#eaf3d2" stroke="#4f6f00" stroke-width="1.3"/>
+<text x="48" y="991" font-weight="bold" font-size="12">Insight</text>
+<text x="48" y="1006" font-size="10" fill="#666" font-style="italic">«TypedDict» · meghdootam.brain.state</text>
+<text x="48" y="1027" fill="#222">text: str</text>
+<text x="48" y="1043" fill="#222">q: int</text>
+<text x="48" y="1059" fill="#222">competency: str</text>
+<text x="48" y="1075" fill="#222">score: int</text>
+<text x="48" y="1091" fill="#222">evidence: str</text>
+<text x="48" y="1107" fill="#222">needs_probe: bool</text>
+<text x="48" y="1123" fill="#222">probe_hint: str</text>
+<text x="48" y="1139" fill="#222">flags: list</text>
+</g>
+<g><rect x="40" y="1174" width="321" height="208" rx="5" fill="#f1f8e9" stroke="#4f6f00" stroke-width="1.3"/>
+<rect x="40" y="1174" width="321" height="40" rx="5" fill="#f1f8e9" stroke="#4f6f00" stroke-width="1.3"/>
+<text x="48" y="1191" font-weight="bold" font-size="12">hot_path</text>
+<text x="48" y="1206" font-size="10" fill="#666" font-style="italic">«module» meghdootam.brain.hot_path</text>
+<text x="48" y="1227" fill="#222">answer_since(messages, last_delivered_turn)</text>
+<text x="48" y="1243" fill="#222">build(checkpointer)</text>
+<text x="48" y="1259" fill="#222">chair(state, runtime)</text>
+<text x="48" y="1275" fill="#222">chanakya(state, runtime)</text>
+<text x="48" y="1291" fill="#222">clean_ack(text)</text>
+<text x="48" y="1307" fill="#222">delivered(move, spoken, plan)</text>
+<text x="48" y="1323" fill="#222">intent_guard(state)</text>
+<text x="48" y="1339" fill="#222">redirect(state, runtime)</text>
+<text x="48" y="1355" fill="#222">route(state)</text>
+<text x="48" y="1371" fill="#222">verbatim_tail(kind, pq)</text>
+</g>
+<g><rect x="391" y="90" width="243" height="112" rx="5" fill="#ffffff" stroke="#4f6f00" stroke-width="1.3"/>
+<rect x="391" y="90" width="243" height="40" rx="5" fill="#eaf3d2" stroke="#4f6f00" stroke-width="1.3"/>
+<text x="399" y="107" font-weight="bold" font-size="12">QuestionLog</text>
+<text x="399" y="122" font-size="10" fill="#666" font-style="italic">«class» · meghdootam.brain.asked</text>
+<text x="399" y="143" fill="#222">__init__(plan)</text>
+<text x="399" y="159" fill="#222">on_reply(move, spoken)</text>
+<text x="399" y="175" fill="#222">on_answer(text)</text>
+<text x="399" y="191" fill="#222">by_question()</text>
+</g>
+<g><rect x="391" y="226" width="243" height="166" rx="5" fill="#ffffff" stroke="#4f6f00" stroke-width="1.3"/>
+<rect x="391" y="226" width="243" height="40" rx="5" fill="#eaf3d2" stroke="#4f6f00" stroke-width="1.3"/>
+<text x="399" y="243" font-weight="bold" font-size="12">Asked</text>
+<text x="399" y="258" font-size="10" fill="#666" font-style="italic">«class» · meghdootam.brain.asked</text>
+<text x="399" y="279" fill="#222">seq: int</text>
+<text x="399" y="295" fill="#222">plan_index: int</text>
+<text x="399" y="311" fill="#222">kind: str</text>
+<text x="399" y="327" fill="#222">question: str</text>
+<text x="399" y="343" fill="#222">question_id: int | None</text>
+<text x="399" y="359" fill="#222">answer_parts: list</text>
+<line x1="391" y1="366" x2="634" y2="366" stroke="#4f6f00" stroke-width="0.6"/>
+<text x="399" y="381" fill="#222">answer (property)</text>
+</g>
+<g><rect x="391" y="416" width="300" height="112" rx="5" fill="#ffffff" stroke="#4f6f00" stroke-width="1.3"/>
+<rect x="391" y="416" width="300" height="40" rx="5" fill="#eaf3d2" stroke="#4f6f00" stroke-width="1.3"/>
+<text x="399" y="433" font-weight="bold" font-size="12">BackgroundAnalyst</text>
+<text x="399" y="448" font-size="10" fill="#666" font-style="italic">«class» · meghdootam.main</text>
+<text x="399" y="469" fill="#222">__init__(ictx, graph, config, callbacks)</text>
+<text x="399" y="485" fill="#222">on_final_phrase(text, speaker)</text>
+<text x="399" y="501" fill="#222">on_turn_committed(text)</text>
+<text x="399" y="517" fill="#222">on_reply_heard()</text>
+</g>
+<g><rect x="391" y="552" width="250" height="64" rx="5" fill="#f1f8e9" stroke="#4f6f00" stroke-width="1.3"/>
+<rect x="391" y="552" width="250" height="40" rx="5" fill="#f1f8e9" stroke="#4f6f00" stroke-width="1.3"/>
+<text x="399" y="569" font-weight="bold" font-size="12">planner</text>
+<text x="399" y="584" font-size="10" fill="#666" font-style="italic">«module» meghdootam.brain.planner</text>
+<text x="399" y="605" fill="#222">write(context)</text>
+</g>
+<g><rect x="391" y="640" width="364" height="144" rx="5" fill="#f1f8e9" stroke="#4f6f00" stroke-width="1.3"/>
+<rect x="391" y="640" width="364" height="40" rx="5" fill="#f1f8e9" stroke="#4f6f00" stroke-width="1.3"/>
+<text x="399" y="657" font-weight="bold" font-size="12">scorer</text>
+<text x="399" y="672" font-size="10" fill="#666" font-style="italic">«module» meghdootam.brain.scorer</text>
+<text x="399" y="693" fill="#222">align(moves, candidate_turns)</text>
+<text x="399" y="709" fill="#222">answer_score(criteria, on_topic)</text>
+<text x="399" y="725" fill="#222">band(score_0_100)</text>
+<text x="399" y="741" fill="#222">interview_score(answer_scores)</text>
+<text x="399" y="757" fill="#222">score_answer(question, key_points, answer, level)</text>
+<text x="399" y="773" fill="#222">score_interview(items, level)</text>
+</g>
+<g><rect x="391" y="808" width="385" height="144" rx="5" fill="#f1f8e9" stroke="#4f6f00" stroke-width="1.3"/>
+<rect x="391" y="808" width="385" height="40" rx="5" fill="#f1f8e9" stroke="#4f6f00" stroke-width="1.3"/>
+<text x="399" y="825" font-weight="bold" font-size="12">panel</text>
+<text x="399" y="840" font-size="10" fill="#666" font-style="italic">«module» meghdootam.brain.panel</text>
+<text x="399" y="861" fill="#222">assessor_a(state)</text>
+<text x="399" y="877" fill="#222">assessor_b(state)</text>
+<text x="399" y="893" fill="#222">build()</text>
+<text x="399" y="909" fill="#222">reconciler(state)</text>
+<text x="399" y="925" fill="#222">registrar(state)</text>
+<text x="399" y="941" fill="#222">run_panel(session_id, transcript, rubric, callbacks)</text>
+</g>
+<g><rect x="391" y="976" width="222" height="96" rx="5" fill="#ffffff" stroke="#4f6f00" stroke-width="1.3"/>
+<rect x="391" y="976" width="222" height="40" rx="5" fill="#eaf3d2" stroke="#4f6f00" stroke-width="1.3"/>
+<text x="399" y="993" font-weight="bold" font-size="12">JobMeta</text>
+<text x="399" y="1008" font-size="10" fill="#666" font-style="italic">«class» · meghdootam.dispatch</text>
+<text x="399" y="1029" fill="#222">candidate_id: str | None</text>
+<text x="399" y="1045" fill="#222">plan_id: str | None</text>
+<text x="399" y="1061" fill="#222">continue_from: str | None</text>
+</g>
+<g><rect x="846" y="90" width="201" height="176" rx="5" fill="#ffffff" stroke="#4f6f00" stroke-width="1.3"/>
+<rect x="846" y="90" width="201" height="40" rx="5" fill="#eaf3d2" stroke="#4f6f00" stroke-width="1.3"/>
+<text x="854" y="107" font-weight="bold" font-size="12">StoredPlan</text>
+<text x="854" y="122" font-size="10" fill="#666" font-style="italic">«class» · meghdootam.plans</text>
+<text x="854" y="143" fill="#222">id: str</text>
+<text x="854" y="159" fill="#222">candidate_id: str | None</text>
+<text x="854" y="175" fill="#222">kind: str</text>
+<text x="854" y="191" fill="#222">title: str</text>
+<text x="854" y="207" fill="#222">plan: InterviewPlan</text>
+<text x="854" y="223" fill="#222">job_id: str | None</text>
+<text x="854" y="239" fill="#222">source_ref: str | None</text>
+<text x="854" y="255" fill="#222">question_ids: tuple</text>
+</g>
+<g><rect x="846" y="290" width="321" height="80" rx="5" fill="#ffffff" stroke="#4f6f00" stroke-width="1.3"/>
+<rect x="846" y="290" width="321" height="40" rx="5" fill="#eaf3d2" stroke="#4f6f00" stroke-width="1.3"/>
+<text x="854" y="307" font-weight="bold" font-size="12">Hooks</text>
+<text x="854" y="322" font-size="10" fill="#666" font-style="italic">«class» · meghdootam.plans</text>
+<text x="854" y="343" fill="#222">on_start: collections.abc.Callable[[Store…</text>
+<text x="854" y="359" fill="#222">on_scored: collections.abc.Callable[[Store…</text>
+</g>
+<g><rect x="846" y="394" width="357" height="192" rx="5" fill="#f1f8e9" stroke="#4f6f00" stroke-width="1.3"/>
+<rect x="846" y="394" width="357" height="40" rx="5" fill="#f1f8e9" stroke="#4f6f00" stroke-width="1.3"/>
+<text x="854" y="411" font-weight="bold" font-size="12">plans</text>
+<text x="854" y="426" font-size="10" fill="#666" font-style="italic">«module» meghdootam.plans</text>
+<text x="854" y="447" fill="#222">get(conn, plan_id, owner)</text>
+<text x="854" y="463" fill="#222">hook(kind, on_start, on_scored)</text>
+<text x="854" y="479" fill="#222">load(plan_id)</text>
+<text x="854" y="495" fill="#222">new_id()</text>
+<text x="854" y="511" fill="#222">owns(conn, owner, plan_id)</text>
+<text x="854" y="527" fill="#222">register(owner, kind, title, plan, kw)</text>
+<text x="854" y="543" fill="#222">save(conn, owner, kind, title, plan, job_id, so)</text>
+<text x="854" y="559" fill="#222">scored(sp, candidate_id, session_id, scores)</text>
+<text x="854" y="575" fill="#222">started(sp, session_id)</text>
+</g>
+<g><rect x="846" y="610" width="371" height="128" rx="5" fill="#f1f8e9" stroke="#4f6f00" stroke-width="1.3"/>
+<rect x="846" y="610" width="371" height="40" rx="5" fill="#f1f8e9" stroke="#4f6f00" stroke-width="1.3"/>
+<text x="854" y="627" font-weight="bold" font-size="12">question_bank</text>
+<text x="854" y="642" font-size="10" fill="#666" font-style="italic">«module» meghdootam.question_bank</text>
+<text x="854" y="663" fill="#222">add(conn, source, owner, question, points, emb)</text>
+<text x="854" y="679" fill="#222">add_many(conn, source, owner, rows)</text>
+<text x="854" y="695" fill="#222">practised(conn, owner, question_ids)</text>
+<text x="854" y="711" fill="#222">set_embedding(conn, question_id, embedding)</text>
+<text x="854" y="727" fill="#222">update(conn, question_id, question, points, reset)</text>
+</g>
+<g><rect x="1288" y="90" width="279" height="144" rx="5" fill="#ffffff" stroke="#4f6f00" stroke-width="1.3"/>
+<rect x="1288" y="90" width="279" height="40" rx="5" fill="#eaf3d2" stroke="#4f6f00" stroke-width="1.3"/>
+<text x="1296" y="107" font-weight="bold" font-size="12">CircuitBreaker</text>
+<text x="1296" y="122" font-size="10" fill="#666" font-style="italic">«class» · meghdootam.resilience</text>
+<text x="1296" y="143" fill="#222">__init__(name, threshold, cooldown_s)</text>
+<text x="1296" y="159" fill="#222">before()</text>
+<text x="1296" y="175" fill="#222">success()</text>
+<text x="1296" y="191" fill="#222">failure(e)</text>
+<text x="1296" y="207" fill="#222">guard()</text>
+<text x="1296" y="223" fill="#222">snapshot()</text>
+</g>
+<g><rect x="1288" y="258" width="336" height="230" rx="5" fill="#ffffff" stroke="#4f6f00" stroke-width="1.3"/>
+<rect x="1288" y="258" width="336" height="40" rx="5" fill="#eaf3d2" stroke="#4f6f00" stroke-width="1.3"/>
+<text x="1296" y="275" font-weight="bold" font-size="12">Budget</text>
+<text x="1296" y="290" font-size="10" fill="#666" font-style="italic">«class» · meghdootam.resilience</text>
+<text x="1296" y="311" fill="#222">run: str</text>
+<text x="1296" y="327" fill="#222">calls: int</text>
+<text x="1296" y="343" fill="#222">tokens: int</text>
+<text x="1296" y="359" fill="#222">used_calls: int</text>
+<text x="1296" y="375" fill="#222">used_tokens: int</text>
+<text x="1296" y="391" fill="#222">on_exceeded: collections.abc.Callable[[&#x27;Budg…</text>
+<text x="1296" y="407" fill="#222">exceeded: bool</text>
+<text x="1296" y="423" fill="#222">_lock: allocate_lock</text>
+<line x1="1288" y1="430" x2="1623" y2="430" stroke="#4f6f00" stroke-width="0.6"/>
+<text x="1296" y="445" fill="#222">check()</text>
+<text x="1296" y="461" fill="#222">charge_call()</text>
+<text x="1296" y="477" fill="#222">charge_tokens(n)</text>
+</g>
+<g><rect x="1288" y="512" width="449" height="64" rx="5" fill="#ffffff" stroke="#4f6f00" stroke-width="1.3"/>
+<rect x="1288" y="512" width="449" height="40" rx="5" fill="#eaf3d2" stroke="#4f6f00" stroke-width="1.3"/>
+<text x="1296" y="529" font-weight="bold" font-size="12">GuardedChatOpenAI</text>
+<text x="1296" y="544" font-size="10" fill="#666" font-style="italic">«model» Pydantic · extends ChatOpenAI · meghdootam.brain.llms</text>
+<text x="1296" y="565" fill="#222">breaker_name: str</text>
+</g>
+<g><rect x="1288" y="600" width="208" height="118" rx="5" fill="#ffffff" stroke="#4f6f00" stroke-width="1.3"/>
+<rect x="1288" y="600" width="208" height="40" rx="5" fill="#eaf3d2" stroke="#4f6f00" stroke-width="1.3"/>
+<text x="1296" y="617" font-weight="bold" font-size="12">DomainError</text>
+<text x="1296" y="632" font-size="10" fill="#666" font-style="italic">«class» · meghdootam.errors</text>
+<text x="1296" y="653" fill="#222">kind: Kind</text>
+<text x="1296" y="669" fill="#222">code: str</text>
+<text x="1296" y="685" fill="#222">retryable: bool</text>
+<line x1="1288" y1="692" x2="1495" y2="692" stroke="#4f6f00" stroke-width="0.6"/>
+<text x="1296" y="707" fill="#222">__init__(message, details)</text>
+</g>
+<g><rect x="1288" y="742" width="236" height="64" rx="5" fill="#ffffff" stroke="#4f6f00" stroke-width="1.3"/>
+<rect x="1288" y="742" width="236" height="40" rx="5" fill="#eaf3d2" stroke="#4f6f00" stroke-width="1.3"/>
+<text x="1296" y="759" font-weight="bold" font-size="12">CircuitOpen</text>
+<text x="1296" y="774" font-size="10" fill="#666" font-style="italic">«class» · meghdootam.resilience</text>
+<text x="1296" y="795" fill="#222">__init__(name, retry_after_s)</text>
+</g>
+<g><rect x="1288" y="830" width="236" height="64" rx="5" fill="#ffffff" stroke="#4f6f00" stroke-width="1.3"/>
+<rect x="1288" y="830" width="236" height="40" rx="5" fill="#eaf3d2" stroke="#4f6f00" stroke-width="1.3"/>
+<text x="1296" y="847" font-weight="bold" font-size="12">BudgetExceeded</text>
+<text x="1296" y="862" font-size="10" fill="#666" font-style="italic">«class» · meghdootam.resilience</text>
+<text x="1296" y="883" fill="#222">__init__(run, what, limit)</text>
+</g>
+<g><rect x="1807" y="90" width="364" height="304" rx="5" fill="#ffffff" stroke="#6f73ea" stroke-width="1.3"/>
+<rect x="1807" y="90" width="364" height="40" rx="5" fill="#ecebfd" stroke="#6f73ea" stroke-width="1.3"/>
+<text x="1815" y="107" font-weight="bold" font-size="12">ParsedJD</text>
+<text x="1815" y="122" font-size="10" fill="#666" font-style="italic">«model» Pydantic · meghdootam.jobs.parsing.parser</text>
+<text x="1815" y="143" fill="#222">is_job_description: bool</text>
+<text x="1815" y="159" fill="#222">company: str | None</text>
+<text x="1815" y="175" fill="#222">title: str</text>
+<text x="1815" y="191" fill="#222">role_family: Literal</text>
+<text x="1815" y="207" fill="#222">seniority: Literal</text>
+<text x="1815" y="223" fill="#222">years_min: int | None</text>
+<text x="1815" y="239" fill="#222">years_max: int | None</text>
+<text x="1815" y="255" fill="#222">location: str | None</text>
+<text x="1815" y="271" fill="#222">work_mode: Optional</text>
+<text x="1815" y="287" fill="#222">domain: str | None</text>
+<text x="1815" y="303" fill="#222">apply_url: str | None</text>
+<text x="1815" y="319" fill="#222">summary: str</text>
+<text x="1815" y="335" fill="#222">tech_stack: list</text>
+<text x="1815" y="351" fill="#222">requirements: list</text>
+<text x="1815" y="367" fill="#222">responsibilities: list</text>
+<text x="1815" y="383" fill="#222">stt_keyterms: list</text>
+</g>
+<g><rect x="1807" y="418" width="364" height="128" rx="5" fill="#ffffff" stroke="#6f73ea" stroke-width="1.3"/>
+<rect x="1807" y="418" width="364" height="40" rx="5" fill="#ecebfd" stroke="#6f73ea" stroke-width="1.3"/>
+<text x="1815" y="435" font-weight="bold" font-size="12">Requirement</text>
+<text x="1815" y="450" font-size="10" fill="#666" font-style="italic">«model» Pydantic · meghdootam.jobs.parsing.parser</text>
+<text x="1815" y="471" fill="#222">text: str</text>
+<text x="1815" y="487" fill="#222">evidence: str</text>
+<text x="1815" y="503" fill="#222">importance: Literal</text>
+<text x="1815" y="519" fill="#222">section: Literal</text>
+<text x="1815" y="535" fill="#222">skills: list</text>
+</g>
+<g><rect x="1807" y="570" width="364" height="112" rx="5" fill="#ffffff" stroke="#6f73ea" stroke-width="1.3"/>
+<rect x="1807" y="570" width="364" height="40" rx="5" fill="#ecebfd" stroke="#6f73ea" stroke-width="1.3"/>
+<text x="1815" y="587" font-weight="bold" font-size="12">Responsibility</text>
+<text x="1815" y="602" font-size="10" fill="#666" font-style="italic">«model» Pydantic · meghdootam.jobs.parsing.parser</text>
+<text x="1815" y="623" fill="#222">text: str</text>
+<text x="1815" y="639" fill="#222">evidence: str</text>
+<text x="1815" y="655" fill="#222">section: Literal</text>
+<text x="1815" y="671" fill="#222">skills: list</text>
+</g>
+<g><rect x="1807" y="706" width="357" height="160" rx="5" fill="#ffffff" stroke="#6f73ea" stroke-width="1.3"/>
+<rect x="1807" y="706" width="357" height="40" rx="5" fill="#ecebfd" stroke="#6f73ea" stroke-width="1.3"/>
+<text x="1815" y="723" font-weight="bold" font-size="12">ParseGrade</text>
+<text x="1815" y="738" font-size="10" fill="#666" font-style="italic">«model» Pydantic · meghdootam.jobs.parsing.judge</text>
+<text x="1815" y="759" fill="#222">completeness: int</text>
+<text x="1815" y="775" fill="#222">faithfulness: int</text>
+<text x="1815" y="791" fill="#222">sections: int</text>
+<text x="1815" y="807" fill="#222">classification: int</text>
+<text x="1815" y="823" fill="#222">missed: list</text>
+<text x="1815" y="839" fill="#222">wrong: list</text>
+<text x="1815" y="855" fill="#222">summary: str</text>
+</g>
+<g><rect x="1807" y="890" width="250" height="144" rx="5" fill="#ffffff" stroke="#4f6f00" stroke-width="1.3"/>
+<rect x="1807" y="890" width="250" height="40" rx="5" fill="#eaf3d2" stroke="#4f6f00" stroke-width="1.3"/>
+<text x="1815" y="907" font-weight="bold" font-size="12">ParseResult</text>
+<text x="1815" y="922" font-size="10" fill="#666" font-style="italic">«class» · meghdootam.jobs.parsing</text>
+<text x="1815" y="943" fill="#222">parsed: ParsedJD</text>
+<text x="1815" y="959" fill="#222">checks: dict</text>
+<text x="1815" y="975" fill="#222">judge: ParseGrade | None</text>
+<text x="1815" y="991" fill="#222">quality: int</text>
+<text x="1815" y="1007" fill="#222">grade: str</text>
+<text x="1815" y="1023" fill="#222">version: str</text>
+</g>
+<g><rect x="1807" y="1058" width="264" height="144" rx="5" fill="#ffffff" stroke="#4f6f00" stroke-width="1.3"/>
+<rect x="1807" y="1058" width="264" height="40" rx="5" fill="#eaf3d2" stroke="#4f6f00" stroke-width="1.3"/>
+<text x="1815" y="1075" font-weight="bold" font-size="12">SectionPlan</text>
+<text x="1815" y="1090" font-size="10" fill="#666" font-style="italic">«class» · meghdootam.jobs.weighting</text>
+<text x="1815" y="1111" fill="#222">section: str</text>
+<text x="1815" y="1127" fill="#222">jd_emphasis: float</text>
+<text x="1815" y="1143" fill="#222">market_share: float</text>
+<text x="1815" y="1159" fill="#222">weight: float</text>
+<text x="1815" y="1175" fill="#222">questions: int</text>
+<text x="1815" y="1191" fill="#222">focus: list</text>
+</g>
+<g><rect x="2200" y="90" width="328" height="128" rx="5" fill="#ffffff" stroke="#6f73ea" stroke-width="1.3"/>
+<rect x="2200" y="90" width="328" height="40" rx="5" fill="#ecebfd" stroke="#6f73ea" stroke-width="1.3"/>
+<text x="2208" y="107" font-weight="bold" font-size="12">BankQuestion</text>
+<text x="2208" y="122" font-size="10" fill="#666" font-style="italic">«model» Pydantic · meghdootam.jobs.questions</text>
+<text x="2208" y="143" fill="#222">question: str</text>
+<text x="2208" y="159" fill="#222">kind: Literal</text>
+<text x="2208" y="175" fill="#222">likelihood: int</text>
+<text x="2208" y="191" fill="#222">why_expected: str</text>
+<text x="2208" y="207" fill="#222">strong_answer: list</text>
+</g>
+<g><rect x="2200" y="242" width="257" height="96" rx="5" fill="#ffffff" stroke="#4f6f00" stroke-width="1.3"/>
+<rect x="2200" y="242" width="257" height="40" rx="5" fill="#eaf3d2" stroke="#4f6f00" stroke-width="1.3"/>
+<text x="2208" y="259" font-weight="bold" font-size="12">JobContext</text>
+<text x="2208" y="274" font-size="10" fill="#666" font-style="italic">«class» · meghdootam.jobs.workflow</text>
+<text x="2208" y="295" fill="#222">owner: UUID</text>
+<text x="2208" y="311" fill="#222">posting_id: str</text>
+<text x="2208" y="327" fill="#222">on_stage: Callable</text>
+</g>
+<g><rect x="2200" y="362" width="250" height="176" rx="5" fill="#f1f8e9" stroke="#4f6f00" stroke-width="1.3"/>
+<rect x="2200" y="362" width="250" height="40" rx="5" fill="#f1f8e9" stroke="#4f6f00" stroke-width="1.3"/>
+<text x="2208" y="379" font-weight="bold" font-size="12">workflow</text>
+<text x="2208" y="394" font-size="10" fill="#666" font-style="italic">«module» meghdootam.jobs.workflow</text>
+<text x="2208" y="415" fill="#222">after_parse(state)</text>
+<text x="2208" y="431" fill="#222">bank(state, runtime)</text>
+<text x="2208" y="447" fill="#222">build()</text>
+<text x="2208" y="463" fill="#222">fan_out(state)</text>
+<text x="2208" y="479" fill="#222">parse_node(state, runtime)</text>
+<text x="2208" y="495" fill="#222">prepare(jd_text, ctx)</text>
+<text x="2208" y="511" fill="#222">weigh(state, runtime)</text>
+<text x="2208" y="527" fill="#222">write(task)</text>
+</g>
+<g><rect x="2200" y="562" width="385" height="96" rx="5" fill="#f1f8e9" stroke="#4f6f00" stroke-width="1.3"/>
+<rect x="2200" y="562" width="385" height="40" rx="5" fill="#f1f8e9" stroke="#4f6f00" stroke-width="1.3"/>
+<text x="2208" y="579" font-weight="bold" font-size="12">evaluator</text>
+<text x="2208" y="594" font-size="10" fill="#666" font-style="italic">«module» meghdootam.jobs.parsing.evaluator</text>
+<text x="2208" y="615" fill="#222">evaluate(jd_text, p)</text>
+<text x="2208" y="631" fill="#222">quote_in(quote, source_norm, source_grams, source_c)</text>
+<text x="2208" y="647" fill="#222">terms_in(text)</text>
+</g>
+<g><rect x="2656" y="90" width="272" height="272" rx="5" fill="#ffffff" stroke="#6f73ea" stroke-width="1.3"/>
+<rect x="2656" y="90" width="272" height="40" rx="5" fill="#ecebfd" stroke="#6f73ea" stroke-width="1.3"/>
+<text x="2664" y="107" font-weight="bold" font-size="12">Resume</text>
+<text x="2664" y="122" font-size="10" fill="#666" font-style="italic">«model» Pydantic · meghdootam.resume</text>
+<text x="2664" y="143" fill="#222">is_resume: bool</text>
+<text x="2664" y="159" fill="#222">name: str | None</text>
+<text x="2664" y="175" fill="#222">headline: str | None</text>
+<text x="2664" y="191" fill="#222">location: str | None</text>
+<text x="2664" y="207" fill="#222">total_years: float | None</text>
+<text x="2664" y="223" fill="#222">current_title: str | None</text>
+<text x="2664" y="239" fill="#222">summary: str | None</text>
+<text x="2664" y="255" fill="#222">skills: list</text>
+<text x="2664" y="271" fill="#222">experience: list</text>
+<text x="2664" y="287" fill="#222">projects: list</text>
+<text x="2664" y="303" fill="#222">education: list</text>
+<text x="2664" y="319" fill="#222">certifications: list</text>
+<text x="2664" y="335" fill="#222">achievements: list</text>
+<text x="2664" y="351" fill="#222">links: list</text>
+</g>
+<g><rect x="2656" y="386" width="272" height="160" rx="5" fill="#ffffff" stroke="#6f73ea" stroke-width="1.3"/>
+<rect x="2656" y="386" width="272" height="40" rx="5" fill="#ecebfd" stroke="#6f73ea" stroke-width="1.3"/>
+<text x="2664" y="403" font-weight="bold" font-size="12">Experience</text>
+<text x="2664" y="418" font-size="10" fill="#666" font-style="italic">«model» Pydantic · meghdootam.resume</text>
+<text x="2664" y="439" fill="#222">company: str</text>
+<text x="2664" y="455" fill="#222">title: str</text>
+<text x="2664" y="471" fill="#222">start: str | None</text>
+<text x="2664" y="487" fill="#222">end: str | None</text>
+<text x="2664" y="503" fill="#222">location: str | None</text>
+<text x="2664" y="519" fill="#222">highlights: list</text>
+<text x="2664" y="535" fill="#222">skills: list</text>
+</g>
+<g><rect x="2656" y="570" width="272" height="112" rx="5" fill="#ffffff" stroke="#6f73ea" stroke-width="1.3"/>
+<rect x="2656" y="570" width="272" height="40" rx="5" fill="#ecebfd" stroke="#6f73ea" stroke-width="1.3"/>
+<text x="2664" y="587" font-weight="bold" font-size="12">Project</text>
+<text x="2664" y="602" font-size="10" fill="#666" font-style="italic">«model» Pydantic · meghdootam.resume</text>
+<text x="2664" y="623" fill="#222">name: str</text>
+<text x="2664" y="639" fill="#222">description: str | None</text>
+<text x="2664" y="655" fill="#222">stack: list</text>
+<text x="2664" y="671" fill="#222">highlights: list</text>
+</g>
+<g><rect x="2656" y="706" width="272" height="112" rx="5" fill="#ffffff" stroke="#6f73ea" stroke-width="1.3"/>
+<rect x="2656" y="706" width="272" height="40" rx="5" fill="#ecebfd" stroke="#6f73ea" stroke-width="1.3"/>
+<text x="2664" y="723" font-weight="bold" font-size="12">Education</text>
+<text x="2664" y="738" font-size="10" fill="#666" font-style="italic">«model» Pydantic · meghdootam.resume</text>
+<text x="2664" y="759" fill="#222">institution: str</text>
+<text x="2664" y="775" fill="#222">degree: str | None</text>
+<text x="2664" y="791" fill="#222">field: str | None</text>
+<text x="2664" y="807" fill="#222">year: str | None</text>
+</g>
+<g><rect x="2656" y="842" width="272" height="80" rx="5" fill="#ffffff" stroke="#6f73ea" stroke-width="1.3"/>
+<rect x="2656" y="842" width="272" height="40" rx="5" fill="#ecebfd" stroke="#6f73ea" stroke-width="1.3"/>
+<text x="2664" y="859" font-weight="bold" font-size="12">SkillGroup</text>
+<text x="2664" y="874" font-size="10" fill="#666" font-style="italic">«model» Pydantic · meghdootam.resume</text>
+<text x="2664" y="895" fill="#222">category: Literal</text>
+<text x="2664" y="911" fill="#222">items: list</text>
+</g>
+<g><rect x="2656" y="946" width="208" height="144" rx="5" fill="#ffffff" stroke="#4f6f00" stroke-width="1.3"/>
+<rect x="2656" y="946" width="208" height="40" rx="5" fill="#eaf3d2" stroke="#4f6f00" stroke-width="1.3"/>
+<text x="2664" y="963" font-weight="bold" font-size="12">ResumeParse</text>
+<text x="2664" y="978" font-size="10" fill="#666" font-style="italic">«class» · meghdootam.resume</text>
+<text x="2664" y="999" fill="#222">resume: Resume</text>
+<text x="2664" y="1015" fill="#222">checks: dict</text>
+<text x="2664" y="1031" fill="#222">judge: object | None</text>
+<text x="2664" y="1047" fill="#222">quality: int</text>
+<text x="2664" y="1063" fill="#222">grade: str</text>
+<text x="2664" y="1079" fill="#222">version: str</text>
+</g>
+<g><rect x="2656" y="1114" width="328" height="160" rx="5" fill="#ffffff" stroke="#6f73ea" stroke-width="1.3"/>
+<rect x="2656" y="1114" width="328" height="40" rx="5" fill="#ecebfd" stroke="#6f73ea" stroke-width="1.3"/>
+<text x="2664" y="1131" font-weight="bold" font-size="12">ResumeGrade</text>
+<text x="2664" y="1146" font-size="10" fill="#666" font-style="italic">«model» Pydantic · meghdootam.resume.grading</text>
+<text x="2664" y="1167" fill="#222">completeness: int</text>
+<text x="2664" y="1183" fill="#222">faithfulness: int</text>
+<text x="2664" y="1199" fill="#222">structure: int</text>
+<text x="2664" y="1215" fill="#222">dates: int</text>
+<text x="2664" y="1231" fill="#222">missed: list</text>
+<text x="2664" y="1247" fill="#222">wrong: list</text>
+<text x="2664" y="1263" fill="#222">summary: str</text>
+</g>
+<g><rect x="3014" y="90" width="343" height="160" rx="5" fill="#ffffff" stroke="#6f73ea" stroke-width="1.3"/>
+<rect x="3014" y="90" width="343" height="40" rx="5" fill="#ecebfd" stroke="#6f73ea" stroke-width="1.3"/>
+<text x="3022" y="107" font-weight="bold" font-size="12">ResumeQuestion</text>
+<text x="3022" y="122" font-size="10" fill="#666" font-style="italic">«model» Pydantic · meghdootam.resume.questions</text>
+<text x="3022" y="143" fill="#222">anchor_type: Literal</text>
+<text x="3022" y="159" fill="#222">anchor: str</text>
+<text x="3022" y="175" fill="#222">kind: Literal</text>
+<text x="3022" y="191" fill="#222">question: str</text>
+<text x="3022" y="207" fill="#222">why: str</text>
+<text x="3022" y="223" fill="#222">strong_answer: list</text>
+<text x="3022" y="239" fill="#222">likelihood: int</text>
+</g>
+<g><rect x="3014" y="274" width="257" height="96" rx="5" fill="#f1f8e9" stroke="#4f6f00" stroke-width="1.3"/>
+<rect x="3014" y="274" width="257" height="40" rx="5" fill="#f1f8e9" stroke="#4f6f00" stroke-width="1.3"/>
+<text x="3022" y="291" font-weight="bold" font-size="12">grading</text>
+<text x="3022" y="306" font-size="10" fill="#666" font-style="italic">«module» meghdootam.resume.grading</text>
+<text x="3022" y="327" fill="#222">evaluate(text, r)</text>
+<text x="3022" y="343" fill="#222">grade(text, r)</text>
+<text x="3022" y="359" fill="#222">score(checks, judge)</text>
+</g>
+<g><rect x="3014" y="394" width="272" height="112" rx="5" fill="#f1f8e9" stroke="#4f6f00" stroke-width="1.3"/>
+<rect x="3014" y="394" width="272" height="40" rx="5" fill="#f1f8e9" stroke="#4f6f00" stroke-width="1.3"/>
+<text x="3022" y="411" font-weight="bold" font-size="12">questions</text>
+<text x="3022" y="426" font-size="10" fill="#666" font-style="italic">«module» meghdootam.resume.questions</text>
+<text x="3022" y="447" fill="#222">grounded(q, r)</text>
+<text x="3022" y="463" fill="#222">rank(qs, r, focus)</text>
+<text x="3022" y="479" fill="#222">resume_hash(r)</text>
+<text x="3022" y="495" fill="#222">write(r, level, target, focus, n)</text>
+</g>
+<g><rect x="3427" y="90" width="257" height="160" rx="5" fill="#ffffff" stroke="#4f6f00" stroke-width="1.3"/>
+<rect x="3427" y="90" width="257" height="40" rx="5" fill="#eaf3d2" stroke="#4f6f00" stroke-width="1.3"/>
+<text x="3435" y="107" font-weight="bold" font-size="12">VaultSection</text>
+<text x="3435" y="122" font-size="10" fill="#666" font-style="italic">«class» · meghdootam.gameday.vault</text>
+<text x="3435" y="143" fill="#222">id: str</text>
+<text x="3435" y="159" fill="#222">name: str</text>
+<text x="3435" y="175" fill="#222">emoji: str | None</text>
+<text x="3435" y="191" fill="#222">sort: int</text>
+<text x="3435" y="207" fill="#222">vault_file: str</text>
+<text x="3435" y="223" fill="#222">blurb: str | None</text>
+<text x="3435" y="239" fill="#222">questions: list</text>
+</g>
+<g><rect x="3427" y="274" width="257" height="262" rx="5" fill="#ffffff" stroke="#4f6f00" stroke-width="1.3"/>
+<rect x="3427" y="274" width="257" height="40" rx="5" fill="#eaf3d2" stroke="#4f6f00" stroke-width="1.3"/>
+<text x="3435" y="291" font-weight="bold" font-size="12">VaultQuestion</text>
+<text x="3435" y="306" font-size="10" fill="#666" font-style="italic">«class» · meghdootam.gameday.vault</text>
+<text x="3435" y="327" fill="#222">number: int</text>
+<text x="3435" y="343" fill="#222">question: str</text>
+<text x="3435" y="359" fill="#222">band: str | None</text>
+<text x="3435" y="375" fill="#222">band_label: str | None</text>
+<text x="3435" y="391" fill="#222">tags: list</text>
+<text x="3435" y="407" fill="#222">bullets: list</text>
+<text x="3435" y="423" fill="#222">flow: str | None</text>
+<text x="3435" y="439" fill="#222">trap: str | None</text>
+<text x="3435" y="455" fill="#222">hint: str | None</text>
+<text x="3435" y="471" fill="#222">one_liner: str | None</text>
+<text x="3435" y="487" fill="#222">follow_up: str | None</text>
+<text x="3435" y="503" fill="#222">note_links: list</text>
+<line x1="3427" y1="510" x2="3684" y2="510" stroke="#4f6f00" stroke-width="0.6"/>
+<text x="3435" y="525" fill="#222">key(section_id)</text>
+</g>
+<g><rect x="3427" y="560" width="321" height="240" rx="5" fill="#ffffff" stroke="#4f6f00" stroke-width="1.3"/>
+<rect x="3427" y="560" width="321" height="40" rx="5" fill="#eaf3d2" stroke="#4f6f00" stroke-width="1.3"/>
+<text x="3435" y="577" font-weight="bold" font-size="12">State</text>
+<text x="3435" y="592" font-size="10" fill="#666" font-style="italic">«class» · meghdootam.gameday.progress</text>
+<text x="3435" y="613" fill="#222">attempts: int</text>
+<text x="3435" y="629" fill="#222">last_rating: str | None</text>
+<text x="3435" y="645" fill="#222">last_ai_score: float | None</text>
+<text x="3435" y="661" fill="#222">last_practised_at: datetime.datetime | None</text>
+<text x="3435" y="677" fill="#222">green_days: int</text>
+<text x="3435" y="693" fill="#222">last_green_day: object</text>
+<text x="3435" y="709" fill="#222">in_weak_queue: bool</text>
+<text x="3435" y="725" fill="#222">weak_since: datetime.datetime | None</text>
+<text x="3435" y="741" fill="#222">weak_note: str | None</text>
+<text x="3435" y="757" fill="#222">clears: int</text>
+<text x="3435" y="773" fill="#222">last_clear_at: datetime.datetime | None</text>
+<text x="3435" y="789" fill="#222">retired: bool</text>
+</g>
+<g><rect x="3427" y="824" width="371" height="144" rx="5" fill="#f1f8e9" stroke="#4f6f00" stroke-width="1.3"/>
+<rect x="3427" y="824" width="371" height="40" rx="5" fill="#f1f8e9" stroke="#4f6f00" stroke-width="1.3"/>
+<text x="3435" y="841" font-weight="bold" font-size="12">progress</text>
+<text x="3435" y="856" font-size="10" fill="#666" font-style="italic">«module» meghdootam.gameday.progress</text>
+<text x="3435" y="877" fill="#222">apply(s, rating, at, ai_score, note)</text>
+<text x="3435" y="893" fill="#222">load_state(conn, owner, question_id)</text>
+<text x="3435" y="909" fill="#222">pick(questions, n)</text>
+<text x="3435" y="925" fill="#222">rating_for(score)</text>
+<text x="3435" y="941" fill="#222">rebuild(conn, owner, question_id)</text>
+<text x="3435" y="957" fill="#222">record(conn, owner, question_id, mode, rating, ai)</text>
+</g>
+<g><rect x="3427" y="992" width="272" height="144" rx="5" fill="#f1f8e9" stroke="#4f6f00" stroke-width="1.3"/>
+<rect x="3427" y="992" width="272" height="40" rx="5" fill="#f1f8e9" stroke="#4f6f00" stroke-width="1.3"/>
+<text x="3435" y="1009" font-weight="bold" font-size="12">importer</text>
+<text x="3435" y="1024" font-size="10" fill="#666" font-style="italic">«module» meghdootam.gameday.importer</text>
+<text x="3435" y="1045" fill="#222">link(sections)</text>
+<text x="3435" y="1061" fill="#222">note_topics(q)</text>
+<text x="3435" y="1077" fill="#222">run(folder, dry_run)</text>
+<text x="3435" y="1093" fill="#222">run_with_retry(folder, attempts)</text>
+<text x="3435" y="1109" fill="#222">topic_name(folder)</text>
+<text x="3435" y="1125" fill="#222">upsert(conn, sections)</text>
+</g>
+<g><rect x="40" y="1452" width="293" height="160" rx="5" fill="#f1f8e9" stroke="#4f6f00" stroke-width="1.3"/>
+<rect x="40" y="1452" width="293" height="40" rx="5" fill="#f1f8e9" stroke="#4f6f00" stroke-width="1.3"/>
+<text x="48" y="1469" font-weight="bold" font-size="12">interviews.service</text>
+<text x="48" y="1484" font-size="10" fill="#666" font-style="italic">«module» aditya.interviews.service</text>
+<text x="48" y="1505" fill="#222">delete(owner, session_id)</text>
+<text x="48" y="1521" fill="#222">detail(owner, session_id)</text>
+<text x="48" y="1537" fill="#222">list_page(owner, page, page_size, room)</text>
+<text x="48" y="1553" fill="#222">mint_token(candidate, req)</text>
+<text x="48" y="1569" fill="#222">resumable(owner)</text>
+<text x="48" y="1585" fill="#222">stats(owner)</text>
+<text x="48" y="1601" fill="#222">status(owner, session_id)</text>
+</g>
+<g><rect x="40" y="1636" width="414" height="256" rx="5" fill="#f1f8e9" stroke="#4f6f00" stroke-width="1.3"/>
+<rect x="40" y="1636" width="414" height="40" rx="5" fill="#f1f8e9" stroke="#4f6f00" stroke-width="1.3"/>
+<text x="48" y="1653" font-weight="bold" font-size="12">jobs.service</text>
+<text x="48" y="1668" font-size="10" fill="#666" font-style="italic">«module» aditya.jobs.service</text>
+<text x="48" y="1689" fill="#222">board(owner)</text>
+<text x="48" y="1705" fill="#222">by_legacy(owner, jd_id)</text>
+<text x="48" y="1721" fill="#222">create(owner, jd_text, source)</text>
+<text x="48" y="1737" fill="#222">delete(owner, job_id)</text>
+<text x="48" y="1753" fill="#222">detail(owner, job_id)</text>
+<text x="48" y="1769" fill="#222">hot(skills, counts, created_at)</text>
+<text x="48" y="1785" fill="#222">pick(questions, sections, count, practised)</text>
+<text x="48" y="1801" fill="#222">pipeline_state(owner, job_id)</text>
+<text x="48" y="1817" fill="#222">prepare_mock(owner, job_id, question_ids, count, sectio)</text>
+<text x="48" y="1833" fill="#222">read_upload(filename, data, text)</text>
+<text x="48" y="1849" fill="#222">set_apply_url(owner, job_id, url)</text>
+<text x="48" y="1865" fill="#222">set_status(owner, job_id, status)</text>
+<text x="48" y="1881" fill="#222">text_for_reparse(owner, job_id)</text>
+</g>
+<g><rect x="40" y="1916" width="385" height="256" rx="5" fill="#f1f8e9" stroke="#4f6f00" stroke-width="1.3"/>
+<rect x="40" y="1916" width="385" height="40" rx="5" fill="#f1f8e9" stroke="#4f6f00" stroke-width="1.3"/>
+<text x="48" y="1933" font-weight="bold" font-size="12">gameday.service</text>
+<text x="48" y="1948" font-size="10" fill="#666" font-style="italic">«module» aditya.gameday.service</text>
+<text x="48" y="1969" fill="#222">add_question(owner, section_id, body)</text>
+<text x="48" y="1985" fill="#222">add_section(owner, name, emoji)</text>
+<text x="48" y="2001" fill="#222">archive_question(owner, qid)</text>
+<text x="48" y="2017" fill="#222">deck(owner, section_id, n, weak_only)</text>
+<text x="48" y="2033" fill="#222">overview(owner)</text>
+<text x="48" y="2049" fill="#222">prepare_mock(owner, section_id, count, question_ids)</text>
+<text x="48" y="2065" fill="#222">question(owner, qid)</text>
+<text x="48" y="2081" fill="#222">rate(owner, qid, rating, note)</text>
+<text x="48" y="2097" fill="#222">section(owner, section_id)</text>
+<text x="48" y="2113" fill="#222">set_topics(owner, qid, topic_ids)</text>
+<text x="48" y="2129" fill="#222">slug(name)</text>
+<text x="48" y="2145" fill="#222">topic_questions(owner, topic_id)</text>
+<text x="48" y="2161" fill="#222">update_question(owner, qid, body)</text>
+</g>
+<g><rect x="40" y="2196" width="314" height="192" rx="5" fill="#f1f8e9" stroke="#4f6f00" stroke-width="1.3"/>
+<rect x="40" y="2196" width="314" height="40" rx="5" fill="#f1f8e9" stroke="#4f6f00" stroke-width="1.3"/>
+<text x="48" y="2213" font-weight="bold" font-size="12">profile.service</text>
+<text x="48" y="2228" font-size="10" fill="#666" font-style="italic">«module» aditya.profile.service</text>
+<text x="48" y="2249" fill="#222">apply_resume(owner)</text>
+<text x="48" y="2265" fill="#222">clear_fields(owner)</text>
+<text x="48" y="2281" fill="#222">delete_profile(owner)</text>
+<text x="48" y="2297" fill="#222">describe(p)</text>
+<text x="48" y="2313" fill="#222">edit_resume(owner, data)</text>
+<text x="48" y="2329" fill="#222">get(owner)</text>
+<text x="48" y="2345" fill="#222">remove_resume(owner)</text>
+<text x="48" y="2361" fill="#222">save(owner, body)</text>
+<text x="48" y="2377" fill="#222">upload_resume(owner, filename, data, text)</text>
+</g>
+<g><rect x="40" y="2412" width="300" height="112" rx="5" fill="#f1f8e9" stroke="#4f6f00" stroke-width="1.3"/>
+<rect x="40" y="2412" width="300" height="40" rx="5" fill="#f1f8e9" stroke="#4f6f00" stroke-width="1.3"/>
+<text x="48" y="2429" font-weight="bold" font-size="12">resume_practice.service</text>
+<text x="48" y="2444" font-size="10" fill="#666" font-style="italic">«module» aditya.resume_practice.service</text>
+<text x="48" y="2465" fill="#222">overview(owner)</text>
+<text x="48" y="2481" fill="#222">pick(bank, count)</text>
+<text x="48" y="2497" fill="#222">prepare_mock(owner, question_ids, count)</text>
+<text x="48" y="2513" fill="#222">prepare_questions(owner)</text>
+</g>
+<g><rect x="40" y="2548" width="179" height="96" rx="5" fill="#f1f8e9" stroke="#4f6f00" stroke-width="1.3"/>
+<rect x="40" y="2548" width="179" height="40" rx="5" fill="#f1f8e9" stroke="#4f6f00" stroke-width="1.3"/>
+<text x="48" y="2565" font-weight="bold" font-size="12">aditya.limits</text>
+<text x="48" y="2580" font-size="10" fill="#666" font-style="italic">«module» aditya.limits</text>
+<text x="48" y="2601" fill="#222">check(action, who, now)</text>
+<text x="48" y="2617" fill="#222">limit(action)</text>
+<text x="48" y="2633" fill="#222">reset()</text>
+</g>
+<text x="40" y="2678" font-size="11" fill="#555" font-family="Helvetica, Arial, sans-serif">◆ composition (owns) · → association (holds a reference) · ⇢ uses (calls) · ▷ inherits · «module»: stateless functions (graph nodes, rules, services)</text>
+</svg>
