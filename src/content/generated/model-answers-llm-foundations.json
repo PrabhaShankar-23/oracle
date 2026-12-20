@@ -963,7 +963,7 @@
       },
       {
         "label": "Evals in CI — Gating, Thresholds & Flaky Evals",
-        "target": "05-LLM-Production/13-Evals-Practice/05-Evals in CI — Gating, Thresholds & Flaky Evals"
+        "target": "09-LLM-Evals/06-Regression & Statistics/03-Evals in CI — Gating, Thresholds & Flaky Evals"
       },
       {
         "label": "Versioning & rollout",
@@ -1157,7 +1157,7 @@
       },
       {
         "label": "Calibration & uncertainty",
-        "target": "05-LLM-Production/10-Evaluation/08-Calibration & uncertainty"
+        "target": "09-LLM-Evals/03-Model Evals & Benchmarks/06-Calibration & uncertainty"
       },
       {
         "label": "Model routing",
@@ -1956,7 +1956,7 @@
       },
       {
         "label": "Evaluating reasoning, factuality & instruction following separately",
-        "target": "05-LLM-Production/10-Evaluation/07-Evaluating reasoning, factuality & instruction-following separately"
+        "target": "09-LLM-Evals/03-Model Evals & Benchmarks/01-Evaluating reasoning, factuality & instruction-following separately"
       }
     ]
   },
@@ -2057,7 +2057,7 @@
       },
       {
         "label": "Red teaming & adversarial evaluation",
-        "target": "05-LLM-Production/10-Evaluation/09-Red-teaming & adversarial evaluation"
+        "target": "09-LLM-Evals/05-Safety & Operational Evals/02-Red-teaming & adversarial evaluation"
       }
     ]
   },
@@ -2550,7 +2550,7 @@
       },
       {
         "label": "Why LLM eval is hard",
-        "target": "05-LLM-Production/10-Evaluation/01-Why LLM eval is hard"
+        "target": "09-LLM-Evals/01-Foundations/01-Why LLM eval is hard"
       },
       {
         "label": "Logprobs",
@@ -2651,7 +2651,7 @@
       },
       {
         "label": "Benchmark landscape",
-        "target": "05-LLM-Production/10-Evaluation/02-Benchmark landscape"
+        "target": "09-LLM-Evals/03-Model Evals & Benchmarks/03-Benchmark landscape"
       }
     ]
   },
@@ -2837,19 +2837,19 @@
     "links": [
       {
         "label": "Why LLM eval is hard",
-        "target": "05-LLM-Production/10-Evaluation/01-Why LLM eval is hard"
+        "target": "09-LLM-Evals/01-Foundations/01-Why LLM eval is hard"
       },
       {
-        "label": "Production eval",
-        "target": "05-LLM-Production/10-Evaluation/06-Production eval"
+        "label": "Offline vs Online Evals",
+        "target": "09-LLM-Evals/07-Online Evals & Production/01-Offline vs Online Evals"
       },
       {
         "label": "Eval Driven Development & EDDOps",
-        "target": "05-LLM-Production/13-Evals-Practice/01-Eval-Driven Development & EDDOps"
+        "target": "09-LLM-Evals/01-Foundations/04-Eval-Driven Development & EDDOps"
       },
       {
         "label": "Statistical Rigor in Evals — Error Bars & Paired Tests",
-        "target": "05-LLM-Production/13-Evals-Practice/03-Statistical Rigor in Evals — Error Bars & Paired Tests"
+        "target": "09-LLM-Evals/06-Regression & Statistics/01-Statistical Rigor in Evals — Error Bars & Paired Tests"
       }
     ]
   },
@@ -2945,15 +2945,15 @@
     "links": [
       {
         "label": "LLM as a Judge",
-        "target": "05-LLM-Production/10-Evaluation/03-LLM-as-a-Judge"
+        "target": "09-LLM-Evals/02-Methods & Graders/03-LLM-as-a-Judge"
       },
       {
         "label": "Human eval",
-        "target": "05-LLM-Production/10-Evaluation/04-Human eval"
+        "target": "09-LLM-Evals/02-Methods & Graders/06-Human eval"
       },
       {
         "label": "Evals in CI — Gating, Thresholds & Flaky Evals",
-        "target": "05-LLM-Production/13-Evals-Practice/05-Evals in CI — Gating, Thresholds & Flaky Evals"
+        "target": "09-LLM-Evals/06-Regression & Statistics/03-Evals in CI — Gating, Thresholds & Flaky Evals"
       }
     ]
   },
@@ -3061,7 +3061,7 @@
       },
       {
         "label": "Red teaming & adversarial evaluation",
-        "target": "05-LLM-Production/10-Evaluation/09-Red-teaming & adversarial evaluation"
+        "target": "09-LLM-Evals/05-Safety & Operational Evals/02-Red-teaming & adversarial evaluation"
       }
     ]
   },
@@ -3158,7 +3158,7 @@
       },
       {
         "label": "LLM as a Judge",
-        "target": "05-LLM-Production/10-Evaluation/03-LLM-as-a-Judge"
+        "target": "09-LLM-Evals/02-Methods & Graders/03-LLM-as-a-Judge"
       }
     ]
   },
@@ -3444,15 +3444,15 @@
     "links": [
       {
         "label": "Benchmark landscape",
-        "target": "05-LLM-Production/10-Evaluation/02-Benchmark landscape"
+        "target": "09-LLM-Evals/03-Model Evals & Benchmarks/03-Benchmark landscape"
       },
       {
         "label": "Statistical Rigor in Evals — Error Bars & Paired Tests",
-        "target": "05-LLM-Production/13-Evals-Practice/03-Statistical Rigor in Evals — Error Bars & Paired Tests"
+        "target": "09-LLM-Evals/06-Regression & Statistics/01-Statistical Rigor in Evals — Error Bars & Paired Tests"
       },
       {
         "label": "Cost, Latency & Token Budget as Eval Axes",
-        "target": "05-LLM-Production/13-Evals-Practice/04-Cost, Latency & Token Budget as Eval Axes"
+        "target": "09-LLM-Evals/05-Safety & Operational Evals/03-Cost, Latency & Token Budget as Eval Axes"
       },
       {
         "label": "Model landscape",
@@ -3843,7 +3843,7 @@
     "links": [
       {
         "label": "Calibration & uncertainty",
-        "target": "05-LLM-Production/10-Evaluation/08-Calibration & uncertainty"
+        "target": "09-LLM-Evals/03-Model Evals & Benchmarks/06-Calibration & uncertainty"
       },
       {
         "label": "Logprobs",
@@ -3948,7 +3948,7 @@
       },
       {
         "label": "Harness Engineering — Agent = Model + Harness",
-        "target": "05-LLM-Production/13-Evals-Practice/06-Harness Engineering — Agent = Model + Harness"
+        "target": "09-LLM-Evals/08-Agents & Harness/01-Harness Engineering — Agent = Model + Harness"
       }
     ]
   },

@@ -7831,94 +7831,6 @@
       "sectionTitle": "Prompting & in-context learning"
     },
     {
-      "slug": "evaluation-map",
-      "title": "Chapter map: Evaluation",
-      "tier": "MAP",
-      "section": "10-evaluation",
-      "sectionTitle": "Evaluation"
-    },
-    {
-      "slug": "why-llm-eval-is-hard",
-      "order": "01",
-      "title": "Why LLM Evaluation Is Hard — Open Outputs, Noisy Scores, Moving Targets",
-      "tier": "CORE",
-      "relevance": "Architect",
-      "section": "10-evaluation",
-      "sectionTitle": "Evaluation"
-    },
-    {
-      "slug": "benchmark-landscape",
-      "order": "02",
-      "title": "Benchmark Landscape — What Each Public Benchmark Measures, Saturation and Contamination",
-      "tier": "SUPPORTING",
-      "relevance": "Architect",
-      "section": "10-evaluation",
-      "sectionTitle": "Evaluation"
-    },
-    {
-      "slug": "llm-as-a-judge",
-      "order": "03",
-      "title": "LLM-as-a-Judge — A Scalable Grader That Must Be Validated Like an Instrument",
-      "tier": "CORE",
-      "relevance": "Architect",
-      "section": "10-evaluation",
-      "sectionTitle": "Evaluation"
-    },
-    {
-      "slug": "human-eval",
-      "order": "04",
-      "title": "Human Eval — Pairwise Preference, Arena Rankings and Rater Agreement",
-      "tier": "SUPPORTING",
-      "relevance": "Architect",
-      "section": "10-evaluation",
-      "sectionTitle": "Evaluation"
-    },
-    {
-      "slug": "task-specific-metrics",
-      "order": "05",
-      "title": "Task-Specific Metrics — Exact Match, Overlap Scores and pass@k",
-      "tier": "SUPPORTING",
-      "relevance": "Architect",
-      "section": "10-evaluation",
-      "sectionTitle": "Evaluation"
-    },
-    {
-      "slug": "production-eval",
-      "order": "06",
-      "title": "Production Eval — Offline Suites, Canaries, A/B Tests and Live Quality Monitoring",
-      "tier": "CORE",
-      "relevance": "Architect",
-      "section": "10-evaluation",
-      "sectionTitle": "Evaluation"
-    },
-    {
-      "slug": "evaluating-reasoning-factuality-instruction-following-separately",
-      "order": "07",
-      "title": "Evaluating Reasoning, Factuality and Instruction-Following Separately",
-      "tier": "SUPPORTING",
-      "relevance": "Architect",
-      "section": "10-evaluation",
-      "sectionTitle": "Evaluation"
-    },
-    {
-      "slug": "calibration-uncertainty",
-      "order": "08",
-      "title": "Calibration and Uncertainty — Does the Model's Confidence Mean Anything?",
-      "tier": "SUPPORTING",
-      "relevance": "Architect",
-      "section": "10-evaluation",
-      "sectionTitle": "Evaluation"
-    },
-    {
-      "slug": "red-teaming-adversarial-evaluation",
-      "order": "09",
-      "title": "Red-Teaming and Adversarial Evaluation — Finding the Failures Users Won't Report",
-      "tier": "SUPPORTING",
-      "relevance": "Architect",
-      "section": "10-evaluation",
-      "sectionTitle": "Evaluation"
-    },
-    {
       "slug": "hallucination-safety-guardrails-map",
       "title": "Chapter map: Hallucination, safety & guardrails",
       "tier": "MAP",
@@ -8066,76 +7978,1010 @@
       "relevance": "Architect",
       "section": "12-llmops-production-systems-architect-lens",
       "sectionTitle": "LLMOps & production systems"
+    }
+  ],
+  "llmEvals": [
+    {
+      "slug": "foundations-map",
+      "title": "Chapter map: Foundations",
+      "tier": "MAP",
+      "section": "01-foundations",
+      "sectionTitle": "Foundations"
     },
     {
-      "slug": "evals-practice-map",
-      "title": "Chapter map: Evals practice",
-      "tier": "MAP",
-      "section": "13-evals-practice",
-      "sectionTitle": "Evals practice"
+      "slug": "why-llm-eval-is-hard",
+      "order": "01",
+      "title": "Why LLM Evaluation Is Hard — Stop Vibe Testing: Open Outputs, Noisy Scores, Moving Targets",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "01-foundations",
+      "sectionTitle": "Foundations"
+    },
+    {
+      "slug": "model-evals-vs-application-evals",
+      "order": "02",
+      "title": "Model Evals vs Application Evals — The Chip's Benchmark Is Not the Phone",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "01-foundations",
+      "sectionTitle": "Foundations"
+    },
+    {
+      "slug": "error-analysis-open-axial-coding",
+      "order": "03",
+      "title": "Error Analysis — Open and Axial Coding: Read the Traces Before You Pick a Metric",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "01-foundations",
+      "sectionTitle": "Foundations"
     },
     {
       "slug": "eval-driven-development-eddops",
-      "order": "01",
-      "title": "Eval-Driven Development and EDDOps — Write the Eval First, Keep It Alive in Production",
+      "order": "04",
+      "title": "Eval-Driven Development and EDDOps — The Eval Workflow: Write the Eval First, Keep It Alive in Production",
       "tier": "CORE",
       "relevance": "Architect",
-      "section": "13-evals-practice",
-      "sectionTitle": "Evals practice"
+      "section": "01-foundations",
+      "sectionTitle": "Foundations"
     },
     {
-      "slug": "reliability-metrics-passk-vs-passk",
+      "slug": "eval-levels-pillars-component-pipeline-application",
+      "order": "05",
+      "title": "Eval Levels and Pillars — Component, Pipeline, Application × Quality, Safety, Operations",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "01-foundations",
+      "sectionTitle": "Foundations"
+    },
+    {
+      "slug": "golden-datasets-building-versioning-growing-the-suite",
+      "order": "06",
+      "title": "Golden Datasets — Building, Versioning and Growing the Suite",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "01-foundations",
+      "sectionTitle": "Foundations"
+    },
+    {
+      "slug": "methods-graders-map",
+      "title": "Chapter map: Methods & graders",
+      "tier": "MAP",
+      "section": "02-methods-graders",
+      "sectionTitle": "Methods & graders"
+    },
+    {
+      "slug": "the-grader-ladder-code-judge-human",
+      "order": "01",
+      "title": "The Grader Ladder — Code, Judge, Human",
+      "tier": "CORE",
+      "relevance": "Senior",
+      "section": "02-methods-graders",
+      "sectionTitle": "Methods & graders"
+    },
+    {
+      "slug": "task-specific-metrics",
       "order": "02",
-      "title": "Reliability Metrics — pass@k vs pass^k",
+      "title": "Task-Specific Metrics — Exact Match, Overlap Scores and pass@k",
       "tier": "SUPPORTING",
       "relevance": "Architect",
-      "section": "13-evals-practice",
-      "sectionTitle": "Evals practice"
+      "section": "02-methods-graders",
+      "sectionTitle": "Methods & graders"
     },
     {
-      "slug": "statistical-rigor-in-evals-error-bars-paired-tests",
+      "slug": "llm-as-a-judge",
       "order": "03",
-      "title": "Statistical Rigour in Evals — Error Bars, Paired Tests, Clusters and Multiple Comparisons",
+      "title": "LLM-as-a-Judge — A Scalable Grader That Must Be Validated Like an Instrument",
       "tier": "CORE",
       "relevance": "Architect",
-      "section": "13-evals-practice",
-      "sectionTitle": "Evals practice"
+      "section": "02-methods-graders",
+      "sectionTitle": "Methods & graders"
+    },
+    {
+      "slug": "judge-meta-evaluation-tpr-tnr-kappa-bias-tests",
+      "order": "04",
+      "title": "Judge Meta-Evaluation — TPR, TNR, Kappa and Bias Tests",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "02-methods-graders",
+      "sectionTitle": "Methods & graders"
+    },
+    {
+      "slug": "g-eval-evaluation-steps-probability-weighted-scores",
+      "order": "05",
+      "title": "G-Eval — Evaluation Steps and Probability-Weighted Scores",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "02-methods-graders",
+      "sectionTitle": "Methods & graders"
+    },
+    {
+      "slug": "human-eval",
+      "order": "06",
+      "title": "Human Eval — Pairwise Preference, Rater Agreement and Bradley–Terry",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "02-methods-graders",
+      "sectionTitle": "Methods & graders"
+    },
+    {
+      "slug": "model-evals-benchmarks-map",
+      "title": "Chapter map: Model evals & benchmarks",
+      "tier": "MAP",
+      "section": "03-model-evals-benchmarks",
+      "sectionTitle": "Model evals & benchmarks"
+    },
+    {
+      "slug": "evaluating-reasoning-factuality-instruction-following-separately",
+      "order": "01",
+      "title": "Capability Axes — Evaluating Reasoning, Factuality and Instruction-Following Separately",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "03-model-evals-benchmarks",
+      "sectionTitle": "Model evals & benchmarks"
+    },
+    {
+      "slug": "benchmark-mechanics-harness-run-config-contamination-saturation",
+      "order": "02",
+      "title": "Benchmark Mechanics — Harness, Run Config, Contamination and Saturation",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "03-model-evals-benchmarks",
+      "sectionTitle": "Model evals & benchmarks"
+    },
+    {
+      "slug": "benchmark-landscape",
+      "order": "03",
+      "title": "Benchmark Landscape — The Lineage of Knowledge Benchmarks, MMLU to HLE",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "03-model-evals-benchmarks",
+      "sectionTitle": "Model evals & benchmarks"
+    },
+    {
+      "slug": "leaderboards-arena-filters-not-decisions",
+      "order": "04",
+      "title": "Leaderboards and Arena — Filters, Not Decisions",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "03-model-evals-benchmarks",
+      "sectionTitle": "Model evals & benchmarks"
+    },
+    {
+      "slug": "picking-a-model-with-a-custom-eval",
+      "order": "05",
+      "title": "Picking a Model with a Custom Eval — Requirements, Shortlist, Your Golden Set",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "03-model-evals-benchmarks",
+      "sectionTitle": "Model evals & benchmarks"
+    },
+    {
+      "slug": "calibration-uncertainty",
+      "order": "06",
+      "title": "Calibration and Uncertainty — Does the Model's Confidence Mean Anything?",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "03-model-evals-benchmarks",
+      "sectionTitle": "Model evals & benchmarks"
+    },
+    {
+      "slug": "application-rag-evals-map",
+      "title": "Chapter map: Application & RAG evals",
+      "tier": "MAP",
+      "section": "04-application-rag-evals",
+      "sectionTitle": "Application & RAG evals"
+    },
+    {
+      "slug": "the-rag-eval-suite-how-do-you-evaluate-your-rag-app",
+      "order": "01",
+      "title": "The RAG Eval Suite — How Do You Evaluate Your RAG App?",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "04-application-rag-evals",
+      "sectionTitle": "Application & RAG evals"
+    },
+    {
+      "slug": "rag-component-metrics-retriever-generator",
+      "order": "02",
+      "title": "RAG Component Metrics — Retriever and Generator (pointer)",
+      "tier": "BREADTH",
+      "relevance": "Senior",
+      "section": "04-application-rag-evals",
+      "sectionTitle": "Application & RAG evals"
+    },
+    {
+      "slug": "robustness-negative-cases-abstention-noise-citations",
+      "order": "03",
+      "title": "Robustness and Negative Cases — Abstention, Noise, Citations",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "04-application-rag-evals",
+      "sectionTitle": "Application & RAG evals"
+    },
+    {
+      "slug": "multi-turn-session-evals",
+      "order": "04",
+      "title": "Multi-Turn and Session Evals — Grade the Conversation, Not Just the Reply",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "04-application-rag-evals",
+      "sectionTitle": "Application & RAG evals"
+    },
+    {
+      "slug": "safety-operational-evals-map",
+      "title": "Chapter map: Safety & operational evals",
+      "tier": "MAP",
+      "section": "05-safety-operational-evals",
+      "sectionTitle": "Safety & operational evals"
+    },
+    {
+      "slug": "safety-evals-toxicity-pii-leakage-scope-over-refusal",
+      "order": "01",
+      "title": "Safety Evals — Toxicity, PII Leakage, Scope and Over-Refusal, Measured Both Ways",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "05-safety-operational-evals",
+      "sectionTitle": "Safety & operational evals"
+    },
+    {
+      "slug": "red-teaming-adversarial-evaluation",
+      "order": "02",
+      "title": "Red-Teaming and Adversarial Evaluation — Finding the Failures Users Won't Report",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "05-safety-operational-evals",
+      "sectionTitle": "Safety & operational evals"
     },
     {
       "slug": "cost-latency-token-budget-as-eval-axes",
+      "order": "03",
+      "title": "Cost, Latency and Token Budget as Eval Axes — Faster and Cheaper, Measured Like Quality",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "05-safety-operational-evals",
+      "sectionTitle": "Safety & operational evals"
+    },
+    {
+      "slug": "reliability-metrics-passk-vs-passk",
       "order": "04",
-      "title": "Cost, Latency and Token Budget as Eval Axes",
+      "title": "Reliability Metrics — pass@k vs pass^k",
       "tier": "SUPPORTING",
       "relevance": "Architect",
-      "section": "13-evals-practice",
-      "sectionTitle": "Evals practice"
+      "section": "05-safety-operational-evals",
+      "sectionTitle": "Safety & operational evals"
+    },
+    {
+      "slug": "regression-statistics-map",
+      "title": "Chapter map: Regression & statistics",
+      "tier": "MAP",
+      "section": "06-regression-statistics",
+      "sectionTitle": "Regression & statistics"
+    },
+    {
+      "slug": "statistical-rigor-in-evals-error-bars-paired-tests",
+      "order": "01",
+      "title": "Statistical Rigour in Evals — Error Bars, Paired Tests, Clusters and Sample Size",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "06-regression-statistics",
+      "sectionTitle": "Regression & statistics"
+    },
+    {
+      "slug": "regression-testing-baseline-vs-candidate-directional-deltas-noise",
+      "order": "02",
+      "title": "Regression Testing — Baseline vs Candidate, Directional Deltas and Noise",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "06-regression-statistics",
+      "sectionTitle": "Regression & statistics"
     },
     {
       "slug": "evals-in-ci-gating-thresholds-flaky-evals",
-      "order": "05",
+      "order": "03",
       "title": "Evals in CI — Gate Tiers, Thresholds and Flaky Evals",
       "tier": "SUPPORTING",
       "relevance": "Architect",
-      "section": "13-evals-practice",
-      "sectionTitle": "Evals practice"
+      "section": "06-regression-statistics",
+      "sectionTitle": "Regression & statistics"
+    },
+    {
+      "slug": "online-evals-production-map",
+      "title": "Chapter map: Online evals & production",
+      "tier": "MAP",
+      "section": "07-online-evals-production",
+      "sectionTitle": "Online evals & production"
+    },
+    {
+      "slug": "offline-vs-online-evals",
+      "order": "01",
+      "title": "Offline vs Online Evals — Goldens Before Release, Reference-Free Evaluators on Live Traffic",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "07-online-evals-production",
+      "sectionTitle": "Online evals & production"
+    },
+    {
+      "slug": "the-online-eval-pipeline-log-mask-sample-judge-alert",
+      "order": "02",
+      "title": "The Online Eval Pipeline — Log, Mask, Sample, Judge, Alert",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "07-online-evals-production",
+      "sectionTitle": "Online evals & production"
+    },
+    {
+      "slug": "the-feedback-flywheel-failed-traces-to-golden-cases",
+      "order": "03",
+      "title": "The Feedback Flywheel — Failed Traces to Golden Cases",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "07-online-evals-production",
+      "sectionTitle": "Online evals & production"
+    },
+    {
+      "slug": "agents-harness-map",
+      "title": "Chapter map: Agents & harness",
+      "tier": "MAP",
+      "section": "08-agents-harness",
+      "sectionTitle": "Agents & harness"
     },
     {
       "slug": "harness-engineering-agent-model-harness",
-      "order": "06",
-      "title": "Harness Engineering — Agent = Model + Harness, and Evals as Its Sensors",
+      "order": "01",
+      "title": "Harness Engineering — Agent = Model + Harness, So a Harness Change Is a Release",
       "tier": "SUPPORTING",
       "relevance": "Architect",
-      "section": "13-evals-practice",
-      "sectionTitle": "Evals practice"
+      "section": "08-agents-harness",
+      "sectionTitle": "Agents & harness"
     },
     {
       "slug": "agent-trajectory-evals-scope-stub",
-      "order": "07",
+      "order": "02",
       "title": "Agent and Trajectory Evals — Pointer to the Agentic Pillar",
       "tier": "BREADTH",
       "relevance": "Senior",
-      "section": "13-evals-practice",
-      "sectionTitle": "Evals practice"
+      "section": "08-agents-harness",
+      "sectionTitle": "Agents & harness"
+    }
+  ],
+  "nlpClassical": [
+    {
+      "slug": "foundations-map",
+      "title": "Chapter map: Foundations",
+      "tier": "MAP",
+      "section": "01-foundations",
+      "sectionTitle": "Foundations"
+    },
+    {
+      "slug": "what-is-nlp",
+      "order": "00",
+      "title": "What Is NLP — Two Problems, Ambiguity and Sparsity, Behind Every Technique",
+      "tier": "BREADTH",
+      "relevance": "Senior",
+      "section": "01-foundations",
+      "sectionTitle": "Foundations"
+    },
+    {
+      "slug": "levels-of-linguistic-analysis",
+      "order": "01",
+      "title": "Levels of Linguistic Analysis — From Word Parts to What the Speaker Meant",
+      "tier": "BREADTH",
+      "relevance": "Senior",
+      "section": "01-foundations",
+      "sectionTitle": "Foundations"
+    },
+    {
+      "slug": "three-eras-the-classical-pipeline",
+      "order": "02",
+      "title": "Three Eras and the Classical Pipeline — Rules, Then Counts, Then Learned Vectors",
+      "tier": "BREADTH",
+      "relevance": "Senior",
+      "section": "01-foundations",
+      "sectionTitle": "Foundations"
+    },
+    {
+      "slug": "taxonomy-of-nlp-tasks",
+      "order": "03",
+      "title": "Taxonomy of NLP Tasks — Five Output Shapes Decide the Model, the Loss and the Metric",
+      "tier": "BREADTH",
+      "relevance": "Senior",
+      "section": "01-foundations",
+      "sectionTitle": "Foundations"
+    },
+    {
+      "slug": "corpora-annotation",
+      "order": "04",
+      "title": "Corpora and Annotation — Gold Labels Are Only as Good as Annotators Agree",
+      "tier": "BREADTH",
+      "relevance": "Senior",
+      "section": "01-foundations",
+      "sectionTitle": "Foundations"
+    },
+    {
+      "slug": "preprocessing-map",
+      "title": "Chapter map: Preprocessing",
+      "tier": "MAP",
+      "section": "02-preprocessing",
+      "sectionTitle": "Preprocessing"
+    },
+    {
+      "slug": "tokenization-normalization",
+      "order": "00",
+      "title": "Tokenization and Normalization — Every Cleaning Step Deletes a Signal Some Task Needs",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "02-preprocessing",
+      "sectionTitle": "Preprocessing"
+    },
+    {
+      "slug": "stemming-vs-lemmatization",
+      "order": "01",
+      "title": "Stemming vs Lemmatization — Chop by Rule for Recall, Look Up by Meaning for Precision",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "02-preprocessing",
+      "sectionTitle": "Preprocessing"
+    },
+    {
+      "slug": "stopwords-spelling-correction",
+      "order": "02",
+      "title": "Stopwords and Spelling Correction — Drop the Head With Care, Fix the Tail With a Prior",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "02-preprocessing",
+      "sectionTitle": "Preprocessing"
+    },
+    {
+      "slug": "subword-tokenization-bpe-wordpiece-unigram",
+      "order": "03",
+      "title": "Subword Tokenization — Three Ways to Learn a Vocabulary: Merge by Count, Merge by Surprise, Prune by Likelihood",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "02-preprocessing",
+      "sectionTitle": "Preprocessing"
+    },
+    {
+      "slug": "library-landscape-nltk-vs-spacy-vs-hf",
+      "order": "04",
+      "title": "NLP Library Landscape — NLTK to Learn, spaCy to Ship, the Model's Own Tokenizer to Feed It",
+      "tier": "BREADTH",
+      "relevance": "Senior",
+      "section": "02-preprocessing",
+      "sectionTitle": "Preprocessing"
+    },
+    {
+      "slug": "representation-map",
+      "title": "Chapter map: Representation",
+      "tier": "MAP",
+      "section": "03-representation",
+      "sectionTitle": "Representation"
+    },
+    {
+      "slug": "one-hot-bow-n-grams",
+      "order": "00",
+      "title": "One-Hot, Bag of Words and N-grams — Count the Words, Then Decide How Much Order to Keep",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "03-representation",
+      "sectionTitle": "Representation"
+    },
+    {
+      "slug": "tf-idf",
+      "order": "01",
+      "title": "TF-IDF — Weight a Word by How Often It Appears Here and How Rarely It Appears Anywhere Else",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "03-representation",
+      "sectionTitle": "Representation"
+    },
+    {
+      "slug": "pmi-ppmi-lsa",
+      "order": "02",
+      "title": "PMI, PPMI and LSA — Score Co-occurrence Against Chance, Then Compress It into Dense Axes",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "03-representation",
+      "sectionTitle": "Representation"
+    },
+    {
+      "slug": "document-similarity-cosine-vs-jaccard",
+      "order": "03",
+      "title": "Document Similarity — Cosine for Weighted Vectors, Jaccard for Sets, and Why Raw Euclidean Fails on Text",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "03-representation",
+      "sectionTitle": "Representation"
+    },
+    {
+      "slug": "embeddings-map",
+      "title": "Chapter map: Embeddings",
+      "tier": "MAP",
+      "section": "04-embeddings",
+      "sectionTitle": "Embeddings"
+    },
+    {
+      "slug": "distributional-hypothesis",
+      "order": "00",
+      "title": "Distributional Hypothesis — You Know a Word by the Company It Keeps",
+      "tier": "BREADTH",
+      "relevance": "Senior",
+      "section": "04-embeddings",
+      "sectionTitle": "Embeddings"
+    },
+    {
+      "slug": "word2vec",
+      "order": "01",
+      "title": "Word2Vec — Learn a Word's Vector by Telling Its Real Neighbours from Noise",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "04-embeddings",
+      "sectionTitle": "Embeddings"
+    },
+    {
+      "slug": "glove-fasttext",
+      "order": "02",
+      "title": "GloVe & FastText — Change Word2Vec's Objective, or Change Its Unit",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "04-embeddings",
+      "sectionTitle": "Embeddings"
+    },
+    {
+      "slug": "evaluating-embeddings",
+      "order": "03",
+      "title": "Evaluating Embeddings — Screen the Geometry Cheaply, Decide on the Task That Pays",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "04-embeddings",
+      "sectionTitle": "Embeddings"
+    },
+    {
+      "slug": "doc-sentence-embeddings",
+      "order": "04",
+      "title": "Doc & Sentence Embeddings — Pool Word Vectors, or Train One per Document (Pointer to RAG)",
+      "tier": "BREADTH",
+      "relevance": "Senior",
+      "section": "04-embeddings",
+      "sectionTitle": "Embeddings"
+    },
+    {
+      "slug": "static-to-contextual-elmo",
+      "order": "05",
+      "title": "Static to Contextual (ELMo) — Make a Word's Vector a Function of Its Sentence",
+      "tier": "BREADTH",
+      "relevance": "Senior",
+      "section": "04-embeddings",
+      "sectionTitle": "Embeddings"
+    },
+    {
+      "slug": "language-modeling-map",
+      "title": "Chapter map: Language modeling",
+      "tier": "MAP",
+      "section": "05-language-modeling",
+      "sectionTitle": "Language modeling"
+    },
+    {
+      "slug": "n-gram-language-models",
+      "order": "00",
+      "title": "N-gram Language Models — Cut the History to n−1 Words, Then Count",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "05-language-modeling",
+      "sectionTitle": "Language modeling"
+    },
+    {
+      "slug": "smoothing",
+      "order": "01",
+      "title": "Smoothing — Take Mass From the Seen, Give It to the Unseen",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "05-language-modeling",
+      "sectionTitle": "Language modeling"
+    },
+    {
+      "slug": "perplexity",
+      "order": "02",
+      "title": "Perplexity — Cross-Entropy, Exponentiated, as a Branching Factor",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "05-language-modeling",
+      "sectionTitle": "Language modeling"
+    },
+    {
+      "slug": "neural-lm-lineage",
+      "order": "03",
+      "title": "Neural LM Lineage — From Count Tables to Learned Functions of the History",
+      "tier": "BREADTH",
+      "relevance": "Senior",
+      "section": "05-language-modeling",
+      "sectionTitle": "Language modeling"
+    },
+    {
+      "slug": "sequence-models-map",
+      "title": "Chapter map: Sequence models",
+      "tier": "MAP",
+      "section": "06-sequence-models",
+      "sectionTitle": "Sequence models"
+    },
+    {
+      "slug": "text-as-sequences",
+      "order": "00",
+      "title": "Text as Sequences — Pad to a Rectangle, Then Mask Everything That Isn't Text",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "06-sequence-models",
+      "sectionTitle": "Sequence models"
+    },
+    {
+      "slug": "cnns-for-text",
+      "order": "01",
+      "title": "CNNs for Text — A Filter Is a Soft N-gram, Max-Pooling Asks \"Did It Occur?\"",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "06-sequence-models",
+      "sectionTitle": "Sequence models"
+    },
+    {
+      "slug": "seq2seq-encoder-decoder",
+      "order": "02",
+      "title": "Seq2Seq Encoder–Decoder — Read the Source, Then Predict the Target One Token at a Time",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "06-sequence-models",
+      "sectionTitle": "Sequence models"
+    },
+    {
+      "slug": "attention-bahdanau-luong",
+      "order": "03",
+      "title": "Attention (Bahdanau & Luong) — One Decoder Step, End to End, and the Alignment It Learns",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "06-sequence-models",
+      "sectionTitle": "Sequence models"
+    },
+    {
+      "slug": "decoding-strategies",
+      "order": "04",
+      "title": "Decoding Strategies — Greedy, Beam Search and Why the Beam Needs Length Normalisation",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "06-sequence-models",
+      "sectionTitle": "Sequence models"
+    },
+    {
+      "slug": "sequence-labeling-map",
+      "title": "Chapter map: Sequence labeling",
+      "tier": "MAP",
+      "section": "07-sequence-labeling",
+      "sectionTitle": "Sequence labeling"
+    },
+    {
+      "slug": "pos-tagging-hmms",
+      "order": "00",
+      "title": "POS Tagging & HMMs — Hidden Tags That Emit the Words You See",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "07-sequence-labeling",
+      "sectionTitle": "Sequence labeling"
+    },
+    {
+      "slug": "viterbi-algorithm",
+      "order": "01",
+      "title": "Viterbi Algorithm — Keep the Best Way Into Every State, Then Walk Back",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "07-sequence-labeling",
+      "sectionTitle": "Sequence labeling"
+    },
+    {
+      "slug": "crfs-hmm-vs-memm-vs-crf",
+      "order": "02",
+      "title": "CRFs (HMM vs MEMM vs CRF) — Score the Whole Tag Sequence, Normalise Once",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "07-sequence-labeling",
+      "sectionTitle": "Sequence labeling"
+    },
+    {
+      "slug": "ner-bio-bilou-bilstm-crf",
+      "order": "03",
+      "title": "NER (BIO-BILOU & BiLSTM-CRF) — Turn Spans into Tags, Then Score the Spans, Not the Tags",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "07-sequence-labeling",
+      "sectionTitle": "Sequence labeling"
+    },
+    {
+      "slug": "syntax-semantics-map",
+      "title": "Chapter map: Syntax & semantics",
+      "tier": "MAP",
+      "section": "08-syntax-semantics",
+      "sectionTitle": "Syntax & semantics"
+    },
+    {
+      "slug": "parsing-constituency-vs-dependency",
+      "order": "00",
+      "title": "Parsing (Constituency vs Dependency) — Phrases in Boxes, or Words Pointing at Their Heads",
+      "tier": "BREADTH",
+      "relevance": "Senior",
+      "section": "08-syntax-semantics",
+      "sectionTitle": "Syntax & semantics"
+    },
+    {
+      "slug": "semantic-tasks-wsd-srl-coreference",
+      "order": "01",
+      "title": "Semantic Tasks (WSD, SRL, Coreference) — Which Sense, Which Role, Which Antecedent",
+      "tier": "BREADTH",
+      "relevance": "Senior",
+      "section": "08-syntax-semantics",
+      "sectionTitle": "Syntax & semantics"
+    },
+    {
+      "slug": "relation-extraction-entity-linking",
+      "order": "02",
+      "title": "Relation Extraction & Entity Linking — Turn Sentences into Facts with Stable Ids",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "08-syntax-semantics",
+      "sectionTitle": "Syntax & semantics"
+    },
+    {
+      "slug": "applied-tasks-map",
+      "title": "Chapter map: Applied tasks",
+      "tier": "MAP",
+      "section": "09-applied-tasks",
+      "sectionTitle": "Applied tasks"
+    },
+    {
+      "slug": "text-classification",
+      "order": "00",
+      "title": "Text Classification — Sparse Word Features and a Linear Model, the Baseline Every Newer Model Must Beat",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "09-applied-tasks",
+      "sectionTitle": "Applied tasks"
+    },
+    {
+      "slug": "sentiment-analysis-vader-aspect-based",
+      "order": "01",
+      "title": "Sentiment Analysis (VADER & Aspect-Based) — Score the Words by Rule, Then Ask What Each Opinion Is About",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "09-applied-tasks",
+      "sectionTitle": "Applied tasks"
+    },
+    {
+      "slug": "question-answering-extractive-vs-abstractive-vs-open-domain",
+      "order": "02",
+      "title": "Question Answering (Extractive vs Abstractive vs Open-Domain) — Point at the Answer, Write It, or First Find Where It Is",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "09-applied-tasks",
+      "sectionTitle": "Applied tasks"
+    },
+    {
+      "slug": "summarization-textrank-vs-abstractive",
+      "order": "03",
+      "title": "Summarization (TextRank vs Abstractive) — Copy the Central Sentences, or Write New Ones and Check Them",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "09-applied-tasks",
+      "sectionTitle": "Applied tasks"
+    },
+    {
+      "slug": "machine-translation-smt-to-nmt",
+      "order": "04",
+      "title": "Machine Translation (SMT to NMT) — From a Pipeline of Counted Parts to One Network, and Why It Gave NLP Attention",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "09-applied-tasks",
+      "sectionTitle": "Applied tasks"
+    },
+    {
+      "slug": "text-similarity-paraphrase-moderation",
+      "order": "05",
+      "title": "Text Similarity, Paraphrase & Moderation — Score a Pair or a Post, Then Decide Where the Line Goes",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "09-applied-tasks",
+      "sectionTitle": "Applied tasks"
+    },
+    {
+      "slug": "topic-modeling-map",
+      "title": "Chapter map: Topic modeling",
+      "tier": "MAP",
+      "section": "10-topic-modeling",
+      "sectionTitle": "Topic modeling"
+    },
+    {
+      "slug": "lda-generative-story-dirichlet-nmf",
+      "order": "00",
+      "title": "LDA (Generative Story, Dirichlet & NMF) — Pretend Each Document Was Written from a Few Topics, Then Infer Them",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "10-topic-modeling",
+      "sectionTitle": "Topic modeling"
+    },
+    {
+      "slug": "choosing-topics-pitfalls-coherence-bertopic",
+      "order": "01",
+      "title": "Choosing Topics & Pitfalls (Coherence, BERTopic) — Pick K by Whether the Words Belong Together, Not by Fit",
+      "tier": "BREADTH",
+      "relevance": "Senior",
+      "section": "10-topic-modeling",
+      "sectionTitle": "Topic modeling"
+    },
+    {
+      "slug": "information-retrieval-search-map",
+      "title": "Chapter map: Information retrieval & search",
+      "tier": "MAP",
+      "section": "11-information-retrieval-search",
+      "sectionTitle": "Information retrieval & search"
+    },
+    {
+      "slug": "inverted-index-boolean-retrieval",
+      "order": "00",
+      "title": "Inverted Index & Boolean Retrieval — Flip Documents into Term Lists, Then Merge the Lists",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "11-information-retrieval-search",
+      "sectionTitle": "Information retrieval & search"
+    },
+    {
+      "slug": "bm25-formula-k1-b-baseline-to-beat",
+      "order": "01",
+      "title": "BM25 — Saturate the Term Count, Normalise the Length, and Keep the Baseline Everyone Must Beat",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "11-information-retrieval-search",
+      "sectionTitle": "Information retrieval & search"
+    },
+    {
+      "slug": "ir-evaluation-precisionk-mrr-map-ndcg",
+      "order": "02",
+      "title": "IR Evaluation — Precision@k, Recall@k, MAP, MRR and NDCG, Defined Once and Computed on One Ranking",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "11-information-retrieval-search",
+      "sectionTitle": "Information retrieval & search"
+    },
+    {
+      "slug": "sparse-vs-dense-vs-hybrid-retrieval-rrf",
+      "order": "03",
+      "title": "Sparse vs Dense vs Hybrid Retrieval — Two Matchers with Opposite Blind Spots (Pointer to RAG)",
+      "tier": "BREADTH",
+      "relevance": "Architect",
+      "section": "11-information-retrieval-search",
+      "sectionTitle": "Information retrieval & search"
+    },
+    {
+      "slug": "learning-to-rank-pointwise-pairwise-listwise",
+      "order": "04",
+      "title": "Learning to Rank — Pointwise, Pairwise, Listwise, and Why LambdaMART Weights Each Pair by What the Swap Costs",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "11-information-retrieval-search",
+      "sectionTitle": "Information retrieval & search"
+    },
+    {
+      "slug": "evaluation-metrics-map",
+      "title": "Chapter map: Evaluation metrics",
+      "tier": "MAP",
+      "section": "12-evaluation-metrics",
+      "sectionTitle": "Evaluation metrics"
+    },
+    {
+      "slug": "generation-metrics-bleu-rouge-bertscore",
+      "order": "00",
+      "title": "Generation Metrics — BLEU, ROUGE, chrF and BERTScore, and Why N-gram Overlap Broke Down",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "12-evaluation-metrics",
+      "sectionTitle": "Evaluation metrics"
+    },
+    {
+      "slug": "task-metrics-roundup-human-eval",
+      "order": "01",
+      "title": "Task Metrics Roundup & Human Eval — Pick the Unit of Credit, Then Decide When People Must Judge",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "12-evaluation-metrics",
+      "sectionTitle": "Evaluation metrics"
+    },
+    {
+      "slug": "error-analysis-significance-slicing-bootstrap",
+      "order": "02",
+      "title": "Error Analysis & Significance — Slice the Test Set, Then Bootstrap the Corpus Metric to See If the Delta Is Real",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "12-evaluation-metrics",
+      "sectionTitle": "Evaluation metrics"
+    },
+    {
+      "slug": "production-multilingual-nlp-map",
+      "title": "Chapter map: Production & multilingual NLP",
+      "tier": "MAP",
+      "section": "13-production-multilingual-nlp",
+      "sectionTitle": "Production & multilingual NLP"
+    },
+    {
+      "slug": "text-augmentation-weak-supervision",
+      "order": "00",
+      "title": "Text Augmentation & Weak Supervision — Stretch the Labels You Have, Write Rules for the Ones You Don't",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "13-production-multilingual-nlp",
+      "sectionTitle": "Production & multilingual NLP"
+    },
+    {
+      "slug": "multilingual-noisy-text-code-mixing-lid",
+      "order": "01",
+      "title": "Multilingual & Noisy Text — Language ID Works on Paragraphs, Breaks on the Traffic You Actually Get",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "13-production-multilingual-nlp",
+      "sectionTitle": "Production & multilingual NLP"
+    },
+    {
+      "slug": "text-pipelines-at-scale-dedup-minhash-lsh-pii",
+      "order": "02",
+      "title": "Text Pipelines at Scale — MinHash Turns Jaccard into a Coin Flip You Can Repeat, and PII Needs Three Detectors",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "13-production-multilingual-nlp",
+      "sectionTitle": "Production & multilingual NLP"
+    },
+    {
+      "slug": "system-architecture-lens-map",
+      "title": "Chapter map: System architecture lens",
+      "tier": "MAP",
+      "section": "14-system-architecture-lens",
+      "sectionTitle": "System architecture lens"
+    },
+    {
+      "slug": "design-a-text-classification-system-cold-start-labeling-budget-retraining",
+      "order": "00",
+      "title": "Design a Text Classification System — Labels Are the Scarce Resource, the Model Is One Box",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "14-system-architecture-lens",
+      "sectionTitle": "System architecture lens"
+    },
+    {
+      "slug": "design-a-search-autocomplete-system-indexing-ranking-layers-latency",
+      "order": "01",
+      "title": "Design Search & Autocomplete — Cheap Layers Find, Expensive Layers Order, and Typeahead Is a Different Product",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "14-system-architecture-lens",
+      "sectionTitle": "System architecture lens"
+    },
+    {
+      "slug": "design-a-content-moderation-pipeline-precision-recall-as-business-hitl",
+      "order": "02",
+      "title": "Design a Content Moderation Pipeline — Cheap Layers First, Thresholds from Costs, and a Sample of What Got Through",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "14-system-architecture-lens",
+      "sectionTitle": "System architecture lens"
+    },
+    {
+      "slug": "classical-nlp-vs-llm-api-cost-latency-quality-framework",
+      "order": "03",
+      "title": "Classical NLP vs an LLM API — Volume Sets the Bill, the Task Sets the Quality, and the Answer Is Often Both",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "14-system-architecture-lens",
+      "sectionTitle": "System architecture lens"
+    },
+    {
+      "slug": "embedding-infra-monitoring-versioning-ann-serving-drift",
+      "order": "04",
+      "title": "Embedding Infra & Monitoring — The Model Is a Schema, the Index Is Its Data, and the World Drifts Under Both",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "14-system-architecture-lens",
+      "sectionTitle": "System architecture lens"
     }
   ],
   "python": [

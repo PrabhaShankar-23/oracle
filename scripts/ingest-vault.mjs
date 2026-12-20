@@ -1487,6 +1487,14 @@ const NETWORKING_CHAPTERS = {
   '16-ai-networking': 'Networking for AI systems',
 }
 
+/**
+ * RAG's evaluation folder is named `11-Evaluation (*****)`. Two wikilinks to it on one line pair
+ * up those stars as emphasis and break the links, so stars in a link's target (never its alias,
+ * which can hold code such as `except*`) are escaped first.
+ */
+const escapeRefStars = (md) =>
+  md.replace(/\[\[([^\]|\n]*)(\|[^\]\n]*)?\]\]/g, (_, target, alias = '') => `[[${target.replace(/\*/g, '\\*')}${alias}]]`)
+
 /** A vault series is one folder of chapters, each holding notes that share a header prefix. */
 async function ingestNoteSeries({
   dir, chapters, route, header, prefix, mapHeader, chapterId = (d) => d, strictRefs = false, demote = false, extraResolve = () => null,
@@ -1527,7 +1535,7 @@ async function ingestNoteSeries({
       // A chapter's `00-chapter-map.md` (concept map, reading order, decision tree) becomes the
       // chapter's first page, rendered and link-resolved like any note.
       if (mapHeader && file === '00-chapter-map.md' && raw.startsWith(`# ${mapHeader}: `)) {
-        const $ = cheerio.load(marked.parse(linkMarkdownAliases(raw), { gfm: true, mangle: false, headerIds: false }))
+        const $ = cheerio.load(marked.parse(linkMarkdownAliases(escapeRefStars(raw)), { gfm: true, mangle: false, headerIds: false }))
         const body = $('body')
         body.find('h1').first().remove()
         body.find('blockquote').first().remove()
@@ -1544,7 +1552,7 @@ async function ingestNoteSeries({
 
       for (const md of notes) {
         chartSource = `${chapterDir}/${file}`
-        const $ = cheerio.load(marked.parse(linkMarkdownAliases(md), { gfm: true, mangle: false, headerIds: false }))
+        const $ = cheerio.load(marked.parse(linkMarkdownAliases(escapeRefStars(md)), { gfm: true, mangle: false, headerIds: false }))
         const body = $('body')
 
         const title = text(body.find('h1').first()).replace(stripRe, '')
@@ -2140,10 +2148,8 @@ const LLM_CHAPTERS = {
   '07-Efficient Inference & Serving (core)': 'Efficient inference & serving',
   '08-Long Context & Memory': 'Long context & memory',
   '09-Prompting & In-context Learning': 'Prompting & in-context learning',
-  '10-Evaluation': 'Evaluation',
   '11-Hallucination, Safety & Guardrails': 'Hallucination, safety & guardrails',
   '12-LLMops & Production Systems (architect lens)': 'LLMOps & production systems',
-  '13-Evals-Practice': 'Evals practice',
 }
 
 const ingestLlm = () =>
@@ -2153,6 +2159,67 @@ const ingestLlm = () =>
     route: LLM_ROUTE,
     header: 'AI Topic',
     prefix: 'llm',
+    mapHeader: 'Chapter Map',
+    chapterId: slugify,
+    strictRefs: true,
+  })
+
+/* ---------------- LLM evals (05-AI-ML/09-LLM-Evals; template evals_notes_prompt_v1) ---------------- */
+
+// LLM-Production's 10-Evaluation and 13-Evals-Practice moved here on 20 Dec 2026.
+const EVALS_DIR = '05-AI-ML/09-LLM-Evals'
+const EVALS_ROUTE = '/ai-ml/llm-evals'
+const EVALS_CHAPTERS = {
+  '01-Foundations': 'Foundations',
+  '02-Methods & Graders': 'Methods & graders',
+  '03-Model Evals & Benchmarks': 'Model evals & benchmarks',
+  '04-Application & RAG Evals': 'Application & RAG evals',
+  '05-Safety & Operational Evals': 'Safety & operational evals',
+  '06-Regression & Statistics': 'Regression & statistics',
+  '07-Online Evals & Production': 'Online evals & production',
+  '08-Agents & Harness': 'Agents & harness',
+}
+
+const ingestEvals = () =>
+  ingestNoteSeries({
+    dir: EVALS_DIR,
+    chapters: EVALS_CHAPTERS,
+    route: EVALS_ROUTE,
+    header: 'AI Topic',
+    prefix: 'evals',
+    mapHeader: 'Chapter Map',
+    chapterId: slugify,
+    strictRefs: true,
+  })
+
+/* ---------------- Classical NLP (05-AI-ML/06-NLP-Classical; template nlp_notes_prompt_v1) ---------------- */
+
+const NLP_DIR = '05-AI-ML/06-NLP-Classical'
+const NLP_ROUTE = '/ai-ml/nlp-classical'
+const NLP_CHAPTERS = {
+  '01-Foundations': 'Foundations',
+  '02-Preprocessing': 'Preprocessing',
+  '03-Representation': 'Representation',
+  '04-Embeddings': 'Embeddings',
+  '05-Language-Modeling': 'Language modeling',
+  '06-Sequence-Models': 'Sequence models',
+  '07-Sequence-Labeling': 'Sequence labeling',
+  '08-Syntax-Semantics': 'Syntax & semantics',
+  '09-Applied-Tasks': 'Applied tasks',
+  '10-Topic-Modeling': 'Topic modeling',
+  '11-Information-Retrieval-Search': 'Information retrieval & search',
+  '12-Evaluation-Metrics': 'Evaluation metrics',
+  '13-Production-Multilingual-NLP': 'Production & multilingual NLP',
+  '14-System-Architecture-Lens': 'System architecture lens',
+}
+
+const ingestNlp = () =>
+  ingestNoteSeries({
+    dir: NLP_DIR,
+    chapters: NLP_CHAPTERS,
+    route: NLP_ROUTE,
+    header: 'AI Topic',
+    prefix: 'nlp',
     mapHeader: 'Chapter Map',
     chapterId: slugify,
     strictRefs: true,
@@ -2315,7 +2382,7 @@ async function ingestAgenticDecisions() {
 
 /* ---------------- Manifest (nav + search, kept small for the main bundle) ---------------- */
 
-async function writeManifest(dsa, caseStudies, webrtc, utils, aiSystems, gameDay, agentic, networking, voice, python, prompt, llm, practice, aiCoding, pythonDocs, javaDocs, jvm, springDocs, lld, sdDocs, pagers, projectDocs) {
+async function writeManifest(dsa, caseStudies, webrtc, utils, aiSystems, gameDay, agentic, networking, voice, python, prompt, llm, practice, aiCoding, pythonDocs, javaDocs, jvm, springDocs, lld, sdDocs, pagers, projectDocs, evals, nlp) {
   const practiceProblems = practice.families.flatMap((f) => f.groups.flatMap((g) => g.problems))
   await write('manifest.json', {
     dsaPractice: { total: practiceProblems.length, l1: practiceProblems.filter((p) => p.l1).length },
@@ -2391,6 +2458,28 @@ async function writeManifest(dsa, caseStudies, webrtc, utils, aiSystems, gameDay
       })),
     ),
     llmProduction: llm.flatMap((ch) =>
+      ch.notes.map((n) => ({
+        slug: n.slug,
+        order: n.order,
+        title: n.title,
+        tier: n.tier,
+        relevance: n.relevance,
+        section: ch.id,
+        sectionTitle: ch.title,
+      })),
+    ),
+    llmEvals: evals.flatMap((ch) =>
+      ch.notes.map((n) => ({
+        slug: n.slug,
+        order: n.order,
+        title: n.title,
+        tier: n.tier,
+        relevance: n.relevance,
+        section: ch.id,
+        sectionTitle: ch.title,
+      })),
+    ),
+    nlpClassical: nlp.flatMap((ch) =>
       ch.notes.map((n) => ({
         slug: n.slug,
         order: n.order,
@@ -2508,6 +2597,8 @@ const voice = await ingestVoice()
 const python = await ingestPython()
 const prompt = await ingestPrompt()
 const llm = await ingestLlm()
+const evals = await ingestEvals()
+const nlp = await ingestNlp()
 const jvm = await ingestJvm()
 const dsa = await ingestColdRecall()
 await writeManifest(
@@ -2533,4 +2624,6 @@ await writeManifest(
   sdDocs,
   pagers,
   projectDocs,
+  evals,
+  nlp,
 )

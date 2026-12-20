@@ -27,6 +27,8 @@ const PythonNotePage = lazy(() => import('./pages/python/PythonNotePage'))
 const PythonDocPage = lazy(() => import('./pages/python/PythonDocPage'))
 const PromptNotePage = lazy(() => import('./pages/ai-ml/PromptNotePage'))
 const LlmNotePage = lazy(() => import('./pages/ai-ml/LlmNotePage'))
+const EvalsNotePage = lazy(() => import('./pages/ai-ml/EvalsNotePage'))
+const NlpNotePage = lazy(() => import('./pages/ai-ml/NlpNotePage'))
 const JavaNotePage = lazy(() => import('./pages/java/JavaNotePage'))
 const SpringNotePage = lazy(() => import('./pages/spring/SpringNotePage'))
 const GameDayRecallPage = lazy(() => import('./pages/game-day/GameDayRecallPage'))
@@ -67,6 +69,8 @@ export default function App() {
           <Route path="python/:slug" element={<PythonNotePage />} />
           <Route path="ai-ml/prompt-engineering/:slug" element={<PromptNotePage />} />
           <Route path="ai-ml/llm-production/:slug" element={<LlmNotePage />} />
+          <Route path="ai-ml/llm-evals/:slug" element={<EvalsNotePage />} />
+          <Route path="ai-ml/nlp-classical/:slug" element={<NlpNotePage />} />
           <Route path="game-day/recall/:slug" element={<GameDayRecallPage />} />
           <Route path="game-day/:slug" element={<GameDayDocPage />} />
           <Route path="ai-coding/:slug" element={<AiCodingDocPage />} />

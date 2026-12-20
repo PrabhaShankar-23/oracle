@@ -33,11 +33,11 @@
           "links": [
             {
               "label": "Eval Driven Development &amp; EDDOps",
-              "target": "05-LLM-Production/13-Evals-Practice/01-Eval-Driven Development &amp; EDDOps"
+              "target": "09-LLM-Evals/01-Foundations/04-Eval-Driven Development &amp; EDDOps"
             },
             {
-              "label": "Production eval",
-              "target": "05-LLM-Production/10-Evaluation/06-Production eval"
+              "label": "Offline vs Online Evals",
+              "target": "09-LLM-Evals/07-Online Evals &amp; Production/01-Offline vs Online Evals"
             }
           ],
           "flow": "golden set → graders → slice gate → ship → sample + score live → failures back into the set",
@@ -71,7 +71,7 @@
           "links": [
             {
               "label": "LLM as a Judge",
-              "target": "05-LLM-Production/10-Evaluation/03-LLM-as-a-Judge"
+              "target": "09-LLM-Evals/02-Methods &amp; Graders/03-LLM-as-a-Judge"
             },
             {
               "label": "LLM as judge for trajectories",
@@ -107,11 +107,11 @@
           "links": [
             {
               "label": "Evals in CI — Gating, Thresholds &amp; Flaky Evals",
-              "target": "05-LLM-Production/13-Evals-Practice/05-Evals in CI — Gating, Thresholds &amp; Flaky Evals"
+              "target": "09-LLM-Evals/06-Regression &amp; Statistics/03-Evals in CI — Gating, Thresholds &amp; Flaky Evals"
             },
             {
               "label": "Reliability Metrics — pass@k vs pass^k",
-              "target": "05-LLM-Production/13-Evals-Practice/02-Reliability Metrics — pass@k vs pass^k"
+              "target": "09-LLM-Evals/05-Safety &amp; Operational Evals/04-Reliability Metrics — pass@k vs pass^k"
             }
           ],
           "flow": "change prompt → smoke evals on PR → full suite before release → compare to main → block or ship",
@@ -459,7 +459,7 @@
           "links": [
             {
               "label": "Red teaming &amp; adversarial evaluation",
-              "target": "05-LLM-Production/10-Evaluation/09-Red-teaming &amp; adversarial evaluation"
+              "target": "09-LLM-Evals/05-Safety &amp; Operational Evals/02-Red-teaming &amp; adversarial evaluation"
             },
             {
               "label": "Jailbreaks &amp; defenses",

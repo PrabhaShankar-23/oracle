@@ -258,6 +258,8 @@ export type Manifest = {
   python: NoteSummary[]
   promptEngineering: NoteSummary[]
   llmProduction: NoteSummary[]
+  llmEvals: NoteSummary[]
+  nlpClassical: NoteSummary[]
   javaNotes: NoteSummary[]
   springNotes: NoteSummary[]
 }
