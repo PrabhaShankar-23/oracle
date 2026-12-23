@@ -1837,6 +1837,7 @@ const PROJECT_DOCS = [
   ['architecture', `${U}utkarsh_architecture.md`, '00 Start here', 'Architecture (the ADD)', 'The parent design: latency tiers, agent roster, one artifact with two modes.'],
   ['getting-started', `${U}GETTING_STARTED.md`, '00 Start here', 'Repo map', 'A one-screen map of the documentation.'],
   ['multi-agent-graph', `${AI}multi_agent_graph.md`, '01 Agent graph', 'Multi-agent graph (as built)', 'Every agent as a node, every interaction as an edge: T0, T1, T2, Chair’s rules, invariants.'],
+  ['agent-graph-lessons', `${IP}09-agent-graph-lessons.md`, '01 Agent graph', 'Agent graph, node by node (8 lessons)', 'Each node and tier read from the code: intent guard, Chair, respond, T1, T2, PREP, invariants, voice pipeline.'],
   ['langgraph-orchestration', `${AI}langgraph_orchestration.md`, '01 Agent graph', 'LangGraph orchestration', 'The roster as three LangGraph graphs, one per latency tier.'],
   ['interview-round', `${AI}interview_round.md`, '01 Agent graph', 'The interview round', 'What is planned, asked and reviewed; the session_questions ledger.'],
   ['jd-question-tree', `${AI}jd_question_tree.md`, '01 Agent graph', 'JD question tree', 'A job description as rounds of main questions and follow-ups.'],

@@ -12739,6 +12739,55 @@
       ]
     },
     {
+      "slug": "agent-graph-lessons",
+      "title": "Agent graph, node by node (8 lessons)",
+      "description": "Each node and tier read from the code: intent guard, Chair, respond, T1, T2, PREP, invariants, voice pipeline.",
+      "group": "01 Agent graph",
+      "meta": [],
+      "headings": [
+        {
+          "id": "lesson-1-the-frame-then-intentguard",
+          "text": "Lesson 1 · The frame, then intent_guard",
+          "level": 2
+        },
+        {
+          "id": "lesson-2-chair-hotpathpy206-decide",
+          "text": "Lesson 2 · Chair (hot_path.py:206 decide())",
+          "level": 2
+        },
+        {
+          "id": "lesson-3-respond-hotpathpy507-and-the-gatekeeper-gatepy",
+          "text": "Lesson 3 · respond (hot_path.py:507) and the Gatekeeper (gate.py)",
+          "level": 2
+        },
+        {
+          "id": "lesson-4-t1-the-background-agents-backgroundpy-driven-by-backgroundanalyst-in-mainpy",
+          "text": "Lesson 4 · T1, the background agents (background.py, driven by BackgroundAnalyst in main.py)",
+          "level": 2
+        },
+        {
+          "id": "lesson-5-t2-after-the-call-panel-reviewer-scorer-then-the-ladder-panelpy-reviewerpy-scorerpy-roundreviewpy-topicsladderpy-driven-by-evaluate-in-mainpy",
+          "text": "Lesson 5 · T2, after the call: Panel ∥ Reviewer ∥ Scorer, then the Ladder (panel.py, reviewer.py, scorer.py, round_review.py, topics/ladder.py; driven by _evaluate in main.py)",
+          "level": 2
+        },
+        {
+          "id": "lesson-6-prep-before-the-call-the-plan-the-planner-and-the-job-workflow-brainplanpy-brainplannerpy-planspy-jobsworkflowpy-jobsweightingpy-jobstreepy-jobsparsing-jdcompilerpy",
+          "text": "Lesson 6 · PREP, before the call: the plan, the planner and the job workflow (brain/plan.py, brain/planner.py, plans.py, jobs/workflow.py, jobs/weighting.py, jobs/tree.py, jobs/parsing/, jd/compiler.py)",
+          "level": 2
+        },
+        {
+          "id": "lesson-7-the-invariants-hotpathpy-askedpy-planpy-mainpy-resiliencepy-llmspy-silencepy",
+          "text": "Lesson 7 · The invariants (hot_path.py, asked.py, plan.py, main.py, resilience.py, llms.py, silence.py)",
+          "level": 2
+        },
+        {
+          "id": "lesson-8-the-voice-pipeline-around-the-graph-mainpy-entrypoint-interviewer-voice-enginepy-chunkerpy-synthpy-echopy-fragmentspy-turnwatchpy-topictermspy",
+          "text": "Lesson 8 · The voice pipeline around the graph (main.py entrypoint + Interviewer, voice/ engine.py chunker.py synth.py echo.py fragments.py turn_watch.py topic_terms.py)",
+          "level": 2
+        }
+      ]
+    },
+    {
       "slug": "langgraph-orchestration",
       "title": "LangGraph orchestration",
       "description": "The roster as three LangGraph graphs, one per latency tier.",
