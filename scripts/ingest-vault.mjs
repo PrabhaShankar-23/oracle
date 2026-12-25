@@ -986,7 +986,7 @@ function renderCallouts(md, resolve) {
 
 async function ingestSnippetDocs(list, outFile, resolve) {
   const docs = []
-  for (const { slug, file } of list) {
+  for (const { slug, file, demote } of list) {
     const md = await readFile(path.join(VAULT, file), 'utf8')
     const h1 = /^# (.*)$/m.exec(md)
     const { icon, title } = prettifyTitle(h1[1])
@@ -1005,6 +1005,7 @@ async function ingestSnippetDocs(list, outFile, resolve) {
     const src = lead ? rest.slice(lead[0].length) : rest
     const $ = cheerio.load(renderCallouts(resolve ? linkMarkdownAliases(src) : src, resolve))
     const body = $('body')
+    if (demote) demoteHeadings($, body)
     const headings = collectHeadings($, body)
     // Questions are `######` headings, too small to read as question titles: show them as h4 with an id
     // so a link can point at `#q-26`. (h4 stays out of the contents rail, which lists h2 and h3.)
@@ -2439,6 +2440,44 @@ const cloudFileKey = (f) => f.replace(/^(\d+)_/, '$1-').replace(/_/g, '-')
 const DBMS_DOCS = [{ slug: 'section-map', file: '11-dbms/00-index/dbms_index_v1.md' }]
 const CLOUD_DOCS = [{ slug: 'section-map', file: '12-devOps/01-index/cloud_index_v3.md' }]
 
+/* ---------------- JavaScript and TypeScript (13-js; js_ts_notes_prompt_v3) ---------------- */
+
+const JS_DIR = '13-js'
+const JS_ROUTE = '/javascript'
+/** Two title prefixes in one series; interpolated into the series' RegExps. */
+const JS_HEADER = '(?:JavaScript|TypeScript) Topic'
+const JS_CHAPTERS = {
+  '01-language-fundamentals': 'Language fundamentals',
+  '02-Functions': 'Functions',
+  '03-Arrays-and-Collections': 'Arrays & collections',
+  '04-Asynchronous-Javascript': 'Asynchronous JavaScript',
+  '05-Browser-and-DOM': 'Browser & DOM',
+  '06-Object-model': 'Object model',
+  '07-ES6-and-Modern-JS': 'Modern JS & modules',
+  '08-TypeScript': 'TypeScript',
+}
+/** Reading order inside each JS section (the files carry no numbers); from js_index_v3. */
+const JS_ORDER = [
+  'JS-Execution-model', 'Hoisting', 'scope_and_closures', 'Data-types', 'Mutable-vs-Immutable',
+  'Function-Types', 'Arrow-Functions', 'Debounce-vs-Throttle', 'Generators', 'Setters-and-getters',
+  'Array-methods', 'Deep-vs-Shallow-Copy', 'Map-Set-WeakMap',
+  'Event-Loop', 'Promises', 'Async-Await',
+  'Event-Propagation', 'Event-Delegation', 'async-vs-defer', 'Browser-Storage',
+  'this-binding', 'Prototypes', 'Classes-Object-Model',
+  'Modern-Syntax', 'Module',
+  'Structural-Typing', 'Any-Unknown-Never', 'Interfaces-vs-Types', 'Unions-and-Narrowing', 'Generics', 'Utility-Mapped-Conditional-Types', 'Literals-Enums-Satisfies', 'Tsconfig-and-Strict',
+]
+const jsFileKey = (f) => {
+  const i = JS_ORDER.indexOf(f.replace(/\.md$/, ''))
+  return i < 0 ? f : `${String(i + 1).padStart(2, '0')}-${f.replace(/_/g, '-')}`
+}
+// The snippets and the question map predate the templates: every section is an `#` heading, so they are demoted.
+const JS_DOCS = [
+  { slug: 'section-map', file: '13-js/00-index/js_index_v3.md' },
+  { slug: 'tricky-snippets', file: '13-js/js-tricky-code-snippets.md', demote: true },
+  { slug: 'question-map', file: '13-js/js_faqs.md', demote: true },
+]
+
 /** Section maps and the snippet bank: one page each, linked from the notes. */
 const JVM_DOCS = {
   '08-java/00-index/00-java-questions': `${JAVA_ROUTE}/snippet-questions`,
@@ -2448,6 +2487,7 @@ const JVM_DOCS = {
   '14-React/00-Index/react_index_v3': `${REACT_ROUTE}/section-map`,
   '11-dbms/00-index/dbms_index_v1': `${DBMS_ROUTE}/section-map`,
   '12-devOps/01-index/cloud_index_v3': `${CLOUD_ROUTE}/section-map`,
+  ...Object.fromEntries(JS_DOCS.map((d) => [d.file.replace(/\.md$/, ''), `${JS_ROUTE}/${d.slug}`])),
 }
 
 /**
@@ -2469,6 +2509,7 @@ async function jvmRoutes() {
     [NETWORKING_DIR, NETWORKING_CHAPTERS, NETWORKING_ROUTE, (d) => d],
     [DBMS_DIR, DBMS_CHAPTERS, DBMS_ROUTE, slugify, dbmsFileKey],
     [CLOUD_DIR, CLOUD_CHAPTERS, CLOUD_ROUTE, slugify, cloudFileKey],
+    [JS_DIR, JS_CHAPTERS, JS_ROUTE, slugify, jsFileKey],
   ]) {
     for (const chapterDir of Object.keys(chapters)) {
       let files = []
@@ -2512,7 +2553,8 @@ const ingestJvm = async () => {
   const react = await ingestNoteSeries({ ...web, dir: REACT_DIR, chapters: REACT_CHAPTERS, route: REACT_ROUTE, header: 'React Topic', prefix: 'react' })
   const dbms = await ingestNoteSeries({ ...web, codePrefix: false, dir: DBMS_DIR, chapters: DBMS_CHAPTERS, route: DBMS_ROUTE, header: 'Database Topic', prefix: 'dbms', fileKey: dbmsFileKey })
   const cloud = await ingestNoteSeries({ ...web, codePrefix: false, dir: CLOUD_DIR, chapters: CLOUD_CHAPTERS, route: CLOUD_ROUTE, header: 'Cloud Topic', prefix: 'devops', fileKey: cloudFileKey })
-  return { java, spring, fastapi, react, dbms, cloud, resolve: (ref) => resolve(ref) ?? resolveSdDoc(ref) }
+  const javascript = await ingestNoteSeries({ ...web, codePrefix: false, dir: JS_DIR, chapters: JS_CHAPTERS, route: JS_ROUTE, header: JS_HEADER, prefix: 'javascript', fileKey: jsFileKey })
+  return { java, spring, fastapi, react, dbms, cloud, javascript, resolve: (ref) => resolve(ref) ?? resolveSdDoc(ref) }
 }
 
 async function ingestAgenticDecisions() {
@@ -2598,7 +2640,7 @@ async function ingestAgenticDecisions() {
 
 /* ---------------- Manifest (nav + search, kept small for the main bundle) ---------------- */
 
-async function writeManifest(dsa, caseStudies, webrtc, utils, aiSystems, gameDay, agentic, networking, voice, python, prompt, llm, practice, aiCoding, pythonDocs, javaDocs, jvm, springDocs, lld, sdDocs, pagers, projectDocs, evals, nlp, fastapiDocs, reactDocs, dbmsDocs, cloudDocs) {
+async function writeManifest(dsa, caseStudies, webrtc, utils, aiSystems, gameDay, agentic, networking, voice, python, prompt, llm, practice, aiCoding, pythonDocs, javaDocs, jvm, springDocs, lld, sdDocs, pagers, projectDocs, evals, nlp, fastapiDocs, reactDocs, dbmsDocs, cloudDocs, javascriptDocs) {
   const practiceProblems = practice.families.flatMap((f) => f.groups.flatMap((g) => g.problems))
   await write('manifest.json', {
     dsaPractice: { total: practiceProblems.length, l1: practiceProblems.filter((p) => p.l1).length },
@@ -2748,6 +2790,10 @@ async function writeManifest(dsa, caseStudies, webrtc, utils, aiSystems, gameDay
     })),
     dbmsDocs: dbmsDocs.map(({ html: _html, ...d }) => ({ ...d, headings: d.headings.filter((h) => h.level === 2) })),
     cloudDocs: cloudDocs.map(({ html: _html, ...d }) => ({ ...d, headings: d.headings.filter((h) => h.level === 2) })),
+    javascriptDocs: javascriptDocs.map(({ html: _html, ...d }) => ({ ...d, headings: d.headings.filter((h) => h.level === 2) })),
+    javascriptNotes: jvm.javascript.flatMap((ch) =>
+      ch.notes.map((n) => ({ slug: n.slug, order: n.order, title: n.title, tier: n.tier, relevance: n.relevance, section: ch.id, sectionTitle: ch.title })),
+    ),
     dbmsNotes: jvm.dbms.flatMap((ch) =>
       ch.notes.map((n) => ({ slug: n.slug, order: n.order, title: n.title, tier: n.tier, relevance: n.relevance, section: ch.id, sectionTitle: ch.title })),
     ),
@@ -2885,4 +2931,5 @@ await writeManifest(
   await ingestSnippetDocs(REACT_DOCS, 'react-docs.json', jvm.resolve),
   await ingestSnippetDocs(DBMS_DOCS, 'dbms-docs.json', jvm.resolve),
   await ingestSnippetDocs(CLOUD_DOCS, 'devops-docs.json', jvm.resolve),
+  await ingestSnippetDocs(JS_DOCS, 'javascript-docs.json', jvm.resolve),
 )

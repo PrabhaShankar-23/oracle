@@ -10890,6 +10890,554 @@
       ]
     }
   ],
+  "javascriptDocs": [
+    {
+      "slug": "section-map",
+      "icon": "",
+      "title": "JavaScript & TypeScript — Section Map (v3)",
+      "meta": [
+        "Section map · JavaScript and TypeScript · 8 sections, 33 notes · Created 25 Dec 2026 · Revised 25 Dec 2026 · Facts as of Dec 2026 · Template: <code>js_ts_notes_prompt_v3.md</code> · Replaces <code>00_index.md</code> (now <code>_superseded/00_index_v1.md</code>)"
+      ],
+      "headings": [
+        {
+          "id": "pillar-map",
+          "text": "🗺️ Pillar map",
+          "level": 2
+        },
+        {
+          "id": "sections",
+          "text": "📚 Sections",
+          "level": 2
+        },
+        {
+          "id": "every-note",
+          "text": "📋 Every note",
+          "level": 2
+        },
+        {
+          "id": "owners-across-pillars",
+          "text": "🏠 Owners across pillars",
+          "level": 2
+        },
+        {
+          "id": "content-gaps",
+          "text": "🕳️ Content gaps",
+          "level": 2
+        },
+        {
+          "id": "open-corrections",
+          "text": "🔧 Open corrections",
+          "level": 2
+        }
+      ]
+    },
+    {
+      "slug": "tricky-snippets",
+      "icon": "",
+      "title": "JavaScript Senior Interview Quick Traps",
+      "meta": [],
+      "headings": [
+        {
+          "id": "1-event-loop-execution-order",
+          "text": "1. Event Loop Execution Order",
+          "level": 2
+        },
+        {
+          "id": "2-this-binding-loss",
+          "text": "2. this Binding Loss",
+          "level": 2
+        },
+        {
+          "id": "3-arrow-function-this",
+          "text": "3. Arrow Function this",
+          "level": 2
+        },
+        {
+          "id": "4-typeof-null",
+          "text": "4. typeof null",
+          "level": 2
+        },
+        {
+          "id": "5-nan-comparison",
+          "text": "5. NaN Comparison",
+          "level": 2
+        },
+        {
+          "id": "6-hoisting-trap",
+          "text": "6. Hoisting Trap",
+          "level": 2
+        },
+        {
+          "id": "7-temporal-dead-zone-tdz",
+          "text": "7. Temporal Dead Zone (TDZ)",
+          "level": 2
+        },
+        {
+          "id": "8-reference-type-mutation",
+          "text": "8. Reference Type Mutation",
+          "level": 2
+        },
+        {
+          "id": "9-settimeout-loop-problem",
+          "text": "9. setTimeout Loop Problem",
+          "level": 2
+        },
+        {
+          "id": "10-prototype-chain-lookup",
+          "text": "10. Prototype Chain Lookup",
+          "level": 2
+        },
+        {
+          "id": "bonus-tricky-questions-advanced",
+          "text": "Bonus Tricky Questions (Advanced)",
+          "level": 2
+        },
+        {
+          "id": "one-line-memory-summary",
+          "text": "One-Line Memory Summary",
+          "level": 2
+        }
+      ]
+    },
+    {
+      "slug": "question-map",
+      "icon": "",
+      "title": "JavaScript Interview Mental Model + Core Question Map",
+      "meta": [],
+      "headings": [
+        {
+          "id": "the-12-javascript-questions-that-appear-in-almost-every-interview",
+          "text": "The 12 JavaScript Questions That Appear in Almost Every Interview",
+          "level": 2
+        },
+        {
+          "id": "the-hidden-pattern",
+          "text": "The Hidden Pattern",
+          "level": 2
+        },
+        {
+          "id": "why-this-revision-strategy-works",
+          "text": "Why This Revision Strategy Works",
+          "level": 2
+        },
+        {
+          "id": "honest-interview-tip",
+          "text": "Honest Interview Tip",
+          "level": 2
+        },
+        {
+          "id": "javascript-mental-model-map",
+          "text": "JavaScript Mental Model Map",
+          "level": 2
+        },
+        {
+          "id": "1-execution-model-how-code-runs",
+          "text": "1️⃣ Execution Model (How Code Runs)",
+          "level": 2
+        },
+        {
+          "id": "2-object-model-how-objects-behave",
+          "text": "2️⃣ Object Model (How Objects Behave)",
+          "level": 2
+        },
+        {
+          "id": "3-async-model-how-javascript-handles-concurrency",
+          "text": "3️⃣ Async Model (How JavaScript Handles Concurrency)",
+          "level": 2
+        },
+        {
+          "id": "the-big-picture",
+          "text": "The Big Picture",
+          "level": 2
+        },
+        {
+          "id": "why-this-mental-model-is-powerful",
+          "text": "Why This Mental Model Is Powerful",
+          "level": 2
+        },
+        {
+          "id": "senior-interview-trick",
+          "text": "Senior Interview Trick",
+          "level": 2
+        },
+        {
+          "id": "the-8-topics-you-must-master",
+          "text": "The 8 Topics You Must Master",
+          "level": 2
+        },
+        {
+          "id": "3-deceptively-simple-javascript-questions-faang-style",
+          "text": "3 Deceptively Simple JavaScript Questions (FAANG-style)",
+          "level": 2
+        },
+        {
+          "id": "why-these-3-questions-matter",
+          "text": "Why These 3 Questions Matter",
+          "level": 2
+        },
+        {
+          "id": "trick-that-impresses-interviewers",
+          "text": "Trick That Impresses Interviewers",
+          "level": 2
+        }
+      ]
+    }
+  ],
+  "javascriptNotes": [
+    {
+      "slug": "language-fundamentals-map",
+      "title": "Chapter map: Language fundamentals",
+      "tier": "MAP",
+      "section": "01-language-fundamentals",
+      "sectionTitle": "Language fundamentals"
+    },
+    {
+      "slug": "js-execution-model",
+      "order": "01",
+      "title": "The Execution Model: Contexts, One Stack, and Two Passes Over Your Code",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "01-language-fundamentals",
+      "sectionTitle": "Language fundamentals"
+    },
+    {
+      "slug": "hoisting",
+      "order": "02",
+      "title": "Hoisting: Every Declaration Exists From the First Line, but Not Every One Is Usable",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "01-language-fundamentals",
+      "sectionTitle": "Language fundamentals"
+    },
+    {
+      "slug": "scope-and-closures",
+      "order": "03",
+      "title": "Closures: Functions That Keep Their Birthplace Alive",
+      "tier": "CORE",
+      "relevance": "Senior",
+      "section": "01-language-fundamentals",
+      "sectionTitle": "Language fundamentals"
+    },
+    {
+      "slug": "data-types",
+      "order": "04",
+      "title": "Data Types and Coercion: Seven Primitives, One Object, and the Rules Between Them",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "01-language-fundamentals",
+      "sectionTitle": "Language fundamentals"
+    },
+    {
+      "slug": "mutable-vs-immutable",
+      "order": "05",
+      "title": "Mutation and References: const Locks the Name, freeze Locks One Level",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "01-language-fundamentals",
+      "sectionTitle": "Language fundamentals"
+    },
+    {
+      "slug": "functions-map",
+      "title": "Chapter map: Functions",
+      "tier": "MAP",
+      "section": "02-functions",
+      "sectionTitle": "Functions"
+    },
+    {
+      "slug": "function-types",
+      "order": "06",
+      "title": "Function Forms and Parameters: Declaration, Expression, Defaults, Rest and Spread",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "02-functions",
+      "sectionTitle": "Functions"
+    },
+    {
+      "slug": "arrow-functions",
+      "order": "07",
+      "title": "Arrow Functions: Not Shorter Functions, Functions Without a this",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "02-functions",
+      "sectionTitle": "Functions"
+    },
+    {
+      "slug": "debounce-vs-throttle",
+      "order": "08",
+      "title": "Debounce and Throttle: Wait for Quiet, or Keep a Steady Beat",
+      "tier": "CORE",
+      "relevance": "Senior",
+      "section": "02-functions",
+      "sectionTitle": "Functions"
+    },
+    {
+      "slug": "generators",
+      "order": "09",
+      "title": "Iterators and Generators: Functions That Pause and Values on Demand",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "02-functions",
+      "sectionTitle": "Functions"
+    },
+    {
+      "slug": "setters-and-getters",
+      "order": "10",
+      "title": "Getters and Setters: Property Syntax That Runs Code",
+      "tier": "BREADTH",
+      "relevance": "Senior",
+      "section": "02-functions",
+      "sectionTitle": "Functions"
+    },
+    {
+      "slug": "arrays-and-collections-map",
+      "title": "Chapter map: Arrays & collections",
+      "tier": "MAP",
+      "section": "03-arrays-and-collections",
+      "sectionTitle": "Arrays & collections"
+    },
+    {
+      "slug": "array-methods",
+      "order": "11",
+      "title": "Array Methods: Transform, Select, Fold, and Which Ones Change Your Array",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "03-arrays-and-collections",
+      "sectionTitle": "Arrays & collections"
+    },
+    {
+      "slug": "deep-vs-shallow-copy",
+      "order": "12",
+      "title": "Shallow and Deep Copies: How Far Down the Copy Goes",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "03-arrays-and-collections",
+      "sectionTitle": "Arrays & collections"
+    },
+    {
+      "slug": "map-set-weakmap",
+      "order": "13",
+      "title": "Map, Set and WeakMap: Keys of Any Type, and Keys That Can Be Forgotten",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "03-arrays-and-collections",
+      "sectionTitle": "Arrays & collections"
+    },
+    {
+      "slug": "asynchronous-javascript-map",
+      "title": "Chapter map: Asynchronous JavaScript",
+      "tier": "MAP",
+      "section": "04-asynchronous-javascript",
+      "sectionTitle": "Asynchronous JavaScript"
+    },
+    {
+      "slug": "event-loop",
+      "order": "14",
+      "title": "The Event Loop: One Task, All Microtasks, Maybe a Paint",
+      "tier": "CORE",
+      "relevance": "Senior",
+      "section": "04-asynchronous-javascript",
+      "sectionTitle": "Asynchronous JavaScript"
+    },
+    {
+      "slug": "promises",
+      "order": "15",
+      "title": "Promises: A Value That Settles Once, and Chains That Carry Errors",
+      "tier": "CORE",
+      "relevance": "Senior",
+      "section": "04-asynchronous-javascript",
+      "sectionTitle": "Asynchronous JavaScript"
+    },
+    {
+      "slug": "async-await",
+      "order": "16",
+      "title": "Async and Await: Sequential Code Over Promises, With Sequential Traps",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "04-asynchronous-javascript",
+      "sectionTitle": "Asynchronous JavaScript"
+    },
+    {
+      "slug": "browser-and-dom-map",
+      "title": "Chapter map: Browser & DOM",
+      "tier": "MAP",
+      "section": "05-browser-and-dom",
+      "sectionTitle": "Browser & DOM"
+    },
+    {
+      "slug": "event-propagation",
+      "order": "17",
+      "title": "Event Propagation: Down to the Target, Then Back Up",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "05-browser-and-dom",
+      "sectionTitle": "Browser & DOM"
+    },
+    {
+      "slug": "event-delegation",
+      "order": "18",
+      "title": "Event Delegation: One Listener for a List That Keeps Changing",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "05-browser-and-dom",
+      "sectionTitle": "Browser & DOM"
+    },
+    {
+      "slug": "async-vs-defer",
+      "order": "19",
+      "title": "Script Loading: async, defer and Modules",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "05-browser-and-dom",
+      "sectionTitle": "Browser & DOM"
+    },
+    {
+      "slug": "browser-storage",
+      "order": "20",
+      "title": "Browser Storage: localStorage, sessionStorage, Cookies and IndexedDB",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "05-browser-and-dom",
+      "sectionTitle": "Browser & DOM"
+    },
+    {
+      "slug": "object-model-map",
+      "title": "Chapter map: Object model",
+      "tier": "MAP",
+      "section": "06-object-model",
+      "sectionTitle": "Object model"
+    },
+    {
+      "slug": "this-binding",
+      "order": "21",
+      "title": "this: Decided by How You Call, Not Where You Define",
+      "tier": "CORE",
+      "relevance": "Senior",
+      "section": "06-object-model",
+      "sectionTitle": "Object model"
+    },
+    {
+      "slug": "prototypes",
+      "order": "22",
+      "title": "Prototypes: Objects That Ask Another Object",
+      "tier": "CORE",
+      "relevance": "Senior",
+      "section": "06-object-model",
+      "sectionTitle": "Object model"
+    },
+    {
+      "slug": "classes-object-model",
+      "order": "23",
+      "title": "Classes: The Prototype Chain With Private Fields and Stricter Rules",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "06-object-model",
+      "sectionTitle": "Object model"
+    },
+    {
+      "slug": "es6-and-modern-js-map",
+      "title": "Chapter map: Modern JS & modules",
+      "tier": "MAP",
+      "section": "07-es6-and-modern-js",
+      "sectionTitle": "Modern JS & modules"
+    },
+    {
+      "slug": "modern-syntax",
+      "order": "24",
+      "title": "Modern Syntax: Destructuring, Optional Chaining, Templates and What They Really Do",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "07-es6-and-modern-js",
+      "sectionTitle": "Modern JS & modules"
+    },
+    {
+      "slug": "module",
+      "order": "25",
+      "title": "Modules: Live Bindings, One Evaluation, and the ESM and CommonJS Border",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "07-es6-and-modern-js",
+      "sectionTitle": "Modern JS & modules"
+    },
+    {
+      "slug": "typescript-map",
+      "title": "Chapter map: TypeScript",
+      "tier": "MAP",
+      "section": "08-typescript",
+      "sectionTitle": "TypeScript"
+    },
+    {
+      "slug": "structural-typing",
+      "order": "26",
+      "title": "Structural Typing: Shape Decides, Names Don't, and Nothing Survives to Run Time",
+      "tier": "CORE",
+      "relevance": "Senior",
+      "section": "08-typescript",
+      "sectionTitle": "TypeScript"
+    },
+    {
+      "slug": "any-unknown-never",
+      "order": "27",
+      "title": "any, unknown and never: Off Switch, Locked Box, Empty Set",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "08-typescript",
+      "sectionTitle": "TypeScript"
+    },
+    {
+      "slug": "interfaces-vs-types",
+      "order": "28",
+      "title": "interface and type: Same Shapes, Two Differences That Matter",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "08-typescript",
+      "sectionTitle": "TypeScript"
+    },
+    {
+      "slug": "unions-and-narrowing",
+      "order": "29",
+      "title": "Unions and Narrowing: The Compiler Follows Your if",
+      "tier": "CORE",
+      "relevance": "Senior",
+      "section": "08-typescript",
+      "sectionTitle": "TypeScript"
+    },
+    {
+      "slug": "generics",
+      "order": "30",
+      "title": "Generics: A Type Parameter Connects Two Places",
+      "tier": "CORE",
+      "relevance": "Senior",
+      "section": "08-typescript",
+      "sectionTitle": "TypeScript"
+    },
+    {
+      "slug": "utility-mapped-conditional-types",
+      "order": "31",
+      "title": "Utility, Mapped and Conditional Types: Compute a Type Instead of Copying It",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "08-typescript",
+      "sectionTitle": "TypeScript"
+    },
+    {
+      "slug": "literals-enums-satisfies",
+      "order": "32",
+      "title": "Literal Types, as const, satisfies and Why Enums Are Fading",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "08-typescript",
+      "sectionTitle": "TypeScript"
+    },
+    {
+      "slug": "tsconfig-and-strict",
+      "order": "33",
+      "title": "tsconfig, strict and Who Actually Checks Your Types",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "08-typescript",
+      "sectionTitle": "TypeScript"
+    }
+  ],
   "dbmsNotes": [
     {
       "slug": "query-writing-map",

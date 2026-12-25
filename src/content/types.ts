@@ -251,6 +251,7 @@ export type Manifest = {
   fastapiDocs: (Omit<AiCodingDoc, 'html'> & { headings: Heading[] })[]
   dbmsDocs: (Omit<AiCodingDoc, 'html'> & { headings: Heading[] })[]
   cloudDocs: (Omit<AiCodingDoc, 'html'> & { headings: Heading[] })[]
+  javascriptDocs: (Omit<AiCodingDoc, 'html'> & { headings: Heading[] })[]
   reactDocs: (Omit<AiCodingDoc, 'html'> & { headings: Heading[] })[]
   lld: NoteSummary[]
   /** Design pagers past `draft` (restructure v1, Dec 2026); `section` is `04-hld-06-reliability`. */
@@ -271,6 +272,7 @@ export type Manifest = {
   fastapiNotes: NoteSummary[]
   dbmsNotes: NoteSummary[]
   cloudNotes: NoteSummary[]
+  javascriptNotes: NoteSummary[]
   reactNotes: NoteSummary[]
 }
 

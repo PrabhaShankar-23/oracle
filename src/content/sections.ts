@@ -104,6 +104,11 @@ export const DBMS_DOC_SUBTITLES: Record<string, string> = {
 export const CLOUD_DOC_SUBTITLES: Record<string, string> = {
   'section-map': 'Containers to MLOps: what each section owns, the Kubernetes notes by tier and stage, cross-pillar owners and content gaps.',
 }
+export const JAVASCRIPT_DOC_SUBTITLES: Record<string, string> = {
+  'section-map': 'The eight sections from execution model to TypeScript, every note by tier and stage, cross-pillar owners and content gaps.',
+  'tricky-snippets': 'Short predict-the-output snippets on the event loop, this, hoisting, coercion and prototypes.',
+  'question-map': 'The questions JavaScript interviews keep returning to, and the concept behind each.',
+}
 export const REACT_DOC_SUBTITLES: Record<string, string> = {
   'section-map': 'The eighteen sections, what each owns across React, Next.js and the neighbouring pillars, every note by tier, content gaps and open corrections.',
 }
@@ -503,7 +508,29 @@ export const sections: Section[] = [
       })),
     ],
   },
-  { id: 'javascript', title: 'JavaScript', path: '/javascript', description: 'The language and the runtime.', icon: JavascriptOutlined, pages: [] },
+  {
+    id: 'javascript',
+    title: 'JavaScript',
+    path: '/javascript',
+    description: 'Scope and closures, functions, collections, the event loop and promises, the DOM, the object model, modules, and TypeScript.',
+    icon: JavascriptOutlined,
+    pages: [
+      ...manifest.javascriptDocs.map((d, i) => ({
+        title: d.title,
+        path: `/javascript/${d.slug}`,
+        description: JAVASCRIPT_DOC_SUBTITLES[d.slug] ?? '',
+        group: '00 Section map',
+        order: String(i).padStart(2, '0'),
+      })),
+      ...manifest.javascriptNotes.map((n) => ({
+        title: n.title,
+        path: `/javascript/${n.slug}`,
+        description: n.tier === 'MAP' ? 'Concept map, reading order and how the notes connect.' : `${n.tier} · ${n.relevance ?? 'Senior'} level.`,
+        group: numbered(n.section, n.sectionTitle),
+        order: n.order,
+      })),
+    ],
+  },
   {
     id: 'react',
     title: 'React',
