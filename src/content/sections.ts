@@ -92,6 +92,14 @@ export const JAVA_DOC_SUBTITLES: Record<string, string> = {
   'section-map': 'The twelve sections, what each owns across Java and Spring, every note by tier, content gaps and open corrections.',
 }
 
+/** Subtitles for the FastAPI and React pages that aren't topic notes. */
+export const FASTAPI_DOC_SUBTITLES: Record<string, string> = {
+  'section-map': 'The ten sections, what each owns across FastAPI and Python, every note by tier, design drills, content gaps and open corrections.',
+}
+export const REACT_DOC_SUBTITLES: Record<string, string> = {
+  'section-map': 'The eighteen sections, what each owns across React, Next.js and the neighbouring pillars, every note by tier, content gaps and open corrections.',
+}
+
 /** Subtitles for the Spring pages that aren't topic notes. */
 export const SPRING_DOC_SUBTITLES: Record<string, string> = {
   'section-map': 'The nine sections, what each owns across Spring and Java, every note by tier, content gaps and open corrections.',
@@ -412,11 +420,55 @@ export const sections: Section[] = [
       })),
     ],
   },
-  { id: 'fastapi', title: 'FastAPI', path: '/fastapi', description: 'FastAPI services end to end.', icon: HubOutlined, pages: [] },
+  {
+    id: 'fastapi',
+    title: 'FastAPI',
+    path: '/fastapi',
+    description: 'Routing, dependency injection, the async model, middleware, auth, streaming, testing and production.',
+    icon: HubOutlined,
+    pages: [
+      ...manifest.fastapiDocs.map((d, i) => ({
+        title: d.title,
+        path: `/fastapi/${d.slug}`,
+        description: FASTAPI_DOC_SUBTITLES[d.slug] ?? '',
+        group: '00 Section map',
+        order: String(i).padStart(2, '0'),
+      })),
+      ...manifest.fastapiNotes.map((n) => ({
+        title: n.title,
+        path: `/fastapi/${n.slug}`,
+        description: n.tier === 'MAP' ? 'Concept map, reading order and how the notes connect.' : `${n.tier} · ${n.relevance ?? 'Senior'} level.`,
+        group: numbered(n.section, n.sectionTitle),
+        order: n.order,
+      })),
+    ],
+  },
   { id: 'dbms', title: 'DBMS', path: '/dbms', description: 'Databases, indexing and transactions.', icon: StorageOutlined, pages: [] },
   { id: 'devops', title: 'DevOps', path: '/devops', description: 'Containers, CI/CD and cloud.', icon: CloudOutlined, pages: [] },
   { id: 'javascript', title: 'JavaScript', path: '/javascript', description: 'The language and the runtime.', icon: JavascriptOutlined, pages: [] },
-  { id: 'react', title: 'React', path: '/react', description: 'React patterns and internals.', icon: WebOutlined, pages: [] },
+  {
+    id: 'react',
+    title: 'React',
+    path: '/react',
+    description: 'Rendering, hooks, state, Next.js, Server Components, caching, performance and AI UIs.',
+    icon: WebOutlined,
+    pages: [
+      ...manifest.reactDocs.map((d, i) => ({
+        title: d.title,
+        path: `/react/${d.slug}`,
+        description: REACT_DOC_SUBTITLES[d.slug] ?? '',
+        group: '00 Section map',
+        order: String(i).padStart(2, '0'),
+      })),
+      ...manifest.reactNotes.map((n) => ({
+        title: n.title,
+        path: `/react/${n.slug}`,
+        description: n.tier === 'MAP' ? 'Concept map, reading order and how the notes connect.' : `${n.tier} · ${n.relevance ?? 'Senior'} level.`,
+        group: numbered(n.section, n.sectionTitle),
+        order: n.order,
+      })),
+    ],
+  },
   { id: 'communication', title: 'Communication', path: '/communication', description: 'Explaining, pitching and interviewing well.', icon: ForumOutlined, pages: [] },
 ]
 

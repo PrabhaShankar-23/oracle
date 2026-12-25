@@ -5,7 +5,7 @@ import * as cheerio from 'cheerio'
 import { marked } from 'marked'
 import { parse as parseYaml } from 'yaml'
 import { mkdir, readFile, writeFile } from 'node:fs/promises'
-import { readFileSync } from 'node:fs'
+import { existsSync, readFileSync } from 'node:fs'
 import { homedir } from 'node:os'
 import path from 'node:path'
 
@@ -883,6 +883,9 @@ const JAVA_DOCS = [
 ]
 /** The Spring pillar's section map (owners, per-note table, gaps, open corrections). */
 const SPRING_DOCS = [{ slug: 'section-map', file: '09-spring/00-index/spring_index_v2.md' }]
+/** The FastAPI and React pillars' section maps (owners, per-note table, gaps, open corrections). */
+const FASTAPI_DOCS = [{ slug: 'section-map', file: '10-fast-api/00-index/fastapi_index_v2.md' }]
+const REACT_DOCS = [{ slug: 'section-map', file: '14-React/00-Index/react_index_v3.md' }]
 
 /** A toggle's kind from its title: the answer is `success`, a 🔍 Go deeper block is `example`. */
 const toggleKind = (title) => (/go deeper/i.test(title) ? 'example' : 'success')
@@ -1507,6 +1510,8 @@ async function ingestNoteSeries({
   skip = () => false,
   // Keep the meta box's `Scope:` line as the note's first block (design pagers).
   keepScope = false,
+  // Files named by a letter code instead of a number (`f08-…` FastAPI, `H1-…` React): the code is the sidebar label.
+  codePrefix = false,
 }) {
   const { readdir } = await import('node:fs/promises')
   const headerRe = new RegExp(`^# ${header}${sep}`)
@@ -1580,7 +1585,7 @@ async function ingestNoteSeries({
         const indexNo = meta.index ? Number(/^(\d+)/.exec(meta.index)[1]) + ((/^\d+([a-z])$/.exec(meta.index)?.[1]?.charCodeAt(0) ?? 96) - 96) / 10 : 0
         const { index: _index, ...metaFields } = meta
         // The label the sidebar shows before the title: the meta-line index, else the filename's number.
-        const order = meta.index ?? (shared ? undefined : /^(\d+[a-z]?)-/.exec(file)?.[1])
+        const order = meta.index ?? (shared ? undefined : /^(\d+[a-z]?)-/.exec(file)?.[1] ?? (codePrefix ? /^([A-Za-z]{1,3}\d+[a-z]?)-/.exec(file)?.[1] : undefined))
         parsed.push({ $, body, dir: chapterDir, chapterTitle, slug, stem: file.replace(/\.md$/, ''), number: item || indexNo || fileNo, order, title, ...metaFields })
       }
     }
@@ -2258,11 +2263,53 @@ const SPRING_CHAPTERS = {
   '08-ai-mcp': 'Spring AI & MCP',
   '09-hibernate': 'Hibernate',
 }
+/* ---------------- FastAPI and React (10-fast-api, 14-React; fastapi_notes_prompt_v2, react_notes_prompt_v3) ---------------- */
+
+const FASTAPI_DIR = '10-fast-api'
+const FASTAPI_ROUTE = '/fastapi'
+const FASTAPI_CHAPTERS = {
+  '00-positioning': 'Positioning',
+  '01-routing-api-surface': 'Routing & the API surface',
+  '02-dependency-injection': 'Dependency injection',
+  '03-async-execution-model': 'Async execution model',
+  '04-middleware-lifespan-wiring': 'Middleware, lifespan & wiring',
+  '05-errors-auth-security': 'Errors, auth & security',
+  '06-streaming-websockets': 'Streaming & WebSockets',
+  '07-testing': 'Testing',
+  '08-running-in-production': 'Running in production',
+  '09-comparatives-breadth': 'Comparatives & breadth',
+}
+
+const REACT_DIR = '14-React'
+const REACT_ROUTE = '/react'
+const REACT_CHAPTERS = {
+  '01-JS-Runtime-Foundations': 'JS runtime foundations',
+  '02-React-Rendering-Model': 'Rendering model',
+  '03-Hooks': 'Hooks',
+  '04-State-Management': 'State management',
+  '05-Data-Fetching-Async-UI': 'Data fetching & async UI',
+  '06-Nextjs-App-Router': 'Next.js App Router',
+  '07-Server-Components-Actions': 'Server Components & Actions',
+  '08-Rendering-Strategies': 'Rendering strategies',
+  '09-Caching': 'Caching',
+  '10-Performance': 'Performance',
+  '11-Styling': 'Styling',
+  '12-Forms-Accessibility': 'Forms & accessibility',
+  '13-Auth-Security-API-Boundary': 'Auth, security & the API boundary',
+  '14-AI-Powered-UIs': 'AI-powered UIs',
+  '15-Testing': 'Testing',
+  '16-Build-Tooling': 'Build tooling',
+  '17-Deployment-Observability': 'Deployment & observability',
+  '18-Architecture-Staff-Lens': 'Architecture: the staff lens',
+}
+
 /** Section maps and the snippet bank: one page each, linked from the notes. */
 const JVM_DOCS = {
   '08-java/00-index/00-java-questions': `${JAVA_ROUTE}/snippet-questions`,
   '08-java/00-index/java_index_v3': `${JAVA_ROUTE}/section-map`,
   '09-spring/00-index/spring_index_v2': `${SPRING_ROUTE}/section-map`,
+  '10-fast-api/00-index/fastapi_index_v2': `${FASTAPI_ROUTE}/section-map`,
+  '14-React/00-Index/react_index_v3': `${REACT_ROUTE}/section-map`,
 }
 
 /**
@@ -2273,14 +2320,28 @@ const JVM_DOCS = {
 async function jvmRoutes() {
   const { readdir } = await import('node:fs/promises')
   const routes = new Map(Object.entries(JVM_DOCS))
-  for (const [dir, chapters, route] of [[JAVA_DIR, JAVA_CHAPTERS, JAVA_ROUTE], [SPRING_DIR, SPRING_CHAPTERS, SPRING_ROUTE]]) {
+  const short2 = new Map()
+  // Python's chapter ids are its folder names (no slugify); the others slugify theirs.
+  for (const [dir, chapters, route, chapterId] of [
+    [JAVA_DIR, JAVA_CHAPTERS, JAVA_ROUTE, slugify],
+    [SPRING_DIR, SPRING_CHAPTERS, SPRING_ROUTE, slugify],
+    [FASTAPI_DIR, FASTAPI_CHAPTERS, FASTAPI_ROUTE, slugify],
+    [REACT_DIR, REACT_CHAPTERS, REACT_ROUTE, slugify],
+    [PYTHON_DIR, PYTHON_CHAPTERS, PYTHON_ROUTE, (d) => d],
+    [NETWORKING_DIR, NETWORKING_CHAPTERS, NETWORKING_ROUTE, (d) => d],
+  ]) {
     for (const chapterDir of Object.keys(chapters)) {
       let files = []
       try { files = await readdir(path.join(VAULT, dir, chapterDir)) } catch { continue }
-      for (const f of files.filter((x) => x.endsWith('.md'))) {
+      // A shared `breadth.md` holds several notes under title slugs, so it has no single route.
+      for (const f of files.filter((x) => x.endsWith('.md') && x !== 'README.md' && !/^breadth\./.test(x))) {
         const stem = f.replace(/\.md$/, '')
-        const slug = stem === '00-chapter-map' ? `${slugify(chapterDir).replace(/^\d+-/, '')}-map` : agenticSlug(f)
-        routes.set(`${dir}/${chapterDir}/${stem}`, `${route}/${slug}`)
+        const slug = stem === '00-chapter-map' ? `${chapterId(chapterDir).replace(/^\d+-/, '')}-map` : agenticSlug(f)
+        // Lookups use a ref's last three parts, so a two-folder pillar (`01-System Design/01-Networking`) keys on its tail.
+        routes.set([...dir.split('/'), chapterDir, stem].slice(-3).join('/'), `${route}/${slug}`)
+        // `[[13-production-services/73-…]]`: chapter and stem only, kept when no other series shares them.
+        const short = `${chapterDir}/${stem}`
+        short2.set(short, short2.has(short) ? null : `${route}/${slug}`)
       }
     }
   }
@@ -2288,7 +2349,15 @@ async function jvmRoutes() {
     if (!ref || /^[a-z]+:\/\//i.test(ref)) return null
     const key = decodeURIComponent(ref.split('#')[0].split('|')[0]).replace(/\.md$/, '').trim()
     const parts = key.split('/').filter((x) => x && x !== '.' && x !== '..')
-    return routes.get(parts.slice(-3).join('/')) ?? null
+    const hit = routes.get(parts.slice(-3).join('/')) ?? (parts.length === 2 ? short2.get(key) : null)
+    if (hit) return hit
+    // Game Day: a recall file is its recall page; a model answer opens that page at its question.
+    const gd = /(?:^|\/)02-Game-Day\/(?:model-answers\/)?(\d+-[A-Z0-9-]+)(?:\/(\d+)-[^/]*)?$/.exec(parts.join('/'))
+    if (gd && existsSync(path.join(VAULT, '02-Game-Day', `${gd[1]}.md`))) {
+      const slug = gd[1].replace(/^\d+-/, '').toLowerCase()
+      return `/game-day/recall/${slug}${gd[2] ? `#${slug}-q${Number(gd[2])}` : ''}`
+    }
+    return null
   }
 }
 
@@ -2297,7 +2366,11 @@ const ingestJvm = async () => {
   const common = { header: undefined, mapHeader: 'Chapter Map', chapterId: slugify, strictRefs: true, extraResolve: resolve }
   const java = await ingestNoteSeries({ ...common, dir: JAVA_DIR, chapters: JAVA_CHAPTERS, route: JAVA_ROUTE, header: 'Java Topic', prefix: 'java' })
   const spring = await ingestNoteSeries({ ...common, dir: SPRING_DIR, chapters: SPRING_CHAPTERS, route: SPRING_ROUTE, header: 'Spring Topic', prefix: 'spring' })
-  return { java, spring, resolve }
+  // FastAPI and React link into Python, Networking and System Design as well as each other.
+  const web = { ...common, codePrefix: true, extraResolve: (ref) => resolve(ref) ?? resolveSdDoc(ref) }
+  const fastapi = await ingestNoteSeries({ ...web, dir: FASTAPI_DIR, chapters: FASTAPI_CHAPTERS, route: FASTAPI_ROUTE, header: 'FastAPI Topic', prefix: 'fastapi' })
+  const react = await ingestNoteSeries({ ...web, dir: REACT_DIR, chapters: REACT_CHAPTERS, route: REACT_ROUTE, header: 'React Topic', prefix: 'react' })
+  return { java, spring, fastapi, react, resolve: (ref) => resolve(ref) ?? resolveSdDoc(ref) }
 }
 
 async function ingestAgenticDecisions() {
@@ -2383,7 +2456,7 @@ async function ingestAgenticDecisions() {
 
 /* ---------------- Manifest (nav + search, kept small for the main bundle) ---------------- */
 
-async function writeManifest(dsa, caseStudies, webrtc, utils, aiSystems, gameDay, agentic, networking, voice, python, prompt, llm, practice, aiCoding, pythonDocs, javaDocs, jvm, springDocs, lld, sdDocs, pagers, projectDocs, evals, nlp) {
+async function writeManifest(dsa, caseStudies, webrtc, utils, aiSystems, gameDay, agentic, networking, voice, python, prompt, llm, practice, aiCoding, pythonDocs, javaDocs, jvm, springDocs, lld, sdDocs, pagers, projectDocs, evals, nlp, fastapiDocs, reactDocs) {
   const practiceProblems = practice.families.flatMap((f) => f.groups.flatMap((g) => g.problems))
   await write('manifest.json', {
     dsaPractice: { total: practiceProblems.length, l1: practiceProblems.filter((p) => p.l1).length },
@@ -2522,6 +2595,36 @@ async function writeManifest(dsa, caseStudies, webrtc, utils, aiSystems, gameDay
       ...d,
       headings: d.headings.filter((h) => h.level === 2),
     })),
+    fastapiDocs: fastapiDocs.map(({ html: _html, ...d }) => ({
+      ...d,
+      headings: d.headings.filter((h) => h.level === 2),
+    })),
+    reactDocs: reactDocs.map(({ html: _html, ...d }) => ({
+      ...d,
+      headings: d.headings.filter((h) => h.level === 2),
+    })),
+    fastapiNotes: jvm.fastapi.flatMap((ch) =>
+      ch.notes.map((n) => ({
+        slug: n.slug,
+        order: n.order,
+        title: n.title,
+        tier: n.tier,
+        relevance: n.relevance,
+        section: ch.id,
+        sectionTitle: ch.title,
+      })),
+    ),
+    reactNotes: jvm.react.flatMap((ch) =>
+      ch.notes.map((n) => ({
+        slug: n.slug,
+        order: n.order,
+        title: n.title,
+        tier: n.tier,
+        relevance: n.relevance,
+        section: ch.id,
+        sectionTitle: ch.title,
+      })),
+    ),
     javaNotes: jvm.java.flatMap((ch) =>
       ch.notes.map((n) => ({
         slug: n.slug,
@@ -2627,4 +2730,6 @@ await writeManifest(
   projectDocs,
   evals,
   nlp,
+  await ingestSnippetDocs(FASTAPI_DOCS, 'fastapi-docs.json', jvm.resolve),
+  await ingestSnippetDocs(REACT_DOCS, 'react-docs.json', jvm.resolve),
 )

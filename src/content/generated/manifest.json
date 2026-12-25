@@ -10539,6 +10539,1224 @@
       ]
     }
   ],
+  "fastapiDocs": [
+    {
+      "slug": "section-map",
+      "icon": "",
+      "title": "FastAPI — Section Map (v2)",
+      "meta": [
+        "Section map · FastAPI · 10 sections, notes f00–f36 · Created 24 Dec 2026 · Revised 24 Dec 2026 · Facts as of Dec 2026 · Template: [[10-fast-api/00-index/fastapi_notes_prompt_v2]] · Replaces <code>fastapi_index_v1.md</code> (kept for reference)"
+      ],
+      "headings": [
+        {
+          "id": "the-boundary-kept-from-v1",
+          "text": "🧱 The boundary (kept from v1)",
+          "level": 2
+        },
+        {
+          "id": "pillar-map",
+          "text": "🗺️ Pillar map",
+          "level": 2
+        },
+        {
+          "id": "owners-across-sections-and-pillars",
+          "text": "🏠 Owners across sections and pillars",
+          "level": 2
+        },
+        {
+          "id": "notes-by-section",
+          "text": "📋 Notes by section",
+          "level": 2
+        },
+        {
+          "id": "design-drills-20-minute-whiteboard-reps-carried-from-v1",
+          "text": "🧪 Design drills (20-minute whiteboard reps, carried from v1)",
+          "level": 2
+        },
+        {
+          "id": "content-gaps",
+          "text": "🕳️ Content gaps",
+          "level": 2
+        },
+        {
+          "id": "open-corrections-outside-this-pillar",
+          "text": "🩹 Open corrections (outside this pillar)",
+          "level": 2
+        },
+        {
+          "id": "template-and-tool-notes-from-the-migration",
+          "text": "🧰 Template and tool notes (from the migration)",
+          "level": 2
+        },
+        {
+          "id": "migration-status",
+          "text": "✅ Migration status",
+          "level": 2
+        }
+      ]
+    }
+  ],
+  "reactDocs": [
+    {
+      "slug": "section-map",
+      "icon": "",
+      "title": "React & Next.js — Section Map (v3)",
+      "meta": [
+        "Section map · React · 18 sections, 64 notes · Created 24 Dec 2026 · Revised 24 Dec 2026 · Facts as of Dec 2026 · Template: [[14-React/00-Index/react_notes_prompt_v3]] · Replaces <code>react_index_v2.md</code> (kept for reference)"
+      ],
+      "headings": [
+        {
+          "id": "pillar-map",
+          "text": "🗺️ Pillar map",
+          "level": 2
+        },
+        {
+          "id": "owners-across-sections-and-pillars",
+          "text": "🏠 Owners across sections and pillars",
+          "level": 2
+        },
+        {
+          "id": "notes-by-section",
+          "text": "📋 Notes by section",
+          "level": 2
+        },
+        {
+          "id": "merges-and-pointers",
+          "text": "🔀 Merges and pointers",
+          "level": 2
+        },
+        {
+          "id": "content-gaps",
+          "text": "🕳️ Content gaps",
+          "level": 2
+        },
+        {
+          "id": "open-corrections-outside-this-pillar",
+          "text": "🩹 Open corrections (outside this pillar)",
+          "level": 2
+        },
+        {
+          "id": "template-and-tool-notes-from-the-migration",
+          "text": "🧰 Template and tool notes (from the migration)",
+          "level": 2
+        },
+        {
+          "id": "migration-status",
+          "text": "✅ Migration status",
+          "level": 2
+        }
+      ]
+    }
+  ],
+  "fastapiNotes": [
+    {
+      "slug": "positioning-map",
+      "title": "Chapter map: Positioning",
+      "tier": "MAP",
+      "section": "00-positioning",
+      "sectionTitle": "Positioning"
+    },
+    {
+      "slug": "f00-what-fastapi-actually-is",
+      "order": "f00",
+      "title": "What FastAPI Actually Is: Starlette, Pydantic and Two Layers of Its Own",
+      "tier": "BREADTH",
+      "relevance": "Senior",
+      "section": "00-positioning",
+      "sectionTitle": "Positioning"
+    },
+    {
+      "slug": "f01-the-request-path",
+      "order": "f01",
+      "title": "The Request Path, End to End: Who Sees What, and When",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "00-positioning",
+      "sectionTitle": "Positioning"
+    },
+    {
+      "slug": "routing-api-surface-map",
+      "title": "Chapter map: Routing & the API surface",
+      "tier": "MAP",
+      "section": "01-routing-api-surface",
+      "sectionTitle": "Routing & the API surface"
+    },
+    {
+      "slug": "f02-path-operations-routing",
+      "order": "f02",
+      "title": "Path Operations & Routing: First Match Wins, Then Validation",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "01-routing-api-surface",
+      "sectionTitle": "Routing & the API surface"
+    },
+    {
+      "slug": "f03-request-models-body-parsing",
+      "order": "f03",
+      "title": "Request Models & Body Parsing: The Signature Is the Wire Contract",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "01-routing-api-surface",
+      "sectionTitle": "Routing & the API surface"
+    },
+    {
+      "slug": "f04-response-models-serialization",
+      "order": "f04",
+      "title": "Response Models & Serialisation: An Output Filter You Can Step Over",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "01-routing-api-surface",
+      "sectionTitle": "Routing & the API surface"
+    },
+    {
+      "slug": "f05-validation-errors-422",
+      "order": "f05",
+      "title": "Validation Errors & the 422 Envelope: What It Leaks and How to Replace It",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "01-routing-api-surface",
+      "sectionTitle": "Routing & the API surface"
+    },
+    {
+      "slug": "f06-openapi-client-contract",
+      "order": "f06",
+      "title": "OpenAPI Generation & the Client Contract: Python Renames Are SDK Renames",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "01-routing-api-surface",
+      "sectionTitle": "Routing & the API surface"
+    },
+    {
+      "slug": "f07-file-uploads-form-data",
+      "order": "f07",
+      "title": "File Uploads & Form Data: bytes Lives in RAM, UploadFile Spools",
+      "tier": "BREADTH",
+      "relevance": "Senior",
+      "section": "01-routing-api-surface",
+      "sectionTitle": "Routing & the API surface"
+    },
+    {
+      "slug": "dependency-injection-map",
+      "title": "Chapter map: Dependency injection",
+      "tier": "MAP",
+      "section": "02-dependency-injection",
+      "sectionTitle": "Dependency injection"
+    },
+    {
+      "slug": "f08-depends-resolution",
+      "order": "f08",
+      "title": "Depends: A Graph Built Once, Solved per Request",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "02-dependency-injection",
+      "sectionTitle": "Dependency injection"
+    },
+    {
+      "slug": "f09-yield-dependencies-teardown",
+      "order": "f09",
+      "title": "yield Dependencies: When Teardown Runs, and Why It Moved Twice",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "02-dependency-injection",
+      "sectionTitle": "Dependency injection"
+    },
+    {
+      "slug": "f10-dependency-caching-scopes-overrides",
+      "order": "f10",
+      "title": "Dependency Caching, dependencies=[...] and Overrides",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "02-dependency-injection",
+      "sectionTitle": "Dependency injection"
+    },
+    {
+      "slug": "f11-shared-resources-as-dependencies",
+      "order": "f11",
+      "title": "Shared Resources as Dependencies: One Client per Worker",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "02-dependency-injection",
+      "sectionTitle": "Dependency injection"
+    },
+    {
+      "slug": "async-execution-model-map",
+      "title": "Chapter map: Async execution model",
+      "tier": "MAP",
+      "section": "03-async-execution-model",
+      "sectionTitle": "Async execution model"
+    },
+    {
+      "slug": "f12-def-vs-async-def-handlers",
+      "order": "f12",
+      "title": "def vs async def: Which Thread Runs Your Handler",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "03-async-execution-model",
+      "sectionTitle": "Async execution model"
+    },
+    {
+      "slug": "f13-sync-dependencies",
+      "order": "f13",
+      "title": "Sync Dependencies: The Same Fork, Applied per Node",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "03-async-execution-model",
+      "sectionTitle": "Async execution model"
+    },
+    {
+      "slug": "f14-concurrency-limits-worker-sizing",
+      "order": "f14",
+      "title": "Concurrency Limits and Worker Sizing: Size From the Downstream In",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "03-async-execution-model",
+      "sectionTitle": "Async execution model"
+    },
+    {
+      "slug": "middleware-lifespan-wiring-map",
+      "title": "Chapter map: Middleware, lifespan & wiring",
+      "tier": "MAP",
+      "section": "04-middleware-lifespan-wiring",
+      "sectionTitle": "Middleware, lifespan & wiring"
+    },
+    {
+      "slug": "f15-middleware",
+      "order": "f15",
+      "title": "Middleware: Order, the Fixed Layers, and BaseHTTPMiddleware",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "04-middleware-lifespan-wiring",
+      "sectionTitle": "Middleware, lifespan & wiring"
+    },
+    {
+      "slug": "f16-lifespan-application-state",
+      "order": "f16",
+      "title": "Lifespan and Application State: What Runs Once per Worker",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "04-middleware-lifespan-wiring",
+      "sectionTitle": "Middleware, lifespan & wiring"
+    },
+    {
+      "slug": "f17-built-in-middleware",
+      "order": "f17",
+      "title": "Built-in Middleware: CORS, GZip, Trusted Hosts, Proxy Headers",
+      "tier": "BREADTH",
+      "relevance": "Senior",
+      "section": "04-middleware-lifespan-wiring",
+      "sectionTitle": "Middleware, lifespan & wiring"
+    },
+    {
+      "slug": "f18-application-structure",
+      "order": "f18",
+      "title": "Application Structure: Routers, the App Factory, Thin Handlers",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "04-middleware-lifespan-wiring",
+      "sectionTitle": "Middleware, lifespan & wiring"
+    },
+    {
+      "slug": "f19-mounting-sub-applications",
+      "order": "f19",
+      "title": "Mounting Sub-Applications and root_path",
+      "tier": "BREADTH",
+      "relevance": "Senior",
+      "section": "04-middleware-lifespan-wiring",
+      "sectionTitle": "Middleware, lifespan & wiring"
+    },
+    {
+      "slug": "errors-auth-security-map",
+      "title": "Chapter map: Errors, auth & security",
+      "tier": "MAP",
+      "section": "05-errors-auth-security",
+      "sectionTitle": "Errors, auth & security"
+    },
+    {
+      "slug": "f20-exception-handling",
+      "order": "f20",
+      "title": "Exception Handling: Two Layers, One Envelope",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "05-errors-auth-security",
+      "sectionTitle": "Errors, auth & security"
+    },
+    {
+      "slug": "f21-authentication",
+      "order": "f21",
+      "title": "Authentication: Security Schemes and JWT Verification as a Dependency",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "05-errors-auth-security",
+      "sectionTitle": "Errors, auth & security"
+    },
+    {
+      "slug": "f22-authorization-scopes",
+      "order": "f22",
+      "title": "Authorization and Scopes: Security, SecurityScopes, and the Row Check",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "05-errors-auth-security",
+      "sectionTitle": "Errors, auth & security"
+    },
+    {
+      "slug": "f23-security-footguns",
+      "order": "f23",
+      "title": "Security Footguns: Over-wide Models, Body Limits, Open Docs",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "05-errors-auth-security",
+      "sectionTitle": "Errors, auth & security"
+    },
+    {
+      "slug": "streaming-websockets-map",
+      "title": "Chapter map: Streaming & WebSockets",
+      "tier": "MAP",
+      "section": "06-streaming-websockets",
+      "sectionTitle": "Streaming & WebSockets"
+    },
+    {
+      "slug": "f24-streamingresponse-sse",
+      "order": "f24",
+      "title": "StreamingResponse and SSE: What Sits Between Your yield and the Socket",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "06-streaming-websockets",
+      "sectionTitle": "Streaming & WebSockets"
+    },
+    {
+      "slug": "f25-websockets",
+      "order": "f25",
+      "title": "WebSockets: Before accept() It's Still HTTP, After It Nothing Is Shared",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "06-streaming-websockets",
+      "sectionTitle": "Streaming & WebSockets"
+    },
+    {
+      "slug": "f26-background-tasks",
+      "order": "f26",
+      "title": "BackgroundTasks: After the Response, Before Anything Else Lets Go",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "06-streaming-websockets",
+      "sectionTitle": "Streaming & WebSockets"
+    },
+    {
+      "slug": "f27-serving-llm-inference",
+      "order": "f27",
+      "title": "Serving LLM Inference: a Slot That Lives as Long as the Stream",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "06-streaming-websockets",
+      "sectionTitle": "Streaming & WebSockets"
+    },
+    {
+      "slug": "testing-map",
+      "title": "Chapter map: Testing",
+      "tier": "MAP",
+      "section": "07-testing",
+      "sectionTitle": "Testing"
+    },
+    {
+      "slug": "f28-testing-fastapi-app",
+      "order": "f28",
+      "title": "Testing a FastAPI App: Which Harness Sees What, and When Overrides Are Read",
+      "tier": "CORE",
+      "relevance": "Senior",
+      "section": "07-testing",
+      "sectionTitle": "Testing"
+    },
+    {
+      "slug": "f29-faking-the-outside-world",
+      "order": "f29",
+      "title": "Faking the Outside World: Replace the Collaborator or Only the Socket",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "07-testing",
+      "sectionTitle": "Testing"
+    },
+    {
+      "slug": "f30-schema-contract-tests",
+      "order": "f30",
+      "title": "Schema Contract Tests: Diff app.openapi() in CI",
+      "tier": "BREADTH",
+      "relevance": "Senior",
+      "section": "07-testing",
+      "sectionTitle": "Testing"
+    },
+    {
+      "slug": "running-in-production-map",
+      "title": "Chapter map: Running in production",
+      "tier": "MAP",
+      "section": "08-running-in-production",
+      "sectionTitle": "Running in production"
+    },
+    {
+      "slug": "f31-serving-fastapi",
+      "order": "f31",
+      "title": "Serving FastAPI: Proxy Trust, Root Path and What SIGTERM Does to a Request",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "08-running-in-production",
+      "sectionTitle": "Running in production"
+    },
+    {
+      "slug": "f32-observability-wiring",
+      "order": "f32",
+      "title": "Observability Wiring: Which Way Context Flows, and Which Label a Metric Carries",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "08-running-in-production",
+      "sectionTitle": "Running in production"
+    },
+    {
+      "slug": "f33-reliability-at-the-edge",
+      "order": "f33",
+      "title": "Reliability at the Edge: What Bounds a Request, and Where You Shed Load",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "08-running-in-production",
+      "sectionTitle": "Running in production"
+    },
+    {
+      "slug": "f34-packaging-deploying",
+      "order": "f34",
+      "title": "Packaging and Deploying: Settings That Fail at Startup, an Image That Stays Boring",
+      "tier": "BREADTH",
+      "relevance": "Senior",
+      "section": "08-running-in-production",
+      "sectionTitle": "Running in production"
+    },
+    {
+      "slug": "comparatives-breadth-map",
+      "title": "Chapter map: Comparatives & breadth",
+      "tier": "MAP",
+      "section": "09-comparatives-breadth",
+      "sectionTitle": "Comparatives & breadth"
+    },
+    {
+      "slug": "f35-fastapi-vs-alternatives",
+      "order": "f35",
+      "title": "FastAPI vs Flask, Django and Litestar: The Honest Answer to \"Why FastAPI?\"",
+      "tier": "BREADTH",
+      "relevance": "Senior",
+      "section": "09-comparatives-breadth",
+      "sectionTitle": "Comparatives & breadth"
+    },
+    {
+      "slug": "f36-what-fastapi-does-not-give-you",
+      "order": "f36",
+      "title": "What FastAPI Does Not Give You, and What Fills Each Gap",
+      "tier": "BREADTH",
+      "relevance": "Senior",
+      "section": "09-comparatives-breadth",
+      "sectionTitle": "Comparatives & breadth"
+    }
+  ],
+  "reactNotes": [
+    {
+      "slug": "js-runtime-foundations-map",
+      "title": "Chapter map: JS runtime foundations",
+      "tier": "MAP",
+      "section": "01-js-runtime-foundations",
+      "sectionTitle": "JS runtime foundations"
+    },
+    {
+      "slug": "f1-event-loop-and-async-ordering",
+      "order": "F1",
+      "title": "The Event Loop: One Task, Then Every Microtask, Then Maybe a Paint",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "01-js-runtime-foundations",
+      "sectionTitle": "JS runtime foundations"
+    },
+    {
+      "slug": "f2-closures-equality-and-immutability",
+      "order": "F2",
+      "title": "Closures, Object.is and Immutability: Why Each Render Is a Snapshot",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "01-js-runtime-foundations",
+      "sectionTitle": "JS runtime foundations"
+    },
+    {
+      "slug": "f3-this-arrows-prototypes-and-the-class-to-function-history",
+      "order": "F3",
+      "title": "this, Arrows and Classes: Why Class Components Needed bind",
+      "tier": "BREADTH",
+      "relevance": "Senior",
+      "section": "01-js-runtime-foundations",
+      "sectionTitle": "JS runtime foundations"
+    },
+    {
+      "slug": "f4-streaming-primitives",
+      "order": "F4",
+      "title": "Streaming Primitives: Async Generators, ReadableStream and the Abort Chain",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "01-js-runtime-foundations",
+      "sectionTitle": "JS runtime foundations"
+    },
+    {
+      "slug": "f5-typescript-for-react",
+      "order": "F5",
+      "title": "TypeScript for React: Make Impossible UI States Fail to Compile",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "01-js-runtime-foundations",
+      "sectionTitle": "JS runtime foundations"
+    },
+    {
+      "slug": "react-rendering-model-map",
+      "title": "Chapter map: Rendering model",
+      "tier": "MAP",
+      "section": "02-react-rendering-model",
+      "sectionTitle": "Rendering model"
+    },
+    {
+      "slug": "r1-the-react-rendering-model",
+      "order": "R1",
+      "title": "The Rendering Model: Trigger, Render, Commit, and Why Keys Are Identity",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "02-react-rendering-model",
+      "sectionTitle": "Rendering model"
+    },
+    {
+      "slug": "r2-component-identity-and-composition",
+      "order": "R2",
+      "title": "Component Identity: State Lives at a Position, Not in a Component",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "02-react-rendering-model",
+      "sectionTitle": "Rendering model"
+    },
+    {
+      "slug": "r3-fiber-and-concurrent-rendering",
+      "order": "R3",
+      "title": "Fiber and Concurrent Rendering: Interruptible on One Thread, Never Parallel",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "02-react-rendering-model",
+      "sectionTitle": "Rendering model"
+    },
+    {
+      "slug": "hooks-map",
+      "title": "Chapter map: Hooks",
+      "tier": "MAP",
+      "section": "03-hooks",
+      "sectionTitle": "Hooks"
+    },
+    {
+      "slug": "h1-usestate-and-usereducer",
+      "order": "H1",
+      "title": "useState and useReducer: a Queue of Updates, Not a Variable",
+      "tier": "CORE",
+      "relevance": "Senior",
+      "section": "03-hooks",
+      "sectionTitle": "Hooks"
+    },
+    {
+      "slug": "h2-useeffect-the-whole-story",
+      "order": "H2",
+      "title": "useEffect: Synchronising With the Outside World, Not Lifecycle",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "03-hooks",
+      "sectionTitle": "Hooks"
+    },
+    {
+      "slug": "h3-uselayouteffect-vs-useeffect",
+      "order": "H3",
+      "title": "useLayoutEffect vs useEffect: Before the Paint or After It",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "03-hooks",
+      "sectionTitle": "Hooks"
+    },
+    {
+      "slug": "h4-refs-and-imperative-escape-hatches",
+      "order": "H4",
+      "title": "Refs and Imperative Escape Hatches: a Box React Never Watches",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "03-hooks",
+      "sectionTitle": "Hooks"
+    },
+    {
+      "slug": "h5-the-memoization-family",
+      "order": "H5",
+      "title": "The Memoization Family: memo, useMemo, useCallback and the React Compiler",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "03-hooks",
+      "sectionTitle": "Hooks"
+    },
+    {
+      "slug": "h6-concurrent-hooks",
+      "order": "H6",
+      "title": "useTransition and useDeferredValue: Urgent First, the Rest When It Can",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "03-hooks",
+      "sectionTitle": "Hooks"
+    },
+    {
+      "slug": "h7-custom-hooks-and-the-rules-of-hooks",
+      "order": "H7",
+      "title": "Custom Hooks and the Rules of Hooks: State Matched by Call Order",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "03-hooks",
+      "sectionTitle": "Hooks"
+    },
+    {
+      "slug": "h8-the-react-19-api-surface",
+      "order": "H8",
+      "title": "The React 19 API Surface: Where Each New API Lives",
+      "tier": "BREADTH",
+      "relevance": "Senior",
+      "section": "03-hooks",
+      "sectionTitle": "Hooks"
+    },
+    {
+      "slug": "state-management-map",
+      "title": "Chapter map: State management",
+      "tier": "MAP",
+      "section": "04-state-management",
+      "sectionTitle": "State management"
+    },
+    {
+      "slug": "st1-state-scope-and-colocation",
+      "order": "ST1",
+      "title": "State Scope and Colocation: Where useState Lives Sets the Cost of Every Update",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "04-state-management",
+      "sectionTitle": "State management"
+    },
+    {
+      "slug": "st2-context-patterns-and-the-performance-cliff",
+      "order": "ST2",
+      "title": "Context: Dependency Injection, Not a State Manager",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "04-state-management",
+      "sectionTitle": "State management"
+    },
+    {
+      "slug": "st3-global-store-landscape",
+      "order": "ST3",
+      "title": "The Store Landscape: Redux Toolkit, Zustand, Jotai and useSyncExternalStore",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "04-state-management",
+      "sectionTitle": "State management"
+    },
+    {
+      "slug": "st4-server-state-vs-client-state",
+      "order": "ST4",
+      "title": "Server State vs Client State: You Hold a Copy, Not the Truth",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "04-state-management",
+      "sectionTitle": "State management"
+    },
+    {
+      "slug": "st5-url-as-state",
+      "order": "ST5",
+      "title": "URL as State: If a Link Should Reproduce It, the Router Owns It",
+      "tier": "BREADTH",
+      "relevance": "Senior",
+      "section": "04-state-management",
+      "sectionTitle": "State management"
+    },
+    {
+      "slug": "data-fetching-async-ui-map",
+      "title": "Chapter map: Data fetching & async UI",
+      "tier": "MAP",
+      "section": "05-data-fetching-async-ui",
+      "sectionTitle": "Data fetching & async UI"
+    },
+    {
+      "slug": "d1-suspense-and-error-boundaries",
+      "order": "D1",
+      "title": "Suspense and Error Boundaries: Late Is Not Broken",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "05-data-fetching-async-ui",
+      "sectionTitle": "Data fetching & async UI"
+    },
+    {
+      "slug": "d2-request-waterfalls-vs-parallel-fetching",
+      "order": "D2",
+      "title": "Request Waterfalls vs Parallel Fetching: await Decides When a Request Starts",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "05-data-fetching-async-ui",
+      "sectionTitle": "Data fetching & async UI"
+    },
+    {
+      "slug": "d3-live-data-transports",
+      "order": "D3",
+      "title": "Live Data in the UI: Polling vs SSE vs WebSocket, and the Render Rate",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "05-data-fetching-async-ui",
+      "sectionTitle": "Data fetching & async UI"
+    },
+    {
+      "slug": "d4-large-lists-and-noisy-input",
+      "order": "D4",
+      "title": "Large Lists and Noisy Input: Paginate the Bytes, Virtualize the DOM, Debounce the Requests",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "05-data-fetching-async-ui",
+      "sectionTitle": "Data fetching & async UI"
+    },
+    {
+      "slug": "nextjs-app-router-map",
+      "title": "Chapter map: Next.js App Router",
+      "tier": "MAP",
+      "section": "06-nextjs-app-router",
+      "sectionTitle": "Next.js App Router"
+    },
+    {
+      "slug": "n1-why-a-meta-framework-pages-vs-app-router",
+      "order": "N1",
+      "title": "Why a Meta-Framework, and What Moved From the Pages Router to the App Router",
+      "tier": "BREADTH",
+      "relevance": "Senior",
+      "section": "06-nextjs-app-router",
+      "sectionTitle": "Next.js App Router"
+    },
+    {
+      "slug": "n2-routing-and-layouts",
+      "order": "N2",
+      "title": "Routing and Layouts: The URL Is a Tree of Segments, and Layouts Outlive Navigation",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "06-nextjs-app-router",
+      "sectionTitle": "Next.js App Router"
+    },
+    {
+      "slug": "n3-navigation",
+      "order": "N3",
+      "title": "Navigation: <Link>, Prefetching, and What Happens Between Click and Page",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "06-nextjs-app-router",
+      "sectionTitle": "Next.js App Router"
+    },
+    {
+      "slug": "n4-route-handlers-and-middleware",
+      "order": "N4",
+      "title": "Route Handlers and Proxy (ex-Middleware): Your HTTP Surface and the Code in Front of Routing",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "06-nextjs-app-router",
+      "sectionTitle": "Next.js App Router"
+    },
+    {
+      "slug": "n5-metadata-api-and-seo",
+      "order": "N5",
+      "title": "The Metadata API: How Each Route Builds Its <head>",
+      "tier": "BREADTH",
+      "relevance": "Senior",
+      "section": "06-nextjs-app-router",
+      "sectionTitle": "Next.js App Router"
+    },
+    {
+      "slug": "server-components-actions-map",
+      "title": "Chapter map: Server Components & Actions",
+      "tier": "MAP",
+      "section": "07-server-components-actions",
+      "sectionTitle": "Server Components & Actions"
+    },
+    {
+      "slug": "sc1-server-components-and-the-client-boundary",
+      "order": "SC1",
+      "title": "Server Components and the Client Boundary: Code Crosses by Import, Data Crosses by Props",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "07-server-components-actions",
+      "sectionTitle": "Server Components & Actions"
+    },
+    {
+      "slug": "sc2-server-actions-and-mutations",
+      "order": "SC2",
+      "title": "Server Actions and Mutations: An RPC, a Re-render, and a Public Endpoint in One",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "07-server-components-actions",
+      "sectionTitle": "Server Components & Actions"
+    },
+    {
+      "slug": "sc3-streaming-ui-from-the-server",
+      "order": "SC3",
+      "title": "Streaming UI from the Server: Suspense Boundaries Decide What Waits",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "07-server-components-actions",
+      "sectionTitle": "Server Components & Actions"
+    },
+    {
+      "slug": "rendering-strategies-map",
+      "title": "Chapter map: Rendering strategies",
+      "tier": "MAP",
+      "section": "08-rendering-strategies",
+      "sectionTitle": "Rendering strategies"
+    },
+    {
+      "slug": "rs1-rendering-strategies",
+      "order": "RS1",
+      "title": "Rendering Strategies: CSR, SSR, SSG, ISR, Streaming and PPR Are One Question About When",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "08-rendering-strategies",
+      "sectionTitle": "Rendering strategies"
+    },
+    {
+      "slug": "rs2-hydration",
+      "order": "RS2",
+      "title": "Hydration: Attaching React to Server HTML, and Why the First Render Must Match",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "08-rendering-strategies",
+      "sectionTitle": "Rendering strategies"
+    },
+    {
+      "slug": "caching-map",
+      "title": "Chapter map: Caching",
+      "tier": "MAP",
+      "section": "09-caching",
+      "sectionTitle": "Caching"
+    },
+    {
+      "slug": "c1-the-four-nextjs-caches",
+      "order": "C1",
+      "title": "The Next.js Caches: Four Old Names, One use cache Model, and Why Your Data Is Stale",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "09-caching",
+      "sectionTitle": "Caching"
+    },
+    {
+      "slug": "c2-cdn-caching-and-cache-control",
+      "order": "C2",
+      "title": "CDN Caching and Cache-Control Under a Next.js App",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "09-caching",
+      "sectionTitle": "Caching"
+    },
+    {
+      "slug": "performance-map",
+      "title": "Chapter map: Performance",
+      "tier": "MAP",
+      "section": "10-performance",
+      "sectionTitle": "Performance"
+    },
+    {
+      "slug": "p1-diagnosing-slow-react",
+      "order": "P1",
+      "title": "Diagnosing Slow React: From a Field Number to the Component That Caused It",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "10-performance",
+      "sectionTitle": "Performance"
+    },
+    {
+      "slug": "p2-shipping-less-js",
+      "order": "P2",
+      "title": "Shipping Less JavaScript: Delete, Defer, Then Shrink",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "10-performance",
+      "sectionTitle": "Performance"
+    },
+    {
+      "slug": "p3-core-web-vitals",
+      "order": "P3",
+      "title": "Core Web Vitals: LCP, INP, CLS and What Each One Blames",
+      "tier": "CORE",
+      "relevance": "Senior",
+      "section": "10-performance",
+      "sectionTitle": "Performance"
+    },
+    {
+      "slug": "p4-asset-and-loading-optimization",
+      "order": "P4",
+      "title": "Asset and Loading Optimization: The LCP Image, Reserved Space, Fonts and Prefetch",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "10-performance",
+      "sectionTitle": "Performance"
+    },
+    {
+      "slug": "styling-map",
+      "title": "Chapter map: Styling",
+      "tier": "MAP",
+      "section": "11-styling",
+      "sectionTitle": "Styling"
+    },
+    {
+      "slug": "sy1-styling-landscape",
+      "order": "SY1",
+      "title": "The Styling Landscape: Styles Moved to Build Time",
+      "tier": "BREADTH",
+      "relevance": "Senior",
+      "section": "11-styling",
+      "sectionTitle": "Styling"
+    },
+    {
+      "slug": "forms-accessibility-map",
+      "title": "Chapter map: Forms & accessibility",
+      "tier": "MAP",
+      "section": "12-forms-accessibility",
+      "sectionTitle": "Forms & accessibility"
+    },
+    {
+      "slug": "fa1-forms",
+      "order": "FA1",
+      "title": "Forms in React 19: Uncontrolled by Default, One Schema, Actions That Work Before JavaScript",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "12-forms-accessibility",
+      "sectionTitle": "Forms & accessibility"
+    },
+    {
+      "slug": "fa2-accessibility",
+      "order": "FA2",
+      "title": "Accessibility in React: Semantic HTML First, Then Labels, Live Regions and Focus",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "12-forms-accessibility",
+      "sectionTitle": "Forms & accessibility"
+    },
+    {
+      "slug": "auth-security-api-boundary-map",
+      "title": "Chapter map: Auth, security & the API boundary",
+      "tier": "MAP",
+      "section": "13-auth-security-api-boundary",
+      "sectionTitle": "Auth, security & the API boundary"
+    },
+    {
+      "slug": "a1-auth-patterns-and-token-storage",
+      "order": "A1",
+      "title": "Auth Patterns and Token Storage: Sessions, JWTs and the Revocation Window",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "13-auth-security-api-boundary",
+      "sectionTitle": "Auth, security & the API boundary"
+    },
+    {
+      "slug": "a2-frontend-security",
+      "order": "A2",
+      "title": "Frontend Security in Next.js: Every Entry Point Is Public, the Check Lives at the Data",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "13-auth-security-api-boundary",
+      "sectionTitle": "Auth, security & the API boundary"
+    },
+    {
+      "slug": "a3-the-api-boundary-and-the-bff-pattern",
+      "order": "A3",
+      "title": "The API Boundary and the BFF: Server Component, Server Action or Route Handler",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "13-auth-security-api-boundary",
+      "sectionTitle": "Auth, security & the API boundary"
+    },
+    {
+      "slug": "ai-powered-uis-map",
+      "title": "Chapter map: AI-powered UIs",
+      "tier": "MAP",
+      "section": "14-ai-powered-uis",
+      "sectionTitle": "AI-powered UIs"
+    },
+    {
+      "slug": "ai1-streaming-llm-responses-to-the-ui",
+      "order": "AI1",
+      "title": "Streaming LLM Responses: a POST You Read as It Arrives, Not EventSource",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "14-ai-powered-uis",
+      "sectionTitle": "AI-powered UIs"
+    },
+    {
+      "slug": "ai2-the-llm-proxy-and-the-trust-boundary",
+      "order": "AI2",
+      "title": "The LLM Proxy: the Only Place the Key, the Budget and the Bill Can Live",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "14-ai-powered-uis",
+      "sectionTitle": "AI-powered UIs"
+    },
+    {
+      "slug": "ai3-chat-ux-under-streaming",
+      "order": "AI3",
+      "title": "Chat UX Under Streaming: Designing for the Half-Finished Message",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "14-ai-powered-uis",
+      "sectionTitle": "AI-powered UIs"
+    },
+    {
+      "slug": "ai4-rendering-ai-output",
+      "order": "AI4",
+      "title": "Rendering AI Output: a Message Is a List of Typed Parts, and a Tool Call Has States",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "14-ai-powered-uis",
+      "sectionTitle": "AI-powered UIs"
+    },
+    {
+      "slug": "ai5-generative-ui",
+      "order": "AI5",
+      "title": "Generative UI: Send Data and Map It, or Stream the Component From the Server",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "14-ai-powered-uis",
+      "sectionTitle": "AI-powered UIs"
+    },
+    {
+      "slug": "ai6-long-lived-connections-in-react",
+      "order": "AI6",
+      "title": "Long-Lived Connections in React: the Socket Lives Outside, React Subscribes",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "14-ai-powered-uis",
+      "sectionTitle": "AI-powered UIs"
+    },
+    {
+      "slug": "testing-map",
+      "title": "Chapter map: Testing",
+      "tier": "MAP",
+      "section": "15-testing",
+      "sectionTitle": "Testing"
+    },
+    {
+      "slug": "t1-testing-strategy-and-rtl",
+      "order": "T1",
+      "title": "Testing Strategy and React Testing Library: Test What the User Can See",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "15-testing",
+      "sectionTitle": "Testing"
+    },
+    {
+      "slug": "t2-e2e-and-the-rest",
+      "order": "T2",
+      "title": "E2E and the Rest: Playwright, Visual Regression and axe",
+      "tier": "BREADTH",
+      "relevance": "Senior",
+      "section": "15-testing",
+      "sectionTitle": "Testing"
+    },
+    {
+      "slug": "build-tooling-map",
+      "title": "Chapter map: Build tooling",
+      "tier": "MAP",
+      "section": "16-build-tooling",
+      "sectionTitle": "Build tooling"
+    },
+    {
+      "slug": "b1-bundler-landscape",
+      "order": "B1",
+      "title": "The Bundler Landscape: Transpile Per File, Bundle Per Graph",
+      "tier": "BREADTH",
+      "relevance": "Senior",
+      "section": "16-build-tooling",
+      "sectionTitle": "Build tooling"
+    },
+    {
+      "slug": "b2-repo-hygiene",
+      "order": "B2",
+      "title": "Repo Hygiene: Workspaces, Task Caching and Gates That Name Themselves",
+      "tier": "BREADTH",
+      "relevance": "Senior",
+      "section": "16-build-tooling",
+      "sectionTitle": "Build tooling"
+    },
+    {
+      "slug": "deployment-observability-map",
+      "title": "Chapter map: Deployment & observability",
+      "tier": "MAP",
+      "section": "17-deployment-observability",
+      "sectionTitle": "Deployment & observability"
+    },
+    {
+      "slug": "dp1-deployment-targets-and-runtimes",
+      "order": "DP1",
+      "title": "Deployment Targets and Runtimes: What the Build Freezes and What Replicas Must Share",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "17-deployment-observability",
+      "sectionTitle": "Deployment & observability"
+    },
+    {
+      "slug": "dp2-observability",
+      "order": "DP2",
+      "title": "Frontend Observability: Server Errors, Client Errors and Field Vitals Are Three Feeds",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "17-deployment-observability",
+      "sectionTitle": "Deployment & observability"
+    },
+    {
+      "slug": "dp3-feature-flags-and-gradual-rollout",
+      "order": "DP3",
+      "title": "Feature Flags and Gradual Rollout: Every Flag Multiplies Your Static Pages",
+      "tier": "BREADTH",
+      "relevance": "Architect",
+      "section": "17-deployment-observability",
+      "sectionTitle": "Deployment & observability"
+    },
+    {
+      "slug": "architecture-staff-lens-map",
+      "title": "Chapter map: Architecture: the staff lens",
+      "tier": "MAP",
+      "section": "18-architecture-staff-lens",
+      "sectionTitle": "Architecture: the staff lens"
+    },
+    {
+      "slug": "ar1-frontend-system-design-framework",
+      "order": "AR1",
+      "title": "The Frontend System Design Framework: Classify Every Route, Then Draw the Cache Key",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "18-architecture-staff-lens",
+      "sectionTitle": "Architecture: the staff lens"
+    },
+    {
+      "slug": "ar2-the-ai-app-architecture-lens",
+      "order": "AR2",
+      "title": "The AI-App Architecture Lens: Where Inference Runs, What a Stream Holds, Who Pays per Token",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "18-architecture-staff-lens",
+      "sectionTitle": "Architecture: the staff lens"
+    },
+    {
+      "slug": "ar3-scaling-the-codebase",
+      "order": "AR3",
+      "title": "Scaling the Codebase: Monorepo, Design System and the Budget That Fails CI",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "18-architecture-staff-lens",
+      "sectionTitle": "Architecture: the staff lens"
+    },
+    {
+      "slug": "ar4-living-with-a-fast-moving-framework",
+      "order": "AR4",
+      "title": "Living with a Fast-Moving Framework: Migrate by Path, Isolate by Module, List What Stands on Canary",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "18-architecture-staff-lens",
+      "sectionTitle": "Architecture: the staff lens"
+    }
+  ],
   "javaNotes": [
     {
       "slug": "core-language-object-model-map",

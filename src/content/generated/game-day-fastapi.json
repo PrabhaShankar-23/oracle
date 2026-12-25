@@ -7,7 +7,7 @@
     "<strong>This is a trigger file, not study material.</strong> Question visible → answer OUT LOUD → <em>then</em> expand → grade what you missed.",
     "Bullets are <strong>keywords and flows</strong>, not explanations. If you need the explanation, you're in the wrong file — go to the note.",
     "⭐ = the ones that decide the round. 🔥 = trending 2026. 📍 = you were actually asked this. 📝 = no vault note exists yet.",
-    "<strong>Trend-scanned:</strong> Aug 2026 · <strong>Depth:</strong> <svg class=\"md-icon\" viewBox=\"0 0 24 24\" width=\"1.15em\" height=\"1.15em\" fill=\"currentColor\" aria-hidden=\"true\" style=\"vertical-align:-0.2em;flex-shrink:0\"><path d=\"M12 5.99 19.53 19H4.47zM12 2 1 21h22zm1 14h-2v2h2zm0-6h-2v4h2z\"></path></svg> <code>14-fast-api/</code> is a stub (one unfinished index) — depth borrowed from <code>03-python/13-production-services/</code> · <strong>Bank:</strong> [[POPULAR-QUESTIONS]] · <strong>Scan:</strong> [[TREND-SCAN-2026-08]]"
+    "<strong>Trend-scanned:</strong> Aug 2026 · <strong>Facts re-checked:</strong> 25 Dec 2026 against FastAPI 0.168 / Starlette 1.11 / Uvicorn 0.58 · <strong>Depth:</strong> <code>10-fast-api/</code> (37 notes, map [[10-fast-api/00-index/fastapi_index_v2|fastapi_index_v2]]); mechanisms owned by <code>07-python/</code> · <strong>Scan:</strong> [[TREND-SCAN-2026-08]]"
   ],
   "bands": [
     {
@@ -31,8 +31,16 @@
           ],
           "links": [
             {
+              "label": "f00 what fastapi actually is",
+              "target": "10-fast-api/00-positioning/f00-what-fastapi-actually-is"
+            },
+            {
+              "label": "f01 the request path",
+              "target": "10-fast-api/00-positioning/f01-the-request-path"
+            },
+            {
               "label": "asgi wsgi worker model",
-              "target": "03-python/13-production-services/73-asgi-wsgi-worker-model"
+              "target": "07-python/13-production-services/73-asgi-wsgi-worker-model"
             }
           ],
           "flow": "WSGI one blocking call → ASGI scope/receive/send → streams and sockets become possible",
@@ -54,8 +62,12 @@
           ],
           "links": [
             {
+              "label": "f03 request models body parsing",
+              "target": "10-fast-api/01-routing-api-surface/f03-request-models-body-parsing"
+            },
+            {
               "label": "pydantic validation boundary",
-              "target": "03-python/08-typing-interfaces/50a-pydantic-validation-boundary"
+              "target": "07-python/08-typing-interfaces/50a-pydantic-validation-boundary"
             }
           ],
           "flow": "signature introspected → validation + schema + DI all fall out of one declaration",
@@ -68,19 +80,27 @@
           "text": "Where does validation actually happen?",
           "points": [
             "Request model parsed and coerced <strong>before your handler runs</strong> — body, query, path, headers",
-            "Failure → <strong>422</strong> with a structured error list, never reaching your code",
+            "Failure → <strong>422</strong> with a structured error list, never reaching your <em>handler</em>; your <strong>dependencies already ran</strong> (errors are collected while the graph is solved)",
             "Response model validates on the way out too (and <em>filters</em> — see #10)",
             "Validate once at this boundary; the domain layer receives trusted objects",
             "Custom validators / <code>field_validator</code> for cross-field invariants"
           ],
           "links": [
             {
+              "label": "f05 validation errors 422",
+              "target": "10-fast-api/01-routing-api-surface/f05-validation-errors-422"
+            },
+            {
+              "label": "f01 the request path",
+              "target": "10-fast-api/00-positioning/f01-the-request-path"
+            },
+            {
               "label": "pydantic validation boundary",
-              "target": "03-python/08-typing-interfaces/50a-pydantic-validation-boundary"
+              "target": "07-python/08-typing-interfaces/50a-pydantic-validation-boundary"
             }
           ],
-          "flow": "parse → coerce → 422 on failure → typed object into handler → validated on the way out",
-          "trap": "re-validating inside the handler, paying twice"
+          "flow": "solve dependencies + parse → collect errors → 422 · or typed object into handler → filtered on the way out",
+          "trap": "re-validating inside the handler, paying twice; or assuming a 422 means no dependency side effects happened"
         },
         {
           "id": "fastapi-q4",
@@ -98,8 +118,12 @@
           ],
           "links": [
             {
+              "label": "f12 def vs async def handlers",
+              "target": "10-fast-api/03-async-execution-model/f12-def-vs-async-def-handlers"
+            },
+            {
               "label": "bridging sync async",
-              "target": "03-python/07-async-io/43-bridging-sync-async"
+              "target": "07-python/07-async-io/43-bridging-sync-async"
             }
           ],
           "flow": "async def → loop, never block · def → threadpool, blocking OK · async + sync lib = the bug",
@@ -115,9 +139,19 @@
             "Dependencies can depend on dependencies — resolved as a DAG",
             "Same dependency used twice in one request is <strong>cached by default</strong> (<code>use_cache</code>)",
             "Can be sync or async; sync ones go to the threadpool like endpoints",
+            "Cache key is (callable, security scopes, <code>scope</code>); <code>scope=\"lifespan\"</code> (0.166) makes one <strong>once per app</strong>",
             "Overridable in tests via <code>app.dependency_overrides</code> — the main testability win"
           ],
-          "links": [],
+          "links": [
+            {
+              "label": "f08 depends resolution",
+              "target": "10-fast-api/02-dependency-injection/f08-depends-resolution"
+            },
+            {
+              "label": "f10 dependency caching scopes overrides",
+              "target": "10-fast-api/02-dependency-injection/f10-dependency-caching-scopes-overrides"
+            }
+          ],
           "flow": "declare callable → DAG resolved per request → cached within request → overridable in tests",
           "trap": "describing it as a decorator or a middleware"
         },
@@ -133,7 +167,16 @@
             "<code>Header</code>, <code>Cookie</code>, <code>Form</code>, <code>File</code> explicit; header names auto-convert <code>_</code> → <code>-</code>",
             "<code>Annotated</code> is the current idiom for all of these"
           ],
-          "links": [],
+          "links": [
+            {
+              "label": "f03 request models body parsing",
+              "target": "10-fast-api/01-routing-api-surface/f03-request-models-body-parsing"
+            },
+            {
+              "label": "f02 path operations routing",
+              "target": "10-fast-api/01-routing-api-surface/f02-path-operations-routing"
+            }
+          ],
           "flow": "in path → path · scalar → query · model → body · rest declared explicitly",
           "trap": "a bare scalar you expected in the body silently becoming a query param"
         }
@@ -156,9 +199,18 @@
             "Response unwinds back out through middleware in reverse",
             "Exception handlers sit outside the handler, inside middleware",
             "Middleware sees <em>every</em> request incl. 404; dependencies only matched routes",
-            "Ordering is registration order — auth before logging changes what gets logged"
+            "Ordering: <strong><code>add_middleware</code> prepends, so the last one added is outermost</strong>; the <code>middleware=[…]</code> list reads outermost-first; <code>ServerErrorMiddleware</code> is always outside yours"
           ],
-          "links": [],
+          "links": [
+            {
+              "label": "f01 the request path",
+              "target": "10-fast-api/00-positioning/f01-the-request-path"
+            },
+            {
+              "label": "f15 middleware",
+              "target": "10-fast-api/04-middleware-lifespan-wiring/f15-middleware"
+            }
+          ],
           "flow": "middleware → route match → dependency DAG → handler → response unwinds outward",
           "trap": "putting per-route concerns in middleware and paying for them on every 404"
         },
@@ -169,19 +221,25 @@
           "text": "What's a yield dependency and when does teardown run?",
           "points": [
             "Code before <code>yield</code> = setup, after = <strong>teardown</strong> — a context manager in DI form",
-            "Teardown runs <strong>after the response is generated</strong>, not when the handler returns",
+            "Default <code>scope=\"request\"</code>: teardown runs <strong>after the last byte is sent and after background tasks</strong>",
+            "<code>Depends(dep, scope=\"function\")</code>: teardown when the handler returns, before the response",
             "Right home for DB sessions, transactions, acquired clients",
             "With <code>StreamingResponse</code> the ordering bites — see #14/#31",
-            "Exceptions: teardown still runs; you can catch around the <code>yield</code>"
+            "Exceptions: thrown in at the <code>yield</code> before the error is sent; catch without re-raising and the error is lost",
+            "One-per-app resources: <code>Depends(…, scope=\"lifespan\")</code>, not a <code>yield</code> per request"
           ],
           "links": [
             {
+              "label": "f09 yield dependencies teardown",
+              "target": "10-fast-api/02-dependency-injection/f09-yield-dependencies-teardown"
+            },
+            {
               "label": "context managers",
-              "target": "03-python/09-idiomatic-structural/51-context-managers"
+              "target": "07-python/09-idiomatic-structural/51-context-managers"
             }
           ],
-          "flow": "setup → yield value → handler → response → teardown",
-          "trap": "assuming teardown fires at handler return — it doesn't, and streams expose it"
+          "flow": "setup → yield value → handler → (function scope closes) → response sent → background tasks → request scope closes",
+          "trap": "holding a pooled DB session through a slow client download because the default scope waits for the last byte"
         },
         {
           "id": "fastapi-q9",
@@ -192,10 +250,19 @@
             "<strong>Middleware</strong> — truly global, request/response shaped: CORS, tracing, timing, body size",
             "<strong>Dependency</strong> — needs the DI graph or per-route config: auth, tenant resolution, DB session",
             "<strong>Exception handler</strong> — maps a domain exception type to a response shape",
-            "Pure-ASGI middleware is cheaper than <code>BaseHTTPMiddleware</code> (which wraps in a task)",
+            "Pure-ASGI middleware is cheaper than <code>BaseHTTPMiddleware</code> (extra task per request; it streams now, but <code>contextvars</code> set inside don't flow out)",
             "Prefer dependency when the concern varies per route"
           ],
-          "links": [],
+          "links": [
+            {
+              "label": "f15 middleware",
+              "target": "10-fast-api/04-middleware-lifespan-wiring/f15-middleware"
+            },
+            {
+              "label": "f20 exception handling",
+              "target": "10-fast-api/05-errors-auth-security/f20-exception-handling"
+            }
+          ],
           "flow": "global + protocol-shaped → middleware · route-varying → dependency · error mapping → handler",
           "trap": "<code>BaseHTTPMiddleware</code> for everything, then wondering where latency and context went"
         },
@@ -208,10 +275,16 @@
             "Validates <strong>and filters</strong> the outgoing object to declared fields",
             "That filtering is a <strong>security control</strong> — the standard way ORM objects leak <code>password_hash</code>",
             "Handles serialisation: datetimes, enums, <code>UUID</code>, nested models",
-            "Costs a second validation pass — measurable on hot list endpoints",
-            "<code>response_model_exclude_none</code> / <code>by_alias</code> shape the wire contract"
+            "Cost: validate + dump, and since 0.130 the JSON is dumped straight to bytes in Pydantic's <strong>Rust</strong> core; cost tracks payload size",
+            "Returning a <code>Response</code> skips it entirely; a value that doesn't fit is a <strong>500</strong>, not a 422",
+            "<code>response_model_exclude_none</code> / aliases (used by default) shape the wire contract"
           ],
-          "links": [],
+          "links": [
+            {
+              "label": "f04 response models serialization",
+              "target": "10-fast-api/01-routing-api-surface/f04-response-models-serialization"
+            }
+          ],
           "flow": "declare out-model → validate + filter → serialise → contract enforced in code",
           "trap": "returning the ORM object directly and leaking columns you never listed"
         },
@@ -229,8 +302,12 @@
           ],
           "links": [
             {
+              "label": "f26 background tasks",
+              "target": "10-fast-api/06-streaming-websockets/f26-background-tasks"
+            },
+            {
               "label": "queues background workers",
-              "target": "03-python/13-production-services/80-queues-background-workers"
+              "target": "07-python/13-production-services/80-queues-background-workers"
             }
           ],
           "flow": "response sent → task runs in-process → no persistence, no retry",
@@ -250,8 +327,12 @@
           ],
           "links": [
             {
+              "label": "f20 exception handling",
+              "target": "10-fast-api/05-errors-auth-security/f20-exception-handling"
+            },
+            {
               "label": "exception model",
-              "target": "03-python/09-idiomatic-structural/55-exception-model"
+              "target": "07-python/09-idiomatic-structural/55-exception-model"
             }
           ],
           "flow": "domain raises domain error → registered handler maps to status + envelope + correlation ID",
@@ -267,11 +348,21 @@
           "points": [
             "<strong><code>lifespan</code></strong> async context manager — startup before serving, shutdown after draining",
             "Load once per <strong>worker process</strong>; N workers → N copies in memory (see #16)",
-            "Hold handles in <code>app.state</code>, not module globals, so tests can swap them",
+            "Hold handles in <code>app.state</code> / the lifespan state dict, not module globals, so tests can swap them",
+            "Or a lifespan-scoped dependency: <code>Depends(get_pool, scope=\"lifespan\")</code> (0.166) opens once at startup, closes at shutdown",
             "Warm-up call in lifespan avoids the first request paying compile/JIT cost",
             "Shutdown side must close pools and cancel background tasks"
           ],
-          "links": [],
+          "links": [
+            {
+              "label": "f16 lifespan application state",
+              "target": "10-fast-api/04-middleware-lifespan-wiring/f16-lifespan-application-state"
+            },
+            {
+              "label": "f11 shared resources as dependencies",
+              "target": "10-fast-api/02-dependency-injection/f11-shared-resources-as-dependencies"
+            }
+          ],
           "flow": "lifespan startup → load + warm → serve → shutdown drains and closes",
           "trap": "lazy-loading on first request — the cold start lands on a real user"
         },
@@ -283,19 +374,24 @@
           ],
           "text": "Stream LLM tokens out of FastAPI. Show me the shape.",
           "points": [
-            "<code>StreamingResponse(gen(), media_type=\"text/event-stream\")</code>, chunks as <code>data: {...}\\n\\n</code>",
+            "<code>response_class=EventSourceResponse</code> (built in since 0.135) and <code>yield</code> dicts / models: FastAPI frames events, sets <code>X-Accel-Buffering: no</code>, pings every 15 s idle",
+            "Hand-rolled <code>StreamingResponse(media_type=\"text/event-stream\")</code> still works, but you own framing and pings",
             "Async generator pulls from the provider and yields — never buffer the whole answer",
-            "Disable proxy buffering or nothing ships until completion",
+            "Inside the worker nothing buffers any more (GZip skips <code>text/event-stream</code>); the <strong>proxy</strong> still can",
             "Client disconnect must <strong>cancel upstream</strong> — otherwise you pay for unread tokens",
             "Errors after headers are sent → in-band error event, not a 500"
           ],
           "links": [
             {
+              "label": "f24 streamingresponse sse",
+              "target": "10-fast-api/06-streaming-websockets/f24-streamingresponse-sse"
+            },
+            {
               "label": "streaming transport",
-              "target": "03-python/13-production-services/77-streaming-transport"
+              "target": "07-python/13-production-services/77-streaming-transport"
             }
           ],
-          "flow": "async gen → SSE frames → unbuffered proxy → cancel upstream on disconnect",
+          "flow": "EventSourceResponse → yield events → unbuffered proxy → disconnect = <code>CancelledError</code> → cancel upstream",
           "trap": "<code>yield</code>-ing from inside a <code>yield</code> dependency's session and having it close mid-stream"
         },
         {
@@ -312,8 +408,12 @@
           ],
           "links": [
             {
+              "label": "f06 openapi client contract",
+              "target": "10-fast-api/01-routing-api-surface/f06-openapi-client-contract"
+            },
+            {
               "label": "structured outputs tool schemas",
-              "target": "03-python/08-typing-interfaces/50b-structured-outputs-tool-schemas"
+              "target": "07-python/08-typing-interfaces/50b-structured-outputs-tool-schemas"
             }
           ],
           "flow": "routes + hints + models → schema → export → codegen and contract test",
@@ -335,18 +435,26 @@
           "text": "uvicorn or gunicorn? How many workers?",
           "points": [
             "<code>uvicorn</code> alone is fine in a container where the <strong>orchestrator</strong> does process supervision",
-            "<code>gunicorn -k uvicorn.workers.UvicornWorker</code> when you want a process manager in-pod",
+            "On a VM: <code>uvicorn --workers N</code> (its supervisor restarts dead workers since 0.58), or gunicorn + the <code>uvicorn-worker</code> package (<code>uvicorn.workers</code> is deprecated)",
             "Starting point ~<code>2×CPU+1</code> for generic web — <strong>but that heuristic is wrong for AI services</strong>",
             "Real ceiling is <strong>memory × workers</strong> when each loads a model or big cache",
             "Async I/O-bound → fewer workers, high concurrency each; don't scale workers to fix a blocked loop"
           ],
           "links": [
             {
+              "label": "f31 serving fastapi",
+              "target": "10-fast-api/08-running-in-production/f31-serving-fastapi"
+            },
+            {
+              "label": "f14 concurrency limits worker sizing",
+              "target": "10-fast-api/03-async-execution-model/f14-concurrency-limits-worker-sizing"
+            },
+            {
               "label": "asgi wsgi worker model",
-              "target": "03-python/13-production-services/73-asgi-wsgi-worker-model"
+              "target": "07-python/13-production-services/73-asgi-wsgi-worker-model"
             }
           ],
-          "flow": "container supervises → uvicorn · need in-pod manager → gunicorn → then size by memory, not CPU",
+          "flow": "container → one uvicorn process, cluster replicates · VM → <code>--workers N</code> or gunicorn + uvicorn-worker → size by memory, not CPU",
           "trap": "quoting <code>2×CPU+1</code> for a service holding a model per worker"
         },
         {
@@ -358,13 +466,21 @@
             "When the work is genuinely sync and the library has no async story (many SDKs, some drivers)",
             "Threadpool isolates the blocking — safer than a half-async wrapper you got wrong",
             "Also fine for short CPU work that would otherwise stall the loop",
-            "Ceiling: threadpool size (tunable) — beyond that requests queue",
+            "Ceiling: AnyIO's limiter, <strong>40 tokens per event loop</strong> (tunable) — beyond that requests queue",
             "Don't mix: <code>async def</code> calling a sync client is worse than either pure option"
           ],
           "links": [
             {
+              "label": "f12 def vs async def handlers",
+              "target": "10-fast-api/03-async-execution-model/f12-def-vs-async-def-handlers"
+            },
+            {
+              "label": "f13 sync dependencies",
+              "target": "10-fast-api/03-async-execution-model/f13-sync-dependencies"
+            },
+            {
               "label": "bridging sync async",
-              "target": "03-python/07-async-io/43-bridging-sync-async"
+              "target": "07-python/07-async-io/43-bridging-sync-async"
             }
           ],
           "flow": "no async client available → sync def → threadpool absorbs it → watch pool size",
@@ -384,8 +500,12 @@
           ],
           "links": [
             {
+              "label": "f26 background tasks",
+              "target": "10-fast-api/06-streaming-websockets/f26-background-tasks"
+            },
+            {
               "label": "queues background workers",
-              "target": "03-python/13-production-services/80-queues-background-workers"
+              "target": "07-python/13-production-services/80-queues-background-workers"
             }
           ],
           "flow": "can it be lost? → yes → BackgroundTasks · no → queue with retry + DLQ",
@@ -403,7 +523,16 @@
             "Authorisation (can this tenant touch this row) belongs in the domain, not the edge",
             "Common shape: middleware for deny-by-default, dependency for identity + scopes"
           ],
-          "links": [],
+          "links": [
+            {
+              "label": "f21 authentication",
+              "target": "10-fast-api/05-errors-auth-security/f21-authentication"
+            },
+            {
+              "label": "f22 authorization scopes",
+              "target": "10-fast-api/05-errors-auth-security/f22-authorization-scopes"
+            }
+          ],
           "flow": "identity/scopes → dependency · blanket deny → middleware · row-level authz → domain",
           "trap": "stopping at authentication and calling it authorisation"
         },
@@ -413,13 +542,18 @@
           "marks": [],
           "text": "response_model is costing you p99. Now what?",
           "points": [
-            "It's a <strong>second full validation pass</strong> — visible on large list responses",
+            "Validate + dump; the dump runs in Pydantic's Rust core since 0.130, so the cost is mostly <strong>payload size</strong>",
             "Options: narrower response models, pagination, <code>model_construct</code> on trusted internal paths",
             "Or return a pre-serialised payload and document the schema manually — you're trading safety",
             "Measure first: often the serialiser isn't the cost, the N+1 behind it is",
             "Keep it on any endpoint returning ORM-backed objects — the leak risk outweighs the ms"
           ],
-          "links": [],
+          "links": [
+            {
+              "label": "f04 response models serialization",
+              "target": "10-fast-api/01-routing-api-surface/f04-response-models-serialization"
+            }
+          ],
           "flow": "measure → narrow the model / paginate → only then consider skipping validation",
           "trap": "removing response_model on a user-facing endpoint and reopening the field-leak hole"
         },
@@ -437,8 +571,12 @@
           ],
           "links": [
             {
+              "label": "f11 shared resources as dependencies",
+              "target": "10-fast-api/02-dependency-injection/f11-shared-resources-as-dependencies"
+            },
+            {
               "label": "sqlalchemy vs raw sql",
-              "target": "03-python/14-applied-adjacent/85-sqlalchemy-vs-raw-sql"
+              "target": "07-python/14-applied-adjacent/85-sqlalchemy-vs-raw-sql"
             }
           ],
           "flow": "async engine + eager loads · or sync + threadpool → request-scoped session → narrow transaction",
@@ -456,7 +594,12 @@
             "<strong>Litestar</strong> — similar model, more batteries, smaller community",
             "Honest framing: choose by <em>team</em> and <em>what else the service needs</em>, not benchmarks"
           ],
-          "links": [],
+          "links": [
+            {
+              "label": "f35 fastapi vs alternatives",
+              "target": "10-fast-api/09-comparatives-breadth/f35-fastapi-vs-alternatives"
+            }
+          ],
           "flow": "async + schema-driven → FastAPI · full batteries → Django · tiny sync → Flask",
           "trap": "citing benchmark numbers as the reason"
         },
@@ -475,6 +618,10 @@
             "Rule: if it imports <code>fastapi</code>, it isn't domain code"
           ],
           "links": [
+            {
+              "label": "f18 application structure",
+              "target": "10-fast-api/04-middleware-lifespan-wiring/f18-application-structure"
+            },
             {
               "label": "War Stories",
               "target": "War-Stories"
@@ -495,7 +642,12 @@
             "One settings object, injected as a cached dependency — not read ad hoc",
             "Per-environment overrides by env var, not by branching in code"
           ],
-          "links": [],
+          "links": [
+            {
+              "label": "f34 packaging deploying",
+              "target": "10-fast-api/08-running-in-production/f34-packaging-deploying"
+            }
+          ],
           "flow": "env → typed Settings → validated at startup → injected once",
           "trap": "<code>os.getenv</code> scattered through modules with silent <code>None</code> defaults"
         },
@@ -511,7 +663,16 @@
             "Deterministic LLM tests need recorded or stubbed responses — never live calls in CI",
             "Contract-test the OpenAPI schema so client breakage fails the build"
           ],
-          "links": [],
+          "links": [
+            {
+              "label": "f28 testing fastapi app",
+              "target": "10-fast-api/07-testing/f28-testing-fastapi-app"
+            },
+            {
+              "label": "f29 faking the outside world",
+              "target": "10-fast-api/07-testing/f29-faking-the-outside-world"
+            }
+          ],
           "flow": "ASGI transport → override deps → real DB for repos, stubs for providers → schema contract test",
           "trap": "mocking so deep the test only proves the mock works"
         },
@@ -527,7 +688,20 @@
             "Deprecation needs a date, a header, and usage metrics — or nothing migrates",
             "Generated OpenAPI diff in CI tells you when you broke it by accident"
           ],
-          "links": [],
+          "links": [
+            {
+              "label": "f30 schema contract tests",
+              "target": "10-fast-api/07-testing/f30-schema-contract-tests"
+            },
+            {
+              "label": "f06 openapi client contract",
+              "target": "10-fast-api/01-routing-api-surface/f06-openapi-client-contract"
+            },
+            {
+              "label": "fastapi_index_v2",
+              "target": "10-fast-api/00-index/fastapi_index_v2"
+            }
+          ],
           "flow": "additive → no version · breaking → /v2 on shared domain → deprecate with data and a date",
           "trap": "versioning the whole service and forking business logic"
         },
@@ -545,8 +719,12 @@
           ],
           "links": [
             {
+              "label": "f33 reliability at the edge",
+              "target": "10-fast-api/08-running-in-production/f33-reliability-at-the-edge"
+            },
+            {
               "label": "rate limiting",
-              "target": "03-python/13-production-services/76-rate-limiting"
+              "target": "07-python/13-production-services/76-rate-limiting"
             }
           ],
           "flow": "gateway for abuse → in-app per-tenant token budget → shared atomic counter → 429 + Retry-After",
@@ -575,8 +753,16 @@
           ],
           "links": [
             {
+              "label": "f14 concurrency limits worker sizing",
+              "target": "10-fast-api/03-async-execution-model/f14-concurrency-limits-worker-sizing"
+            },
+            {
+              "label": "f32 observability wiring",
+              "target": "10-fast-api/08-running-in-production/f32-observability-wiring"
+            },
+            {
               "label": "profiling the right way",
-              "target": "03-python/10-performance-profiling/59-profiling-the-right-way"
+              "target": "07-python/10-performance-profiling/59-profiling-the-right-way"
             }
           ],
           "flow": "flat CPU → it's a wait → py-spy the worker → loop / pool / threadpool / upstream",
@@ -596,8 +782,12 @@
           ],
           "links": [
             {
+              "label": "f11 shared resources as dependencies",
+              "target": "10-fast-api/02-dependency-injection/f11-shared-resources-as-dependencies"
+            },
+            {
               "label": "reliability mechanics",
-              "target": "03-python/13-production-services/74-reliability-mechanics"
+              "target": "07-python/13-production-services/74-reliability-mechanics"
             }
           ],
           "flow": "shared client in lifespan → explicit timeouts → bounded jittered retry → breaker",
@@ -609,14 +799,20 @@
           "marks": [],
           "text": "Pod gets SIGTERM mid-stream. What should happen?",
           "points": [
-            "Stop accepting new connections, <strong>drain in-flight</strong>, then exit",
+            "Stop accepting new connections, <strong>drain in-flight</strong>, then exit; Uvicorn waits <strong>with no limit</strong> unless <code>--timeout-graceful-shutdown</code> is set",
+            "<code>--timeout-lame-duck</code> (0.57) keeps accepting briefly while endpoints update; <code>fastapi run</code> has neither flag",
             "<code>lifespan</code> shutdown must close pools and cancel background tasks",
             "Long streams may exceed the grace period → cap stream duration deliberately",
             "Readiness probe should fail <strong>before</strong> shutdown starts so traffic drains first",
             "Client needs a resume story (event IDs) or the user just sees a truncated answer"
           ],
-          "links": [],
-          "flow": "fail readiness → stop accepting → drain → close pools → exit within grace",
+          "links": [
+            {
+              "label": "f31 serving fastapi",
+              "target": "10-fast-api/08-running-in-production/f31-serving-fastapi"
+            }
+          ],
+          "flow": "endpoint removal ‖ preStop → SIGTERM → drain ≤ graceful timeout → lifespan shutdown → SIGKILL at grace end",
           "trap": "grace period shorter than your longest stream, so every deploy cuts users off"
         },
         {
@@ -627,11 +823,20 @@
           "points": [
             "<code>UploadFile</code> spools to disk past a threshold — but a naive <code>.read()</code> still loads it all",
             "<strong>Stream</strong> to storage/parse in chunks; never materialise the whole body",
-            "Enforce a max size at the proxy <em>and</em> in-app — client-declared length is untrusted",
+            "Enforce a max size at the proxy <em>and</em> in-app (<code>max_body_size</code> → 413 since 0.164) — client-declared length is untrusted",
             "Validate content type by sniffing, not the header",
             "Heavy parsing goes to a worker; the endpoint returns a job handle (see #18)"
           ],
-          "links": [],
+          "links": [
+            {
+              "label": "f07 file uploads form data",
+              "target": "10-fast-api/01-routing-api-surface/f07-file-uploads-form-data"
+            },
+            {
+              "label": "f23 security footguns",
+              "target": "10-fast-api/05-errors-auth-security/f23-security-footguns"
+            }
+          ],
           "flow": "size cap at edge → stream chunks → sniff type → hand off to worker → return job id",
           "trap": "<code>await file.read()</code> and an OOMKill under concurrent uploads"
         },
@@ -649,8 +854,12 @@
           ],
           "links": [
             {
+              "label": "f25 websockets",
+              "target": "10-fast-api/06-streaming-websockets/f25-websockets"
+            },
+            {
               "label": "streaming transport",
-              "target": "03-python/13-production-services/77-streaming-transport"
+              "target": "07-python/13-production-services/77-streaming-transport"
             }
           ],
           "flow": "per-worker pinning → shared broker for fan-out → heartbeat → per-socket backpressure",
@@ -668,7 +877,16 @@
             "Readiness <em>may</em> consider critical deps, deliberately",
             "Probe timeouts under load are a classic self-inflicted restart loop"
           ],
-          "links": [],
+          "links": [
+            {
+              "label": "f16 lifespan application state",
+              "target": "10-fast-api/04-middleware-lifespan-wiring/f16-lifespan-application-state"
+            },
+            {
+              "label": "f31 serving fastapi",
+              "target": "10-fast-api/08-running-in-production/f31-serving-fastapi"
+            }
+          ],
           "flow": "startup probe for load → readiness gates traffic → liveness stays dependency-free",
           "trap": "one <code>/health</code> wired to both, checking the DB — DB blip becomes a cluster-wide restart"
         },
@@ -679,12 +897,25 @@
           "text": "It works locally, breaks behind the ingress.",
           "points": [
             "<strong>Proxy buffering</strong> — SSE/streaming arrives all at once at the end",
-            "CORS: preflight, credentials, and the fact that <code>*</code> + credentials is invalid",
-            "<code>X-Forwarded-*</code> / <code>--proxy-headers</code> or every client IP looks like the proxy",
+            "CORS: <code>allow_origins=[\"*\"]</code> + <code>allow_credentials=True</code> doesn't fail — Starlette <strong>echoes the caller's origin</strong>, so every site gets credentialed access; name origins",
+            "<code>X-Forwarded-*</code> trusted only from <code>--forwarded-allow-ips</code> (default <code>127.0.0.1,::1</code>), or every client IP looks like the proxy; prefix via <code>--root-path</code>",
             "Idle and read timeouts at the LB shorter than your longest request",
             "Request/body size limits enforced upstream, returning a shape your client can't parse"
           ],
-          "links": [],
+          "links": [
+            {
+              "label": "f31 serving fastapi",
+              "target": "10-fast-api/08-running-in-production/f31-serving-fastapi"
+            },
+            {
+              "label": "f17 built in middleware",
+              "target": "10-fast-api/04-middleware-lifespan-wiring/f17-built-in-middleware"
+            },
+            {
+              "label": "f24 streamingresponse sse",
+              "target": "10-fast-api/06-streaming-websockets/f24-streamingresponse-sse"
+            }
+          ],
           "flow": "buffering → CORS → forwarded headers → LB timeouts → size limits",
           "trap": "debugging the app for hours on something the ingress config caused"
         }
@@ -711,8 +942,12 @@
           ],
           "links": [
             {
+              "label": "f27 serving llm inference",
+              "target": "10-fast-api/06-streaming-websockets/f27-serving-llm-inference"
+            },
+            {
               "label": "reliability mechanics",
-              "target": "03-python/13-production-services/74-reliability-mechanics"
+              "target": "07-python/13-production-services/74-reliability-mechanics"
             },
             {
               "label": "RAG",
@@ -738,6 +973,14 @@
           ],
           "links": [
             {
+              "label": "f22 authorization scopes",
+              "target": "10-fast-api/05-errors-auth-security/f22-authorization-scopes"
+            },
+            {
+              "label": "f10 dependency caching scopes overrides",
+              "target": "10-fast-api/02-dependency-injection/f10-dependency-caching-scopes-overrides"
+            },
+            {
               "label": "War Stories",
               "target": "War-Stories"
             }
@@ -759,8 +1002,12 @@
           ],
           "links": [
             {
+              "label": "f26 background tasks",
+              "target": "10-fast-api/06-streaming-websockets/f26-background-tasks"
+            },
+            {
               "label": "queues background workers",
-              "target": "03-python/13-production-services/80-queues-background-workers"
+              "target": "07-python/13-production-services/80-queues-background-workers"
             }
           ],
           "flow": "202 + job id → worker executes → stream steps → persist state → cancellable → hard caps",
@@ -780,8 +1027,12 @@
           ],
           "links": [
             {
+              "label": "f24 streamingresponse sse",
+              "target": "10-fast-api/06-streaming-websockets/f24-streamingresponse-sse"
+            },
+            {
               "label": "streaming transport",
-              "target": "03-python/13-production-services/77-streaming-transport"
+              "target": "07-python/13-production-services/77-streaming-transport"
             }
           ],
           "flow": "typed events → in-band errors → trace id first → sequence for resume → define partial",
@@ -801,8 +1052,12 @@
           ],
           "links": [
             {
+              "label": "f32 observability wiring",
+              "target": "10-fast-api/08-running-in-production/f32-observability-wiring"
+            },
+            {
               "label": "observability instrumentation",
-              "target": "03-python/13-production-services/82-observability-instrumentation"
+              "target": "07-python/13-production-services/82-observability-instrumentation"
             }
           ],
           "flow": "TTFT → cost per tenant → provider errors split out → version tags → saturation",

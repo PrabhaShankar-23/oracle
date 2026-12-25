@@ -246,6 +246,8 @@ export type Manifest = {
   pythonDocs: (Omit<AiCodingDoc, 'html'> & { headings: Heading[] })[]
   javaDocs: (Omit<AiCodingDoc, 'html'> & { headings: Heading[] })[]
   springDocs: (Omit<AiCodingDoc, 'html'> & { headings: Heading[] })[]
+  fastapiDocs: (Omit<AiCodingDoc, 'html'> & { headings: Heading[] })[]
+  reactDocs: (Omit<AiCodingDoc, 'html'> & { headings: Heading[] })[]
   lld: NoteSummary[]
   /** Design pagers past `draft` (restructure v1, Dec 2026); `section` is `04-hld-06-reliability`. */
   pagers: (NoteSummary & { priority?: string; status?: string })[]
@@ -262,6 +264,8 @@ export type Manifest = {
   nlpClassical: NoteSummary[]
   javaNotes: NoteSummary[]
   springNotes: NoteSummary[]
+  fastapiNotes: NoteSummary[]
+  reactNotes: NoteSummary[]
 }
 
 /** The row a note contributes to the manifest: enough for nav, search and the page header. */
