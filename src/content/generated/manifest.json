@@ -10604,7 +10604,7 @@
       "icon": "",
       "title": "Java — Section Map (v3)",
       "meta": [
-        "Section map · Java · 12 sections, notes 00–59 · Created 13 Dec 2026 · Revised 13 Dec 2026 · Facts as of Dec 2026 · Template: [[08-java/00-index/java_notes_prompt_v3]] · Replaces <code>java_index_v2.md</code> (kept for reference) · Spring twin: [[09-spring/00-index/spring_index_v2]]"
+        "Section map · Java · 12 sections, notes 00–59 · Created 13 Dec 2026 · Revised 13 Dec 2026 · Facts as of Dec 2026 · Template: <span class=\"vault-ref\" title=\"08-java/00-index/java_notes_prompt_v3\">java_notes_prompt_v3</span> · Replaces <code>java_index_v2.md</code> (kept for reference) · Spring twin: <a href=\"/spring/section-map\">spring_index_v2</a>"
       ],
       "headings": [
         {
@@ -10651,7 +10651,7 @@
       "icon": "",
       "title": "Spring — Section Map (v2)",
       "meta": [
-        "Section map · Spring · 9 sections, notes 01–45 · Created 13 Dec 2026 · Revised 13 Dec 2026 · Facts as of Dec 2026 · Template: [[08-java/00-index/java_notes_prompt_v3]] · Replaces <code>spring_index_v1.md</code> (kept for reference) · Java twin: [[08-java/00-index/java_index_v3]]"
+        "Section map · Spring · 9 sections, notes 01–45 · Created 13 Dec 2026 · Revised 13 Dec 2026 · Facts as of Dec 2026 · Template: <span class=\"vault-ref\" title=\"08-java/00-index/java_notes_prompt_v3\">java_notes_prompt_v3</span> · Replaces <code>spring_index_v1.md</code> (kept for reference) · Java twin: <a href=\"/java/section-map\">java_index_v3</a>"
       ],
       "headings": [
         {
@@ -10698,7 +10698,7 @@
       "icon": "",
       "title": "FastAPI — Section Map (v2)",
       "meta": [
-        "Section map · FastAPI · 10 sections, notes f00–f36 · Created 24 Dec 2026 · Revised 24 Dec 2026 · Facts as of Dec 2026 · Template: [[10-fast-api/00-index/fastapi_notes_prompt_v2]] · Replaces <code>fastapi_index_v1.md</code> (kept for reference)"
+        "Section map · FastAPI · 10 sections, notes f00–f36 · Created 24 Dec 2026 · Revised 24 Dec 2026 · Facts as of Dec 2026 · Template: <span class=\"vault-ref\" title=\"10-fast-api/00-index/fastapi_notes_prompt_v2\">fastapi_notes_prompt_v2</span> · Replaces <code>fastapi_index_v1.md</code> (kept for reference)"
       ],
       "headings": [
         {
@@ -10755,7 +10755,7 @@
       "icon": "",
       "title": "React & Next.js — Section Map (v3)",
       "meta": [
-        "Section map · React · 18 sections, 64 notes · Created 24 Dec 2026 · Revised 24 Dec 2026 · Facts as of Dec 2026 · Template: [[14-React/00-Index/react_notes_prompt_v3]] · Replaces <code>react_index_v2.md</code> (kept for reference)"
+        "Section map · React · 18 sections, 64 notes · Created 24 Dec 2026 · Revised 24 Dec 2026 · Facts as of Dec 2026 · Template: <span class=\"vault-ref\" title=\"14-React/00-Index/react_notes_prompt_v3\">react_notes_prompt_v3</span> · Replaces <code>react_index_v2.md</code> (kept for reference)"
       ],
       "headings": [
         {
@@ -10799,6 +10799,544 @@
           "level": 2
         }
       ]
+    }
+  ],
+  "dbmsDocs": [
+    {
+      "slug": "section-map",
+      "icon": "🗄️",
+      "title": "Databases — Section Map v1",
+      "meta": [
+        "Section map · DB · Created 25 Dec 2026 · Template <span class=\"vault-ref\" title=\"11-dbms/00-index/dbms_notes_prompt_v1\">dbms_notes_prompt_v1</span> · Reference engine PostgreSQL 18 · Older index kept: <span class=\"vault-ref\" title=\"11-dbms/Sql/index-sql\">index-sql</span> (structure and the Oct 2026 topic list)"
+      ],
+      "headings": [
+        {
+          "id": "pillar-map",
+          "text": "🗺️ Pillar map",
+          "level": 2
+        },
+        {
+          "id": "per-note-plan",
+          "text": "📋 Per-note plan",
+          "level": 2
+        },
+        {
+          "id": "cross-pillar-owners",
+          "text": "🏠 Cross-pillar owners",
+          "level": 2
+        },
+        {
+          "id": "design-scenarios",
+          "text": "🏗️ Design scenarios",
+          "level": 2
+        },
+        {
+          "id": "content-gaps",
+          "text": "🕳️ Content gaps",
+          "level": 2
+        },
+        {
+          "id": "open-corrections",
+          "text": "🛠️ Open corrections",
+          "level": 2
+        },
+        {
+          "id": "migration-status",
+          "text": "🚚 Migration status",
+          "level": 2
+        }
+      ]
+    }
+  ],
+  "cloudDocs": [
+    {
+      "slug": "section-map",
+      "icon": "☁️",
+      "title": "Cloud & DevOps — Section Map v3",
+      "meta": [
+        "Section map · Cloud · Created 25 Dec 2026 · Template <span class=\"vault-ref\" title=\"12-devOps/01-index/cloud_notes_prompt_v1\">cloud_notes_prompt_v1</span> · Reference Kubernetes 1.35 / EKS · Kept: <span class=\"vault-ref\" title=\"12-devOps/cloud_index_v2\">cloud_index_v2</span> (the MLOps roadmap) and <a href=\"/devops/index-k8s\">index_k8s</a> (the Jul 2026 Kubernetes topic list)"
+      ],
+      "headings": [
+        {
+          "id": "pillar-map",
+          "text": "🗺️ Pillar map",
+          "level": 2
+        },
+        {
+          "id": "per-note-plan-02-kubernetes",
+          "text": "📋 Per-note plan: 02 Kubernetes",
+          "level": 2
+        },
+        {
+          "id": "cross-pillar-owners",
+          "text": "🏠 Cross-pillar owners",
+          "level": 2
+        },
+        {
+          "id": "content-gaps",
+          "text": "🕳️ Content gaps",
+          "level": 2
+        },
+        {
+          "id": "open-corrections",
+          "text": "🛠️ Open corrections",
+          "level": 2
+        },
+        {
+          "id": "migration-status",
+          "text": "🚚 Migration status",
+          "level": 2
+        }
+      ]
+    }
+  ],
+  "dbmsNotes": [
+    {
+      "slug": "query-writing-map",
+      "title": "Chapter map: Query writing",
+      "tier": "MAP",
+      "section": "01-query-writing",
+      "sectionTitle": "Query writing"
+    },
+    {
+      "slug": "sql-basics",
+      "order": "01",
+      "title": "SQL Basics: The Logical Order of a SELECT",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "01-query-writing",
+      "sectionTitle": "Query writing"
+    },
+    {
+      "slug": "null-semantics",
+      "order": "02",
+      "title": "NULL Semantics: Three-Valued Logic in Every Clause",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "01-query-writing",
+      "sectionTitle": "Query writing"
+    },
+    {
+      "slug": "joins",
+      "order": "03",
+      "title": "Joins: Which Rows Survive, and How the Executor Pairs Them",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "01-query-writing",
+      "sectionTitle": "Query writing"
+    },
+    {
+      "slug": "aggregation-and-group-by",
+      "order": "04",
+      "title": "Aggregation and GROUP BY: Folding Rows into Groups",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "01-query-writing",
+      "sectionTitle": "Query writing"
+    },
+    {
+      "slug": "subqueries-and-set-ops",
+      "order": "05",
+      "title": "Subqueries and Set Operations: What the Planner Turns Them Into",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "01-query-writing",
+      "sectionTitle": "Query writing"
+    },
+    {
+      "slug": "ctes-and-recursive",
+      "order": "06",
+      "title": "CTEs and Recursive Queries: Named Steps and Loops in SQL",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "01-query-writing",
+      "sectionTitle": "Query writing"
+    },
+    {
+      "slug": "window-functions",
+      "order": "07",
+      "title": "Window Functions: Aggregates That Keep Every Row",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "01-query-writing",
+      "sectionTitle": "Query writing"
+    },
+    {
+      "slug": "query-patterns",
+      "order": "08",
+      "title": "Query Patterns: Top-N per Group, Dedup, Islands, Pagination",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "01-query-writing",
+      "sectionTitle": "Query writing"
+    },
+    {
+      "slug": "schema-and-indexing-map",
+      "title": "Chapter map: Schema & indexing",
+      "tier": "MAP",
+      "section": "02-schema-and-indexing",
+      "sectionTitle": "Schema & indexing"
+    },
+    {
+      "slug": "schema-design",
+      "order": "09",
+      "title": "Schema Design: Keys, Types, Constraints and Changing Them Live",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "02-schema-and-indexing",
+      "sectionTitle": "Schema & indexing"
+    },
+    {
+      "slug": "normalization-and-denormalization",
+      "order": "10",
+      "title": "Normalization and Denormalization: One Home per Fact, or a Copy You Keep True",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "02-schema-and-indexing",
+      "sectionTitle": "Schema & indexing"
+    },
+    {
+      "slug": "index-internals",
+      "order": "11",
+      "title": "Index Internals: How a B-tree Finds a Row, and When It Can't",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "02-schema-and-indexing",
+      "sectionTitle": "Schema & indexing"
+    },
+    {
+      "slug": "read-and-write-amplification",
+      "order": "12",
+      "title": "Read and Write Amplification: What One Row Change Really Writes",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "02-schema-and-indexing",
+      "sectionTitle": "Schema & indexing"
+    },
+    {
+      "slug": "transactions-map",
+      "title": "Chapter map: Transactions",
+      "tier": "MAP",
+      "section": "03-transactions",
+      "sectionTitle": "Transactions"
+    },
+    {
+      "slug": "acid",
+      "order": "13",
+      "title": "ACID: Four Promises and the Mechanism Behind Each",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "03-transactions",
+      "sectionTitle": "Transactions"
+    },
+    {
+      "slug": "isolation-levels",
+      "order": "14",
+      "title": "Isolation Levels: What a Concurrent Transaction Can Do to Your Reads",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "03-transactions",
+      "sectionTitle": "Transactions"
+    },
+    {
+      "slug": "mvcc",
+      "order": "15",
+      "title": "MVCC: Why Readers Don't Block Writers, and Who Cleans Up",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "03-transactions",
+      "sectionTitle": "Transactions"
+    },
+    {
+      "slug": "locks-and-deadlocks",
+      "order": "16",
+      "title": "Locks and Deadlocks: What Still Waits Under MVCC",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "03-transactions",
+      "sectionTitle": "Transactions"
+    },
+    {
+      "slug": "performance-map",
+      "title": "Chapter map: Performance",
+      "tier": "MAP",
+      "section": "04-performance",
+      "sectionTitle": "Performance"
+    },
+    {
+      "slug": "query-optimization",
+      "order": "17",
+      "title": "Query Optimization: How the Planner Picks a Plan",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "04-performance",
+      "sectionTitle": "Performance"
+    },
+    {
+      "slug": "slow-query-debugging",
+      "order": "18",
+      "title": "Slow-Query Debugging: Find It, Classify It, Fix One Thing",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "04-performance",
+      "sectionTitle": "Performance"
+    },
+    {
+      "slug": "scaling-map",
+      "title": "Chapter map: Scaling",
+      "tier": "MAP",
+      "section": "05-scaling",
+      "sectionTitle": "Scaling"
+    },
+    {
+      "slug": "replication",
+      "order": "19",
+      "title": "Replication: Shipping the WAL, Paying in Lag",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "05-scaling",
+      "sectionTitle": "Scaling"
+    },
+    {
+      "slug": "cap-and-consistency",
+      "order": "20",
+      "title": "CAP and Consistency: What a Postgres Commit Promises Under a Partition",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "05-scaling",
+      "sectionTitle": "Scaling"
+    },
+    {
+      "slug": "partitioning",
+      "order": "21",
+      "title": "Partitioning: One Table, Many Pieces, Pruned at Plan Time",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "05-scaling",
+      "sectionTitle": "Scaling"
+    },
+    {
+      "slug": "sharding",
+      "order": "22",
+      "title": "Sharding: The Shard Key Decides Everything",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "05-scaling",
+      "sectionTitle": "Scaling"
+    },
+    {
+      "slug": "caching-and-pooling",
+      "order": "23",
+      "title": "Caching and Pooling: Fewer Connections, Fewer Queries",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "05-scaling",
+      "sectionTitle": "Scaling"
+    },
+    {
+      "slug": "data-systems-map",
+      "title": "Chapter map: Data systems",
+      "tier": "MAP",
+      "section": "06-data-systems",
+      "sectionTitle": "Data systems"
+    },
+    {
+      "slug": "sql-vs-nosql",
+      "order": "24",
+      "title": "SQL vs NoSQL: Pick the Queries, Then the Engine",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "06-data-systems",
+      "sectionTitle": "Data systems"
+    },
+    {
+      "slug": "oltp-vs-olap",
+      "order": "25",
+      "title": "OLTP vs OLAP: Two Workloads, Two Engines",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "06-data-systems",
+      "sectionTitle": "Data systems"
+    },
+    {
+      "slug": "row-vs-columnar",
+      "order": "26",
+      "title": "Row vs Columnar: Which Bytes a Scan Has to Read",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "06-data-systems",
+      "sectionTitle": "Data systems"
+    },
+    {
+      "slug": "cdc-and-data-pipelines",
+      "order": "27",
+      "title": "CDC and Data Pipelines: Reading Changes from the WAL",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "06-data-systems",
+      "sectionTitle": "Data systems"
+    },
+    {
+      "slug": "vector-and-ai-workloads",
+      "order": "28",
+      "title": "Vector and AI Workloads: pgvector, Filters and Recall",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "06-data-systems",
+      "sectionTitle": "Data systems"
+    }
+  ],
+  "cloudNotes": [
+    {
+      "slug": "k8s-map",
+      "title": "Chapter map: Kubernetes",
+      "tier": "MAP",
+      "section": "k8s",
+      "sectionTitle": "Kubernetes"
+    },
+    {
+      "slug": "pods-resources-scheduling",
+      "order": "01",
+      "title": "Requests, Limits and QoS: How the Scheduler and the Kubelet Read Your Pod",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "k8s",
+      "sectionTitle": "Kubernetes"
+    },
+    {
+      "slug": "workload-controllers-rollouts",
+      "order": "02",
+      "title": "Workload Controllers and Rolling Updates: What the Deployment Controller Counts",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "k8s",
+      "sectionTitle": "Kubernetes"
+    },
+    {
+      "slug": "services-ingress-networking",
+      "order": "03",
+      "title": "Services, Ingress and Cloud Load Balancers: Which Controller Builds the Front Door",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "k8s",
+      "sectionTitle": "Kubernetes"
+    },
+    {
+      "slug": "autoscaling",
+      "order": "04",
+      "title": "Autoscaling: HPA's Ratio, KEDA's Queue, and the Node Autoscaler That Answers Pending",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "k8s",
+      "sectionTitle": "Kubernetes"
+    },
+    {
+      "slug": "config-secrets-environment",
+      "order": "05",
+      "title": "Config and Secrets: What the Kubelet Hands Your Pod, and When It Changes",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "k8s",
+      "sectionTitle": "Kubernetes"
+    },
+    {
+      "slug": "debugging-production-incidents",
+      "order": "06",
+      "title": "Debugging Kubernetes Incidents: Find the Stage That Failed, Then the Layer That Caused It",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "k8s",
+      "sectionTitle": "Kubernetes"
+    },
+    {
+      "slug": "storage-pv-pvc-storageclass",
+      "order": "07",
+      "title": "PV, PVC and StorageClass: Who Makes the Disk, and Which Zone It Lands In",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "k8s",
+      "sectionTitle": "Kubernetes"
+    },
+    {
+      "slug": "gitops-argocd",
+      "order": "08",
+      "title": "GitOps with Argo CD: Git Holds the Desired State, a Controller in the Cluster Pulls It",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "k8s",
+      "sectionTitle": "Kubernetes"
+    },
+    {
+      "slug": "node-management-placement",
+      "order": "09",
+      "title": "Node Placement: Taints Repel, Affinity Attracts, Spread Balances, Nobody Moves Pods Later",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "k8s",
+      "sectionTitle": "Kubernetes"
+    },
+    {
+      "slug": "rbac-security-basics",
+      "order": "10",
+      "title": "RBAC and Workload Identity: Who May Call the API, and Who May Call AWS",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "k8s",
+      "sectionTitle": "Kubernetes"
+    },
+    {
+      "slug": "cluster-lifecycle-upgrades",
+      "order": "11",
+      "title": "Cluster Upgrades: Control Plane First, One Minor at a Time, Nodes Drain Through the PDB Gate",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "k8s",
+      "sectionTitle": "Kubernetes"
+    },
+    {
+      "slug": "control-plane-architecture",
+      "order": "12",
+      "title": "The Control Plane: One API Server, One Store, and Controllers That Only Watch",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "k8s",
+      "sectionTitle": "Kubernetes"
+    },
+    {
+      "slug": "crds-operators",
+      "order": "13",
+      "title": "CRDs and Operators: a New Noun for the API, a Controller to Give It Behaviour",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "k8s",
+      "sectionTitle": "Kubernetes"
+    },
+    {
+      "slug": "service-mesh",
+      "order": "14",
+      "title": "Service Mesh: a Proxy on Every Path, Paid For on Every Request",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "k8s",
+      "sectionTitle": "Kubernetes"
+    },
+    {
+      "slug": "k8s-llm-inference",
+      "order": "15",
+      "title": "LLM Inference on Kubernetes: GPU Pods That Take Minutes to Start and Scale on the Wrong Signal",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "k8s",
+      "sectionTitle": "Kubernetes"
+    },
+    {
+      "slug": "multitenancy-resource-governance",
+      "order": "16",
+      "title": "Multi-Tenancy and Resource Governance: Namespaces, Quotas, LimitRanges and Priority",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "k8s",
+      "sectionTitle": "Kubernetes"
     }
   ],
   "fastapiNotes": [

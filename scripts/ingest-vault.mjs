@@ -998,7 +998,8 @@ async function ingestSnippetDocs(list, outFile, resolve) {
           .split('\n')
           .map((l) => l.replace(/^> ?/, '').trim())
           .filter(Boolean)
-          .map((l) => marked.parseInline(l))
+          // Meta lines skip the DOM pass below, so their wikilinks (template, older index) are resolved here.
+          .map((l) => marked.parseInline(l).replace(/\[\[([^\]]+)\]\]/g, (_, raw) => vaultRefSpan(raw, resolve)))
       : []
     // Aliases holding code (`[[…|`equals`]]`) need the same rewrite the note series get, or marked splits them.
     const src = lead ? rest.slice(lead[0].length) : rest
@@ -1609,6 +1610,9 @@ async function ingestNoteSeries({
   keepScope = false,
   // Files named by a letter code instead of a number (`f08-…` FastAPI, `H1-…` React): the code is the sidebar label.
   codePrefix = false,
+  // Normalise a filename before slug and order are read from it: `01_pods_resources.md` (Cloud) → `01-pods-resources.md`;
+  // an unnumbered `Joins.md` (DB) gets its reading-order number from the section map.
+  fileKey = (f) => f,
 }) {
   const { readdir } = await import('node:fs/promises')
   const headerRe = new RegExp(`^# ${header}${sep}`)
@@ -1632,7 +1636,8 @@ async function ingestNoteSeries({
     }
 
     for (const full of paths) {
-      const file = path.basename(full)
+      const rawFile = path.basename(full)
+      const file = fileKey(rawFile)
       const raw = await readFile(full, 'utf8')
       // A chapter's `00-chapter-map.md` (concept map, reading order, decision tree) becomes the
       // chapter's first page, rendered and link-resolved like any note.
@@ -1683,7 +1688,7 @@ async function ingestNoteSeries({
         const { index: _index, ...metaFields } = meta
         // The label the sidebar shows before the title: the meta-line index, else the filename's number.
         const order = meta.index ?? (shared ? undefined : /^(\d+[a-z]?)-/.exec(file)?.[1] ?? (codePrefix ? /^([A-Za-z]{1,3}\d+[a-z]?)-/.exec(file)?.[1] : undefined))
-        parsed.push({ $, body, dir: chapterDir, chapterTitle, slug, stem: file.replace(/\.md$/, ''), number: item || indexNo || fileNo, order, title, ...metaFields })
+        parsed.push({ $, body, dir: chapterDir, chapterTitle, slug, stem: rawFile.replace(/\.md$/, ''), number: item || indexNo || fileNo, order, title, ...metaFields })
       }
     }
   }
@@ -2400,6 +2405,40 @@ const REACT_CHAPTERS = {
   '18-Architecture-Staff-Lens': 'Architecture: the staff lens',
 }
 
+/* ---------------- Databases and Cloud (11-dbms, 12-devOps; dbms_notes_prompt_v1, cloud_notes_prompt_v1) ---------------- */
+
+const DBMS_DIR = '11-dbms/Sql'
+const DBMS_ROUTE = '/dbms'
+const DBMS_CHAPTERS = {
+  '01-Query-Writing': 'Query writing',
+  '02-Schema-and-Indexing': 'Schema & indexing',
+  '03-Transactions': 'Transactions',
+  '04-Performance': 'Performance',
+  '05-Scaling': 'Scaling',
+  '06-Data-Systems': 'Data systems',
+}
+/** Reading order inside each DB section (the files carry no numbers); from dbms_index_v1. */
+const DBMS_ORDER = [
+  'SQL-Basics', 'NULL-Semantics', 'Joins', 'Aggregation-and-Group-By', 'Subqueries-and-Set-Ops', 'CTEs-and-Recursive', 'Window-Functions', 'Query-Patterns',
+  'Schema-Design', 'Normalization-and-Denormalization', 'Index-Internals', 'Read-and-Write-Amplification',
+  'ACID', 'Isolation-Levels', 'MVCC', 'Locks-and-Deadlocks',
+  'Query-Optimization', 'Slow-Query-Debugging',
+  'Replication', 'CAP-and-Consistency', 'Partitioning', 'Sharding', 'Caching-and-Pooling',
+  'SQL-vs-NoSQL', 'OLTP-vs-OLAP', 'Row-vs-Columnar', 'CDC-and-Data-Pipelines', 'Vector-and-AI-Workloads',
+]
+const dbmsFileKey = (f) => {
+  const i = DBMS_ORDER.indexOf(f.replace(/\.md$/, ''))
+  return i < 0 ? f : `${String(i + 1).padStart(2, '0')}-${f}`
+}
+const CLOUD_DIR = '12-devOps'
+const CLOUD_ROUTE = '/devops'
+const CLOUD_CHAPTERS = {
+  k8s: 'Kubernetes',
+}
+const cloudFileKey = (f) => f.replace(/^(\d+)_/, '$1-').replace(/_/g, '-')
+const DBMS_DOCS = [{ slug: 'section-map', file: '11-dbms/00-index/dbms_index_v1.md' }]
+const CLOUD_DOCS = [{ slug: 'section-map', file: '12-devOps/01-index/cloud_index_v3.md' }]
+
 /** Section maps and the snippet bank: one page each, linked from the notes. */
 const JVM_DOCS = {
   '08-java/00-index/00-java-questions': `${JAVA_ROUTE}/snippet-questions`,
@@ -2407,6 +2446,8 @@ const JVM_DOCS = {
   '09-spring/00-index/spring_index_v2': `${SPRING_ROUTE}/section-map`,
   '10-fast-api/00-index/fastapi_index_v2': `${FASTAPI_ROUTE}/section-map`,
   '14-React/00-Index/react_index_v3': `${REACT_ROUTE}/section-map`,
+  '11-dbms/00-index/dbms_index_v1': `${DBMS_ROUTE}/section-map`,
+  '12-devOps/01-index/cloud_index_v3': `${CLOUD_ROUTE}/section-map`,
 }
 
 /**
@@ -2419,13 +2460,15 @@ async function jvmRoutes() {
   const routes = new Map(Object.entries(JVM_DOCS))
   const short2 = new Map()
   // Python's chapter ids are its folder names (no slugify); the others slugify theirs.
-  for (const [dir, chapters, route, chapterId] of [
+  for (const [dir, chapters, route, chapterId, fileKey = (f) => f] of [
     [JAVA_DIR, JAVA_CHAPTERS, JAVA_ROUTE, slugify],
     [SPRING_DIR, SPRING_CHAPTERS, SPRING_ROUTE, slugify],
     [FASTAPI_DIR, FASTAPI_CHAPTERS, FASTAPI_ROUTE, slugify],
     [REACT_DIR, REACT_CHAPTERS, REACT_ROUTE, slugify],
     [PYTHON_DIR, PYTHON_CHAPTERS, PYTHON_ROUTE, (d) => d],
     [NETWORKING_DIR, NETWORKING_CHAPTERS, NETWORKING_ROUTE, (d) => d],
+    [DBMS_DIR, DBMS_CHAPTERS, DBMS_ROUTE, slugify, dbmsFileKey],
+    [CLOUD_DIR, CLOUD_CHAPTERS, CLOUD_ROUTE, slugify, cloudFileKey],
   ]) {
     for (const chapterDir of Object.keys(chapters)) {
       let files = []
@@ -2433,7 +2476,7 @@ async function jvmRoutes() {
       // A shared `breadth.md` holds several notes under title slugs, so it has no single route.
       for (const f of files.filter((x) => x.endsWith('.md') && x !== 'README.md' && !/^breadth\./.test(x))) {
         const stem = f.replace(/\.md$/, '')
-        const slug = stem === '00-chapter-map' ? `${chapterId(chapterDir).replace(/^\d+-/, '')}-map` : agenticSlug(f)
+        const slug = stem === '00-chapter-map' ? `${chapterId(chapterDir).replace(/^\d+-/, '')}-map` : agenticSlug(fileKey(f))
         // Lookups use a ref's last three parts, so a two-folder pillar (`01-System Design/01-Networking`) keys on its tail.
         routes.set([...dir.split('/'), chapterDir, stem].slice(-3).join('/'), `${route}/${slug}`)
         // `[[13-production-services/73-…]]`: chapter and stem only, kept when no other series shares them.
@@ -2467,7 +2510,9 @@ const ingestJvm = async () => {
   const web = { ...common, codePrefix: true, extraResolve: (ref) => resolve(ref) ?? resolveSdDoc(ref) }
   const fastapi = await ingestNoteSeries({ ...web, dir: FASTAPI_DIR, chapters: FASTAPI_CHAPTERS, route: FASTAPI_ROUTE, header: 'FastAPI Topic', prefix: 'fastapi' })
   const react = await ingestNoteSeries({ ...web, dir: REACT_DIR, chapters: REACT_CHAPTERS, route: REACT_ROUTE, header: 'React Topic', prefix: 'react' })
-  return { java, spring, fastapi, react, resolve: (ref) => resolve(ref) ?? resolveSdDoc(ref) }
+  const dbms = await ingestNoteSeries({ ...web, codePrefix: false, dir: DBMS_DIR, chapters: DBMS_CHAPTERS, route: DBMS_ROUTE, header: 'Database Topic', prefix: 'dbms', fileKey: dbmsFileKey })
+  const cloud = await ingestNoteSeries({ ...web, codePrefix: false, dir: CLOUD_DIR, chapters: CLOUD_CHAPTERS, route: CLOUD_ROUTE, header: 'Cloud Topic', prefix: 'devops', fileKey: cloudFileKey })
+  return { java, spring, fastapi, react, dbms, cloud, resolve: (ref) => resolve(ref) ?? resolveSdDoc(ref) }
 }
 
 async function ingestAgenticDecisions() {
@@ -2553,7 +2598,7 @@ async function ingestAgenticDecisions() {
 
 /* ---------------- Manifest (nav + search, kept small for the main bundle) ---------------- */
 
-async function writeManifest(dsa, caseStudies, webrtc, utils, aiSystems, gameDay, agentic, networking, voice, python, prompt, llm, practice, aiCoding, pythonDocs, javaDocs, jvm, springDocs, lld, sdDocs, pagers, projectDocs, evals, nlp, fastapiDocs, reactDocs) {
+async function writeManifest(dsa, caseStudies, webrtc, utils, aiSystems, gameDay, agentic, networking, voice, python, prompt, llm, practice, aiCoding, pythonDocs, javaDocs, jvm, springDocs, lld, sdDocs, pagers, projectDocs, evals, nlp, fastapiDocs, reactDocs, dbmsDocs, cloudDocs) {
   const practiceProblems = practice.families.flatMap((f) => f.groups.flatMap((g) => g.problems))
   await write('manifest.json', {
     dsaPractice: { total: practiceProblems.length, l1: practiceProblems.filter((p) => p.l1).length },
@@ -2701,6 +2746,14 @@ async function writeManifest(dsa, caseStudies, webrtc, utils, aiSystems, gameDay
       ...d,
       headings: d.headings.filter((h) => h.level === 2),
     })),
+    dbmsDocs: dbmsDocs.map(({ html: _html, ...d }) => ({ ...d, headings: d.headings.filter((h) => h.level === 2) })),
+    cloudDocs: cloudDocs.map(({ html: _html, ...d }) => ({ ...d, headings: d.headings.filter((h) => h.level === 2) })),
+    dbmsNotes: jvm.dbms.flatMap((ch) =>
+      ch.notes.map((n) => ({ slug: n.slug, order: n.order, title: n.title, tier: n.tier, relevance: n.relevance, section: ch.id, sectionTitle: ch.title })),
+    ),
+    cloudNotes: jvm.cloud.flatMap((ch) =>
+      ch.notes.map((n) => ({ slug: n.slug, order: n.order, title: n.title, tier: n.tier, relevance: n.relevance, section: ch.id, sectionTitle: ch.title })),
+    ),
     fastapiNotes: jvm.fastapi.flatMap((ch) =>
       ch.notes.map((n) => ({
         slug: n.slug,
@@ -2830,4 +2883,6 @@ await writeManifest(
   nlp,
   await ingestSnippetDocs(FASTAPI_DOCS, 'fastapi-docs.json', jvm.resolve),
   await ingestSnippetDocs(REACT_DOCS, 'react-docs.json', jvm.resolve),
+  await ingestSnippetDocs(DBMS_DOCS, 'dbms-docs.json', jvm.resolve),
+  await ingestSnippetDocs(CLOUD_DOCS, 'devops-docs.json', jvm.resolve),
 )

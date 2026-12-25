@@ -98,6 +98,12 @@ export const JAVA_DOC_SUBTITLES: Record<string, string> = {
 export const FASTAPI_DOC_SUBTITLES: Record<string, string> = {
   'section-map': 'The ten sections, what each owns across FastAPI and Python, every note by tier, design drills, content gaps and open corrections.',
 }
+export const DBMS_DOC_SUBTITLES: Record<string, string> = {
+  'section-map': 'The six sections from query writing to data-system choices, every note by tier and stage, cross-pillar owners and content gaps.',
+}
+export const CLOUD_DOC_SUBTITLES: Record<string, string> = {
+  'section-map': 'Containers to MLOps: what each section owns, the Kubernetes notes by tier and stage, cross-pillar owners and content gaps.',
+}
 export const REACT_DOC_SUBTITLES: Record<string, string> = {
   'section-map': 'The eighteen sections, what each owns across React, Next.js and the neighbouring pillars, every note by tier, content gaps and open corrections.',
 }
@@ -451,8 +457,52 @@ export const sections: Section[] = [
       })),
     ],
   },
-  { id: 'dbms', title: 'DBMS', path: '/dbms', description: 'Databases, indexing and transactions.', icon: StorageOutlined, pages: [] },
-  { id: 'devops', title: 'DevOps', path: '/devops', description: 'Containers, CI/CD and cloud.', icon: CloudOutlined, pages: [] },
+  {
+    id: 'dbms',
+    title: 'DBMS',
+    path: '/dbms',
+    description: 'Query writing, schema and indexes, transactions and MVCC, performance, replication and sharding, data-system choices.',
+    icon: StorageOutlined,
+    pages: [
+      ...manifest.dbmsDocs.map((d, i) => ({
+        title: d.title,
+        path: `/dbms/${d.slug}`,
+        description: DBMS_DOC_SUBTITLES[d.slug] ?? '',
+        group: '00 Section map',
+        order: String(i).padStart(2, '0'),
+      })),
+      ...manifest.dbmsNotes.map((n) => ({
+        title: n.title,
+        path: `/dbms/${n.slug}`,
+        description: n.tier === 'MAP' ? 'Concept map, reading order and how the notes connect.' : `${n.tier} · ${n.relevance ?? 'Senior'} level.`,
+        group: numbered(n.section, n.sectionTitle),
+        order: n.order,
+      })),
+    ],
+  },
+  {
+    id: 'devops',
+    title: 'DevOps',
+    path: '/devops',
+    description: 'Kubernetes from scheduling to autoscaling, GitOps, platform and LLM inference on Kubernetes; MLOps next.',
+    icon: CloudOutlined,
+    pages: [
+      ...manifest.cloudDocs.map((d, i) => ({
+        title: d.title,
+        path: `/devops/${d.slug}`,
+        description: CLOUD_DOC_SUBTITLES[d.slug] ?? '',
+        group: '00 Section map',
+        order: String(i).padStart(2, '0'),
+      })),
+      ...manifest.cloudNotes.map((n) => ({
+        title: n.title,
+        path: `/devops/${n.slug}`,
+        description: n.tier === 'MAP' ? 'Concept map, reading order and how the notes connect.' : `${n.tier} · ${n.relevance ?? 'Senior'} level.`,
+        group: numbered(n.section, n.sectionTitle),
+        order: n.order,
+      })),
+    ],
+  },
   { id: 'javascript', title: 'JavaScript', path: '/javascript', description: 'The language and the runtime.', icon: JavascriptOutlined, pages: [] },
   {
     id: 'react',

@@ -6,7 +6,7 @@ import ToggleButtonGroup from '@mui/material/ToggleButtonGroup'
 import Typography from '@mui/material/Typography'
 import { useEffect, useRef, useState } from 'react'
 import VaultDocArticle from '../../components/content/VaultDocArticle'
-import { FASTAPI_DOC_SUBTITLES, JAVA_DOC_SUBTITLES, PYTHON_DOC_SUBTITLES, REACT_DOC_SUBTITLES, SPRING_DOC_SUBTITLES, manifest } from '../../content/sections'
+import { FASTAPI_DOC_SUBTITLES, JAVA_DOC_SUBTITLES, PYTHON_DOC_SUBTITLES, REACT_DOC_SUBTITLES, DBMS_DOC_SUBTITLES, CLOUD_DOC_SUBTITLES, SPRING_DOC_SUBTITLES, manifest } from '../../content/sections'
 import type { AiCodingDoc, PythonDocs } from '../../content/types'
 import { HEADER_HEIGHT } from '../../theme/theme'
 import NotFoundPage from '../NotFoundPage'
@@ -18,7 +18,7 @@ const LEVELS: [Level, string][] = [
   ['low', '🟢 Low'],
 ]
 
-type Lang = 'python' | 'java' | 'spring' | 'fastapi' | 'react'
+type Lang = 'python' | 'java' | 'spring' | 'fastapi' | 'react' | 'dbms' | 'devops'
 
 /** Per language: where the summaries and the page JSON live, and the breadcrumb. */
 const SOURCES: Record<Lang, { label: string; path: string; subtitles: Record<string, string>; load: () => Promise<{ default: unknown }> }> = {
@@ -52,6 +52,18 @@ const SOURCES: Record<Lang, { label: string; path: string; subtitles: Record<str
     subtitles: REACT_DOC_SUBTITLES,
     load: () => import('../../content/generated/react-docs.json'),
   },
+  dbms: {
+    label: 'DBMS',
+    path: '/dbms',
+    subtitles: DBMS_DOC_SUBTITLES,
+    load: () => import('../../content/generated/dbms-docs.json'),
+  },
+  devops: {
+    label: 'DevOps',
+    path: '/devops',
+    subtitles: CLOUD_DOC_SUBTITLES,
+    load: () => import('../../content/generated/devops-docs.json'),
+  },
 }
 
 /** A page that isn't a topic note: a predict-the-output snippet bank (Python or Java), or a pillar's section map. */
@@ -66,7 +78,7 @@ export default function PythonDocPage({ slug, lang = 'python' }: { slug: string;
   const [shown, setShown] = useState<number | null>(null)
   const body = useRef<HTMLDivElement>(null)
 
-  const summary = { python: manifest.pythonDocs, java: manifest.javaDocs, spring: manifest.springDocs, fastapi: manifest.fastapiDocs, react: manifest.reactDocs }[lang].find((d) => d.slug === slug)
+  const summary = { python: manifest.pythonDocs, java: manifest.javaDocs, spring: manifest.springDocs, fastapi: manifest.fastapiDocs, react: manifest.reactDocs, dbms: manifest.dbmsDocs, devops: manifest.cloudDocs }[lang].find((d) => d.slug === slug)
 
   useEffect(() => {
     if (!summary) return

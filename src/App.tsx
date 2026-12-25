@@ -32,6 +32,8 @@ const NlpNotePage = lazy(() => import('./pages/ai-ml/NlpNotePage'))
 const JavaNotePage = lazy(() => import('./pages/java/JavaNotePage'))
 const SpringNotePage = lazy(() => import('./pages/spring/SpringNotePage'))
 const FastApiNotePage = lazy(() => import('./pages/fastapi/FastApiNotePage'))
+const DbmsNotePage = lazy(() => import('./pages/dbms/DbmsNotePage'))
+const DevOpsNotePage = lazy(() => import('./pages/devops/DevOpsNotePage'))
 const ReactNotePage = lazy(() => import('./pages/react/ReactNotePage'))
 const GameDayRecallPage = lazy(() => import('./pages/game-day/GameDayRecallPage'))
 const GameDayDocPage = lazy(() => import('./pages/game-day/GameDayDocPage'))
@@ -71,6 +73,10 @@ export default function App() {
           <Route path="spring/:slug" element={<SpringNotePage />} />
           <Route path="fastapi/section-map" element={<PythonDocPage lang="fastapi" slug="section-map" />} />
           <Route path="fastapi/:slug" element={<FastApiNotePage />} />
+          <Route path="dbms/section-map" element={<PythonDocPage lang="dbms" slug="section-map" />} />
+          <Route path="dbms/:slug" element={<DbmsNotePage />} />
+          <Route path="devops/section-map" element={<PythonDocPage lang="devops" slug="section-map" />} />
+          <Route path="devops/:slug" element={<DevOpsNotePage />} />
           <Route path="react/section-map" element={<PythonDocPage lang="react" slug="section-map" />} />
           <Route path="react/:slug" element={<ReactNotePage />} />
           <Route path="python/:slug" element={<PythonNotePage />} />
