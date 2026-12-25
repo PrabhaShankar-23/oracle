@@ -5,8 +5,8 @@
   "title": "Classical ML & Deep Learning",
   "meta": [
     "<strong>This is a trigger file, not study material.</strong> Question visible → answer OUT LOUD → <em>then</em> expand → grade what you missed.",
-    "<svg class=\"md-icon\" viewBox=\"0 0 24 24\" width=\"1.15em\" height=\"1.15em\" fill=\"currentColor\" aria-hidden=\"true\" style=\"vertical-align:-0.2em;flex-shrink:0\"><path d=\"m12 17.27 4.15 2.51c.76.46 1.69-.22 1.49-1.08l-1.1-4.72 3.67-3.18c.67-.58.31-1.68-.57-1.75l-4.83-.41-1.89-4.46c-.34-.81-1.5-.81-1.84 0L9.19 8.63l-4.83.41c-.88.07-1.24 1.17-.57 1.75l3.67 3.18-1.1 4.72c-.2.86.73 1.54 1.49 1.08z\"></path></svg> = decides the round. <svg class=\"md-icon\" viewBox=\"0 0 24 24\" width=\"1.15em\" height=\"1.15em\" fill=\"currentColor\" aria-hidden=\"true\" style=\"vertical-align:-0.2em;flex-shrink:0\"><path d=\"m16 6-.44.55c-.42.52-.98.75-1.54.75C13 7.3 12 6.52 12 5.3V2S4 6 4 13c0 4.42 3.58 8 8 8s8-3.58 8-8c0-2.96-1.61-5.62-4-7m-4 13c-1.1 0-2-.87-2-1.94 0-.51.2-.99.58-1.36L12 14.3l1.43 1.4c.37.37.57.85.57 1.36 0 1.07-.9 1.94-2 1.94m3.96-1.5c.04-.36.22-1.89-1.13-3.22L12 11.5l-2.83 2.78C7.81 15.62 8 17.16 8.04 17.5 6.79 16.4 6 14.79 6 13c0-3.16 2.13-5.65 4.03-7.25.23 1.99 1.93 3.55 3.99 3.55.78 0 1.54-.23 2.18-.66C17.34 9.78 18 11.35 18 13c0 1.79-.79 3.4-2.04 4.5\"></path></svg> = trending 2026. <svg class=\"md-icon\" viewBox=\"0 0 24 24\" width=\"1.15em\" height=\"1.15em\" fill=\"currentColor\" aria-hidden=\"true\" style=\"vertical-align:-0.2em;flex-shrink:0\"><path d=\"M12 12c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2m6-1.8C18 6.57 15.35 4 12 4s-6 2.57-6 6.2c0 2.34 1.95 5.44 6 9.14 4.05-3.7 6-6.8 6-9.14M12 2c4.2 0 8 3.22 8 8.2 0 3.32-2.67 7.25-8 11.8-5.33-4.55-8-8.48-8-11.8C4 5.22 7.8 2 12 2\"></path></svg> = <em>you</em> were asked this. <svg class=\"md-icon\" viewBox=\"0 0 24 24\" width=\"1.15em\" height=\"1.15em\" fill=\"currentColor\" aria-hidden=\"true\" style=\"vertical-align:-0.2em;flex-shrink:0\"><path d=\"M3 10h11v2H3zm0-2h11V6H3zm0 8h7v-2H3zm15.01-3.13.71-.71c.39-.39 1.02-.39 1.41 0l.71.71c.39.39.39 1.02 0 1.41l-.71.71zm-.71.71-5.3 5.3V21h2.12l5.3-5.3z\"></path></svg> = no vault note yet.",
-    "<strong>Trend-scanned:</strong> Aug 2026 · <strong>Depth:</strong> <code>01-ML/</code> + <code>02-DL/</code> · <strong>Phrasing drills:</strong> <svg class=\"md-icon\" viewBox=\"0 0 24 24\" width=\"1.15em\" height=\"1.15em\" fill=\"currentColor\" aria-hidden=\"true\" style=\"vertical-align:-0.2em;flex-shrink:0\"><path d=\"M5.77 7.15 7.2 4.78l1.03-1.71c.39-.65 1.33-.65 1.72 0l1.48 2.46-1.23 2.06-1 1.62zm15.95 5.82-1.6-2.66-3.46 2L18.87 16H20c.76 0 1.45-.43 1.79-1.11.14-.28.21-.58.21-.89 0-.36-.1-.71-.28-1.03M16 21h1.5c.76 0 1.45-.43 1.79-1.11L20.74 17H16v-2l-4 4 4 4zm-6-4H5.7l-.84 1.41c-.3.5-.32 1.12-.06 1.65.28.57.87.94 1.52.94H10zm-3.88-2.65 1.73 1.04L6.48 9.9 1 11.27l1.7 1.02-.41.69c-.35.59-.38 1.31-.07 1.92l1.63 3.26zm10.9-9.21-1.3-2.17C15.35 2.37 14.7 2 14 2h-3.53l3.12 5.2-1.72 1.03 5.49 1.37 1.37-5.49z\"></path></svg> <code>jbtiq_ml.md</code> + <code>jbtiq_dl.md</code> <strong>merged into this file 19 Sep 2026</strong> (transformer core → [[04-LLM-FOUNDATIONS]], inference/serving → [[08-LLM-SERVING-INFERENCE]]) — overlapping questions carry a <strong><svg class=\"md-icon\" viewBox=\"0 0 24 24\" width=\"1.15em\" height=\"1.15em\" fill=\"currentColor\" aria-hidden=\"true\" style=\"vertical-align:-0.2em;flex-shrink:0\"><path d=\"M9 13c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4m0-6c1.1 0 2 .9 2 2s-.9 2-2 2-2-.9-2-2 .9-2 2-2m0 8c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4m-6 4c.22-.72 3.31-2 6-2 2.7 0 5.8 1.29 6 2zM15.08 7.05c.84 1.18.84 2.71 0 3.89l1.68 1.69c2.02-2.02 2.02-5.07 0-7.27zM20.07 2l-1.63 1.63c2.77 3.02 2.77 7.56 0 10.74L20.07 16c3.9-3.89 3.91-9.95 0-14\"></path></svg> Phrasing drill</strong> block, the other 47 are appended below · <strong>Bank:</strong> [[POPULAR-QUESTIONS]] · <strong>Scan:</strong> [[TREND-SCAN-2026-08]]"
+    "<svg class=\"md-icon\" viewBox=\"0 0 24 24\" width=\"1.15em\" height=\"1.15em\" fill=\"currentColor\" aria-hidden=\"true\" style=\"vertical-align:-0.2em;flex-shrink:0\"><path d=\"m12 17.27 4.15 2.51c.76.46 1.69-.22 1.49-1.08l-1.1-4.72 3.67-3.18c.67-.58.31-1.68-.57-1.75l-4.83-.41-1.89-4.46c-.34-.81-1.5-.81-1.84 0L9.19 8.63l-4.83.41c-.88.07-1.24 1.17-.57 1.75l3.67 3.18-1.1 4.72c-.2.86.73 1.54 1.49 1.08z\"></path></svg> = decides the round. <svg class=\"md-icon\" viewBox=\"0 0 24 24\" width=\"1.15em\" height=\"1.15em\" fill=\"currentColor\" aria-hidden=\"true\" style=\"vertical-align:-0.2em;flex-shrink:0\"><path d=\"m16 6-.44.55c-.42.52-.98.75-1.54.75C13 7.3 12 6.52 12 5.3V2S4 6 4 13c0 4.42 3.58 8 8 8s8-3.58 8-8c0-2.96-1.61-5.62-4-7m-4 13c-1.1 0-2-.87-2-1.94 0-.51.2-.99.58-1.36L12 14.3l1.43 1.4c.37.37.57.85.57 1.36 0 1.07-.9 1.94-2 1.94m3.96-1.5c.04-.36.22-1.89-1.13-3.22L12 11.5l-2.83 2.78C7.81 15.62 8 17.16 8.04 17.5 6.79 16.4 6 14.79 6 13c0-3.16 2.13-5.65 4.03-7.25.23 1.99 1.93 3.55 3.99 3.55.78 0 1.54-.23 2.18-.66C17.34 9.78 18 11.35 18 13c0 1.79-.79 3.4-2.04 4.5\"></path></svg> = trending 2026. <svg class=\"md-icon\" viewBox=\"0 0 24 24\" width=\"1.15em\" height=\"1.15em\" fill=\"currentColor\" aria-hidden=\"true\" style=\"vertical-align:-0.2em;flex-shrink:0\"><path d=\"M12 12c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2m6-1.8C18 6.57 15.35 4 12 4s-6 2.57-6 6.2c0 2.34 1.95 5.44 6 9.14 4.05-3.7 6-6.8 6-9.14M12 2c4.2 0 8 3.22 8 8.2 0 3.32-2.67 7.25-8 11.8-5.33-4.55-8-8.48-8-11.8C4 5.22 7.8 2 12 2\"></path></svg> = <em>you</em> were asked this. <svg class=\"md-icon\" viewBox=\"0 0 24 24\" width=\"1.15em\" height=\"1.15em\" fill=\"currentColor\" aria-hidden=\"true\" style=\"vertical-align:-0.2em;flex-shrink:0\"><path d=\"M3 10h11v2H3zm0-2h11V6H3zm0 8h7v-2H3zm15.01-3.13.71-.71c.39-.39 1.02-.39 1.41 0l.71.71c.39.39.39 1.02 0 1.41l-.71.71zm-.71.71-5.3 5.3V21h2.12l5.3-5.3z\"></path></svg> = no vault note yet. 🏢 = reported asked in a real 2026 interview loop (company, role, round on the line below the question)",
+    "<strong>Trend-scanned:</strong> Aug 2026 · <strong>Depth:</strong> <code>01-ML/</code> + <code>02-DL/</code> · <strong>Phrasing drills:</strong> <svg class=\"md-icon\" viewBox=\"0 0 24 24\" width=\"1.15em\" height=\"1.15em\" fill=\"currentColor\" aria-hidden=\"true\" style=\"vertical-align:-0.2em;flex-shrink:0\"><path d=\"M5.77 7.15 7.2 4.78l1.03-1.71c.39-.65 1.33-.65 1.72 0l1.48 2.46-1.23 2.06-1 1.62zm15.95 5.82-1.6-2.66-3.46 2L18.87 16H20c.76 0 1.45-.43 1.79-1.11.14-.28.21-.58.21-.89 0-.36-.1-.71-.28-1.03M16 21h1.5c.76 0 1.45-.43 1.79-1.11L20.74 17H16v-2l-4 4 4 4zm-6-4H5.7l-.84 1.41c-.3.5-.32 1.12-.06 1.65.28.57.87.94 1.52.94H10zm-3.88-2.65 1.73 1.04L6.48 9.9 1 11.27l1.7 1.02-.41.69c-.35.59-.38 1.31-.07 1.92l1.63 3.26zm10.9-9.21-1.3-2.17C15.35 2.37 14.7 2 14 2h-3.53l3.12 5.2-1.72 1.03 5.49 1.37 1.37-5.49z\"></path></svg> <code>jbtiq_ml.md</code> + <code>jbtiq_dl.md</code> <strong>merged into this file 19 Sep 2026</strong> (transformer core → [[04-LLM-FOUNDATIONS]], inference/serving → [[08-LLM-SERVING-INFERENCE]]) — overlapping questions carry a <strong><svg class=\"md-icon\" viewBox=\"0 0 24 24\" width=\"1.15em\" height=\"1.15em\" fill=\"currentColor\" aria-hidden=\"true\" style=\"vertical-align:-0.2em;flex-shrink:0\"><path d=\"M9 13c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4m0-6c1.1 0 2 .9 2 2s-.9 2-2 2-2-.9-2-2 .9-2 2-2m0 8c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4m-6 4c.22-.72 3.31-2 6-2 2.7 0 5.8 1.29 6 2zM15.08 7.05c.84 1.18.84 2.71 0 3.89l1.68 1.69c2.02-2.02 2.02-5.07 0-7.27zM20.07 2l-1.63 1.63c2.77 3.02 2.77 7.56 0 10.74L20.07 16c3.9-3.89 3.91-9.95 0-14\"></path></svg> Phrasing drill</strong> block, the other 47 are appended below · <strong>Scan:</strong> [[TREND-SCAN-2026-08]]"
   ],
   "bands": [
     {
@@ -62,11 +62,25 @@
           "id": "ml-dl-q3",
           "number": 3,
           "marks": [
-            "decides"
+            "decides",
+            "industry"
           ],
           "text": "Decompose bias-variance — and tell me where the classical picture is misleading.",
           "points": [],
           "links": [],
+          "askedAt": [
+            {
+              "companies": [
+                {
+                  "company": "Deloitte",
+                  "role": "AI/ML Engineer"
+                }
+              ],
+              "round": "R2",
+              "level": "Easy",
+              "bank": "Q095"
+            }
+          ],
           "badge": "Trending — the \"where it's misleading\" half recurs on LeetCode Discuss ML threads + LinkedIn posts since deep-learning-era interviews (2025–26)",
           "modelAnswer": {
             "type": "concept",
@@ -155,11 +169,29 @@
           "id": "ml-dl-q7",
           "number": 7,
           "marks": [
-            "decides"
+            "decides",
+            "industry"
           ],
           "text": "ROC-AUC is 0.92 and the business says the model is useless. Reconcile.",
           "points": [],
           "links": [],
+          "askedAt": [
+            {
+              "companies": [
+                {
+                  "company": "Wipro",
+                  "role": "AI Engineer"
+                },
+                {
+                  "company": "Deloitte",
+                  "role": "AI/ML Engineer"
+                }
+              ],
+              "round": "R1/R2",
+              "level": "Easy",
+              "bank": "Q092"
+            }
+          ],
           "badge": "Trending — recurs on LeetCode Discuss + LinkedIn ML posts (2025–26)",
           "modelAnswer": {
             "type": "diagnose",
@@ -315,11 +347,25 @@
           "id": "ml-dl-q14",
           "number": 14,
           "marks": [
-            "decides"
+            "decides",
+            "industry"
           ],
           "text": "📝 Live metrics degraded 6 points over two months. Build me the decision framework.",
           "points": [],
           "links": [],
+          "askedAt": [
+            {
+              "companies": [
+                {
+                  "company": "Wipro",
+                  "role": "AI Engineer"
+                }
+              ],
+              "round": "R2",
+              "level": "Medium",
+              "bank": "Q077"
+            }
+          ],
           "badge": "Trending — drift + retraining cadence recurs across MLOps JDs + LeetCode Discuss (2025–26)",
           "modelAnswer": {
             "type": "diagnose",
@@ -539,11 +585,25 @@
           "id": "ml-dl-q24",
           "number": 24,
           "marks": [
-            "decides"
+            "decides",
+            "industry"
           ],
           "text": "When is deep learning the wrong choice?",
           "points": [],
           "links": [],
+          "askedAt": [
+            {
+              "companies": [
+                {
+                  "company": "Accenture",
+                  "role": "AI Engineer"
+                }
+              ],
+              "round": "R1",
+              "level": "Easy",
+              "bank": "Q090"
+            }
+          ],
           "modelAnswer": {
             "type": "trade-off",
             "spine": [
@@ -1272,10 +1332,25 @@
         {
           "id": "ml-dl-q61",
           "number": 61,
-          "marks": [],
+          "marks": [
+            "industry"
+          ],
           "text": "Give me the three real reasons transformers beat LSTMs — 'attention is all you need' is not an answer.",
           "points": [],
           "links": [],
+          "askedAt": [
+            {
+              "companies": [
+                {
+                  "company": "Cognizant",
+                  "role": "Full Stack AI Engineer"
+                }
+              ],
+              "round": "R2",
+              "level": "Easy",
+              "bank": "Q097"
+            }
+          ],
           "badge": "Evergreen",
           "modelAnswer": {
             "type": "trade-off",
@@ -1619,6 +1694,233 @@
               "Productionise"
             ]
           }
+        }
+      ]
+    },
+    {
+      "id": "ml-dl-g",
+      "letter": "G",
+      "name": "Asked in industry (Dec 2026 question bank)",
+      "questions": [
+        {
+          "id": "ml-dl-q78",
+          "number": 78,
+          "marks": [
+            "industry"
+          ],
+          "text": "What are the different types of machine learning algorithms?",
+          "points": [
+            "Sort by <strong>training signal</strong>: supervised (a label per row) · semi-supervised · self-supervised (labels carved from the input) · unsupervised (no target) · reinforcement (one delayed reward)",
+            "Supervised → <strong>regression</strong> (linear, trees, boosting) · <strong>classification</strong> (logistic, SVM, kNN, naive Bayes)",
+            "Unsupervised → clustering (k-means, DBSCAN, GMM) · dimensionality reduction (PCA, UMAP) · anomaly detection · association rules",
+            "Second axes: parametric vs non-parametric · batch vs online · instance- vs model-based",
+            "Modern default for text and images: self-supervised pretraining → supervised fine-tuning"
+          ],
+          "links": [
+            {
+              "label": "ML vs Traditional Programming vs AI &amp; The Five Learning Paradigms",
+              "target": "01-ML/01-Foundations/01-ML vs Traditional Programming vs AI &amp; The Five Learning Paradigms"
+            }
+          ],
+          "askedAt": [
+            {
+              "companies": [
+                {
+                  "company": "Accenture",
+                  "role": "AI Engineer"
+                }
+              ],
+              "round": "R1",
+              "level": "Easy",
+              "bank": "Q091"
+            }
+          ],
+          "flow": "where does the signal come from → how dense is it → family → algorithm",
+          "trap": "reciting algorithm names with no axis, and leaving out self-supervised, which trains every LLM"
+        },
+        {
+          "id": "ml-dl-q79",
+          "number": 79,
+          "marks": [
+            "industry"
+          ],
+          "text": "Micro F1 vs Macro F1, and which one for imbalanced classes?",
+          "points": [
+            "<strong>Macro</strong> = plain mean of per-class F1 → every class weighs the same, so rare classes count",
+            "<strong>Micro</strong> = pool TP, FP, FN over all classes, then one F1 → big classes dominate; single-label multiclass: micro-F1 = accuracy",
+            "<strong>Weighted</strong> = per-class F1 weighted by support → sits near micro, hides rare-class failure",
+            "Worked: 8 × a, 1 × b, 1 × c, model predicts all \"a\" → micro 0.80, macro 0.30",
+            "Rare classes matter → macro, with the per-class table beside it; overall hit rate → micro"
+          ],
+          "links": [
+            {
+              "label": "Classification Metrics",
+              "target": "01-ML/08-Classification Models/03-Classification Metrics"
+            }
+          ],
+          "askedAt": [
+            {
+              "companies": [
+                {
+                  "company": "Deloitte",
+                  "role": "Agentic AI Engineer"
+                }
+              ],
+              "round": "R1",
+              "level": "Medium",
+              "bank": "Q093"
+            }
+          ],
+          "flow": "per-class confusion → pick the averaging → report per-class next to the average",
+          "trap": "\"weighted F1 handles imbalance\": it weights toward the majority"
+        },
+        {
+          "id": "ml-dl-q80",
+          "number": 80,
+          "marks": [
+            "industry"
+          ],
+          "text": "MSE vs RMSE, with a hands-on example.",
+          "points": [
+            "<strong>MSE</strong> = mean(e²), squared units, the usual training loss (smooth gradient) · <strong>RMSE</strong> = √MSE, back in target units; both rank models identically",
+            "Both square errors, so a few large misses dominate · <strong>MAE</strong> = mean|e| counts every unit equally → median-optimal, robust to outliers",
+            "RMSE ≥ MAE always; ratio ≈ 1.25 for normal errors, much higher = a few big misses",
+            "Report RMSE or MAE (target units) against a naive baseline, matched to the business cost"
+          ],
+          "links": [
+            {
+              "label": "Regression Metrics",
+              "target": "01-ML/06-Regression Models/03-Regression Metrics"
+            }
+          ],
+          "askedAt": [
+            {
+              "companies": [
+                {
+                  "company": "Deloitte",
+                  "role": "AI/ML Engineer"
+                }
+              ],
+              "round": "R2",
+              "level": "Easy",
+              "bank": "Q094"
+            }
+          ],
+          "flow": "errors → square → mean (MSE) → root (RMSE) → compare with MAE and a baseline",
+          "trap": "\"RMSE is less outlier-sensitive than MSE\": the root changes units, not sensitivity"
+        },
+        {
+          "id": "ml-dl-q81",
+          "number": 81,
+          "marks": [
+            "industry"
+          ],
+          "text": "How do you handle missing values, outliers and imbalanced datasets?",
+          "points": [
+            "<strong>Missing:</strong> ask <em>why</em> first (MCAR / MAR / MNAR) → median or mode + missing flag (<code>SimpleImputer(add_indicator=True)</code>) · KNN / MICE where it pays · boosted trees take NaN natively",
+            "<strong>Outliers:</strong> detect (IQR, z-score, Isolation Forest) → impossible? remove, fix upstream · real, size-sensitive model? cap (winsorize) · trees? leave it · the extreme <em>is</em> the target? keep + flag",
+            "<strong>Imbalance:</strong> a metric that sees the rare class (PR-AUC, recall at precision) → move the threshold → <code>class_weight=\"balanced\"</code> → SMOTE / undersampling <strong>inside the fold, train part only</strong> → recalibrate",
+            "Every fit (imputer, fences, resampler) lives in the Pipeline → no leakage"
+          ],
+          "links": [
+            {
+              "label": "Judgment — Remove vs Cap vs Keep",
+              "target": "01-ML/04-Missing Data &amp; Outliers/06-Judgment — Remove vs Cap vs Keep"
+            },
+            {
+              "label": "Imbalanced Data — Class Weights, SMOTE ADASYN, Undersampling, Cost Sensitive Learning",
+              "target": "01-ML/11-Model Selection, Validation &amp; Tuning/07-Imbalanced Data — Class Weights, SMOTE-ADASYN, Undersampling, Cost-Sensitive Learning"
+            }
+          ],
+          "askedAt": [
+            {
+              "companies": [
+                {
+                  "company": "Deloitte",
+                  "role": "Agentic AI Engineer / AI/ML Engineer"
+                }
+              ],
+              "round": "R1/R2",
+              "level": "Medium",
+              "bank": "Q096"
+            }
+          ],
+          "flow": "diagnose → cheapest fix → fit inside the fold → check the rare-class metric",
+          "trap": "SMOTE before the split, or mean-filling everything with no flag"
+        },
+        {
+          "id": "ml-dl-q82",
+          "number": 82,
+          "marks": [
+            "industry"
+          ],
+          "text": "Explain the architecture of a Convolutional Neural Network (CNN).",
+          "points": [
+            "Stack: input → [conv → ReLU → pool] × N → global average pool / flatten → dense → softmax",
+            "<strong>Convolution</strong>: one small filter slid everywhere → <strong>locality + weight sharing</strong> → far fewer weights than dense; a shifted input shifts the feature map",
+            "<strong>Pooling</strong> (max / avg) downsamples → cheaper, small shift tolerance; many modern nets use stride-2 conv instead",
+            "<strong>Receptive field</strong> grows with depth (each 3 × 3 layer adds 2 px; stride and pooling multiply it) → edges → textures → parts → objects",
+            "Output size <code>(W − K + 2P) / S + 1</code> · params <code>K·K·C_in·C_out + C_out</code>",
+            "Lineage: LeNet → AlexNet → VGG (3 × 3 stacks) → ResNet (skip connections)"
+          ],
+          "links": [
+            {
+              "label": "CNN Vision Lineage Flashcards",
+              "target": "02-DL/10-Adjacent coverage/02-CNN Vision Lineage Flashcards"
+            }
+          ],
+          "askedAt": [
+            {
+              "companies": [
+                {
+                  "company": "Cognizant",
+                  "role": "Full Stack AI Engineer"
+                }
+              ],
+              "round": "R2",
+              "level": "Easy",
+              "bank": "Q098"
+            }
+          ],
+          "flow": "pixels → local filters → downsample → wider view → class scores",
+          "trap": "\"CNNs are translation-invariant\": convolution is equivariant; pooling adds only partial invariance"
+        },
+        {
+          "id": "ml-dl-q83",
+          "number": 83,
+          "marks": [
+            "industry"
+          ],
+          "text": "Explain the generator and discriminator in a GAN.",
+          "points": [
+            "<strong>Generator</strong> G: noise z → fake sample · <strong>Discriminator</strong> D: real-vs-fake classifier; each one's loss is the other's success",
+            "Minimax: D maximises <code>log D(x) + log(1 − D(G(z)))</code>; G in practice minimises <code>−log D(G(z))</code> (non-saturating)",
+            "No likelihood written down → implicit distribution, sharp samples, one forward pass per sample",
+            "<strong>Mode collapse</strong>: G finds a few outputs that fool D → realistic but low-coverage samples",
+            "<strong>Instability</strong>: D too strong → G's gradient vanishes · fixes: Wasserstein loss + gradient penalty, spectral norm, separate learning rates",
+            "Diffusion took over image generation (stable training, better coverage); GANs stay where one-pass speed matters"
+          ],
+          "links": [
+            {
+              "label": "Generative Lineage Flashcards",
+              "target": "02-DL/10-Adjacent coverage/01-Generative Lineage Flashcards"
+            }
+          ],
+          "askedAt": [
+            {
+              "companies": [
+                {
+                  "company": "ZS",
+                  "role": "AI/LLM Engineer, 3-5 YOE"
+                }
+              ],
+              "round": "R1",
+              "level": "Easy",
+              "bank": "Q099"
+            }
+          ],
+          "flow": "z → G → fake → D ← real · alternate a D step and a G step",
+          "trap": "\"D is thrown away after training, so it doesn't matter\": its balance with G decides whether training works"
         }
       ]
     }

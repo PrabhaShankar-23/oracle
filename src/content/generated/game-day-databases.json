@@ -5,7 +5,7 @@
   "title": "Databases",
   "meta": [
     "<strong>This is a trigger file, not study material.</strong> Question visible → answer OUT LOUD (or write the query) → <em>then</em> expand → grade what you missed.",
-    "<svg class=\"md-icon\" viewBox=\"0 0 24 24\" width=\"1.15em\" height=\"1.15em\" fill=\"currentColor\" aria-hidden=\"true\" style=\"vertical-align:-0.2em;flex-shrink:0\"><path d=\"m12 17.27 4.15 2.51c.76.46 1.69-.22 1.49-1.08l-1.1-4.72 3.67-3.18c.67-.58.31-1.68-.57-1.75l-4.83-.41-1.89-4.46c-.34-.81-1.5-.81-1.84 0L9.19 8.63l-4.83.41c-.88.07-1.24 1.17-.57 1.75l3.67 3.18-1.1 4.72c-.2.86.73 1.54 1.49 1.08z\"></path></svg> = decides the round. <svg class=\"md-icon\" viewBox=\"0 0 24 24\" width=\"1.15em\" height=\"1.15em\" fill=\"currentColor\" aria-hidden=\"true\" style=\"vertical-align:-0.2em;flex-shrink:0\"><path d=\"m16 6-.44.55c-.42.52-.98.75-1.54.75C13 7.3 12 6.52 12 5.3V2S4 6 4 13c0 4.42 3.58 8 8 8s8-3.58 8-8c0-2.96-1.61-5.62-4-7m-4 13c-1.1 0-2-.87-2-1.94 0-.51.2-.99.58-1.36L12 14.3l1.43 1.4c.37.37.57.85.57 1.36 0 1.07-.9 1.94-2 1.94m3.96-1.5c.04-.36.22-1.89-1.13-3.22L12 11.5l-2.83 2.78C7.81 15.62 8 17.16 8.04 17.5 6.79 16.4 6 14.79 6 13c0-3.16 2.13-5.65 4.03-7.25.23 1.99 1.93 3.55 3.99 3.55.78 0 1.54-.23 2.18-.66C17.34 9.78 18 11.35 18 13c0 1.79-.79 3.4-2.04 4.5\"></path></svg> = trending 2026. <svg class=\"md-icon\" viewBox=\"0 0 24 24\" width=\"1.15em\" height=\"1.15em\" fill=\"currentColor\" aria-hidden=\"true\" style=\"vertical-align:-0.2em;flex-shrink:0\"><path d=\"M12 12c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2m6-1.8C18 6.57 15.35 4 12 4s-6 2.57-6 6.2c0 2.34 1.95 5.44 6 9.14 4.05-3.7 6-6.8 6-9.14M12 2c4.2 0 8 3.22 8 8.2 0 3.32-2.67 7.25-8 11.8-5.33-4.55-8-8.48-8-11.8C4 5.22 7.8 2 12 2\"></path></svg> = <em>you</em> were asked this. <svg class=\"md-icon\" viewBox=\"0 0 24 24\" width=\"1.15em\" height=\"1.15em\" fill=\"currentColor\" aria-hidden=\"true\" style=\"vertical-align:-0.2em;flex-shrink:0\"><path d=\"M3 10h11v2H3zm0-2h11V6H3zm0 8h7v-2H3zm15.01-3.13.71-.71c.39-.39 1.02-.39 1.41 0l.71.71c.39.39.39 1.02 0 1.41l-.71.71zm-.71.71-5.3 5.3V21h2.12l5.3-5.3z\"></path></svg> = no vault note yet.",
+    "<svg class=\"md-icon\" viewBox=\"0 0 24 24\" width=\"1.15em\" height=\"1.15em\" fill=\"currentColor\" aria-hidden=\"true\" style=\"vertical-align:-0.2em;flex-shrink:0\"><path d=\"m12 17.27 4.15 2.51c.76.46 1.69-.22 1.49-1.08l-1.1-4.72 3.67-3.18c.67-.58.31-1.68-.57-1.75l-4.83-.41-1.89-4.46c-.34-.81-1.5-.81-1.84 0L9.19 8.63l-4.83.41c-.88.07-1.24 1.17-.57 1.75l3.67 3.18-1.1 4.72c-.2.86.73 1.54 1.49 1.08z\"></path></svg> = decides the round. <svg class=\"md-icon\" viewBox=\"0 0 24 24\" width=\"1.15em\" height=\"1.15em\" fill=\"currentColor\" aria-hidden=\"true\" style=\"vertical-align:-0.2em;flex-shrink:0\"><path d=\"m16 6-.44.55c-.42.52-.98.75-1.54.75C13 7.3 12 6.52 12 5.3V2S4 6 4 13c0 4.42 3.58 8 8 8s8-3.58 8-8c0-2.96-1.61-5.62-4-7m-4 13c-1.1 0-2-.87-2-1.94 0-.51.2-.99.58-1.36L12 14.3l1.43 1.4c.37.37.57.85.57 1.36 0 1.07-.9 1.94-2 1.94m3.96-1.5c.04-.36.22-1.89-1.13-3.22L12 11.5l-2.83 2.78C7.81 15.62 8 17.16 8.04 17.5 6.79 16.4 6 14.79 6 13c0-3.16 2.13-5.65 4.03-7.25.23 1.99 1.93 3.55 3.99 3.55.78 0 1.54-.23 2.18-.66C17.34 9.78 18 11.35 18 13c0 1.79-.79 3.4-2.04 4.5\"></path></svg> = trending 2026. <svg class=\"md-icon\" viewBox=\"0 0 24 24\" width=\"1.15em\" height=\"1.15em\" fill=\"currentColor\" aria-hidden=\"true\" style=\"vertical-align:-0.2em;flex-shrink:0\"><path d=\"M12 12c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2m6-1.8C18 6.57 15.35 4 12 4s-6 2.57-6 6.2c0 2.34 1.95 5.44 6 9.14 4.05-3.7 6-6.8 6-9.14M12 2c4.2 0 8 3.22 8 8.2 0 3.32-2.67 7.25-8 11.8-5.33-4.55-8-8.48-8-11.8C4 5.22 7.8 2 12 2\"></path></svg> = <em>you</em> were asked this. 🏢 = reported asked in a real 2026 interview loop (company, role, round on the line below the question). <svg class=\"md-icon\" viewBox=\"0 0 24 24\" width=\"1.15em\" height=\"1.15em\" fill=\"currentColor\" aria-hidden=\"true\" style=\"vertical-align:-0.2em;flex-shrink:0\"><path d=\"M3 10h11v2H3zm0-2h11V6H3zm0 8h7v-2H3zm15.01-3.13.71-.71c.39-.39 1.02-.39 1.41 0l.71.71c.39.39.39 1.02 0 1.41l-.71.71zm-.71.71-5.3 5.3V21h2.12l5.3-5.3z\"></path></svg> = no vault note yet.",
     "<strong>Created:</strong> 11 Oct 2026 · <strong>Depth:</strong> <code>11-dbms/Sql/</code> (30 notes) · <strong>Generator:</strong> [[meta_prompts/databases_recall_prompt_v1]] (extends [[meta_prompts/interview_day_prompt_v2]])",
     "<strong>Not trend-scanned to the <svg class=\"md-icon\" viewBox=\"0 0 24 24\" width=\"1.15em\" height=\"1.15em\" fill=\"currentColor\" aria-hidden=\"true\" style=\"vertical-align:-0.2em;flex-shrink:0\"><path d=\"m16 6-.44.55c-.42.52-.98.75-1.54.75C13 7.3 12 6.52 12 5.3V2S4 6 4 13c0 4.42 3.58 8 8 8s8-3.58 8-8c0-2.96-1.61-5.62-4-7m-4 13c-1.1 0-2-.87-2-1.94 0-.51.2-.99.58-1.36L12 14.3l1.43 1.4c.37.37.57.85.57 1.36 0 1.07-.9 1.94-2 1.94m3.96-1.5c.04-.36.22-1.89-1.13-3.22L12 11.5l-2.83 2.78C7.81 15.62 8 17.16 8.04 17.5 6.79 16.4 6 14.79 6 13c0-3.16 2.13-5.65 4.03-7.25.23 1.99 1.93 3.55 3.99 3.55.78 0 1.54-.23 2.18-.66C17.34 9.78 18 11.35 18 13c0 1.79-.79 3.4-2.04 4.5\"></path></svg> bar:</strong> an open-web check on 11 Oct 2026 found only prep guides, so no question carries <svg class=\"md-icon\" viewBox=\"0 0 24 24\" width=\"1.15em\" height=\"1.15em\" fill=\"currentColor\" aria-hidden=\"true\" style=\"vertical-align:-0.2em;flex-shrink:0\"><path d=\"m16 6-.44.55c-.42.52-.98.75-1.54.75C13 7.3 12 6.52 12 5.3V2S4 6 4 13c0 4.42 3.58 8 8 8s8-3.58 8-8c0-2.96-1.61-5.62-4-7m-4 13c-1.1 0-2-.87-2-1.94 0-.51.2-.99.58-1.36L12 14.3l1.43 1.4c.37.37.57.85.57 1.36 0 1.07-.9 1.94-2 1.94m3.96-1.5c.04-.36.22-1.89-1.13-3.22L12 11.5l-2.83 2.78C7.81 15.62 8 17.16 8.04 17.5 6.79 16.4 6 14.79 6 13c0-3.16 2.13-5.65 4.03-7.25.23 1.99 1.93 3.55 3.99 3.55.78 0 1.54-.23 2.18-.66C17.34 9.78 18 11.35 18 13c0 1.79-.79 3.4-2.04 4.5\"></path></svg>. No <svg class=\"md-icon\" viewBox=\"0 0 24 24\" width=\"1.15em\" height=\"1.15em\" fill=\"currentColor\" aria-hidden=\"true\" style=\"vertical-align:-0.2em;flex-shrink:0\"><path d=\"M12 12c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2m6-1.8C18 6.57 15.35 4 12 4s-6 2.57-6 6.2c0 2.34 1.95 5.44 6 9.14 4.05-3.7 6-6.8 6-9.14M12 2c4.2 0 8 3.22 8 8.2 0 3.32-2.67 7.25-8 11.8-5.33-4.55-8-8.48-8-11.8C4 5.22 7.8 2 12 2\"></path></svg> either; add them from real loops."
   ],
@@ -18,19 +18,35 @@
         {
           "id": "databases-q1",
           "number": 1,
-          "marks": [],
+          "marks": [
+            "industry"
+          ],
           "text": "Second-highest salary. Then the Nth.",
           "points": [
             "<strong>Pattern:</strong> rank the distinct values, then filter on the rank",
             "<strong>Query:</strong><pre><code class=\"language-sql\">SELECT salary FROM (\n  SELECT salary,\n         DENSE_RANK() OVER (ORDER BY salary DESC) AS rnk\n  FROM employees\n) WHERE rnk = 2 LIMIT 1;\n</code></pre>",
             "<strong>On the sample:</strong> salaries 300, 260, 250, 250… → <code>260</code>",
             "<code>DENSE_RANK</code> = Nth <strong>distinct</strong> value · <code>ROW_NUMBER</code> would count the tied 250s separately",
-            "No Nth value → empty result; wrap in a scalar subquery if they want <code>NULL</code>"
+            "No Nth value → empty result; wrap in a scalar subquery if they want <code>NULL</code>",
+            "Asked with <strong><code>RANK</code></strong>: 2nd → <code>260</code> too, but ranks go 1, 2, 3, 3, 5, so 4th → no row; <code>DENSE_RANK</code> → <code>220</code> (SQLite 3.54)"
           ],
           "links": [
             {
               "label": "Window Functions",
               "target": "11-dbms/Sql/01-Query-Writing/Window-Functions"
+            }
+          ],
+          "askedAt": [
+            {
+              "companies": [
+                {
+                  "company": "PayPal",
+                  "role": "Software Engineer 3 (CL6)"
+                }
+              ],
+              "round": "R3",
+              "level": "Medium",
+              "bank": "Q123"
             }
           ],
           "prompt": "<pre><code class=\"language-sql\">employees(id, name, dept_id, manager_id, salary, hired_on)\n</code></pre>",
@@ -2124,6 +2140,57 @@
           ],
           "flow": "access patterns → keys → partitions → indexes → rollups → retention",
           "trap": "one <code>logs</code> table with a JSONB blob and a nightly <code>DELETE WHERE created_at &lt; …</code>"
+        }
+      ]
+    },
+    {
+      "id": "databases-g",
+      "letter": "G",
+      "name": "Asked in industry (Dec 2026 question bank)",
+      "questions": [
+        {
+          "id": "databases-q66",
+          "number": 66,
+          "marks": [
+            "industry"
+          ],
+          "text": "Design a Twitter-like system, then defend the components and trade-offs.",
+          "points": [
+            "<strong>Access patterns first:</strong> post a tweet (rare) · read the home timeline (dominant) · follow graph · a few accounts with millions of followers",
+            "<strong>Fan-out on write:</strong> push the tweet id into each follower's cached timeline → reads are one cache fetch; cost grows with follower count",
+            "<strong>Fan-out on read:</strong> merge followees' recent tweets at read time → cheap writes, slow reads · <strong>Hybrid:</strong> push for most, pull celebrities and merge at read",
+            "Data: tweets keyed by a time-sortable id (Snowflake-style), sharded by tweet id; follow graph sharded by user id; timelines store <strong>ids only</strong>, then hydrate from a tweet cache",
+            "Cache timelines for active users only; rebuild a cold one on demand"
+          ],
+          "links": [
+            {
+              "label": "HLD Interview Reference Index",
+              "target": "01-System Design/00-Index/reference/HLD-Interview-Reference-Index"
+            },
+            {
+              "label": "partitioning and sharding",
+              "target": "01-System Design/04-hld/02-scalability/03-partitioning-and-sharding"
+            },
+            {
+              "label": "cache strategies",
+              "target": "01-System Design/04-hld/07-caching/01-cache-strategies"
+            }
+          ],
+          "askedAt": [
+            {
+              "companies": [
+                {
+                  "company": "PayPal",
+                  "role": "Software Engineer 3 (CL6)"
+                }
+              ],
+              "round": "Hiring manager",
+              "level": "Hard",
+              "bank": "Q089"
+            }
+          ],
+          "flow": "access patterns → write path (store → fan-out queue) → read path (cached ids + celebrity pull → merge → hydrate)",
+          "trap": "pure fan-out on write: one celebrity tweet becomes millions of writes"
         }
       ]
     }

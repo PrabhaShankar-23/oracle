@@ -5,8 +5,8 @@
   "title": "LLM Serving & Inference",
   "meta": [
     "<strong>This is a trigger file, not study material.</strong> Question visible → answer OUT LOUD → <em>then</em> expand → grade what you missed.",
-    "<svg class=\"md-icon\" viewBox=\"0 0 24 24\" width=\"1.15em\" height=\"1.15em\" fill=\"currentColor\" aria-hidden=\"true\" style=\"vertical-align:-0.2em;flex-shrink:0\"><path d=\"m12 17.27 4.15 2.51c.76.46 1.69-.22 1.49-1.08l-1.1-4.72 3.67-3.18c.67-.58.31-1.68-.57-1.75l-4.83-.41-1.89-4.46c-.34-.81-1.5-.81-1.84 0L9.19 8.63l-4.83.41c-.88.07-1.24 1.17-.57 1.75l3.67 3.18-1.1 4.72c-.2.86.73 1.54 1.49 1.08z\"></path></svg> = decides the round. <svg class=\"md-icon\" viewBox=\"0 0 24 24\" width=\"1.15em\" height=\"1.15em\" fill=\"currentColor\" aria-hidden=\"true\" style=\"vertical-align:-0.2em;flex-shrink:0\"><path d=\"m16 6-.44.55c-.42.52-.98.75-1.54.75C13 7.3 12 6.52 12 5.3V2S4 6 4 13c0 4.42 3.58 8 8 8s8-3.58 8-8c0-2.96-1.61-5.62-4-7m-4 13c-1.1 0-2-.87-2-1.94 0-.51.2-.99.58-1.36L12 14.3l1.43 1.4c.37.37.57.85.57 1.36 0 1.07-.9 1.94-2 1.94m3.96-1.5c.04-.36.22-1.89-1.13-3.22L12 11.5l-2.83 2.78C7.81 15.62 8 17.16 8.04 17.5 6.79 16.4 6 14.79 6 13c0-3.16 2.13-5.65 4.03-7.25.23 1.99 1.93 3.55 3.99 3.55.78 0 1.54-.23 2.18-.66C17.34 9.78 18 11.35 18 13c0 1.79-.79 3.4-2.04 4.5\"></path></svg> = trending 2026. <svg class=\"md-icon\" viewBox=\"0 0 24 24\" width=\"1.15em\" height=\"1.15em\" fill=\"currentColor\" aria-hidden=\"true\" style=\"vertical-align:-0.2em;flex-shrink:0\"><path d=\"M12 12c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2m6-1.8C18 6.57 15.35 4 12 4s-6 2.57-6 6.2c0 2.34 1.95 5.44 6 9.14 4.05-3.7 6-6.8 6-9.14M12 2c4.2 0 8 3.22 8 8.2 0 3.32-2.67 7.25-8 11.8-5.33-4.55-8-8.48-8-11.8C4 5.22 7.8 2 12 2\"></path></svg> = <em>you</em> were asked this. <svg class=\"md-icon\" viewBox=\"0 0 24 24\" width=\"1.15em\" height=\"1.15em\" fill=\"currentColor\" aria-hidden=\"true\" style=\"vertical-align:-0.2em;flex-shrink:0\"><path d=\"M3 10h11v2H3zm0-2h11V6H3zm0 8h7v-2H3zm15.01-3.13.71-.71c.39-.39 1.02-.39 1.41 0l.71.71c.39.39.39 1.02 0 1.41l-.71.71zm-.71.71-5.3 5.3V21h2.12l5.3-5.3z\"></path></svg> = no vault note yet.",
-    "<strong>Trend-scanned:</strong> Aug 2026 · <strong>Depth:</strong> <code>02-DL/07-Inference Optimization/</code> + <code>02-DL/08-AI systems &amp; serving Architecture/</code> + <code>05-LLM-Production/07,12</code> · <strong>Phrasing drill:</strong> <svg class=\"md-icon\" viewBox=\"0 0 24 24\" width=\"1.15em\" height=\"1.15em\" fill=\"currentColor\" aria-hidden=\"true\" style=\"vertical-align:-0.2em;flex-shrink:0\"><path d=\"M5.77 7.15 7.2 4.78l1.03-1.71c.39-.65 1.33-.65 1.72 0l1.48 2.46-1.23 2.06-1 1.62zm15.95 5.82-1.6-2.66-3.46 2L18.87 16H20c.76 0 1.45-.43 1.79-1.11.14-.28.21-.58.21-.89 0-.36-.1-.71-.28-1.03M16 21h1.5c.76 0 1.45-.43 1.79-1.11L20.74 17H16v-2l-4 4 4 4zm-6-4H5.7l-.84 1.41c-.3.5-.32 1.12-.06 1.65.28.57.87.94 1.52.94H10zm-3.88-2.65 1.73 1.04L6.48 9.9 1 11.27l1.7 1.02-.41.69c-.35.59-.38 1.31-.07 1.92l1.63 3.26zm10.9-9.21-1.3-2.17C15.35 2.37 14.7 2 14 2h-3.53l3.12 5.2-1.72 1.03 5.49 1.37 1.37-5.49z\"></path></svg> the serving halves of <code>jbtiq_llm.md</code> (§6–7, §12) and <code>jbtiq_dl.md</code> (§7–8) <strong>merged into this file 19 Sep 2026</strong> — overlapping questions carry a <strong><svg class=\"md-icon\" viewBox=\"0 0 24 24\" width=\"1.15em\" height=\"1.15em\" fill=\"currentColor\" aria-hidden=\"true\" style=\"vertical-align:-0.2em;flex-shrink:0\"><path d=\"M9 13c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4m0-6c1.1 0 2 .9 2 2s-.9 2-2 2-2-.9-2-2 .9-2 2-2m0 8c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4m-6 4c.22-.72 3.31-2 6-2 2.7 0 5.8 1.29 6 2zM15.08 7.05c.84 1.18.84 2.71 0 3.89l1.68 1.69c2.02-2.02 2.02-5.07 0-7.27zM20.07 2l-1.63 1.63c2.77 3.02 2.77 7.56 0 10.74L20.07 16c3.9-3.89 3.91-9.95 0-14\"></path></svg> Phrasing drill</strong> block, the other 5 are appended below · <strong>Bank:</strong> [[POPULAR-QUESTIONS]] · <strong>Scan:</strong> [[TREND-SCAN-2026-08]]"
+    "<svg class=\"md-icon\" viewBox=\"0 0 24 24\" width=\"1.15em\" height=\"1.15em\" fill=\"currentColor\" aria-hidden=\"true\" style=\"vertical-align:-0.2em;flex-shrink:0\"><path d=\"m12 17.27 4.15 2.51c.76.46 1.69-.22 1.49-1.08l-1.1-4.72 3.67-3.18c.67-.58.31-1.68-.57-1.75l-4.83-.41-1.89-4.46c-.34-.81-1.5-.81-1.84 0L9.19 8.63l-4.83.41c-.88.07-1.24 1.17-.57 1.75l3.67 3.18-1.1 4.72c-.2.86.73 1.54 1.49 1.08z\"></path></svg> = decides the round. <svg class=\"md-icon\" viewBox=\"0 0 24 24\" width=\"1.15em\" height=\"1.15em\" fill=\"currentColor\" aria-hidden=\"true\" style=\"vertical-align:-0.2em;flex-shrink:0\"><path d=\"m16 6-.44.55c-.42.52-.98.75-1.54.75C13 7.3 12 6.52 12 5.3V2S4 6 4 13c0 4.42 3.58 8 8 8s8-3.58 8-8c0-2.96-1.61-5.62-4-7m-4 13c-1.1 0-2-.87-2-1.94 0-.51.2-.99.58-1.36L12 14.3l1.43 1.4c.37.37.57.85.57 1.36 0 1.07-.9 1.94-2 1.94m3.96-1.5c.04-.36.22-1.89-1.13-3.22L12 11.5l-2.83 2.78C7.81 15.62 8 17.16 8.04 17.5 6.79 16.4 6 14.79 6 13c0-3.16 2.13-5.65 4.03-7.25.23 1.99 1.93 3.55 3.99 3.55.78 0 1.54-.23 2.18-.66C17.34 9.78 18 11.35 18 13c0 1.79-.79 3.4-2.04 4.5\"></path></svg> = trending 2026. <svg class=\"md-icon\" viewBox=\"0 0 24 24\" width=\"1.15em\" height=\"1.15em\" fill=\"currentColor\" aria-hidden=\"true\" style=\"vertical-align:-0.2em;flex-shrink:0\"><path d=\"M12 12c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2m6-1.8C18 6.57 15.35 4 12 4s-6 2.57-6 6.2c0 2.34 1.95 5.44 6 9.14 4.05-3.7 6-6.8 6-9.14M12 2c4.2 0 8 3.22 8 8.2 0 3.32-2.67 7.25-8 11.8-5.33-4.55-8-8.48-8-11.8C4 5.22 7.8 2 12 2\"></path></svg> = <em>you</em> were asked this. 🏢 = reported asked in a real 2026 interview loop (company, role, round on the line below the question). <svg class=\"md-icon\" viewBox=\"0 0 24 24\" width=\"1.15em\" height=\"1.15em\" fill=\"currentColor\" aria-hidden=\"true\" style=\"vertical-align:-0.2em;flex-shrink:0\"><path d=\"M3 10h11v2H3zm0-2h11V6H3zm0 8h7v-2H3zm15.01-3.13.71-.71c.39-.39 1.02-.39 1.41 0l.71.71c.39.39.39 1.02 0 1.41l-.71.71zm-.71.71-5.3 5.3V21h2.12l5.3-5.3z\"></path></svg> = no vault note yet.",
+    "<strong>Trend-scanned:</strong> Aug 2026 · <strong>Depth:</strong> <code>02-DL/07-Inference Optimization/</code> + <code>02-DL/08-AI systems &amp; serving Architecture/</code> + <code>05-LLM-Production/07,12</code> · <strong>Phrasing drill:</strong> <svg class=\"md-icon\" viewBox=\"0 0 24 24\" width=\"1.15em\" height=\"1.15em\" fill=\"currentColor\" aria-hidden=\"true\" style=\"vertical-align:-0.2em;flex-shrink:0\"><path d=\"M5.77 7.15 7.2 4.78l1.03-1.71c.39-.65 1.33-.65 1.72 0l1.48 2.46-1.23 2.06-1 1.62zm15.95 5.82-1.6-2.66-3.46 2L18.87 16H20c.76 0 1.45-.43 1.79-1.11.14-.28.21-.58.21-.89 0-.36-.1-.71-.28-1.03M16 21h1.5c.76 0 1.45-.43 1.79-1.11L20.74 17H16v-2l-4 4 4 4zm-6-4H5.7l-.84 1.41c-.3.5-.32 1.12-.06 1.65.28.57.87.94 1.52.94H10zm-3.88-2.65 1.73 1.04L6.48 9.9 1 11.27l1.7 1.02-.41.69c-.35.59-.38 1.31-.07 1.92l1.63 3.26zm10.9-9.21-1.3-2.17C15.35 2.37 14.7 2 14 2h-3.53l3.12 5.2-1.72 1.03 5.49 1.37 1.37-5.49z\"></path></svg> the serving halves of <code>jbtiq_llm.md</code> (§6–7, §12) and <code>jbtiq_dl.md</code> (§7–8) <strong>merged into this file 19 Sep 2026</strong> — overlapping questions carry a <strong><svg class=\"md-icon\" viewBox=\"0 0 24 24\" width=\"1.15em\" height=\"1.15em\" fill=\"currentColor\" aria-hidden=\"true\" style=\"vertical-align:-0.2em;flex-shrink:0\"><path d=\"M9 13c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4m0-6c1.1 0 2 .9 2 2s-.9 2-2 2-2-.9-2-2 .9-2 2-2m0 8c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4m-6 4c.22-.72 3.31-2 6-2 2.7 0 5.8 1.29 6 2zM15.08 7.05c.84 1.18.84 2.71 0 3.89l1.68 1.69c2.02-2.02 2.02-5.07 0-7.27zM20.07 2l-1.63 1.63c2.77 3.02 2.77 7.56 0 10.74L20.07 16c3.9-3.89 3.91-9.95 0-14\"></path></svg> Phrasing drill</strong> block, the other 5 are appended below · <strong>Scan:</strong> [[TREND-SCAN-2026-08]]"
   ],
   "bands": [
     {
@@ -106,7 +106,8 @@
           "number": 3,
           "marks": [
             "decides",
-            "trending"
+            "trending",
+            "industry"
           ],
           "text": "Define TTFT and TPOT. What drives each, and why does improving one hurt the other?",
           "points": [
@@ -120,6 +121,19 @@
             {
               "label": "Latency metrics",
               "target": "05-LLM-Production/07-Efficient Inference &amp; Serving (core)/01-Latency metrics"
+            }
+          ],
+          "askedAt": [
+            {
+              "companies": [
+                {
+                  "company": "Deloitte",
+                  "role": "Agentic AI Engineer"
+                }
+              ],
+              "round": "R2",
+              "level": "Medium",
+              "bank": "Q051"
             }
           ],
           "badge": "Trending — the serving-metrics opener across LLM-infra screens (2025–26)",
@@ -175,8 +189,8 @@
           ],
           "links": [
             {
-              "label": "Kv cache and mitigations",
-              "target": "02-DL/03-Transformer Architecture Core/09-Kv cache and mitigations"
+              "label": "KV Cache &amp; Its Mitigations",
+              "target": "02-DL/03-Transformer Architecture Core/09-KV Cache &amp; Its Mitigations"
             }
           ],
           "flow": "weights fixed → cache scales with context × batch → cache caps concurrency",
@@ -525,7 +539,8 @@
           "id": "llm-serving-inference-q12",
           "number": 12,
           "marks": [
-            "decides"
+            "decides",
+            "industry"
           ],
           "text": "Self-host the model or call a provider API?",
           "points": [
@@ -539,6 +554,19 @@
             {
               "label": "Self hosted vs API — build vs buy",
               "target": "05-LLM-Production/12-LLMops &amp; Production Systems (architect lens)/06-Self-hosted vs API — build vs buy"
+            }
+          ],
+          "askedAt": [
+            {
+              "companies": [
+                {
+                  "company": "Unnamed post",
+                  "role": "AI hiring manager"
+                }
+              ],
+              "round": "Hiring manager",
+              "level": "Medium",
+              "bank": "Q047"
             }
           ],
           "badge": "Evergreen — the build-vs-buy of this pillar.",
@@ -645,8 +673,8 @@
           ],
           "links": [
             {
-              "label": "Kv cache and mitigations",
-              "target": "02-DL/03-Transformer Architecture Core/09-Kv cache and mitigations"
+              "label": "KV Cache &amp; Its Mitigations",
+              "target": "02-DL/03-Transformer Architecture Core/09-KV Cache &amp; Its Mitigations"
             }
           ],
           "badge": "Trending — recurs on LLM interview repos + inference blogs; named in Llama-class model cards, so JDs expect it (2025–26)",
@@ -667,8 +695,8 @@
             "followUp": "\"Why not just prune KV heads after training?\" → head-sharing needs to be trained in (or carefully uptrained); it changes what the heads learn.",
             "links": [
               {
-                "label": "Kv cache and mitigations",
-                "target": "02-DL/03-Transformer Architecture Core/09-Kv cache and mitigations"
+                "label": "KV Cache &amp; Its Mitigations",
+                "target": "02-DL/03-Transformer Architecture Core/09-KV Cache &amp; Its Mitigations"
               }
             ]
           },
@@ -785,7 +813,8 @@
           "id": "llm-serving-inference-q17",
           "number": 17,
           "marks": [
-            "decides"
+            "decides",
+            "industry"
           ],
           "text": "📝 What would you do if your application hits a token-limit-exceeded error?",
           "points": [
@@ -796,6 +825,23 @@
             "Return a <strong>typed</strong> error the caller can act on; log the request shape"
           ],
           "links": [],
+          "askedAt": [
+            {
+              "companies": [
+                {
+                  "company": "Accenture",
+                  "role": "AI Engineer"
+                },
+                {
+                  "company": "Walmart",
+                  "role": "Agentic AI Engineer"
+                }
+              ],
+              "round": "R2",
+              "level": "Medium",
+              "bank": "Q072"
+            }
+          ],
           "flow": "budget upfront → summarise/drop → escalate model → map-reduce → typed error",
           "trap": "answering only \"use a bigger context window\"",
           "modelAnswer": {
@@ -848,7 +894,8 @@
           "id": "llm-serving-inference-q19",
           "number": 19,
           "marks": [
-            "decides"
+            "decides",
+            "industry"
           ],
           "text": "Why can't you autoscale LLM serving on CPU utilisation?",
           "points": [
@@ -862,6 +909,19 @@
             {
               "label": "Autoscaling LLM workloads",
               "target": "05-LLM-Production/07-Efficient Inference &amp; Serving (core)/04-Autoscaling LLM workloads"
+            }
+          ],
+          "askedAt": [
+            {
+              "companies": [
+                {
+                  "company": "Deloitte",
+                  "role": "Agentic AI Engineer"
+                }
+              ],
+              "round": "R1",
+              "level": "Hard",
+              "bank": "Q044"
             }
           ],
           "badge": "Trending — recurs in LLM-infra JDs (2025–26)",
@@ -1069,7 +1129,8 @@
           "number": 24,
           "marks": [
             "decides",
-            "trending"
+            "trending",
+            "industry"
           ],
           "text": "1M queries a day and the bill is out of control. Where do you cut?",
           "points": [
@@ -1083,6 +1144,19 @@
             {
               "label": "Cost optimization",
               "target": "05-LLM-Production/12-LLMops &amp; Production Systems (architect lens)/03-Cost optimization"
+            }
+          ],
+          "askedAt": [
+            {
+              "companies": [
+                {
+                  "company": "Unnamed post",
+                  "role": "AI hiring manager"
+                }
+              ],
+              "round": "Hiring manager",
+              "level": "Medium",
+              "bank": "Q054"
             }
           ],
           "badge": "Trending — cost-drift scenarios recur across LLMOps screens (2025–26)",
@@ -1130,7 +1204,8 @@
           "id": "llm-serving-inference-q25",
           "number": 25,
           "marks": [
-            "decides"
+            "decides",
+            "industry"
           ],
           "text": "Tell me about a time you made an inference path meaningfully faster or cheaper.",
           "points": [
@@ -1144,6 +1219,19 @@
             {
               "label": "War Stories",
               "target": "War-Stories"
+            }
+          ],
+          "askedAt": [
+            {
+              "companies": [
+                {
+                  "company": "Deloitte",
+                  "role": "Agentic AI Engineer"
+                }
+              ],
+              "round": "R1",
+              "level": "Hard",
+              "bank": "Q041"
             }
           ],
           "flow": "symptom → measurement → wrong hypothesis → real cause → lever + rejected lever → number",
@@ -1170,19 +1258,35 @@
         {
           "id": "llm-serving-inference-q26",
           "number": 26,
-          "marks": [],
+          "marks": [
+            "industry"
+          ],
           "text": "Sketch the reference architecture for a serious LLM application — the layers between the user and the model API.",
           "points": [
             "Inbound layers: <strong>gateway</strong> (auth, per-tenant rate limits/quotas), <strong>input guardrails</strong> (moderation, injection screening, PII redaction), <strong>context assembly</strong> (retrieval, memory, few-shot, tool schemas — the context engineering layer), and a <strong>router</strong> (model choice by task/difficulty/tenant tier).",
             "The model tier sits behind a <strong>provider abstraction</strong>: unified interface over multiple providers/self-hosted, with fallback chains, timeout/retry policy, and prompt+model version pinning — the model is a swappable dependency, not a hardcoded call.",
             "Outbound: <strong>output validation</strong> (schema, groundedness, safety), post-processing, and <strong>streaming</strong> plumbing end-to-end (SSE with mid-stream error semantics).",
             "Cross-cutting: <strong>caching</strong> at multiple levels (prompt/prefix, response, semantic), <strong>observability</strong> (traces with prompt version, tokens, cost, latency per span), <strong>eval pipeline</strong> wired to production traffic, and budget enforcement per tenant.",
+            "Data tier and bottlenecks, when they say \"ingestion to serving\": vector store for chunks, SQL for tenants, users and conversations, Redis for sessions and caches; under load the first wall is provider or GPU token capacity, then vector-DB QPS, then ingestion re-embed throughput.",
             "The claim to make: this scaffolding — not the model call — is where reliability, cost, and iteration speed live; the model API is one box in a twelve-box diagram."
           ],
           "links": [
             {
               "label": "LLM application architecture",
               "target": "05-LLM-Production/12-LLMops &amp; Production Systems (architect lens)/01-LLM application architecture"
+            }
+          ],
+          "askedAt": [
+            {
+              "companies": [
+                {
+                  "company": "Unnamed post",
+                  "role": "AI hiring manager"
+                }
+              ],
+              "round": "Hiring manager",
+              "level": "Hard",
+              "bank": "Q082"
             }
           ],
           "badge": "Trending — the standard system-design opener in LLM loops (2025–26)",
@@ -1202,7 +1306,9 @@
         {
           "id": "llm-serving-inference-q27",
           "number": 27,
-          "marks": [],
+          "marks": [
+            "industry"
+          ],
           "text": "What does observability mean for an LLM system beyond request logs — what do you capture, and what do you alert on?",
           "points": [
             "Capture per request: full <strong>trace</strong> (prompt version, model+params, retrieved context IDs, tool calls, completion, token counts, cost, latency split TTFT/TPOT) — with PII discipline (hash/redact content, keep structure). Sampling for payloads, 100% for metadata.",
@@ -1219,6 +1325,23 @@
             {
               "label": "Offline vs Online Evals",
               "target": "09-LLM-Evals/07-Online Evals &amp; Production/01-Offline vs Online Evals"
+            }
+          ],
+          "askedAt": [
+            {
+              "companies": [
+                {
+                  "company": "Unnamed post",
+                  "role": "AI hiring manager"
+                },
+                {
+                  "company": "Walmart",
+                  "role": "Agentic AI Engineer"
+                }
+              ],
+              "round": "Hiring manager",
+              "level": "Medium",
+              "bank": "Q074"
             }
           ],
           "badge": "Evergreen (now table stakes in LLMOps JDs)",
@@ -1270,7 +1393,9 @@
         {
           "id": "llm-serving-inference-q29",
           "number": 29,
-          "marks": [],
+          "marks": [
+            "industry"
+          ],
           "text": "Your model provider has a bad day: elevated latency, intermittent 529s, and a silent model update that changed behavior. What did the resilient version of your system already have?",
           "points": [
             "<strong>Availability failures</strong> (529s/outage): retries with jittered backoff and budgets, <strong>circuit breakers</strong> per provider, and a <strong>fallback chain</strong> — alternate provider, smaller model, cached/degraded response — behind the provider abstraction; failover is only real if the <em>prompts and evals were tested</em> on the fallback model beforehand.",
@@ -1287,6 +1412,34 @@
             {
               "label": "Versioning &amp; rollout",
               "target": "05-LLM-Production/12-LLMops &amp; Production Systems (architect lens)/07-Versioning &amp; rollout"
+            }
+          ],
+          "askedAt": [
+            {
+              "companies": [
+                {
+                  "company": "Accenture",
+                  "role": "AI Engineer"
+                },
+                {
+                  "company": "Walmart",
+                  "role": "Agentic AI Engineer"
+                }
+              ],
+              "round": "R2",
+              "level": "Medium",
+              "bank": "Q072"
+            },
+            {
+              "companies": [
+                {
+                  "company": "Unnamed post",
+                  "role": "AI hiring manager"
+                }
+              ],
+              "round": "Hiring manager",
+              "level": "Medium",
+              "bank": "Q073"
             }
           ],
           "badge": "Trending — provider-failure resilience recurs across LLMOps discourse (2025–26)",
@@ -1350,11 +1503,25 @@
           "id": "llm-serving-inference-q31",
           "number": 31,
           "marks": [
-            "asked"
+            "asked",
+            "industry"
           ],
           "text": "You serve an LLM on vLLM. Which serving parameters do you tune, and how do you manage the KV cache under memory pressure?",
           "points": [],
           "links": [],
+          "askedAt": [
+            {
+              "companies": [
+                {
+                  "company": "Deloitte",
+                  "role": "Agentic AI Engineer"
+                }
+              ],
+              "round": "R1",
+              "level": "Hard",
+              "bank": "Q043"
+            }
+          ],
           "badge": "Trending — reported from a TCS Agentic AI Engineer loop (LinkedIn, Oct 2026).",
           "modelAnswer": {
             "type": "mechanism",
@@ -1389,6 +1556,390 @@
               "Measure and evolve"
             ]
           }
+        }
+      ]
+    },
+    {
+      "id": "llm-serving-inference-g",
+      "letter": "G",
+      "name": "Asked in industry (Dec 2026 question bank)",
+      "questions": [
+        {
+          "id": "llm-serving-inference-q33",
+          "number": 33,
+          "marks": [
+            "industry"
+          ],
+          "text": "How did you build an LLM inference microservice?",
+          "points": [
+            "Engine <strong>vLLM</strong> (OpenAI-compatible API, continuous batching, paged KV) behind a thin FastAPI gateway",
+            "<strong>GPU from memory math</strong>: weights + KV cache at target concurrency (70B: 140 GB at 16-bit → two 80 GB cards; ~35 GB at 4-bit → one)",
+            "Gateway admission: semaphore per worker, short acquire timeout → <strong>503 + Retry-After</strong>",
+            "<strong>SSE</strong> end to end; release the slot on client abort",
+            "Health: liveness ≠ readiness — ready only after weights load and warm-up; scrape the engine's <code>/metrics</code>",
+            "Scale on queue depth / KV occupancy, drain on shutdown"
+          ],
+          "links": [
+            {
+              "label": "f27 serving llm inference",
+              "target": "10-fast-api/06-streaming-websockets/f27-serving-llm-inference"
+            },
+            {
+              "label": "LLM Serving System End to End",
+              "target": "02-DL/08-AI systems &amp; serving Architecture/01-LLM Serving System End-to-End"
+            }
+          ],
+          "askedAt": [
+            {
+              "companies": [
+                {
+                  "company": "Deloitte",
+                  "role": "Agentic AI Engineer"
+                }
+              ],
+              "round": "R1",
+              "level": "Hard",
+              "bank": "Q040"
+            }
+          ],
+          "flow": "size the GPU → engine → gateway admission → SSE → probes → metric-driven scaling",
+          "trap": "naming a framework with no GPU memory math behind the choice"
+        },
+        {
+          "id": "llm-serving-inference-q34",
+          "number": 34,
+          "marks": [
+            "industry"
+          ],
+          "text": "What are model distillation and quantization? Advantages and disadvantages of each.",
+          "points": [
+            "<strong>Quantisation</strong> = same model, fewer bits: 16 → 8/4-bit integers + a scale per group → memory ½ or ¼",
+            "➕ minutes–hours, no training (PTQ: <strong>GPTQ, AWQ</strong>); QAT if very low bits · ➖ loss grows at INT4 and below, outliers, code and long exact outputs hurt first",
+            "<strong>Distillation</strong> = train a smaller <strong>student</strong> on the teacher's soft targets: logits ÷ T, <code>T²·KL</code> + a share of label loss",
+            "➕ a smaller architecture, every op cheaper · ➖ a training run, teacher access, capped by the student's capacity",
+            "They stack: distil, then quantise the student",
+            "Gate both on a <strong>task eval</strong>, not perplexity"
+          ],
+          "links": [
+            {
+              "label": "Quantization",
+              "target": "02-DL/07-Inference Optimization/02-Quantization"
+            },
+            {
+              "label": "Knowledge Distillation",
+              "target": "02-DL/07-Inference Optimization/03-Knowledge Distillation"
+            }
+          ],
+          "askedAt": [
+            {
+              "companies": [
+                {
+                  "company": "Deloitte",
+                  "role": "Agentic AI Engineer"
+                }
+              ],
+              "round": "R1",
+              "level": "Medium",
+              "bank": "Q045"
+            }
+          ],
+          "flow": "memory-bound? quantise → still too slow or costly? distil → quantise the student",
+          "trap": "\"INT4 is basically lossless\" — perplexity hides task-level loss"
+        },
+        {
+          "id": "llm-serving-inference-q35",
+          "number": 35,
+          "marks": [
+            "industry"
+          ],
+          "text": "Which frameworks did you use for LLM deployment, and why? (vLLM vs TGI vs Bedrock vs Triton)",
+          "points": [
+            "<strong>vLLM</strong> = default open engine: continuous batching, PagedAttention, prefix caching, OpenAI-compatible API; <strong>SGLang</strong> is the peer",
+            "<strong>TGI</strong>: Hugging Face put it in <strong>maintenance mode</strong>; repo archived Mar 2026, and HF itself points to vLLM / SGLang → don't start new work on it",
+            "<strong>Triton Inference Server</strong> = a model <em>server</em> around engines (TensorRT-LLM, vLLM back end): many models, many frameworks, HTTP + gRPC",
+            "<strong>Bedrock</strong> = managed API: no GPUs, per-token or provisioned throughput",
+            "Choose on residency, volume, ops headcount, model choice"
+          ],
+          "links": [
+            {
+              "label": "Inference Ecosystem Flashcards",
+              "target": "02-DL/07-Inference Optimization/05-Inference Ecosystem Flashcards"
+            },
+            {
+              "label": "Self hosted vs API — build vs buy",
+              "target": "05-LLM-Production/12-LLMops &amp; Production Systems (architect lens)/06-Self-hosted vs API — build vs buy"
+            }
+          ],
+          "askedAt": [
+            {
+              "companies": [
+                {
+                  "company": "Deloitte",
+                  "role": "Agentic AI Engineer"
+                }
+              ],
+              "round": "R2",
+              "level": "Medium",
+              "bank": "Q046"
+            }
+          ],
+          "flow": "managed API enough? → Bedrock · self-host → vLLM · NVIDIA-max or multi-model fleet → TensorRT-LLM inside Triton",
+          "trap": "calling Triton an engine, or picking TGI in 2026"
+        },
+        {
+          "id": "llm-serving-inference-q36",
+          "number": 36,
+          "marks": [
+            "industry"
+          ],
+          "text": "How do you deploy an ML / GenAI model (FastAPI + Docker, cloud) and monitor it in production?",
+          "points": [
+            "Load the model once in <strong><code>lifespan</code></strong>, never per request; blocking inference off the event loop or in a separate engine",
+            "Image: slim base, deps in their own layer, non-root, <strong>one exec-form Uvicorn process per container</strong>; the orchestrator replicates (N workers = N model copies)",
+            "Config in <code>pydantic-settings</code> with no defaults for required values → bad config fails at startup",
+            "CI/CD: <code>TestClient</code> tests → build → registry → ECS / K8s / Cloud Run with readiness probe, rolling or canary",
+            "Monitor: latency p95/p99 and errors by route template; drift in inputs and predictions; LLM: tokens, cost, TTFT"
+          ],
+          "links": [
+            {
+              "label": "f34 packaging deploying",
+              "target": "10-fast-api/08-running-in-production/f34-packaging-deploying"
+            },
+            {
+              "label": "f32 observability wiring",
+              "target": "10-fast-api/08-running-in-production/f32-observability-wiring"
+            },
+            {
+              "label": "docker for python",
+              "target": "07-python/14-applied-adjacent/87-docker-for-python"
+            }
+          ],
+          "askedAt": [
+            {
+              "companies": [
+                {
+                  "company": "Wipro",
+                  "role": "AI Engineer"
+                },
+                {
+                  "company": "Cognizant",
+                  "role": "Full Stack AI Engineer"
+                },
+                {
+                  "company": "Deloitte",
+                  "role": "AI/ML Engineer"
+                }
+              ],
+              "round": "R1/R2",
+              "level": "Medium",
+              "bank": "Q048"
+            }
+          ],
+          "flow": "lifespan load → image → registry → orchestrator + probes → metrics + drift → retrain",
+          "trap": "loading the model inside the handler"
+        },
+        {
+          "id": "llm-serving-inference-q37",
+          "number": 37,
+          "marks": [
+            "industry"
+          ],
+          "text": "Explain the AWS tools on your resume, especially Bedrock.",
+          "points": [
+            "<strong>Bedrock</strong> = managed, serverless access to many foundation models (Anthropic, Meta, Mistral, Amazon Nova…) via one IAM-authed API — no GPUs",
+            "Pay per token on demand, <strong>Provisioned Throughput</strong> for steady volume, batch inference for offline work",
+            "<strong>Knowledge Bases</strong> = managed RAG: ingest, chunk, embed, store, retrieve",
+            "<strong>Guardrails</strong> = content filters, denied topics, PII redaction, contextual grounding, applied to any model",
+            "<strong>AgentCore</strong> (GA Oct 2025) = hosted agent runtime: memory, identity, tool gateway",
+            "vs self-host: data stays in your account and region, but less decoding control and regional quotas"
+          ],
+          "links": [
+            {
+              "label": "Self hosted vs API — build vs buy",
+              "target": "05-LLM-Production/12-LLMops &amp; Production Systems (architect lens)/06-Self-hosted vs API — build vs buy"
+            },
+            {
+              "label": "Build vs Buy — Managed KB vs DIY Stack",
+              "target": "04-RAG/12-Production RAG Systems (arch lens)/14-Build vs Buy — Managed KB vs DIY Stack"
+            }
+          ],
+          "askedAt": [
+            {
+              "companies": [
+                {
+                  "company": "ZS",
+                  "role": "AI/LLM Engineer, 3-5 YOE"
+                }
+              ],
+              "round": "R2",
+              "level": "Medium",
+              "bank": "Q049"
+            }
+          ],
+          "flow": "model access → Knowledge Bases → Guardrails → Agents / AgentCore → CloudWatch",
+          "trap": "\"Bedrock is a model\" — it's a platform; knowing only the invoke call"
+        },
+        {
+          "id": "llm-serving-inference-q38",
+          "number": 38,
+          "marks": [
+            "industry"
+          ],
+          "text": "How would you reduce latency, and what is a good trade-off between latency and quality?",
+          "points": [
+            "Measure first: <strong>TTFT vs TPOT vs end-to-end</strong>, p95/p99 per request class; trace spans show retrieval vs tools vs model",
+            "Free wins (no quality cost): <strong>stream</strong>, prefix/prompt caching, parallel retrieval and tool calls, cap <code>max_tokens</code>, warm connections",
+            "Lossless engine levers: <strong>speculative decoding</strong> (same output distribution), continuous batching, chunked prefill",
+            "Lossy levers: smaller or routed model, quantisation, fewer chunks, lower reasoning effort",
+            "Trade-off rule: the product sets the latency SLO; maximise eval quality <em>inside</em> it, route only the easy traffic down"
+          ],
+          "links": [
+            {
+              "label": "Latency metrics",
+              "target": "05-LLM-Production/07-Efficient Inference &amp; Serving (core)/01-Latency metrics"
+            },
+            {
+              "label": "Model routing",
+              "target": "05-LLM-Production/12-LLMops &amp; Production Systems (architect lens)/02-Model routing"
+            }
+          ],
+          "askedAt": [
+            {
+              "companies": [
+                {
+                  "company": "Unnamed post",
+                  "role": "AI hiring manager"
+                }
+              ],
+              "round": "Hiring manager",
+              "level": "Medium",
+              "bank": "Q052"
+            }
+          ],
+          "flow": "measure per span → free wins → lossless levers → lossy levers behind an eval gate",
+          "trap": "jumping to a smaller model before streaming and caching"
+        },
+        {
+          "id": "llm-serving-inference-q39",
+          "number": 39,
+          "marks": [
+            "industry"
+          ],
+          "text": "Budget of 1,000 LLM API calls a month, thousands of requests. How do you optimise routing, caching, tokens and calls?",
+          "points": [
+            "~33 calls a day → the LLM is the <strong>last resort</strong>, not the default path",
+            "Rules first: templates, FAQ lookup, a cheap intent classifier handle the bulk with no LLM",
+            "<strong>Cache</strong>: exact + semantic answer cache with a high threshold, TTL, scoped by tenant and doc version; precompute top questions offline",
+            "<strong>Route</strong> the rest to a small or self-hosted model; premium calls only for the hard tail",
+            "<strong>Batch</strong>: many items per call (classify 50 tickets in one prompt); trim tokens",
+            "Budget guard: daily allowance counter, priority queue, fallback when spent (cached / templated / queued for a human)"
+          ],
+          "links": [
+            {
+              "label": "Cost optimization",
+              "target": "05-LLM-Production/12-LLMops &amp; Production Systems (architect lens)/03-Cost optimization"
+            },
+            {
+              "label": "Caching Layers — Embedding, Retrieval &amp; Semantic Answer Cache",
+              "target": "04-RAG/12-Production RAG Systems (arch lens)/04-Caching Layers — Embedding, Retrieval &amp; Semantic Answer Cache"
+            }
+          ],
+          "askedAt": [
+            {
+              "companies": [
+                {
+                  "company": "Infosys",
+                  "role": "Senior GenAI Engineer"
+                }
+              ],
+              "round": "Scenario",
+              "level": "Hard",
+              "bank": "Q053"
+            }
+          ],
+          "flow": "rules → cache → cheap model → batched premium calls → budget guard + fallback",
+          "trap": "a loose semantic-cache threshold — saves calls by serving wrong answers"
+        },
+        {
+          "id": "llm-serving-inference-q40",
+          "number": 40,
+          "marks": [
+            "industry"
+          ],
+          "text": "Your cloud bill doubled overnight with no traffic change. Where do you look?",
+          "points": [
+            "Flat traffic + 2× bill → tokens per request, model mix or infra moved; \"overnight\" = a deploy, a config change or a runaway",
+            "Contain first: budget alerts, per-tenant caps, agent step and retry limits",
+            "Attribute: cost by service, feature, tenant and model from tags and traces; diff against the last deploy",
+            "LLM suspects: <strong>agent loop</strong> with no step cap, <strong>retry storm</strong> (no backoff or budget), prompt growth, <strong>prefix-cache miss</strong> after a system-prompt edit, routing shift to the big model",
+            "Infra suspects: autoscaler stuck at max or scale-down blocked, idle GPU nodes, log and trace volume, egress, a forgotten batch job"
+          ],
+          "links": [
+            {
+              "label": "Cost optimization",
+              "target": "05-LLM-Production/12-LLMops &amp; Production Systems (architect lens)/03-Cost optimization"
+            },
+            {
+              "label": "Failure modes &amp; resilience",
+              "target": "05-LLM-Production/12-LLMops &amp; Production Systems (architect lens)/08-Failure modes &amp; resilience"
+            }
+          ],
+          "askedAt": [
+            {
+              "companies": [
+                {
+                  "company": "Deloitte",
+                  "role": "AI Engineer"
+                }
+              ],
+              "round": "R2",
+              "level": "Hard",
+              "bank": "Q055"
+            }
+          ],
+          "flow": "contain → attribute per tag → diff vs last deploy → fix → alert on cost slope",
+          "trap": "blaming the provider's price before reading your own traces"
+        },
+        {
+          "id": "llm-serving-inference-q41",
+          "number": 41,
+          "marks": [
+            "industry"
+          ],
+          "text": "How would you scale a GenAI app from thousands to millions of users? What breaks first at 10× traffic?",
+          "points": [
+            "Breaks first: <strong>provider rate limits (TPM/RPM) or GPU capacity</strong> — tokens are the scarce unit, not pods",
+            "Next: KV cache per replica → TTFT spikes; vector-DB QPS and index memory; DB connection pools; long streams holding workers",
+            "Fixes: quota increases + multi-provider / multi-region, routing, prefix and semantic caching, queues for non-interactive work",
+            "<strong>Admission control + backpressure</strong>, per-tenant fair share, shed to a smaller model",
+            "Stateless app tier scales out; sessions and memory in Redis / DB; GPUs scale on queue depth with a warm pool",
+            "Load-test at 10× with the real token-length mix"
+          ],
+          "links": [
+            {
+              "label": "Rate limiting quota &amp; API level multi tenancy",
+              "target": "05-LLM-Production/12-LLMops &amp; Production Systems (architect lens)/05-Rate limiting quota &amp; API-level multi-tenancy"
+            },
+            {
+              "label": "Autoscaling LLM workloads",
+              "target": "05-LLM-Production/07-Efficient Inference &amp; Serving (core)/04-Autoscaling LLM workloads"
+            }
+          ],
+          "askedAt": [
+            {
+              "companies": [
+                {
+                  "company": "Deloitte",
+                  "role": "AI/ML Engineer / AI Engineer"
+                }
+              ],
+              "round": "R2",
+              "level": "Hard",
+              "bank": "Q076"
+            }
+          ],
+          "flow": "find the scarce unit → raise / spread limits → cache + route → queue async → shed load",
+          "trap": "\"add more pods\" — the app tier is rarely what breaks"
         }
       ]
     }

@@ -1,3 +1,4 @@
+import BusinessOutlined from '@mui/icons-material/BusinessOutlined'
 import LocalFireDepartmentOutlined from '@mui/icons-material/LocalFireDepartmentOutlined'
 import PlaceOutlined from '@mui/icons-material/PlaceOutlined'
 import StarRounded from '@mui/icons-material/StarRounded'
@@ -11,9 +12,10 @@ import Chip from '@mui/material/Chip'
 import Drawer from '@mui/material/Drawer'
 import Paper from '@mui/material/Paper'
 import Stack from '@mui/material/Stack'
+import ToggleButton from '@mui/material/ToggleButton'
 import Typography from '@mui/material/Typography'
 import { useEffect, useMemo, useRef, useState } from 'react'
-import { useParams } from 'react-router'
+import { useLocation, useParams } from 'react-router'
 import HtmlContent from '../../components/content/HtmlContent'
 import PageContainer from '../../components/content/PageContainer'
 import PageHeader from '../../components/content/PageHeader'
@@ -22,6 +24,7 @@ import { manifest } from '../../content/sections'
 import type { GameDayMark, GameDayQuestion, GameDayTopic } from '../../content/types'
 import { HEADER_HEIGHT } from '../../theme/theme'
 import NotFoundPage from '../NotFoundPage'
+import AskedAt from './AskedAt'
 import ModelAnswer from './ModelAnswer'
 import { useTocRail } from '../../hooks/useTocRail'
 
@@ -35,12 +38,16 @@ const MARK_LABEL: Record<GameDayMark, string> = {
   decides: 'decides the round',
   trending: 'trending',
   asked: 'actually asked',
+  industry: 'asked in industry',
 }
 const MARK_ICON: Record<GameDayMark, ReactElement> = {
   decides: <StarRounded />,
   trending: <LocalFireDepartmentOutlined />,
   asked: <PlaceOutlined />,
+  industry: <BusinessOutlined />,
 }
+
+const isIndustry = (q: GameDayQuestion) => q.marks.includes('industry')
 
 export default function GameDayRecallPage() {
   const { slug = '' } = useParams()
@@ -48,7 +55,9 @@ export default function GameDayRecallPage() {
   const [topic, setTopic] = useState<GameDayTopic | null>(null)
   const [tocOpen, setTocOpen] = useState(false)
   const [allOpen, setAllOpen] = useState<boolean | null>(null)
+  const [industryOnly, setIndustryOnly] = useState(false)
   const bodyRef = useRef<HTMLDivElement>(null)
+  const { hash } = useLocation()
 
   const known = manifest.gameDay.some((t) => t.slug === slug)
 
@@ -67,11 +76,36 @@ export default function GameDayRecallPage() {
   useEffect(() => {
     if (allOpen === null) return
     bodyRef.current?.querySelectorAll<HTMLDetailsElement>('details[data-gd-question]').forEach((d) => (d.open = allOpen))
-  }, [allOpen, topic])
+  }, [allOpen, topic, industryOnly])
+
+  // `#<slug>-q<N>` (from the industry page, search, model-answer links): show that question, opened.
+  // AppShell's useHashScroll does the scrolling once the card exists.
+  const hashId = decodeURIComponent(hash.slice(1))
+  const hashQuestion = topic?.bands.flatMap((b) => b.questions).find((q) => q.id === hashId)
+  useEffect(() => {
+    if (!hashQuestion) return
+    // oxlint-disable-next-line react/set-state-in-effect
+    if (!isIndustry(hashQuestion)) setIndustryOnly(false)
+    const open = () => {
+      const d = document.getElementById(hashQuestion.id)?.querySelector<HTMLDetailsElement>('details[data-gd-question]')
+      if (d) d.open = true
+    }
+    const t = window.setTimeout(open, 0)
+    return () => window.clearTimeout(t)
+  }, [hashQuestion])
+
+  const industryCount = topic?.bands.reduce((n, b) => n + b.questions.filter(isIndustry).length, 0) ?? 0
+  const bands = useMemo(
+    () =>
+      (topic?.bands ?? [])
+        .map((b) => (industryOnly ? { ...b, questions: b.questions.filter(isIndustry) } : b))
+        .filter((b) => b.questions.length > 0),
+    [topic, industryOnly],
+  )
 
   const headings = useMemo(
-    () => (topic?.bands ?? []).map((b) => ({ id: b.id, text: b.letter ? `${b.letter} — ${b.name}` : b.name, level: 2 })),
-    [topic],
+    () => bands.map((b) => ({ id: b.id, text: b.letter ? `${b.letter} — ${b.name}` : b.name, level: 2 })),
+    [bands],
   )
 
   if (!known) return <NotFoundPage />
@@ -87,7 +121,7 @@ export default function GameDayRecallPage() {
       >
         <Stack direction="row" spacing={1} useFlexGap sx={{ flexWrap: 'wrap', alignItems: 'center' }}>
           <Chip size="small" label={`${total} questions`} color="primary" />
-          {topic?.bands.map((b) => (
+          {bands.map((b) => (
             <Chip
               key={b.id}
               size="small"
@@ -110,6 +144,20 @@ export default function GameDayRecallPage() {
         >
           {allOpen ? 'Collapse all' : 'Expand all'}
         </Button>
+        {industryCount > 0 && (
+          <ToggleButton
+            value="industry"
+            size="small"
+            color="primary"
+            selected={industryOnly}
+            onChange={() => setIndustryOnly((v) => !v)}
+            aria-label={`Show only the ${industryCount} questions asked in industry`}
+            sx={{ minHeight: 44, px: 1.5, gap: 0.75, textTransform: 'none' }}
+          >
+            <BusinessOutlined fontSize="small" />
+            Asked in industry · {industryCount}
+          </ToggleButton>
+        )}
         {!tocRail && (
           <Button size="small" variant="outlined" startIcon={<TocIcon />} onClick={() => setTocOpen(true)} sx={{ minHeight: 44 }}>
             Bands
@@ -127,7 +175,7 @@ export default function GameDayRecallPage() {
         }}
       >
         <Box ref={bodyRef} sx={{ minWidth: 0 }}>
-          {topic?.bands.map((band) => (
+          {bands.map((band) => (
             <Box component="section" key={band.id} sx={{ mb: 6 }}>
               <Typography
                 id={band.id}
@@ -229,6 +277,7 @@ function QuestionCard({ topic, question: q }: { topic: string; question: GameDay
             })}
           >
             {q.number}
+            {q.suffix}
           </Box>
           <Box component="span" sx={{ flex: 1, minWidth: 0 }}>
             <Typography component="span" sx={{ fontWeight: 500, overflowWrap: 'anywhere' }}>
@@ -242,6 +291,7 @@ function QuestionCard({ topic, question: q }: { topic: string; question: GameDay
                 {q.badge && <Chip size="small" label={q.badge} color="secondary" variant="outlined" sx={{ height: 22, fontSize: '0.6875rem' }} />}
               </Stack>
             )}
+            {q.askedAt && q.askedAt.length > 0 && <AskedAt entries={q.askedAt} />}
             {/* Snippet questions: the code and options are the question, so they show before expanding. */}
             {q.prompt && (
               <HtmlContent

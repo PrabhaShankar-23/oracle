@@ -9,7 +9,8 @@
     "<strong>The rule:</strong> read question → answer OUT LOUD, 60–90s → <em>then</em> expand → grade what you missed. If you expand before speaking, the rep doesn't count.",
     "<strong>Session cap:</strong> ~8–10 questions per sitting, not the whole file in one go.",
     "<strong>Concept pillar — no MCQ.</strong> Scenario and mechanism prose only.",
-    "<strong>Depth:</strong> <code>05-AI-ML/06-NLP-Classical/</code> · <strong>Bank:</strong> [[POPULAR-QUESTIONS]] · <strong>Adjacent recall files:</strong> [[05-RAG]] (BM25, hybrid, embeddings — §8 here is the classical-IR half of it), [[04-LLM-FOUNDATIONS]] (tokenization, LM lineage), [[11-ML-DL]] (sequence models).",
+    "🏢 = reported asked in a real 2026 interview loop (company, role, round on the line below the question).",
+    "<strong>Depth:</strong> <code>05-AI-ML/06-NLP-Classical/</code> · <strong>Adjacent recall files:</strong> [[05-RAG]] (BM25, hybrid, embeddings — §8 here is the classical-IR half of it), [[04-LLM-FOUNDATIONS]] (tokenization, LM lineage), [[11-ML-DL]] (sequence models).",
     "<strong>Trend basis:</strong> sourced July 2026 from LeetCode Discuss, GfG, Medium/LinkedIn trend scan, and current NLP / AI-Engineer job descriptions. In 2026 classical NLP is interviewed mostly as the <em>complement</em> to LLMs — BM25 in hybrid retrieval, tokenization mechanics, cheap production alternatives to an LLM call. Re-scan before each interview cycle."
   ],
   "bands": [
@@ -1629,6 +1630,57 @@
               "My evidence"
             ]
           }
+        }
+      ]
+    },
+    {
+      "id": "nlp-classical-g",
+      "letter": "G",
+      "name": "Asked in industry (Dec 2026 question bank)",
+      "questions": [
+        {
+          "id": "nlp-classical-q46",
+          "number": 46,
+          "marks": [
+            "industry"
+          ],
+          "text": "Design a resume-matching and ranking system.",
+          "points": [
+            "Parse: resume and JD → sections, skills, titles, years (layout-aware PDF parsing, NER); normalise skills to a taxonomy",
+            "Recall: BM25 (exact skills, certifications) + bi-encoder embeddings, fused with RRF",
+            "Rank: cross-encoder on (JD, resume) for the top-k, then learning to rank with structured features (must-have skills, years, location)",
+            "<strong>Bias:</strong> mask names, photos and proxies (college, gaps); audit demographic parity / equal opportunity per group; recruiter in the loop; explain by matched skills; hiring AI is high-risk under the EU AI Act",
+            "Eval: NDCG@k on recruiter-labelled pairs, shortlist → interview rate online, sliced by role and group"
+          ],
+          "links": [
+            {
+              "label": "Sparse vs Dense vs Hybrid Retrieval (RRF)",
+              "target": "06-NLP-Classical/11-Information-Retrieval-Search/03-Sparse vs Dense vs Hybrid Retrieval (RRF)"
+            },
+            {
+              "label": "Learning to Rank (Pointwise, Pairwise, Listwise)",
+              "target": "06-NLP-Classical/11-Information-Retrieval-Search/04-Learning to Rank (Pointwise, Pairwise, Listwise)"
+            },
+            {
+              "label": "Fairness — Demographic Parity, Equalized Odds, Equal Opportunity",
+              "target": "01-ML/12-Interpretability &amp; Responsible ML/06-Fairness — Demographic Parity, Equalized Odds, Equal Opportunity"
+            }
+          ],
+          "askedAt": [
+            {
+              "companies": [
+                {
+                  "company": "EY",
+                  "role": "Senior GenAI Engineer, 3-6 YOE"
+                }
+              ],
+              "round": "R1",
+              "level": "Hard",
+              "bank": "Q083"
+            }
+          ],
+          "flow": "parse → normalise → hybrid recall → rerank → LTR → fairness audit → recruiter review",
+          "trap": "cosine over whole resumes, or training on past hires: rewards keyword stuffing and copies historical bias"
         }
       ]
     }

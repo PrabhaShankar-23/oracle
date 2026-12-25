@@ -6,7 +6,7 @@
   "meta": [
     "<strong>This is a trigger file, not study material.</strong> Question visible → answer OUT LOUD → <em>then</em> expand → grade what you missed.",
     "Bullets are <strong>keywords and flows</strong>, not explanations. If you need the explanation, you're in the wrong file — go to the note.",
-    "⭐ = the ones that decide the round. 🔥 = trending 2026. 📍 = you were actually asked this. 📝 = no vault note exists yet.",
+    "⭐ = the ones that decide the round. 🔥 = trending 2026. 📍 = you were actually asked this. 🏢 = reported asked in a real 2026 interview loop (company, role, round on the line below the question). 📝 = no vault note exists yet.",
     "<strong>Trend-scanned:</strong> Aug 2026 · <strong>Facts re-checked:</strong> 25 Dec 2026 against FastAPI 0.168 / Starlette 1.11 / Uvicorn 0.58 · <strong>Depth:</strong> <code>10-fast-api/</code> (37 notes, map [[10-fast-api/00-index/fastapi_index_v2|fastapi_index_v2]]); mechanisms owned by <code>07-python/</code> · <strong>Scan:</strong> [[TREND-SCAN-2026-08]]"
   ],
   "bands": [
@@ -514,14 +514,17 @@
         {
           "id": "fastapi-q19",
           "number": 19,
-          "marks": [],
+          "marks": [
+            "industry"
+          ],
           "text": "Auth as middleware or as a dependency?",
           "points": [
             "<strong>Dependency</strong> — per-route, composable, appears in OpenAPI, overridable in tests, returns typed principal",
             "<strong>Middleware</strong> — blanket enforcement, catches unmatched routes, good for a hard deny-by-default",
             "JWT verification: signature + <code>exp</code> + <code>aud</code>/<code>iss</code>; cache <strong>JWKS</strong>, don't fetch per request",
             "Authorisation (can this tenant touch this row) belongs in the domain, not the edge",
-            "Common shape: middleware for deny-by-default, dependency for identity + scopes"
+            "Common shape: middleware for deny-by-default, dependency for identity + scopes",
+            "Secrets: from a secret manager (Vault, cloud KMS) into typed settings at startup (#24), never in repo, image or logs; rotate with an overlap window (old and new key both valid, <code>kid</code> on JWTs)"
           ],
           "links": [
             {
@@ -531,6 +534,19 @@
             {
               "label": "f22 authorization scopes",
               "target": "10-fast-api/05-errors-auth-security/f22-authorization-scopes"
+            }
+          ],
+          "askedAt": [
+            {
+              "companies": [
+                {
+                  "company": "EY",
+                  "role": "Senior GenAI Engineer, 3-6 YOE"
+                }
+              ],
+              "round": "R1",
+              "level": "Medium",
+              "bank": "Q080"
             }
           ],
           "flow": "identity/scopes → dependency · blanket deny → middleware · row-level authz → domain",
@@ -585,7 +601,9 @@
         {
           "id": "fastapi-q22",
           "number": 22,
-          "marks": [],
+          "marks": [
+            "industry"
+          ],
           "text": "Why FastAPI and not Flask / Django / Litestar?",
           "points": [
             "FastAPI: async-native, schema-from-types, strong ecosystem — the default for AI backends",
@@ -598,6 +616,19 @@
             {
               "label": "f35 fastapi vs alternatives",
               "target": "10-fast-api/09-comparatives-breadth/f35-fastapi-vs-alternatives"
+            }
+          ],
+          "askedAt": [
+            {
+              "companies": [
+                {
+                  "company": "EY",
+                  "role": "Senior GenAI Engineer, 3-6 YOE"
+                }
+              ],
+              "round": "R1",
+              "level": "Easy",
+              "bank": "Q120"
             }
           ],
           "flow": "async + schema-driven → FastAPI · full batteries → Django · tiny sync → Flask",
@@ -1092,6 +1123,61 @@
           ],
           "flow": "cost in business terms → structural diagnosis → incremental move → what you refused → number",
           "trap": "\"it was cleaner afterwards\" with nothing measured"
+        }
+      ]
+    },
+    {
+      "id": "fastapi-g",
+      "letter": "G",
+      "name": "Asked in industry (Dec 2026 question bank)",
+      "questions": [
+        {
+          "id": "fastapi-q41",
+          "number": 41,
+          "marks": [
+            "industry"
+          ],
+          "text": "REST methods, REST vs SOAP, PUT vs PATCH, the status codes you use, and API maturity levels.",
+          "points": [
+            "Methods: <code>GET</code> safe · <code>PUT</code>, <code>DELETE</code> idempotent · <code>POST</code> neither · <code>PATCH</code> not by definition (a merge patch can be)",
+            "<strong>PUT</strong> = make this URI hold this body (client owns the id, retry free) · <strong>PATCH</strong> = apply a change document; pair with <code>If-Match</code> → <code>412</code>",
+            "Codes: <code>201</code> created · <code>202</code> accepted (job) · <code>204</code> no body · <code>400</code>/<code>422</code> bad input · <code>401</code> vs <code>403</code> · <code>404</code> · <code>409</code> conflict · <code>429</code> · <code>502</code>/<code>503</code>/<code>504</code> from a hop",
+            "<strong>REST vs SOAP:</strong> resources + HTTP semantics, caches and proxies work for free vs one <code>POST</code> endpoint, XML envelope, WSDL contract, WS-* standards",
+            "<strong>Richardson levels:</strong> 0 one endpoint (RPC) → 1 resources → 2 HTTP verbs + codes → 3 hypermedia (HATEOAS, rarely shipped)"
+          ],
+          "links": [
+            {
+              "label": "methods",
+              "target": "01-System Design/01-Networking/07-http-semantics/057-methods"
+            },
+            {
+              "label": "status codes",
+              "target": "01-System Design/01-Networking/07-http-semantics/059-status-codes"
+            },
+            {
+              "label": "rest",
+              "target": "01-System Design/01-Networking/10-api-protocols/089-rest"
+            }
+          ],
+          "askedAt": [
+            {
+              "companies": [
+                {
+                  "company": "EY",
+                  "role": "Senior GenAI Engineer, 3-6 YOE"
+                },
+                {
+                  "company": "PayPal",
+                  "role": "Software Engineer 3 (CL6)"
+                }
+              ],
+              "round": "R1/R3",
+              "level": "Easy",
+              "bank": "Q119"
+            }
+          ],
+          "flow": "method contract → who owns the id → status class → maturity level",
+          "trap": "\"PUT updates, POST creates\": both can create; the difference is who names the resource"
         }
       ]
     }

@@ -5,8 +5,8 @@
   "title": "LLM Foundations",
   "meta": [
     "<strong>This is a trigger file, not study material.</strong> Question visible → answer OUT LOUD → <em>then</em> expand → grade what you missed.",
-    "<svg class=\"md-icon\" viewBox=\"0 0 24 24\" width=\"1.15em\" height=\"1.15em\" fill=\"currentColor\" aria-hidden=\"true\" style=\"vertical-align:-0.2em;flex-shrink:0\"><path d=\"m12 17.27 4.15 2.51c.76.46 1.69-.22 1.49-1.08l-1.1-4.72 3.67-3.18c.67-.58.31-1.68-.57-1.75l-4.83-.41-1.89-4.46c-.34-.81-1.5-.81-1.84 0L9.19 8.63l-4.83.41c-.88.07-1.24 1.17-.57 1.75l3.67 3.18-1.1 4.72c-.2.86.73 1.54 1.49 1.08z\"></path></svg> = decides the round. <svg class=\"md-icon\" viewBox=\"0 0 24 24\" width=\"1.15em\" height=\"1.15em\" fill=\"currentColor\" aria-hidden=\"true\" style=\"vertical-align:-0.2em;flex-shrink:0\"><path d=\"m16 6-.44.55c-.42.52-.98.75-1.54.75C13 7.3 12 6.52 12 5.3V2S4 6 4 13c0 4.42 3.58 8 8 8s8-3.58 8-8c0-2.96-1.61-5.62-4-7m-4 13c-1.1 0-2-.87-2-1.94 0-.51.2-.99.58-1.36L12 14.3l1.43 1.4c.37.37.57.85.57 1.36 0 1.07-.9 1.94-2 1.94m3.96-1.5c.04-.36.22-1.89-1.13-3.22L12 11.5l-2.83 2.78C7.81 15.62 8 17.16 8.04 17.5 6.79 16.4 6 14.79 6 13c0-3.16 2.13-5.65 4.03-7.25.23 1.99 1.93 3.55 3.99 3.55.78 0 1.54-.23 2.18-.66C17.34 9.78 18 11.35 18 13c0 1.79-.79 3.4-2.04 4.5\"></path></svg> = trending 2026. <svg class=\"md-icon\" viewBox=\"0 0 24 24\" width=\"1.15em\" height=\"1.15em\" fill=\"currentColor\" aria-hidden=\"true\" style=\"vertical-align:-0.2em;flex-shrink:0\"><path d=\"M12 12c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2m6-1.8C18 6.57 15.35 4 12 4s-6 2.57-6 6.2c0 2.34 1.95 5.44 6 9.14 4.05-3.7 6-6.8 6-9.14M12 2c4.2 0 8 3.22 8 8.2 0 3.32-2.67 7.25-8 11.8-5.33-4.55-8-8.48-8-11.8C4 5.22 7.8 2 12 2\"></path></svg> = <em>you</em> were asked this. <svg class=\"md-icon\" viewBox=\"0 0 24 24\" width=\"1.15em\" height=\"1.15em\" fill=\"currentColor\" aria-hidden=\"true\" style=\"vertical-align:-0.2em;flex-shrink:0\"><path d=\"M3 10h11v2H3zm0-2h11V6H3zm0 8h7v-2H3zm15.01-3.13.71-.71c.39-.39 1.02-.39 1.41 0l.71.71c.39.39.39 1.02 0 1.41l-.71.71zm-.71.71-5.3 5.3V21h2.12l5.3-5.3z\"></path></svg> = no vault note yet.",
-    "<strong>Trend-scanned:</strong> Aug 2026 · <strong>Depth:</strong> <code>05-LLM-Production/</code> + <code>02-DL/03-Transformer Architecture Core/</code> · <strong>Phrasing drill:</strong> <svg class=\"md-icon\" viewBox=\"0 0 24 24\" width=\"1.15em\" height=\"1.15em\" fill=\"currentColor\" aria-hidden=\"true\" style=\"vertical-align:-0.2em;flex-shrink:0\"><path d=\"M5.77 7.15 7.2 4.78l1.03-1.71c.39-.65 1.33-.65 1.72 0l1.48 2.46-1.23 2.06-1 1.62zm15.95 5.82-1.6-2.66-3.46 2L18.87 16H20c.76 0 1.45-.43 1.79-1.11.14-.28.21-.58.21-.89 0-.36-.1-.71-.28-1.03M16 21h1.5c.76 0 1.45-.43 1.79-1.11L20.74 17H16v-2l-4 4 4 4zm-6-4H5.7l-.84 1.41c-.3.5-.32 1.12-.06 1.65.28.57.87.94 1.52.94H10zm-3.88-2.65 1.73 1.04L6.48 9.9 1 11.27l1.7 1.02-.41.69c-.35.59-.38 1.31-.07 1.92l1.63 3.26zm10.9-9.21-1.3-2.17C15.35 2.37 14.7 2 14 2h-3.53l3.12 5.2-1.72 1.03 5.49 1.37 1.37-5.49z\"></path></svg> <code>jbtiq_llm.md</code> + the transformer-core half of <code>jbtiq_dl.md</code> <strong>merged into this file 19 Sep 2026</strong> (serving/inference half → [[08-LLM-SERVING-INFERENCE]], prompt-versioning → [[07-MCP-CONTEXT-ENGINEERING]]) — overlapping questions carry a <strong><svg class=\"md-icon\" viewBox=\"0 0 24 24\" width=\"1.15em\" height=\"1.15em\" fill=\"currentColor\" aria-hidden=\"true\" style=\"vertical-align:-0.2em;flex-shrink:0\"><path d=\"M9 13c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4m0-6c1.1 0 2 .9 2 2s-.9 2-2 2-2-.9-2-2 .9-2 2-2m0 8c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4m-6 4c.22-.72 3.31-2 6-2 2.7 0 5.8 1.29 6 2zM15.08 7.05c.84 1.18.84 2.71 0 3.89l1.68 1.69c2.02-2.02 2.02-5.07 0-7.27zM20.07 2l-1.63 1.63c2.77 3.02 2.77 7.56 0 10.74L20.07 16c3.9-3.89 3.91-9.95 0-14\"></path></svg> Phrasing drill</strong> block, the other 20 are appended below · <strong>Bank:</strong> [[POPULAR-QUESTIONS]] · <strong>Scan:</strong> [[TREND-SCAN-2026-08]]"
+    "<svg class=\"md-icon\" viewBox=\"0 0 24 24\" width=\"1.15em\" height=\"1.15em\" fill=\"currentColor\" aria-hidden=\"true\" style=\"vertical-align:-0.2em;flex-shrink:0\"><path d=\"m12 17.27 4.15 2.51c.76.46 1.69-.22 1.49-1.08l-1.1-4.72 3.67-3.18c.67-.58.31-1.68-.57-1.75l-4.83-.41-1.89-4.46c-.34-.81-1.5-.81-1.84 0L9.19 8.63l-4.83.41c-.88.07-1.24 1.17-.57 1.75l3.67 3.18-1.1 4.72c-.2.86.73 1.54 1.49 1.08z\"></path></svg> = decides the round. <svg class=\"md-icon\" viewBox=\"0 0 24 24\" width=\"1.15em\" height=\"1.15em\" fill=\"currentColor\" aria-hidden=\"true\" style=\"vertical-align:-0.2em;flex-shrink:0\"><path d=\"m16 6-.44.55c-.42.52-.98.75-1.54.75C13 7.3 12 6.52 12 5.3V2S4 6 4 13c0 4.42 3.58 8 8 8s8-3.58 8-8c0-2.96-1.61-5.62-4-7m-4 13c-1.1 0-2-.87-2-1.94 0-.51.2-.99.58-1.36L12 14.3l1.43 1.4c.37.37.57.85.57 1.36 0 1.07-.9 1.94-2 1.94m3.96-1.5c.04-.36.22-1.89-1.13-3.22L12 11.5l-2.83 2.78C7.81 15.62 8 17.16 8.04 17.5 6.79 16.4 6 14.79 6 13c0-3.16 2.13-5.65 4.03-7.25.23 1.99 1.93 3.55 3.99 3.55.78 0 1.54-.23 2.18-.66C17.34 9.78 18 11.35 18 13c0 1.79-.79 3.4-2.04 4.5\"></path></svg> = trending 2026. <svg class=\"md-icon\" viewBox=\"0 0 24 24\" width=\"1.15em\" height=\"1.15em\" fill=\"currentColor\" aria-hidden=\"true\" style=\"vertical-align:-0.2em;flex-shrink:0\"><path d=\"M12 12c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2m6-1.8C18 6.57 15.35 4 12 4s-6 2.57-6 6.2c0 2.34 1.95 5.44 6 9.14 4.05-3.7 6-6.8 6-9.14M12 2c4.2 0 8 3.22 8 8.2 0 3.32-2.67 7.25-8 11.8-5.33-4.55-8-8.48-8-11.8C4 5.22 7.8 2 12 2\"></path></svg> = <em>you</em> were asked this. 🏢 = reported asked in a real 2026 interview loop (company, role, round on the line below the question). <svg class=\"md-icon\" viewBox=\"0 0 24 24\" width=\"1.15em\" height=\"1.15em\" fill=\"currentColor\" aria-hidden=\"true\" style=\"vertical-align:-0.2em;flex-shrink:0\"><path d=\"M3 10h11v2H3zm0-2h11V6H3zm0 8h7v-2H3zm15.01-3.13.71-.71c.39-.39 1.02-.39 1.41 0l.71.71c.39.39.39 1.02 0 1.41l-.71.71zm-.71.71-5.3 5.3V21h2.12l5.3-5.3z\"></path></svg> = no vault note yet.",
+    "<strong>Trend-scanned:</strong> Aug 2026 · <strong>Depth:</strong> <code>05-LLM-Production/</code> + <code>02-DL/03-Transformer Architecture Core/</code> · <strong>Phrasing drill:</strong> <svg class=\"md-icon\" viewBox=\"0 0 24 24\" width=\"1.15em\" height=\"1.15em\" fill=\"currentColor\" aria-hidden=\"true\" style=\"vertical-align:-0.2em;flex-shrink:0\"><path d=\"M5.77 7.15 7.2 4.78l1.03-1.71c.39-.65 1.33-.65 1.72 0l1.48 2.46-1.23 2.06-1 1.62zm15.95 5.82-1.6-2.66-3.46 2L18.87 16H20c.76 0 1.45-.43 1.79-1.11.14-.28.21-.58.21-.89 0-.36-.1-.71-.28-1.03M16 21h1.5c.76 0 1.45-.43 1.79-1.11L20.74 17H16v-2l-4 4 4 4zm-6-4H5.7l-.84 1.41c-.3.5-.32 1.12-.06 1.65.28.57.87.94 1.52.94H10zm-3.88-2.65 1.73 1.04L6.48 9.9 1 11.27l1.7 1.02-.41.69c-.35.59-.38 1.31-.07 1.92l1.63 3.26zm10.9-9.21-1.3-2.17C15.35 2.37 14.7 2 14 2h-3.53l3.12 5.2-1.72 1.03 5.49 1.37 1.37-5.49z\"></path></svg> <code>jbtiq_llm.md</code> + the transformer-core half of <code>jbtiq_dl.md</code> <strong>merged into this file 19 Sep 2026</strong> (serving/inference half → [[08-LLM-SERVING-INFERENCE]], prompt-versioning → [[07-MCP-CONTEXT-ENGINEERING]]) — overlapping questions carry a <strong><svg class=\"md-icon\" viewBox=\"0 0 24 24\" width=\"1.15em\" height=\"1.15em\" fill=\"currentColor\" aria-hidden=\"true\" style=\"vertical-align:-0.2em;flex-shrink:0\"><path d=\"M9 13c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4m0-6c1.1 0 2 .9 2 2s-.9 2-2 2-2-.9-2-2 .9-2 2-2m0 8c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4m-6 4c.22-.72 3.31-2 6-2 2.7 0 5.8 1.29 6 2zM15.08 7.05c.84 1.18.84 2.71 0 3.89l1.68 1.69c2.02-2.02 2.02-5.07 0-7.27zM20.07 2l-1.63 1.63c2.77 3.02 2.77 7.56 0 10.74L20.07 16c3.9-3.89 3.91-9.95 0-14\"></path></svg> Phrasing drill</strong> block, the other 20 are appended below · <strong>Scan:</strong> [[TREND-SCAN-2026-08]]"
   ],
   "bands": [
     {
@@ -18,11 +18,37 @@
           "id": "llm-foundations-q1",
           "number": 1,
           "marks": [
-            "decides"
+            "decides",
+            "industry"
           ],
           "text": "Explain self-attention. Why Q, K and V?",
           "points": [],
           "links": [],
+          "askedAt": [
+            {
+              "companies": [
+                {
+                  "company": "Accenture",
+                  "role": "AI Engineer"
+                },
+                {
+                  "company": "Wipro",
+                  "role": "AI Engineer"
+                },
+                {
+                  "company": "Deloitte",
+                  "role": "AI/ML Engineer"
+                },
+                {
+                  "company": "ZS",
+                  "role": "AI/LLM Engineer, 3-5 YOE"
+                }
+              ],
+              "round": "R1/R2",
+              "level": "Medium",
+              "bank": "Q029"
+            }
+          ],
           "badge": "Evergreen",
           "modelAnswer": {
             "type": "mechanism",
@@ -39,11 +65,25 @@
           "id": "llm-foundations-q2",
           "number": 2,
           "marks": [
-            "decides"
+            "decides",
+            "industry"
           ],
           "text": "Why did decoder-only win?",
           "points": [],
           "links": [],
+          "askedAt": [
+            {
+              "companies": [
+                {
+                  "company": "Wipro",
+                  "role": "AI Engineer"
+                }
+              ],
+              "round": "R1",
+              "level": "Medium",
+              "bank": "Q031"
+            }
+          ],
           "badge": "Trending — recurs on LeetCode Discuss + LLM-engineer screens (2025–26)",
           "modelAnswer": {
             "type": "trade-off",
@@ -60,11 +100,25 @@
           "id": "llm-foundations-q3",
           "number": 3,
           "marks": [
-            "decides"
+            "decides",
+            "industry"
           ],
           "text": "What's in the KV cache, and why does it dominate memory?",
           "points": [],
           "links": [],
+          "askedAt": [
+            {
+              "companies": [
+                {
+                  "company": "Deloitte",
+                  "role": "Agentic AI Engineer / AI Engineer"
+                }
+              ],
+              "round": "R1",
+              "level": "Hard",
+              "bank": "Q042"
+            }
+          ],
           "badge": "Trending — recurs on Devinterview LLM repos + inference-optimization blogs (NVIDIA-class) + LLM-infra JDs (2025–26)",
           "modelAnswer": {
             "type": "mechanism",
@@ -102,11 +156,25 @@
           "id": "llm-foundations-q5",
           "number": 5,
           "marks": [
-            "decides"
+            "decides",
+            "industry"
           ],
           "text": "Tokenization — where does it actually bite you?",
           "points": [],
           "links": [],
+          "askedAt": [
+            {
+              "companies": [
+                {
+                  "company": "Unnamed post",
+                  "role": "AI hiring manager"
+                }
+              ],
+              "round": "Hiring manager",
+              "level": "Medium",
+              "bank": "Q035"
+            }
+          ],
           "badge": "Trending — tokenization-consequence questions recur on LeetCode Discuss + screens (2025–26)",
           "modelAnswer": {
             "type": "concept",
@@ -123,11 +191,25 @@
           "id": "llm-foundations-q6",
           "number": 6,
           "marks": [
-            "trending"
+            "trending",
+            "industry"
           ],
           "text": "What does FlashAttention actually change?",
           "points": [],
           "links": [],
+          "askedAt": [
+            {
+              "companies": [
+                {
+                  "company": "Deloitte",
+                  "role": "AI Engineer"
+                }
+              ],
+              "round": "R1",
+              "level": "Hard",
+              "bank": "Q030"
+            }
+          ],
           "badge": "Evergreen",
           "modelAnswer": {
             "type": "mechanism",
@@ -193,11 +275,25 @@
           "id": "llm-foundations-q9",
           "number": 9,
           "marks": [
-            "decides"
+            "decides",
+            "industry"
           ],
           "text": "Temperature, top-p, top-k — what do you set for what?",
           "points": [],
           "links": [],
+          "askedAt": [
+            {
+              "companies": [
+                {
+                  "company": "ZS",
+                  "role": "AI/LLM Engineer, 3-5 YOE"
+                }
+              ],
+              "round": "R1",
+              "level": "Easy",
+              "bank": "Q032"
+            }
+          ],
           "badge": "Evergreen",
           "modelAnswer": {
             "type": "trade-off",
@@ -214,11 +310,25 @@
           "id": "llm-foundations-q10",
           "number": 10,
           "marks": [
-            "trending"
+            "trending",
+            "industry"
           ],
           "text": "Temperature is 0 but output still varies. Why?",
           "points": [],
           "links": [],
+          "askedAt": [
+            {
+              "companies": [
+                {
+                  "company": "Deloitte",
+                  "role": "AI Engineer"
+                }
+              ],
+              "round": "R1",
+              "level": "Hard",
+              "bank": "Q033"
+            }
+          ],
           "modelAnswer": {
             "type": "diagnose",
             "spine": [
@@ -423,11 +533,41 @@
           "id": "llm-foundations-q20",
           "number": 20,
           "marks": [
-            "decides"
+            "decides",
+            "industry"
           ],
           "text": "Why do models hallucinate?",
           "points": [],
           "links": [],
+          "askedAt": [
+            {
+              "companies": [
+                {
+                  "company": "Accenture",
+                  "role": "AI Engineer"
+                },
+                {
+                  "company": "Wipro",
+                  "role": "AI Engineer"
+                },
+                {
+                  "company": "Deloitte",
+                  "role": "AI/ML Engineer / Agentic AI Engineer"
+                },
+                {
+                  "company": "Cognizant",
+                  "role": "Full Stack AI Engineer"
+                },
+                {
+                  "company": "Unnamed post",
+                  "role": "RAG project follow-ups"
+                }
+              ],
+              "round": "R1/R2",
+              "level": "Medium",
+              "bank": "Q019"
+            }
+          ],
           "badge": "Evergreen — the definitional question that still filters candidates.",
           "modelAnswer": {
             "type": "concept",
@@ -736,10 +876,25 @@
         {
           "id": "llm-foundations-q35",
           "number": 35,
-          "marks": [],
+          "marks": [
+            "industry"
+          ],
           "text": "Pick benchmarks for a model-selection decision: what does the public leaderboard tell you, and what's your private protocol?",
           "points": [],
           "links": [],
+          "askedAt": [
+            {
+              "companies": [
+                {
+                  "company": "ZS",
+                  "role": "AI/LLM Engineer, 3-5 YOE"
+                }
+              ],
+              "round": "R1",
+              "level": "Easy",
+              "bank": "Q027"
+            }
+          ],
           "badge": "Trending — benchmark-skepticism questions recur in senior LLM screens (2025–26)",
           "modelAnswer": {
             "type": "design",
@@ -956,11 +1111,25 @@
           "id": "llm-foundations-q46",
           "number": 46,
           "marks": [
-            "asked"
+            "asked",
+            "industry"
           ],
           "text": "Why do LLMs repeat themselves, and how do you stop it in production?",
           "points": [],
           "links": [],
+          "askedAt": [
+            {
+              "companies": [
+                {
+                  "company": "Deloitte",
+                  "role": "Agentic AI Engineer"
+                }
+              ],
+              "round": "R1",
+              "level": "Medium",
+              "bank": "Q028"
+            }
+          ],
           "badge": "Trending — reported from a TCS Agentic AI Engineer loop (LinkedIn, Oct 2026).",
           "modelAnswer": {
             "type": "mechanism",
@@ -973,6 +1142,145 @@
               "So what for the system"
             ]
           }
+        }
+      ]
+    },
+    {
+      "id": "llm-foundations-g",
+      "letter": "G",
+      "name": "Asked in industry (Dec 2026 question bank)",
+      "questions": [
+        {
+          "id": "llm-foundations-q47",
+          "number": 47,
+          "marks": [
+            "industry"
+          ],
+          "text": "What is generative AI, and how does it differ from traditional machine learning?",
+          "points": [
+            "Traditional (discriminative) ML: learns <strong>p(y | x)</strong> for one task → a label or a number per input, trained on labelled features",
+            "Generative AI: learns the <strong>data distribution</strong> and samples new content (text, code, images); an LLM is a next-token distribution run in a loop",
+            "<strong>One pretrained foundation model</strong> adapted by prompt, RAG or fine-tune, instead of one model trained per task",
+            "Open-ended output → evals move from accuracy / F1 on a test split to goldens, rubrics and judges",
+            "Paid per token (≈2N FLOPs each), non-deterministic, can hallucinate"
+          ],
+          "links": [
+            {
+              "label": "LLM",
+              "target": "05-LLM-Production/01-Foundations &amp; Architecture/01-LLM"
+            },
+            {
+              "label": "ML vs Traditional Programming vs AI &amp; The Five Learning Paradigms",
+              "target": "01-ML/01-Foundations/01-ML vs Traditional Programming vs AI &amp; The Five Learning Paradigms"
+            }
+          ],
+          "askedAt": [
+            {
+              "companies": [
+                {
+                  "company": "Cognizant",
+                  "role": "Full Stack AI Engineer"
+                }
+              ],
+              "round": "R1",
+              "level": "Easy",
+              "bank": "Q037"
+            }
+          ],
+          "flow": "labelled data → task model → prediction · vs · web-scale text → foundation model → prompt → generated output",
+          "trap": "\"GenAI replaces ML\": churn scores, fraud and ranking on tabular data are still classical models"
+        },
+        {
+          "id": "llm-foundations-q48",
+          "number": 48,
+          "marks": [
+            "industry"
+          ],
+          "text": "What actually happens during fine-tuning: optimizer, learning rate, layer freezing — not just 'use LoRA'?",
+          "points": [
+            "Step: render with the chat template → loss <strong>on response tokens only</strong> (prompt labels −100) → backprop → Adam(W) update",
+            "<strong>Full FT:</strong> every weight trains; mixed-precision Adam ≈ <strong>16 bytes/param</strong> (≈108 GB for 7B before activations); low LR, <strong>1–3 epochs</strong>",
+            "<strong>Freezing (LoRA):</strong> W₀ frozen, train <code>(α/r)·B·A</code>; defaults r=16, α=32, all-linear, <strong>LR ~2e-4</strong>, &lt;1% of params; B=0 so step 0 = base",
+            "<strong>Catastrophic forgetting:</strong> narrow data or many epochs → replay 10–30% general data, lower LR / epochs, regression suite every run",
+            "Choose: LoRA by default, QLoRA when memory is tight, full FT only for a far task with lots of data"
+          ],
+          "links": [
+            {
+              "label": "SFT",
+              "target": "05-LLM-Production/04-Post-Training&amp; Alignment/02-SFT"
+            },
+            {
+              "label": "Full fine tuning vs PEFT",
+              "target": "05-LLM-Production/05-Parameter-Efficient fine-tuning/01-Full fine-tuning vs PEFT"
+            },
+            {
+              "label": "LoRA",
+              "target": "05-LLM-Production/05-Parameter-Efficient fine-tuning/02-LoRA"
+            },
+            {
+              "label": "Catastrophic forgetting during fine tuning",
+              "target": "05-LLM-Production/04-Post-Training&amp; Alignment/10-Catastrophic forgetting during fine-tuning"
+            }
+          ],
+          "askedAt": [
+            {
+              "companies": [
+                {
+                  "company": "Unnamed post",
+                  "role": "AI hiring manager"
+                }
+              ],
+              "round": "Hiring manager",
+              "level": "Hard",
+              "bank": "Q038"
+            }
+          ],
+          "flow": "curate → template → mask prompt → cross-entropy → optimizer step → task eval + regression → merge or serve adapter",
+          "trap": "\"I'd use LoRA\" with no rank, LR, target modules or forgetting check"
+        },
+        {
+          "id": "llm-foundations-q49",
+          "number": 49,
+          "marks": [
+            "industry"
+          ],
+          "text": "How would you fine-tune a language model on user behaviour? Framework, dataset construction, loss?",
+          "points": [
+            "Diagnose the gap first: format or policy → <strong>SFT</strong>; \"which answer users prefer\" → <strong>preference tuning</strong>; new facts → RAG, not fine-tuning",
+            "Dataset from logs: accepted / copied answers → SFT demos; thumbs-up vs thumbs-down (or edited vs original) on one prompt → <strong>chosen / rejected pairs</strong>; dedupe, scrub PII, balance by intent, hold out by user and time",
+            "Loss: SFT = cross-entropy on response tokens; <strong>DPO</strong> = <code>−log σ(β · margin of log-ratios vs a frozen reference)</code>, β ≈ 0.1",
+            "Framework: Hugging Face <strong>TRL 1.18</strong> (<code>SFTTrainer</code>, <code>DPOTrainer</code>) + PEFT LoRA",
+            "Serve as an adapter on a shared base (vLLM <code>--enable-lora</code>), version adapter + data; gate on task eval + regression, then A/B; retrain on fresh pairs"
+          ],
+          "links": [
+            {
+              "label": "DPO",
+              "target": "05-LLM-Production/04-Post-Training&amp; Alignment/04-DPO"
+            },
+            {
+              "label": "Continued pretraining vs instruction tuning vs preference tuning",
+              "target": "05-LLM-Production/05-Parameter-Efficient fine-tuning/06-Continued pretraining vs instruction tuning vs preference tuning"
+            },
+            {
+              "label": "LoRA serving",
+              "target": "05-LLM-Production/05-Parameter-Efficient fine-tuning/04-LoRA serving"
+            }
+          ],
+          "askedAt": [
+            {
+              "companies": [
+                {
+                  "company": "Unnamed post",
+                  "role": "AI hiring manager"
+                }
+              ],
+              "round": "Hiring manager",
+              "level": "Hard",
+              "bank": "Q039"
+            }
+          ],
+          "flow": "logs → signals → demos + pairs → SFT → DPO → eval gate → adapter serve → A/B → retrain",
+          "trap": "training on raw clicks: position and popularity bias feed back into the next model"
         }
       ]
     }

@@ -241,6 +241,8 @@ export type Manifest = {
     count: number
     bands: { id: string; letter: string | null; name: string; count: number }[]
   }[]
+  /** Totals for the 🏢 asked-in-industry page; the rows are in `game-day-industry.json`. */
+  gameDayIndustry: GameDayIndustryTotals
   gameDayDocs: (Omit<GameDayDoc, 'html'> & { headings: Heading[] })[]
   aiCodingDocs: (Omit<AiCodingDoc, 'html'> & { headings: Heading[] })[]
   pythonDocs: (Omit<AiCodingDoc, 'html'> & { headings: Heading[] })[]
@@ -316,8 +318,16 @@ export type Playbook = {
 
 /* ---------------- Game Day recall (02-Game-Day) ---------------- */
 
-/** ⭐ decides the round · 🔥 trending · 📍 actually asked */
-export type GameDayMark = 'decides' | 'trending' | 'asked'
+/** ⭐ decides the round · 🔥 trending · 📍 actually asked (you) · 🏢 reported asked in a real loop */
+export type GameDayMark = 'decides' | 'trending' | 'asked' | 'industry'
+
+/** One `**🏢 Asked at:**` line: who asked it, in which round, at what level, and its question-bank row. */
+export type GameDayAskedAt = {
+  companies: { company: string; role: string }[]
+  round?: string
+  level?: string
+  bank?: string
+}
 
 /** A link to a vault note. `to` is set only once that note is published on the site. */
 export type GameDayLink = { label: string; target: string; to?: string }
@@ -336,8 +346,12 @@ export type GameDayDrill = {
 export type GameDayQuestion = {
   id: string
   number: number
+  /** `0a`, `0b`: the letter after the number (20-UTKARSH-ARCHITECTURE). */
+  suffix?: string
   text: string
   marks: GameDayMark[]
+  /** Present on 🏢 questions from the question bank; a 🏢 from an older scan has none. */
+  askedAt?: GameDayAskedAt[]
   badge?: string
   /** Keyword bullets as HTML — deliberately not prose. */
   points: string[]
@@ -422,7 +436,7 @@ export type ChartSpec = {
   height?: number
 }
 
-/** `A`–`F` for the six standard bands; `null` for appendix sections (♻️ merged, 📝 gaps). */
+/** `A`–`F` for the six standard bands, `G` for later additions (🏢 asked in industry); `null` for appendix and topic sections. */
 export type GameDayBand = {
   id: string
   letter: string | null
@@ -455,6 +469,28 @@ export type SdDocs = { docs: SdDoc[] }
 
 /** Python drill pages that aren't topic notes (the snippet bank). Same shape as the AI coding docs. */
 export type PythonDocs = { docs: AiCodingDoc[] }
+
+export type GameDayIndustryTotals = { questions: number; asks: number; companies: number; bankRows: number }
+
+/** `game-day-industry.json`: every 🏢 question across the recall files. */
+export type GameDayIndustry = {
+  totals: GameDayIndustryTotals
+  /** Sorted by asks, most first. `questions` counts distinct questions. */
+  companies: { company: string; asks: number; questions: number }[]
+  questions: {
+    id: string
+    topic: string
+    topicTitle: string
+    number: number
+    suffix?: string
+    text: string
+    band: string
+    marks: GameDayMark[]
+    askedAt: GameDayAskedAt[]
+    /** Company entries over all its Asked-at lines. */
+    asks: number
+  }[]
+}
 
 export type GameDaySearchEntry = {
   id: string

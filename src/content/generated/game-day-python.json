@@ -5,8 +5,8 @@
   "title": "Python",
   "meta": [
     "<strong>This is a trigger file, not study material.</strong> Question visible → answer OUT LOUD → <em>then</em> expand → grade what you missed.",
-    "⭐ = the ones that decide the round. 🔥 = trending 2026. 📍 = you were actually asked this.",
-    "<strong>Trend-scanned:</strong> Aug 2026 · <strong>Depth:</strong> <code>07-python/</code> · <strong>Phrasing drill:</strong> <svg class=\"md-icon\" viewBox=\"0 0 24 24\" width=\"1.15em\" height=\"1.15em\" fill=\"currentColor\" aria-hidden=\"true\" style=\"vertical-align:-0.2em;flex-shrink:0\"><path d=\"M12 5.99 19.53 19H4.47zM12 2 1 21h22zm1 14h-2v2h2zm0-6h-2v4h2z\"></path></svg> none — <code>JBTIQ_PY.md</code> retired 24 Aug 2026 (was a duplicate recall grid, not a drill); a real <code>jbtiq_python.md</code> is an open gap · <strong>Bank:</strong> [[POPULAR-QUESTIONS]] · <strong>Scan:</strong> [[TREND-SCAN-2026-08]]"
+    "⭐ = the ones that decide the round. 🔥 = trending 2026. 📍 = you were actually asked this. 🏢 = reported asked in a real 2026 interview loop (company, role, round on the line below the question)",
+    "<strong>Trend-scanned:</strong> Aug 2026 · <strong>Depth:</strong> <code>07-python/</code> · <strong>Phrasing drill:</strong> <svg class=\"md-icon\" viewBox=\"0 0 24 24\" width=\"1.15em\" height=\"1.15em\" fill=\"currentColor\" aria-hidden=\"true\" style=\"vertical-align:-0.2em;flex-shrink:0\"><path d=\"M12 5.99 19.53 19H4.47zM12 2 1 21h22zm1 14h-2v2h2zm0-6h-2v4h2z\"></path></svg> none — <code>JBTIQ_PY.md</code> retired 24 Aug 2026 (was a duplicate recall grid, not a drill); a real <code>jbtiq_python.md</code> is an open gap · <strong>Scan:</strong> [[TREND-SCAN-2026-08]]"
   ],
   "bands": [
     {
@@ -93,10 +93,25 @@
         {
           "id": "python-q5",
           "number": 5,
-          "marks": [],
+          "marks": [
+            "industry"
+          ],
           "text": "Why do generators matter once data gets big?",
           "points": [],
           "links": [],
+          "askedAt": [
+            {
+              "companies": [
+                {
+                  "company": "Cognizant",
+                  "role": "Full Stack AI Engineer"
+                }
+              ],
+              "round": "R2",
+              "level": "Easy",
+              "bank": "Q106"
+            }
+          ],
           "modelAnswer": {
             "type": "mechanism",
             "spine": [
@@ -210,10 +225,25 @@
         {
           "id": "python-q11",
           "number": 11,
-          "marks": [],
+          "marks": [
+            "industry"
+          ],
           "text": "Write a decorator that times a function. What breaks if you're careless?",
           "points": [],
           "links": [],
+          "askedAt": [
+            {
+              "companies": [
+                {
+                  "company": "EY",
+                  "role": "Senior GenAI Engineer, 3-6 YOE"
+                }
+              ],
+              "round": "R1",
+              "level": "Easy",
+              "bank": "Q107"
+            }
+          ],
           "modelAnswer": {
             "type": "design",
             "spine": [
@@ -884,6 +914,410 @@
               "What I'd pick for an AI backend"
             ]
           }
+        }
+      ]
+    },
+    {
+      "id": "python-g",
+      "letter": "G",
+      "name": "Asked in industry (Dec 2026 question bank)",
+      "questions": [
+        {
+          "id": "python-q45",
+          "number": 45,
+          "marks": [
+            "industry"
+          ],
+          "text": "Hands-on pandas: groupby, merge, filtering and aggregation.",
+          "points": [
+            "<code>merge(on=…, how=\"left\", validate=\"many_to_one\")</code> → <code>validate</code> catches a duplicated key fanning out rows; <code>indicator=True</code> audits unmatched rows",
+            "Filter with a boolean mask or <code>.loc[mask, cols]</code>; pandas 3 is Copy-on-Write, so chained <code>df[m][\"c\"] = x</code> never sticks",
+            "<code>groupby(...).agg(name=(col, fn))</code> named aggregation · <code>transform</code> keeps row shape (share of group) · <code>dropna=False</code> keeps the NaN keys a left join produced",
+            "Filter early → merge → group; vectorised, no row-wise <code>apply</code>"
+          ],
+          "links": [
+            {
+              "label": "pandas memory efficiency",
+              "target": "07-python/14-applied-adjacent/84-pandas-memory-efficiency"
+            }
+          ],
+          "askedAt": [
+            {
+              "companies": [
+                {
+                  "company": "Deloitte",
+                  "role": "AI/ML Engineer"
+                }
+              ],
+              "round": "R1/R2",
+              "level": "Medium",
+              "bank": "Q105"
+            }
+          ],
+          "flow": "filter → merge (validate) → groupby → agg → <code>reset_index</code>",
+          "trap": "merging on a duplicated key and silently multiplying rows"
+        },
+        {
+          "id": "python-q46",
+          "number": 46,
+          "marks": [
+            "industry"
+          ],
+          "text": "Remove duplicates from a list, then do it preserving order.",
+          "points": [
+            "Order irrelevant → <code>set(xs)</code>: O(n), order not guaranteed",
+            "Keep first-seen order → <code>list(dict.fromkeys(xs))</code>: O(n), dicts keep insertion order (guaranteed since 3.7)",
+            "Manual <code>seen</code> set + output list: same O(n), and lets you dedupe by a key (<code>key(x) not in seen</code>)",
+            "Unhashable items → dedupe on a hashable key or tuple, else O(n²) <code>x not in out</code>",
+            "Already sorted → compare with the previous item, O(1) extra space"
+          ],
+          "links": [
+            {
+              "label": "dict internals",
+              "target": "07-python/04-cpython-object-internals/21-dict-internals"
+            }
+          ],
+          "askedAt": [
+            {
+              "companies": [
+                {
+                  "company": "EY",
+                  "role": "Senior GenAI Engineer, 3-6 YOE"
+                }
+              ],
+              "round": "R2",
+              "level": "Easy",
+              "bank": "Q108"
+            }
+          ],
+          "flow": "hashable? → order matters? → <code>fromkeys</code> or seen-set → key function",
+          "trap": "<code>list(set(xs))</code> and claiming the order survives"
+        },
+        {
+          "id": "python-q47",
+          "number": 47,
+          "marks": [
+            "industry"
+          ],
+          "text": "Find the second-largest element in a list; explain time and space complexity.",
+          "points": [
+            "One pass with <code>first</code>, <code>second</code> → <strong>O(n) time, O(1) space</strong>",
+            "New max → old <code>first</code> drops to <code>second</code>; skip copies of the max, so <code>[9, 9, 7]</code> gives 7",
+            "Fewer than two distinct values → <code>None</code>; don't seed with 0 (breaks on negatives)",
+            "<code>sorted(set(xs))[-2]</code> is O(n log n) and O(n) space; <code>heapq.nlargest(k, set(xs))</code> generalises to the k-th"
+          ],
+          "links": [
+            {
+              "label": "P14 top k elements",
+              "target": "04-DSA-V2/C-searching-and-selection/P14-top-k-elements"
+            }
+          ],
+          "askedAt": [
+            {
+              "companies": [
+                {
+                  "company": "Wipro",
+                  "role": "AI Engineer"
+                }
+              ],
+              "round": "R2",
+              "level": "Easy",
+              "bank": "Q109"
+            }
+          ],
+          "flow": "scan → compare with first → else with second → return second",
+          "trap": "sorting the whole list, or seeding with 0"
+        },
+        {
+          "id": "python-q48",
+          "number": 48,
+          "marks": [
+            "industry"
+          ],
+          "text": "Find the first non-repeating character in a string.",
+          "points": [
+            "Two passes: count with <code>Counter</code> → scan the string <strong>in order</strong> for the first count of 1",
+            "O(n) time; O(k) space for k distinct characters (O(1) for a fixed alphabet)",
+            "Return the index instead (LC 387) → same scan with <code>enumerate</code>, <code>-1</code> if none",
+            "Stream of characters → counts + a queue of candidates; pop the front while its count &gt; 1"
+          ],
+          "links": [
+            {
+              "label": "collections heapq",
+              "target": "07-python/12-stdlib-systems/68-collections-heapq"
+            }
+          ],
+          "askedAt": [
+            {
+              "companies": [
+                {
+                  "company": "Cognizant",
+                  "role": "Full Stack AI Engineer"
+                }
+              ],
+              "round": "R2",
+              "level": "Easy",
+              "bank": "Q110"
+            }
+          ],
+          "flow": "count → scan in original order → first with count 1",
+          "trap": "<code>s.count(c)</code> inside the loop → O(n²)"
+        },
+        {
+          "id": "python-q49",
+          "number": 49,
+          "marks": [
+            "industry"
+          ],
+          "text": "Find the longest substring that repeats at least twice ('banana' gives 'ana').",
+          "points": [
+            "Monotone: if a length-L substring repeats, a length-(L − 1) one does too → <strong>binary search the length</strong>",
+            "Check(L): hash every length-L window; seen twice → yes. A Rabin–Karp rolling hash makes the check O(n) → <strong>O(n log n)</strong> total (confirm on a hash match)",
+            "The slice-and-set sketch below is O(n² log n): say so, then upgrade to the rolling hash",
+            "Optimal: suffix array + LCP array → the max LCP; occurrences may overlap (\"ana\" in \"banana\")",
+            "Brute force: every pair of starts × compare → O(n³)"
+          ],
+          "links": [
+            {
+              "label": "P13 binary search on answer",
+              "target": "04-DSA-V2/C-searching-and-selection/P13-binary-search-on-answer"
+            }
+          ],
+          "askedAt": [
+            {
+              "companies": [
+                {
+                  "company": "ZS",
+                  "role": "AI/LLM Engineer, 3-5 YOE"
+                }
+              ],
+              "round": "R1",
+              "level": "Hard",
+              "bank": "Q111"
+            }
+          ],
+          "flow": "binary search L → hash the windows → repeat? go longer : go shorter",
+          "trap": "running LCS of the string against itself, which finds the trivial full match"
+        },
+        {
+          "id": "python-q50",
+          "number": 50,
+          "marks": [
+            "industry"
+          ],
+          "text": "Solve Longest Common Subsequence and explain its time complexity.",
+          "points": [
+            "<code>dp[i][j]</code> = LCS of <code>a[:i]</code>, <code>b[:j]</code> · match → <code>dp[i−1][j−1] + 1</code> · else <code>max(dp[i−1][j], dp[i][j−1])</code>",
+            "<strong>O(m·n) time</strong>; O(m·n) space to rebuild the string, two rows (O(n)) for the length only",
+            "Rebuild: walk back from <code>dp[m][n]</code>, following the neighbour that produced each cell",
+            "Subsequence ≠ substring: the contiguous version resets to 0 on a mismatch; diff and edit distance use the same table"
+          ],
+          "links": [
+            {
+              "label": "P37 dp lcs family",
+              "target": "04-DSA-V2/I-dynamic-programming/P37-dp-lcs-family"
+            }
+          ],
+          "askedAt": [
+            {
+              "companies": [
+                {
+                  "company": "Cognizant",
+                  "role": "Full Stack AI Engineer"
+                }
+              ],
+              "round": "R2",
+              "level": "Medium",
+              "bank": "Q112"
+            }
+          ],
+          "flow": "define the state → match / skip recurrence → fill row by row → read the corner",
+          "trap": "greedily matching the first equal characters"
+        },
+        {
+          "id": "python-q51",
+          "number": 51,
+          "marks": [
+            "industry"
+          ],
+          "text": "Detect a cycle in a linked list.",
+          "points": [
+            "<strong>Floyd</strong>: slow +1, fast +2 → they meet iff there's a cycle · O(n) time, O(1) space",
+            "<strong>Cycle start</strong>: reset one pointer to head, move both +1 → they meet at the entry (head → entry = meeting point → entry, modulo the loop)",
+            "Cycle length: from the meeting point, step until you're back",
+            "<code>seen</code> set of nodes by identity: simpler, O(n) space",
+            "Edge cases: empty list, one node, self-loop"
+          ],
+          "links": [
+            {
+              "label": "P02 fast and slow pointers",
+              "target": "04-DSA-V2/A-arrays-and-pointers/P02-fast-and-slow-pointers"
+            }
+          ],
+          "askedAt": [
+            {
+              "companies": [
+                {
+                  "company": "ZS",
+                  "role": "AI/LLM Engineer, 3-5 YOE"
+                }
+              ],
+              "round": "R1",
+              "level": "Easy",
+              "bank": "Q113"
+            }
+          ],
+          "flow": "slow/fast → meet? → reset one to head → step together → entry",
+          "trap": "stepping <code>fast.next.next</code> without first checking <code>fast.next</code>"
+        },
+        {
+          "id": "python-q52",
+          "number": 52,
+          "marks": [
+            "industry"
+          ],
+          "text": "Solve a DSA problem using a stack.",
+          "points": [
+            "Reach for a stack when the <strong>latest open item resolves first</strong> (LIFO): bracket matching, nested decode (<code>3[a2[c]]</code>), expression evaluation, undo",
+            "<strong>Monotonic stack</strong>: next greater element, daily temperatures, largest rectangle → each index pushed and popped once → O(n)",
+            "Template: scan → while the top breaks the invariant, pop and resolve → push the current item",
+            "Python: a <code>list</code> is the stack (<code>append</code> / <code>pop</code>, O(1)); <code>deque</code> only when you need both ends",
+            "Have one warm-up (Valid Parentheses, LC 20) and one monotonic problem (Daily Temperatures, LC 739) ready"
+          ],
+          "links": [
+            {
+              "label": "P16 monotonic stack",
+              "target": "04-DSA-V2/D-stacks-queues-and-linked-lists/P16-monotonic-stack"
+            },
+            {
+              "label": "P18 stack parsing matching",
+              "target": "04-DSA-V2/D-stacks-queues-and-linked-lists/P18-stack-parsing-matching"
+            }
+          ],
+          "askedAt": [
+            {
+              "companies": [
+                {
+                  "company": "Cognizant",
+                  "role": "Full Stack AI Engineer"
+                }
+              ],
+              "round": "R2",
+              "level": "Medium",
+              "bank": "Q114"
+            }
+          ],
+          "flow": "spot LIFO or \"next greater\" → choose the invariant → pop, resolve, push",
+          "trap": "nested loops for \"next greater\", O(n²)"
+        },
+        {
+          "id": "python-q53",
+          "number": 53,
+          "marks": [
+            "industry"
+          ],
+          "text": "Reverse the substrings between each pair of parentheses (LeetCode 1190).",
+          "points": [
+            "Stack of buffers: <code>(</code> → push a new buffer · <code>)</code> → pop, reverse, append to the parent · letter → append to the top",
+            "O(n²) worst case (deep nesting re-reverses), O(n) space",
+            "O(n) follow-up: pair each paren with its partner first (stack), then walk with a direction flag, jumping to the partner at every paren",
+            "Input is balanced; the output has no parentheses"
+          ],
+          "links": [
+            {
+              "label": "P18 stack parsing matching",
+              "target": "04-DSA-V2/D-stacks-queues-and-linked-lists/P18-stack-parsing-matching"
+            }
+          ],
+          "askedAt": [
+            {
+              "companies": [
+                {
+                  "company": "PayPal",
+                  "role": "Software Engineer 3 (CL6)"
+                }
+              ],
+              "round": "R2",
+              "level": "Medium",
+              "bank": "Q115"
+            }
+          ],
+          "flow": "scan → open: push · close: pop, reverse, merge down · join the base buffer",
+          "trap": "slicing and reversing the whole string at every <code>)</code>, which loses the nesting"
+        },
+        {
+          "id": "python-q54",
+          "number": 54,
+          "marks": [
+            "industry"
+          ],
+          "text": "The water jug problem: measure a target with two jugs.",
+          "points": [
+            "<strong>Possible?</strong> iff <code>target ≤ x + y</code> and <code>target % gcd(x, y) == 0</code> (Bézout) → O(log min(x, y))",
+            "<strong>Which steps?</strong> BFS over states <code>(a, b)</code> with six moves: fill A / B, empty A / B, pour A → B, B → A → O(x·y) states, shortest sequence",
+            "GCD when they ask \"can you\", BFS when they ask \"how\" or \"in how few steps\"",
+            "Edge cases: target 0 → yes; target = x + y → fill both"
+          ],
+          "links": [
+            {
+              "label": "P25 graph bfs shortest path",
+              "target": "04-DSA-V2/F-graphs/P25-graph-bfs-shortest-path"
+            }
+          ],
+          "askedAt": [
+            {
+              "companies": [
+                {
+                  "company": "PayPal",
+                  "role": "Software Engineer 3 (CL6)"
+                }
+              ],
+              "round": "R2",
+              "level": "Medium",
+              "bank": "Q116"
+            }
+          ],
+          "flow": "bound check → gcd divides target? · or BFS on <code>(a, b)</code> states",
+          "trap": "a DFS that revisits states and never terminates"
+        },
+        {
+          "id": "python-q55",
+          "number": 55,
+          "marks": [
+            "industry"
+          ],
+          "text": "HackerEarth OA: Beautiful Numbers; the maximum tasks you can finish within a budget.",
+          "points": [
+            "<strong>Max tasks in a budget</strong>: sort costs ascending, take while the running sum ≤ budget → O(n log n); exchange argument: a cheaper task never lowers the count",
+            "With deadlines and durations (Course Schedule III, LC 630) → sort by deadline, max-heap of durations, drop the longest when over → O(n log n)",
+            "<strong>Beautiful Numbers</strong>: several HackerEarth problems share the name, so restate it first; the digit-square form (repeat the sum of squared digits, beautiful if it reaches 1) is Happy Number, LC 202 → cycle detection, memoised across [L, R]",
+            "OA hygiene: read the constraints first (n ≤ 10⁵ → O(n log n)), read input with <code>sys.stdin</code>"
+          ],
+          "links": [
+            {
+              "label": "P14 top k elements",
+              "target": "04-DSA-V2/C-searching-and-selection/P14-top-k-elements"
+            },
+            {
+              "label": "P02 fast and slow pointers",
+              "target": "04-DSA-V2/A-arrays-and-pointers/P02-fast-and-slow-pointers"
+            }
+          ],
+          "askedAt": [
+            {
+              "companies": [
+                {
+                  "company": "PayPal",
+                  "role": "Software Engineer 3 (CL6)"
+                }
+              ],
+              "round": "OA",
+              "level": "Medium",
+              "bank": "Q117"
+            }
+          ],
+          "flow": "restate → constraints → greedy or heap → test the edge cases",
+          "trap": "a knapsack DP for a count objective, where greedy is optimal"
         }
       ]
     }

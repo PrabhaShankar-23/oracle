@@ -35,6 +35,7 @@ const FastApiNotePage = lazy(() => import('./pages/fastapi/FastApiNotePage'))
 const ReactNotePage = lazy(() => import('./pages/react/ReactNotePage'))
 const GameDayRecallPage = lazy(() => import('./pages/game-day/GameDayRecallPage'))
 const GameDayDocPage = lazy(() => import('./pages/game-day/GameDayDocPage'))
+const GameDayIndustryPage = lazy(() => import('./pages/game-day/GameDayIndustryPage'))
 const AiCodingDocPage = lazy(() => import('./pages/ai-coding/AiCodingDocPage'))
 
 export default function App() {
@@ -77,6 +78,7 @@ export default function App() {
           <Route path="ai-ml/llm-production/:slug" element={<LlmNotePage />} />
           <Route path="ai-ml/llm-evals/:slug" element={<EvalsNotePage />} />
           <Route path="ai-ml/nlp-classical/:slug" element={<NlpNotePage />} />
+          <Route path="game-day/industry" element={<GameDayIndustryPage />} />
           <Route path="game-day/recall/:slug" element={<GameDayRecallPage />} />
           <Route path="game-day/:slug" element={<GameDayDocPage />} />
           <Route path="ai-coding/:slug" element={<AiCodingDocPage />} />

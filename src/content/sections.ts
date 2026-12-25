@@ -70,6 +70,8 @@ const RECALL_ORDER = [
   'databases', 'java-spring',
   // Front-end
   'react',
+  // Own system, defended
+  'utkarsh-architecture',
 ]
 
 function recallInOrder() {
@@ -290,6 +292,12 @@ export const sections: Section[] = [
             : 'STAR stories, with the numbers that make them land.',
         group: 'Before you go in',
       })),
+      {
+        title: 'Asked in industry',
+        path: '/game-day/industry',
+        description: `${manifest.gameDayIndustry.questions} recall questions reported from real 2026 loops, ${manifest.gameDayIndustry.companies} companies: filter by company, topic, round and level.`,
+        group: 'Recall',
+      },
       ...recallInOrder().map((t, i) => ({
         title: `${i + 1}. ${t.title}`,
         path: `/game-day/recall/${t.slug}`,

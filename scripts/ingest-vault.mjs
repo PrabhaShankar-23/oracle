@@ -647,22 +647,25 @@ const GAME_DAY_FILES = [
   '17-NLP-CLASSICAL.md',
   '18-REACT.md',
   '19-PROMPT-ENGINEERING.md',
+  // Topic sections (`## 🎧 Voice pipeline`) with no A–F letters, questions numbered `0a`, `0b`, `1`…
+  '20-UTKARSH-ARCHITECTURE.md',
 ]
 
-const GAME_DAY_MARKS = { '⭐': 'decides', '🔥': 'trending', '📍': 'asked' }
+// 🏢 = reported asked in a real interview loop; the `**🏢 Asked at:**` lines under the heading say where.
+const GAME_DAY_MARKS = { '⭐': 'decides', '🔥': 'trending', '📍': 'asked', '🏢': 'industry' }
 
 /** `## 🎬 A — Openers` → letter + name. Appendix headings (♻️, 📝) have no letter. */
 function parseBandHeading(raw) {
   const cleaned = raw.replace(/^[^\p{Letter}\p{Number}]+/u, '').trim()
-  const band = /^([A-F])\s+—\s+(.*)$/.exec(cleaned)
+  const band = /^([A-G])\s+—\s+(.*)$/.exec(cleaned)
   return band ? { letter: band[1], name: band[2] } : { letter: null, name: cleaned }
 }
 
-/** `1. ⭐ 🔥 "How do you pick?"` → number, marks, text. */
+/** `1. ⭐ 🔥 "How do you pick?"` → number, marks, text. `0a.` keeps its letter as `suffix`. */
 function parseQuestionHeading(raw) {
-  const numbered = /^(\d+)\.\s*(.*)$/.exec(raw.trim())
+  const numbered = /^(\d+)([a-z]?)\.\s*(.*)$/.exec(raw.trim())
   if (!numbered) return null
-  let rest = numbered[2]
+  let rest = numbered[3]
   const marks = []
   for (const [glyph, mark] of Object.entries(GAME_DAY_MARKS)) {
     if (rest.includes(glyph)) {
@@ -679,12 +682,46 @@ function parseQuestionHeading(raw) {
   const prov = /^\*?\([^)]*\bQ\d+[^)]*\)\*?\s*/.exec(rest)
   if (prov) rest = rest.slice(prov[0].length)
   const tag = /^\*?(\([A-Z]\))\*?\s*/.exec(rest)
-  const body = (tag ? rest.slice(tag[0].length) : rest).trim().replace(/^["“”]+|["“”]+$/g, '').trim()
+  const body = (tag ? rest.slice(tag[0].length) : rest)
+    .trim()
+    // `"Tell me about yourself." *(when the round is about Utkarsh)*`: the aside follows the closing quote.
+    .replace(/["“”]\s*\*?\(([^)]*)\)\*?$/, ' ($1)')
+    .replace(/^["“”]+|["“”]+$/g, '')
+    .trim()
   return {
     number: Number(numbered[1]),
+    ...(numbered[2] && { suffix: numbered[2] }),
     marks,
     text: [badges.replace(/\s+/g, ''), tag?.[1], body].filter(Boolean).join(' '),
   }
+}
+
+/**
+ * `**🏢 Asked at:** Accenture — AI Engineer; Wipro — AI Engineer · **Round:** R1 · **Level:** Medium · **Bank:** Q001`
+ * → { companies: [{ company, role }], round, level, bank }. Takes the paragraph's plain text; one entry per line.
+ */
+function parseAskedAt(paragraph) {
+  return paragraph
+    .split(/\n|(?=🏢\s*Asked at:)/)
+    .map((l) => l.replace(/\s+/g, ' ').trim())
+    .filter((l) => /^🏢\s*Asked at:/.test(l))
+    .map((line) => {
+      const [head, ...fields] = line.replace(/^🏢\s*Asked at:\s*/, '').split(/\s+·\s+/)
+      const entry = {
+        companies: head
+          .split(/\s*;\s*/)
+          .filter(Boolean)
+          .map((item) => {
+            const [company, ...role] = item.split(/\s+—\s+/)
+            return { company: company.trim(), role: role.join(' — ').trim() }
+          }),
+      }
+      for (const f of fields) {
+        const kv = /^(Round|Level|Bank):\s*(.*)$/i.exec(f.trim())
+        if (kv) entry[kv[1].toLowerCase()] = kv[2].trim()
+      }
+      return entry
+    })
 }
 
 /** `[[04-RAG/01-foundations/02-Naive RAG pipeline]]` → a readable label. No site route resolves yet. */
@@ -1154,7 +1191,10 @@ async function ingestGameDay() {
 
       if (tag === 'h2') {
         const { letter, name } = parseBandHeading(text(el))
-        band = { id: `${slug}-${letter ? letter.toLowerCase() : slugify(name)}`, letter, name, questions: [] }
+        // 03-JAVA-SPRING already has a G band; the 🏢 G band added later must not reuse its id.
+        let id = `${slug}-${letter ? letter.toLowerCase() : slugify(name)}`
+        if (bands.some((b) => b.id === id)) id = `${id}-${slugify(name)}`
+        band = { id, letter, name, questions: [] }
         bands.push(band)
         question = null
         return
@@ -1163,7 +1203,7 @@ async function ingestGameDay() {
       if (tag === 'h6') {
         const parsed = parseQuestionHeading(text(el))
         if (!parsed || !band) return
-        question = { id: `${slug}-q${parsed.number}`, ...parsed, points: [], links: [], blocks: [] }
+        question = { id: `${slug}-q${parsed.number}${parsed.suffix ?? ''}`, ...parsed, points: [], links: [], blocks: [] }
         band.questions.push(question)
         return
       }
@@ -1172,7 +1212,10 @@ async function ingestGameDay() {
 
       // A question owns everything up to the next heading: a badge blockquote, the recall
       // <details>, and — where a phrasing drill was folded in — a Hint and a Recall-points block.
-      if (tag === 'blockquote') {
+      if (tag === 'p' && /^🏢\s*Asked at:/.test(text(el).trim())) {
+        // Where it was asked: shown as chips, kept out of the question body.
+        question.askedAt = [...(question.askedAt ?? []), ...parseAskedAt(el.text())]
+      } else if (tag === 'blockquote') {
         question.badge = text(el).replace(/^[^\p{Letter}\p{Number}]+/u, '').trim() || undefined
       } else if (tag === 'p' && /Phrasing drill/i.test(text(el))) {
         question.drillPrompt = text(el).replace(/^.*?Phrasing drill\s*—?\s*/i, '').trim()
@@ -1312,8 +1355,62 @@ async function ingestGameDay() {
       ),
     ),
   )
+  const industry = await writeGameDayIndustry(topics)
   const docs = await ingestGameDayDocs()
-  return { topics, docs }
+  return { topics, docs, industry }
+}
+
+/**
+ * Every 🏢 question across the recall files, flat, so `/game-day/industry` doesn't load each topic.
+ * `asks` counts company entries over all its `Asked at` lines; a 🏢 with no line (Java's Aug 2026 scan) has 0.
+ */
+async function writeGameDayIndustry(topics) {
+  const questions = topics.flatMap((t) =>
+    t.bands.flatMap((b) =>
+      b.questions
+        .filter((q) => q.marks.includes('industry'))
+        .map((q) => ({
+          id: q.id,
+          topic: t.slug,
+          topicTitle: t.title,
+          number: q.number,
+          ...(q.suffix && { suffix: q.suffix }),
+          text: q.text,
+          band: b.letter ?? b.name,
+          marks: q.marks,
+          askedAt: q.askedAt ?? [],
+          asks: (q.askedAt ?? []).reduce((n, a) => n + a.companies.length, 0),
+        })),
+    ),
+  )
+  const byCompany = new Map()
+  for (const q of questions) {
+    for (const a of q.askedAt) {
+      for (const { company } of a.companies) {
+        const c = byCompany.get(company) ?? { company, asks: 0, questions: new Set() }
+        c.asks += 1
+        c.questions.add(q.id)
+        byCompany.set(company, c)
+      }
+    }
+  }
+  const companies = [...byCompany.values()]
+    .map((c) => ({ company: c.company, asks: c.asks, questions: c.questions.size }))
+    .sort((a, b) => b.asks - a.asks || a.company.localeCompare(b.company))
+  const banks = new Set(questions.flatMap((q) => q.askedAt.map((a) => a.bank).filter(Boolean)))
+  const data = {
+    totals: {
+      questions: questions.length,
+      asks: questions.reduce((n, q) => n + q.asks, 0),
+      companies: companies.length,
+      bankRows: banks.size,
+    },
+    companies,
+    questions,
+  }
+  await write('game-day-industry.json', data)
+  console.log(`  industry: ${questions.length} questions, ${data.totals.asks} asks, ${companies.length} companies, ${banks.size} bank rows`)
+  return data.totals
 }
 
 /* ---------------- Agentic design decisions (06-ai-systems/agentic-design) ---------------- */
@@ -2487,6 +2584,7 @@ async function writeManifest(dsa, caseStudies, webrtc, utils, aiSystems, gameDay
       count: t.bands.reduce((n, b) => n + b.questions.length, 0),
       bands: t.bands.map((b) => ({ id: b.id, letter: b.letter, name: b.name, count: b.questions.length })),
     })),
+    gameDayIndustry: gameDay.industry,
     agenticDecisions: agentic.flatMap((sec) =>
       sec.notes.map((n) => ({
         slug: n.slug,
