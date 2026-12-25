@@ -638,6 +638,7 @@
             "Good for: <code>=</code>, <code>&lt;</code>, <code>&gt;</code>, <code>BETWEEN</code>, <code>ORDER BY</code>, prefix <code>LIKE 'abc%'</code>",
             "Not used: function on the column (<code>LOWER(email)</code>), leading wildcard, implicit type cast",
             "Not used: <strong>low selectivity</strong> → the planner prefers a scan to many random reads",
+            "Not used: the <strong>leading column of a composite index</strong> is missing, unless Postgres 18 <strong>skip scan</strong> applies (few distinct leading values, Q19)",
             "Every index is paid for on <strong>every write</strong>"
           ],
           "links": [
@@ -669,9 +670,11 @@
           "points": [
             "<strong>Leftmost prefix:</strong> usable from the first column onward, in order",
             "<code>WHERE customer_id = 1 AND created_at &gt; …</code> → seek on both <svg class=\"md-icon\" viewBox=\"0 0 24 24\" width=\"1.15em\" height=\"1.15em\" fill=\"currentColor\" aria-hidden=\"true\" style=\"vertical-align:-0.2em;flex-shrink:0\"><path d=\"M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2m0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8m4.59-12.42L10 14.17l-2.59-2.58L6 13l4 4 8-8z\"></path></svg>",
-            "<code>WHERE created_at &gt; …</code> alone → <strong>full scan</strong>, the index can't be entered",
+            "<code>WHERE created_at &gt; …</code> alone → <strong>full scan</strong>: dates are sorted only within each customer",
+            "<strong>Postgres 18 skip scan:</strong> the index <em>can</em> serve a missing leading column by descending once per distinct leading value, so it wins only when that column has <strong>few</strong> values",
             "Order rule: <strong>equality columns first, then the range column</strong>, then sort columns",
-            "Run on SQLite: first query → <code>SEARCH … USING INDEX (customer_id=? AND created_at&gt;?)</code>; second → <code>SCAN orders</code>"
+            "Run on SQLite: first query → <code>SEARCH … USING INDEX (customer_id=? AND created_at&gt;?)</code>; second → <code>SCAN orders</code>",
+            "Run on Postgres 18: 2,000 customers → <code>Seq Scan</code>; index <code>(region, ts)</code> with 4 regions, <code>WHERE ts = 777</code> → <code>Index Only Scan … Index Searches: 5</code>"
           ],
           "links": [
             {
@@ -679,8 +682,8 @@
               "target": "11-dbms/Sql/02-Schema-and-Indexing/Index-Internals"
             }
           ],
-          "flow": "equality columns → one range column → anything after the range can't seek",
-          "trap": "ordering columns by \"most selective first\" regardless of the predicates",
+          "flow": "equality columns → one range column → anything after the range can't seek → (PG 18) skip scan if the leader has few values",
+          "trap": "ordering columns by \"most selective first\" regardless of the predicates; or \"never usable without the leading column\" on Postgres 18",
           "modelAnswer": {
             "type": "concept",
             "spine": [
