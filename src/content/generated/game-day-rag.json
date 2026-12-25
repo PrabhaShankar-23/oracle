@@ -2017,6 +2017,77 @@
           "trap": "one blended accuracy number on a set the team wrote itself"
         }
       ]
+    },
+    {
+      "id": "rag-trend-scan",
+      "letter": null,
+      "name": "Trend scan — Dec 2026",
+      "questions": [
+        {
+          "id": "rag-q73",
+          "number": 73,
+          "marks": [
+            "trending"
+          ],
+          "text": "Your vector DB, reranker or LLM provider is down. How does the assistant degrade?",
+          "points": [
+            "Map each dependency to a degraded mode <strong>before</strong> the outage: what still works without it",
+            "Reranker down → skip it, serve the fused top-k (quality dips, answers still come)",
+            "Vector store down → BM25 / keyword index or a semantic answer cache; dense-only stacks have nothing",
+            "LLM provider down → second provider behind a router; else return the retrieved passages with links, no generation",
+            "Per-call timeouts + circuit breakers so a slow dependency fails fast instead of piling up",
+            "Tell the user (\"limited mode\"), log the mode on every trace, alert on time spent degraded"
+          ],
+          "links": [
+            {
+              "label": "RAG Reference Architecture — Ingestion vs Serving Separation",
+              "target": "04-RAG/12-Production RAG Systems (arch lens)/01-RAG Reference Architecture — Ingestion vs Serving Separation"
+            },
+            {
+              "label": "Reliability engineering",
+              "target": "03-Agentic-AI/11-Production Agentic Systems (architect lens)/02-Reliability engineering"
+            },
+            {
+              "label": "Handling I Don't Know — Abstention",
+              "target": "04-RAG/09-Generation &amp; Augmentation/04-Handling I Don't Know — Abstention"
+            }
+          ],
+          "flow": "dependency map → timeout + breaker → fallback per stage → label the answer → alert",
+          "trap": "\"we'd retry\": retries against a dead dependency multiply load and latency; it needs a mode, not a loop"
+        },
+        {
+          "id": "rag-q74",
+          "number": 74,
+          "marks": [
+            "trending"
+          ],
+          "text": "Design semantic search over a 5M-product e-commerce catalogue.",
+          "points": [
+            "Queries are short and mixed: brands, SKUs, sizes (\"nike air 42\") → <strong>hybrid</strong>: BM25 for exact terms + dense for intent, fused with RRF",
+            "Structured attributes (price, size, stock, region) are <strong>filters</strong>, not embeddings: self-query parses them out of the text",
+            "Index title + key attributes + a short description per product; re-embed on catalogue change via CDC",
+            "Retrieve ~100, rerank to 20 with a cross-encoder; blend business signals (stock, margin, CTR) after relevance",
+            "Measure offline nDCG@10 on judged queries, online CTR / add-to-cart / zero-result rate",
+            "Latency budget ~100–200 ms: no LLM on the hot path, cache popular queries"
+          ],
+          "links": [
+            {
+              "label": "Hybrid Search — Dense + Sparse Fusion",
+              "target": "04-RAG/06-Retrieval/03-Hybrid Search — Dense + Sparse Fusion"
+            },
+            {
+              "label": "Metadata &amp; Self Query Retrieval",
+              "target": "04-RAG/06-Retrieval/06-Metadata &amp; Self-Query Retrieval"
+            },
+            {
+              "label": "The Retrieve Many Rerank Few Pattern",
+              "target": "04-RAG/08-Reranking &amp; Post-Retrieval/05-The Retrieve-Many-Rerank-Few Pattern"
+            }
+          ],
+          "flow": "parse filters → hybrid retrieve → rerank → business blend → log clicks → judged-set eval",
+          "trap": "pure vector search: it misses exact SKUs and sizes, and puts out-of-stock items first"
+        }
+      ]
     }
   ]
 }

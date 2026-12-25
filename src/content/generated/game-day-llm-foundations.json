@@ -1283,6 +1283,71 @@
           "trap": "training on raw clicks: position and popularity bias feed back into the next model"
         }
       ]
+    },
+    {
+      "id": "llm-foundations-trend-scan",
+      "letter": null,
+      "name": "Trend scan — Dec 2026",
+      "questions": [
+        {
+          "id": "llm-foundations-q50",
+          "number": 50,
+          "marks": [
+            "trending"
+          ],
+          "text": "Training a decoder is parallel across positions, but generation is one token at a time. Why?",
+          "points": [
+            "<strong>Causal mask</strong>: before the softmax, future positions get −∞, so position i sees only ≤ i",
+            "Training: the whole known sequence goes in at once (<strong>teacher forcing</strong>); every position predicts its next token in one pass → a loss at every position",
+            "Generation: token t+1 doesn't exist until token t is sampled, so decode is sequential",
+            "Earlier states never change when a token is appended → the <strong>KV cache</strong> stores them; each step computes only the new token",
+            "Serving mirrors this: prefill is parallel (compute-bound), decode is one step at a time (memory-bound)"
+          ],
+          "links": [
+            {
+              "label": "Encoder only vs Decoder only vs Encoder Decoder",
+              "target": "02-DL/03-Transformer Architecture Core/01-Encoder-only vs Decoder-only vs Encoder-Decoder"
+            },
+            {
+              "label": "The Transformer Block, End to End",
+              "target": "02-DL/03-Transformer Architecture Core/08-The Transformer Block, End-to-End"
+            },
+            {
+              "label": "KV Cache &amp; Its Mitigations",
+              "target": "02-DL/03-Transformer Architecture Core/09-KV Cache &amp; Its Mitigations"
+            }
+          ],
+          "flow": "causal mask → parallel loss in training → sequential sampling → KV cache → prefill vs decode",
+          "trap": "\"attention is sequential\": attention is parallel; the dependency is on sampled outputs"
+        },
+        {
+          "id": "llm-foundations-q51",
+          "number": 51,
+          "marks": [
+            "trending"
+          ],
+          "text": "BERT, GPT or T5: which family for classification, embeddings, translation and chat?",
+          "points": [
+            "Same block, different mask and objective: encoder = bidirectional (masked LM) · decoder = causal (next token) · enc–dec = encoder + cross-attention",
+            "Classification at scale, embeddings, rerankers → <strong>encoder</strong>: sees both sides, small and fast",
+            "Chat, agents, open generation → <strong>decoder</strong>: one model, prompting replaces task heads",
+            "Translation, speech-to-text (Whisper) → <strong>encoder–decoder</strong>: input and output are different sequences",
+            "A decoder can classify too: pick it when you need zero-shot or few labels, an encoder when you have labels and a latency budget"
+          ],
+          "links": [
+            {
+              "label": "Encoder only vs Decoder only vs Encoder Decoder",
+              "target": "02-DL/03-Transformer Architecture Core/01-Encoder-only vs Decoder-only vs Encoder-Decoder"
+            },
+            {
+              "label": "Inductive Biases &amp; Pretraining Objectives",
+              "target": "02-DL/03-Transformer Architecture Core/02-Inductive Biases &amp; Pretraining Objectives"
+            }
+          ],
+          "flow": "task → needs to generate? → input ≠ output sequence? → pick the family",
+          "trap": "\"decoder-only won, so use GPT for everything\": an encoder beats it on cost and latency for embeddings and labelled classification"
+        }
+      ]
     }
   ]
 }

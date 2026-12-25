@@ -594,6 +594,94 @@
           "trap": "blending fluency and hallucination into one average, or choosing the threshold after seeing the numbers"
         }
       ]
+    },
+    {
+      "id": "ai-safety-security-quality-trend-scan",
+      "letter": null,
+      "name": "Trend scan — Dec 2026",
+      "questions": [
+        {
+          "id": "ai-safety-security-quality-q14",
+          "number": 14,
+          "marks": [
+            "trending"
+          ],
+          "text": "Your LLM judge scores almost everything 4 out of 5. Fix it.",
+          "points": [
+            "A 1–5 scale with vague anchors collapses to the middle: it can't separate good from great",
+            "Split the rubric: <strong>one binary pass/fail per failure mode</strong> (cites a source? answers the question? policy kept?)",
+            "Give each criterion a pass and a fail example; ask for reasoning before the verdict",
+            "Re-validate on 60–200 human labels: TPR and TNR per criterion, not overall agreement",
+            "If you must rank, use <strong>pairwise</strong> with both orders instead of an absolute score"
+          ],
+          "links": [
+            {
+              "label": "LLM as a Judge",
+              "target": "09-LLM-Evals/02-Methods &amp; Graders/03-LLM-as-a-Judge"
+            },
+            {
+              "label": "Judge Meta Evaluation — TPR, TNR, Kappa &amp; Bias Tests",
+              "target": "09-LLM-Evals/02-Methods &amp; Graders/04-Judge Meta-Evaluation — TPR, TNR, Kappa &amp; Bias Tests"
+            }
+          ],
+          "flow": "vague scale → binary criteria with examples → reason then verdict → TPR/TNR on human labels",
+          "trap": "tuning the prompt until the average looks right: a judge that can't fail anything has no signal"
+        },
+        {
+          "id": "ai-safety-security-quality-q15",
+          "number": 15,
+          "marks": [
+            "trending"
+          ],
+          "text": "A model tops a public benchmark but underwhelms on your task. Contamination, overfitting or something else?",
+          "points": [
+            "<strong>Contamination</strong>: test items were in its training data, so the score is memory. Check n-gram overlap, canary strings, a drop on rewritten or post-cutoff items",
+            "<strong>Saturation</strong>: every strong model is near the ceiling, so the benchmark can't rank them; not cheating",
+            "<strong>Config gaming</strong>: more shots, CoT, best-of-n in the vendor's run; rerun with your config",
+            "<strong>Mismatch</strong>: the benchmark isn't your task; that is the usual answer",
+            "Decide with your own golden set, versioned and private"
+          ],
+          "links": [
+            {
+              "label": "Benchmark Mechanics — Harness, Run Config, Contamination &amp; Saturation",
+              "target": "09-LLM-Evals/03-Model Evals &amp; Benchmarks/02-Benchmark Mechanics — Harness, Run Config, Contamination &amp; Saturation"
+            },
+            {
+              "label": "Picking a Model with a Custom Eval",
+              "target": "09-LLM-Evals/03-Model Evals &amp; Benchmarks/05-Picking a Model with a Custom Eval"
+            }
+          ],
+          "flow": "rewritten slice → same run config → own golden set → decide",
+          "trap": "calling every gap contamination: contamination is seen-in-training, overfitting is tuned-to-the-benchmark; both differ from simple task mismatch"
+        },
+        {
+          "id": "ai-safety-security-quality-q16",
+          "number": 16,
+          "marks": [
+            "trending"
+          ],
+          "text": "Pointwise or pairwise judging: when do you use each?",
+          "points": [
+            "<strong>Pointwise</strong> (score one answer vs a rubric): objective criteria, gates in CI, monitoring a single version",
+            "<strong>Pairwise</strong> (pick the better of two): subjective quality, comparing a candidate with the baseline",
+            "Pairwise needs both orders (position bias); disagreement = tie; report the tie policy",
+            "Pairwise costs two calls per case and gives a win rate, not an absolute bar",
+            "Either way: validate on human labels, judge from another model family, report n and an interval"
+          ],
+          "links": [
+            {
+              "label": "LLM as a Judge",
+              "target": "09-LLM-Evals/02-Methods &amp; Graders/03-LLM-as-a-Judge"
+            },
+            {
+              "label": "Statistical Rigor in Evals — Error Bars &amp; Paired Tests",
+              "target": "09-LLM-Evals/06-Regression &amp; Statistics/01-Statistical Rigor in Evals — Error Bars &amp; Paired Tests"
+            }
+          ],
+          "flow": "objective → pointwise binary · subjective or A vs B → pairwise both orders → validate → interval",
+          "trap": "a single-order pairwise judge: the first slot wins close cases, so your new model \"wins\" by position"
+        }
+      ]
     }
   ]
 }

@@ -1684,6 +1684,141 @@
           "trap": "one LLM agent per function \"negotiating\" the numbers: the solver owns the numbers"
         }
       ]
+    },
+    {
+      "id": "agentic-ai-trend-scan",
+      "letter": null,
+      "name": "Trend scan — Dec 2026",
+      "questions": [
+        {
+          "id": "agentic-ai-q64",
+          "number": 64,
+          "marks": [
+            "trending"
+          ],
+          "text": "Design a browser agent that books travel end to end. Hard rule: it never spends money without a human approving.",
+          "points": [
+            "Prefer APIs; fall back to <strong>DOM / accessibility tree</strong> actions; screenshots + coordinates only for canvases and odd widgets",
+            "Loop: observe → one action → verify the page changed → repeat; cap steps, seconds and cost per task",
+            "Run in a sandboxed browser, no saved card data; the agent can fill the cart but <strong>cannot press Pay</strong>",
+            "Payment is a separate tool that requires an approval token from a human, shown item + total + card",
+            "Treat page text as untrusted (indirect injection); allowlist the booking sites",
+            "Measure task success, actions with no effect, human take-overs, cost per completed booking"
+          ],
+          "links": [
+            {
+              "label": "Computer Use or Browser Use",
+              "target": "03-Agentic-AI/03-Tool use-Function calling/08-Computer Use or Browser Use"
+            },
+            {
+              "label": "Human in the loop",
+              "target": "03-Agentic-AI/10-Safety, Security &amp; Guardrails/07-Human-in-the-loop"
+            },
+            {
+              "label": "Prompt injection in agents",
+              "target": "03-Agentic-AI/10-Safety, Security &amp; Guardrails/02-Prompt injection in agents"
+            }
+          ],
+          "flow": "API or DOM first → act → verify → budget → approval gate at the money step → audit log",
+          "trap": "putting \"never spend money\" in the prompt: a rule the model can talk itself past is not a control; the gate must sit outside the model"
+        },
+        {
+          "id": "agentic-ai-q65",
+          "number": 65,
+          "marks": [
+            "trending"
+          ],
+          "text": "Thousands of agent runs at once. How do you scale the runtime?",
+          "points": [
+            "Runs are long and bursty → <strong>queue + stateless workers</strong>; the request returns a run ID, the client streams or polls",
+            "All state outside the worker: checkpoint after each step (messages, budget, pending approvals, version)",
+            "A crashed or redeployed worker → another loads the last checkpoint; side effects resolved by idempotency key",
+            "Shared limits: a semaphore per tool / provider across runs, sized to its rate limit; per-tenant quotas so one tenant can't starve others",
+            "Scale workers on queue depth and wait time, not CPU: they mostly wait on I/O",
+            "Watch queue age, runs in flight, 429s, cost per run"
+          ],
+          "links": [
+            {
+              "label": "Deployment and scaling",
+              "target": "03-Agentic-AI/11-Production Agentic Systems (architect lens)/09-Deployment and scaling"
+            },
+            {
+              "label": "Concurrency and parallelism",
+              "target": "03-Agentic-AI/11-Production Agentic Systems (architect lens)/06-Concurrency and parallelism"
+            },
+            {
+              "label": "Statefulness and persistence",
+              "target": "03-Agentic-AI/11-Production Agentic Systems (architect lens)/07-Statefulness and persistence"
+            }
+          ],
+          "flow": "enqueue → stateless worker → checkpoint per step → per-dependency caps → scale on queue depth",
+          "trap": "one long HTTP request per run held by an in-memory process: deploys and crashes lose every run in flight"
+        },
+        {
+          "id": "agentic-ai-q66",
+          "number": 66,
+          "marks": [
+            "trending"
+          ],
+          "text": "How do you detect hallucinated tool calls in real time?",
+          "points": [
+            "Three kinds: a tool that doesn't exist, wrong or invented arguments, a call that doesn't fit the task or the user",
+            "Strict schemas + constrained decoding remove shape errors; names come from the declared list only",
+            "Your code re-validates before executing: schema, then rules a schema can't hold (does this user own order 123?)",
+            "Ground arguments: IDs and amounts must appear in the conversation or an earlier tool result",
+            "Invalid call → structured error back to the model with what was wrong; count retries, stop after N",
+            "Log every rejected call; rejection rate per tool is an alert and a golden-set source"
+          ],
+          "links": [
+            {
+              "label": "Tool Schemas",
+              "target": "03-Agentic-AI/03-Tool use-Function calling/02-Tool Schemas"
+            },
+            {
+              "label": "Function calling",
+              "target": "03-Agentic-AI/03-Tool use-Function calling/01-Function calling"
+            },
+            {
+              "label": "Structured Output &amp; Constrained Decoding",
+              "target": "03-Agentic-AI/03-Tool use-Function calling/04-Structured Output &amp; Constrained Decoding"
+            }
+          ],
+          "flow": "strict schema → validate → ground arguments → authorize → reject with reason → log",
+          "trap": "trusting strict mode: it guarantees well-formed JSON, not that the order ID is real or the user's"
+        },
+        {
+          "id": "agentic-ai-q67",
+          "number": 67,
+          "marks": [
+            "trending"
+          ],
+          "text": "Design a document-extraction pipeline (invoices, claims) with validation and human review.",
+          "points": [
+            "It is a <strong>workflow</strong>, not an agent: parse → classify → extract → validate → route; the steps are known",
+            "Parse layout first (tables, multi-column, scans → OCR); a bad parse caps every later step",
+            "Extract into a strict schema with per-field source spans, so a reviewer sees where each value came from",
+            "Validate with code: totals add up, dates parse, vendor exists, duplicates rejected",
+            "Route by risk: passes all checks + high confidence → auto; else a review queue with the doc and fields side by side",
+            "Reviewer corrections become labelled data; track straight-through rate and field accuracy"
+          ],
+          "links": [
+            {
+              "label": "Structured Output &amp; Constrained Decoding",
+              "target": "03-Agentic-AI/03-Tool use-Function calling/04-Structured Output &amp; Constrained Decoding"
+            },
+            {
+              "label": "Human in the loop",
+              "target": "03-Agentic-AI/10-Safety, Security &amp; Guardrails/07-Human-in-the-loop"
+            },
+            {
+              "label": "Pdf parsing pitfalls",
+              "target": "04-RAG/02- Ingestion &amp; Parsing/02-Pdf-parsing-pitfalls"
+            }
+          ],
+          "flow": "parse → extract to schema → code checks → confidence route → human queue → corrections to goldens",
+          "trap": "trusting the model's own confidence score: use rule failures and field-level agreement checks to route"
+        }
+      ]
     }
   ]
 }
