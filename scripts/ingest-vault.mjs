@@ -649,6 +649,7 @@ const GAME_DAY_FILES = [
   '19-PROMPT-ENGINEERING.md',
   // Topic sections (`## 🎧 Voice pipeline`) with no A–F letters, questions numbered `0a`, `0b`, `1`…
   '20-UTKARSH-ARCHITECTURE.md',
+  '21-JAVASCRIPT-TYPESCRIPT.md',
 ]
 
 // 🏢 = reported asked in a real interview loop; the `**🏢 Asked at:**` lines under the heading say where.
@@ -749,6 +750,8 @@ function prettifyTitle(raw) {
       const bare = w.replace(/[^\p{Letter}]/gu, '')
       if (GAME_DAY_ACRONYMS.has(bare.toUpperCase()) && w === w.toUpperCase()) return bare.toUpperCase()
       if (/^FASTAPI$/i.test(bare)) return 'FastAPI'
+      if (/^JAVASCRIPT$/i.test(bare)) return 'JavaScript'
+      if (/^TYPESCRIPT$/i.test(bare)) return 'TypeScript'
       return w === w.toUpperCase() ? w.charAt(0) + w.slice(1).toLowerCase() : w
     })
     .join('')

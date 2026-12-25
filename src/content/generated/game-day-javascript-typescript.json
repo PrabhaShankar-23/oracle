@@ -1,0 +1,1048 @@
+{
+  "slug": "javascript-typescript",
+  "number": 21,
+  "icon": "🟨",
+  "title": "JavaScript & TypeScript",
+  "meta": [
+    "<strong>This is a trigger file, not study material.</strong> Question visible → answer OUT LOUD (predict the output, or write the code) → <em>then</em> expand → grade what you missed.",
+    "<svg class=\"md-icon\" viewBox=\"0 0 24 24\" width=\"1.15em\" height=\"1.15em\" fill=\"currentColor\" aria-hidden=\"true\" style=\"vertical-align:-0.2em;flex-shrink:0\"><path d=\"m12 17.27 4.15 2.51c.76.46 1.69-.22 1.49-1.08l-1.1-4.72 3.67-3.18c.67-.58.31-1.68-.57-1.75l-4.83-.41-1.89-4.46c-.34-.81-1.5-.81-1.84 0L9.19 8.63l-4.83.41c-.88.07-1.24 1.17-.57 1.75l3.67 3.18-1.1 4.72c-.2.86.73 1.54 1.49 1.08z\"></path></svg> = decides the round. <svg class=\"md-icon\" viewBox=\"0 0 24 24\" width=\"1.15em\" height=\"1.15em\" fill=\"currentColor\" aria-hidden=\"true\" style=\"vertical-align:-0.2em;flex-shrink:0\"><path d=\"m16 6-.44.55c-.42.52-.98.75-1.54.75C13 7.3 12 6.52 12 5.3V2S4 6 4 13c0 4.42 3.58 8 8 8s8-3.58 8-8c0-2.96-1.61-5.62-4-7m-4 13c-1.1 0-2-.87-2-1.94 0-.51.2-.99.58-1.36L12 14.3l1.43 1.4c.37.37.57.85.57 1.36 0 1.07-.9 1.94-2 1.94m3.96-1.5c.04-.36.22-1.89-1.13-3.22L12 11.5l-2.83 2.78C7.81 15.62 8 17.16 8.04 17.5 6.79 16.4 6 14.79 6 13c0-3.16 2.13-5.65 4.03-7.25.23 1.99 1.93 3.55 3.99 3.55.78 0 1.54-.23 2.18-.66C17.34 9.78 18 11.35 18 13c0 1.79-.79 3.4-2.04 4.5\"></path></svg> = trending 2026. <svg class=\"md-icon\" viewBox=\"0 0 24 24\" width=\"1.15em\" height=\"1.15em\" fill=\"currentColor\" aria-hidden=\"true\" style=\"vertical-align:-0.2em;flex-shrink:0\"><path d=\"M12 12c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2m6-1.8C18 6.57 15.35 4 12 4s-6 2.57-6 6.2c0 2.34 1.95 5.44 6 9.14 4.05-3.7 6-6.8 6-9.14M12 2c4.2 0 8 3.22 8 8.2 0 3.32-2.67 7.25-8 11.8-5.33-4.55-8-8.48-8-11.8C4 5.22 7.8 2 12 2\"></path></svg> = <em>you</em> were asked this.",
+    "<strong>Created:</strong> 25 Dec 2026 · <strong>Depth:</strong> <code>13-js/</code> (33 notes) · <strong>Generator:</strong> [[meta_prompts/interview_day_prompt_v2]], plus the write-it entry form of [[meta_prompts/databases_recall_prompt_v1]]",
+    "<strong>Not trend-scanned to the <svg class=\"md-icon\" viewBox=\"0 0 24 24\" width=\"1.15em\" height=\"1.15em\" fill=\"currentColor\" aria-hidden=\"true\" style=\"vertical-align:-0.2em;flex-shrink:0\"><path d=\"m16 6-.44.55c-.42.52-.98.75-1.54.75C13 7.3 12 6.52 12 5.3V2S4 6 4 13c0 4.42 3.58 8 8 8s8-3.58 8-8c0-2.96-1.61-5.62-4-7m-4 13c-1.1 0-2-.87-2-1.94 0-.51.2-.99.58-1.36L12 14.3l1.43 1.4c.37.37.57.85.57 1.36 0 1.07-.9 1.94-2 1.94m3.96-1.5c.04-.36.22-1.89-1.13-3.22L12 11.5l-2.83 2.78C7.81 15.62 8 17.16 8.04 17.5 6.79 16.4 6 14.79 6 13c0-3.16 2.13-5.65 4.03-7.25.23 1.99 1.93 3.55 3.99 3.55.78 0 1.54-.23 2.18-.66C17.34 9.78 18 11.35 18 13c0 1.79-.79 3.4-2.04 4.5\"></path></svg> bar:</strong> an open-web check on 25 Dec 2026 found prep guides and one candidate report, so no question carries <svg class=\"md-icon\" viewBox=\"0 0 24 24\" width=\"1.15em\" height=\"1.15em\" fill=\"currentColor\" aria-hidden=\"true\" style=\"vertical-align:-0.2em;flex-shrink:0\"><path d=\"m16 6-.44.55c-.42.52-.98.75-1.54.75C13 7.3 12 6.52 12 5.3V2S4 6 4 13c0 4.42 3.58 8 8 8s8-3.58 8-8c0-2.96-1.61-5.62-4-7m-4 13c-1.1 0-2-.87-2-1.94 0-.51.2-.99.58-1.36L12 14.3l1.43 1.4c.37.37.57.85.57 1.36 0 1.07-.9 1.94-2 1.94m3.96-1.5c.04-.36.22-1.89-1.13-3.22L12 11.5l-2.83 2.78C7.81 15.62 8 17.16 8.04 17.5 6.79 16.4 6 14.79 6 13c0-3.16 2.13-5.65 4.03-7.25.23 1.99 1.93 3.55 3.99 3.55.78 0 1.54-.23 2.18-.66C17.34 9.78 18 11.35 18 13c0 1.79-.79 3.4-2.04 4.5\"></path></svg>. No <svg class=\"md-icon\" viewBox=\"0 0 24 24\" width=\"1.15em\" height=\"1.15em\" fill=\"currentColor\" aria-hidden=\"true\" style=\"vertical-align:-0.2em;flex-shrink:0\"><path d=\"M12 12c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2m6-1.8C18 6.57 15.35 4 12 4s-6 2.57-6 6.2c0 2.34 1.95 5.44 6 9.14 4.05-3.7 6-6.8 6-9.14M12 2c4.2 0 8 3.22 8 8.2 0 3.32-2.67 7.25-8 11.8-5.33-4.55-8-8.48-8-11.8C4 5.22 7.8 2 12 2\"></path></svg> either; add them from real loops."
+  ],
+  "bands": [
+    {
+      "id": "javascript-typescript-a",
+      "letter": "A",
+      "name": "Openers",
+      "questions": [
+        {
+          "id": "javascript-typescript-q1",
+          "number": 1,
+          "marks": [
+            "decides"
+          ],
+          "text": "Explain the event loop in a minute.",
+          "points": [
+            "<strong>One stack</strong>, run to completion: nothing interrupts running JS",
+            "<strong>Task</strong> = script, click, timer · <strong>microtask</strong> = <code>then</code>, code after <code>await</code>, <code>queueMicrotask</code>",
+            "After each task: drain <strong>all</strong> microtasks, including new ones",
+            "Only then: maybe <strong>paint</strong> → next task",
+            "<code>setTimeout(f, 100)</code> = <em>not before</em> 100 ms"
+          ],
+          "links": [
+            {
+              "label": "Event Loop",
+              "target": "13-js/04-Asynchronous-Javascript/Event-Loop"
+            }
+          ],
+          "flow": "one task → stack empty → all microtasks → maybe paint → next task",
+          "trap": "\"async code runs on another thread\""
+        },
+        {
+          "id": "javascript-typescript-q2",
+          "number": 2,
+          "marks": [],
+          "text": "What is a closure, and where did you last use one on purpose?",
+          "points": [
+            "Function + link to the <strong>scope where it was written</strong>",
+            "Captures the <strong>variable</strong>, not its value → sees later writes",
+            "One outer call = one shared environment; two calls = two",
+            "Uses: debounce timer id · private state · memo cache · partial application",
+            "Cost: what it can reach <strong>stays in memory</strong>"
+          ],
+          "links": [
+            {
+              "label": "scope_and_closures",
+              "target": "13-js/01-language-fundamentals/scope_and_closures"
+            }
+          ],
+          "flow": "outer runs → inner created, linked → outer returns → link keeps the scope alive",
+          "trap": "\"it stores a copy of the value\""
+        },
+        {
+          "id": "javascript-typescript-q3",
+          "number": 3,
+          "marks": [],
+          "text": "What decides the value of this?",
+          "points": [
+            "Regular function: the <strong>call site</strong>, not the definition",
+            "Order: <code>new</code> → <code>call</code> / <code>apply</code> / <code>bind</code> → <code>obj.f()</code> → bare <code>f()</code>",
+            "Bare call: <code>undefined</code> in strict code, global object in sloppy",
+            "<strong>Arrow</strong>: has none; looks outward like any name",
+            "First <code>bind</code> wins; <code>call</code> can't re-bind it"
+          ],
+          "links": [
+            {
+              "label": "this binding",
+              "target": "13-js/06-Object-model/this-binding"
+            }
+          ],
+          "flow": "arrow? → new? → explicit? → dot? → undefined",
+          "trap": "\"<code>this</code> is the object the method belongs to\""
+        },
+        {
+          "id": "javascript-typescript-q4",
+          "number": 4,
+          "marks": [],
+          "text": "How does inheritance work in JavaScript, and what does class add?",
+          "points": [
+            "Object → hidden link to its <strong>prototype</strong> → … → <code>null</code>",
+            "<strong>Read</strong> walks the chain · <strong>write</strong> creates an own property",
+            "<code>new F()</code>: create → link to <code>F.prototype</code> → run F → return",
+            "<code>class</code>: methods on the prototype, <strong>fields on the instance</strong>",
+            "New powers: engine-enforced <strong><code>#private</code></strong>, <code>super</code>, subclassing built-ins"
+          ],
+          "links": [
+            {
+              "label": "Prototypes",
+              "target": "13-js/06-Object-model/Prototypes"
+            },
+            {
+              "label": "Classes Object Model",
+              "target": "13-js/06-Object-model/Classes-Object-Model"
+            }
+          ],
+          "flow": "own property? → prototype → its prototype → null → undefined",
+          "trap": "\"<code>class</code> is only sugar\" (<code>#private</code> isn't)"
+        },
+        {
+          "id": "javascript-typescript-q5",
+          "number": 5,
+          "marks": [],
+          "text": "Are let and const hoisted?",
+          "points": [
+            "Yes: <strong>every</strong> declaration is registered on scope entry",
+            "Function → callable · <code>var</code> → <code>undefined</code> · <code>let</code> / <code>const</code> / <code>class</code> → <strong>uninitialised</strong>",
+            "Early read → <code>ReferenceError</code>: the <strong>temporal dead zone</strong>",
+            "An inner <code>let</code> shadows the outer name from the top of its block",
+            "<code>const</code> fixes the binding, not the object"
+          ],
+          "links": [
+            {
+              "label": "Hoisting",
+              "target": "13-js/01-language-fundamentals/Hoisting"
+            }
+          ],
+          "flow": "enter scope → register names → dead zone → declaration line runs → usable",
+          "trap": "\"<code>let</code> isn't hoisted\""
+        },
+        {
+          "id": "javascript-typescript-q6",
+          "number": 6,
+          "marks": [
+            "decides"
+          ],
+          "text": "What does TypeScript guarantee at run time?",
+          "points": [
+            "<strong>Nothing</strong>: types are checked, then <strong>erased</strong>",
+            "No <code>instanceof</code> on an interface, no <code>typeof T</code>",
+            "Inside your code: trust the checker · at the edges: <strong>parse</strong>",
+            "Edges = API responses, <code>JSON.parse</code>, env, storage, user input",
+            "Holes by design: <code>any</code>, <code>as</code>, lying predicates, array covariance"
+          ],
+          "links": [
+            {
+              "label": "Structural Typing",
+              "target": "13-js/08-TypeScript/Structural-Typing"
+            }
+          ],
+          "flow": "check shapes at build → erase → plain JS runs → validate at the boundary",
+          "trap": "<code>const user: User = await res.json()</code> as \"validation\""
+        }
+      ]
+    },
+    {
+      "id": "javascript-typescript-b",
+      "letter": "B",
+      "name": "Predict the output",
+      "questions": [
+        {
+          "id": "javascript-typescript-q7",
+          "number": 7,
+          "marks": [
+            "decides"
+          ],
+          "text": "In what order do the letters appear?",
+          "points": [
+            "<code>async</code> body is <strong>synchronous</strong> until the first <code>await</code> → E before H",
+            "Microtasks in queue order: F, then G",
+            "Microtasks drain after <strong>each</strong> task → C before D"
+          ],
+          "links": [
+            {
+              "label": "Event Loop",
+              "target": "13-js/04-Asynchronous-Javascript/Event-Loop"
+            }
+          ],
+          "prompt": "<pre><code class=\"language-js\">console.log('A')\nsetTimeout(() =&gt; {\n  console.log('B')\n  Promise.resolve().then(() =&gt; console.log('C'))\n}, 0)\nsetTimeout(() =&gt; console.log('D'), 0)\nconst job = async () =&gt; { console.log('E'); await null; console.log('F') }\njob()\nPromise.resolve().then(() =&gt; console.log('G'))\nconsole.log('H')\n</code></pre>",
+          "flow": "sync lines → microtasks → timer 1 → its microtasks → timer 2",
+          "trap": "B D C: treating both timers as one task"
+        },
+        {
+          "id": "javascript-typescript-q8",
+          "number": 8,
+          "marks": [],
+          "text": "Two loops, one keyword apart. What is printed?",
+          "points": [
+            "<code>var</code> → <strong>one</strong> <code>i</code> for the whole function, read after the loop ended it at 3",
+            "<code>let</code> → a <strong>fresh binding per iteration</strong>",
+            "Same closures; only the number of variables differs",
+            "Old fix: a function call per iteration to make a new scope"
+          ],
+          "links": [
+            {
+              "label": "scope_and_closures",
+              "target": "13-js/01-language-fundamentals/scope_and_closures"
+            }
+          ],
+          "prompt": "<pre><code class=\"language-js\">const fns = []\nfor (var i = 0; i &lt; 3; i++) fns.push(() =&gt; i)\nfor (let j = 0; j &lt; 3; j++) fns.push(() =&gt; j)\nconsole.log(fns.map((f) =&gt; f()).join(' '))\n</code></pre>",
+          "flow": "which variable? → how many of it? → value when <em>called</em>",
+          "trap": "blaming <code>setTimeout</code> or async for the 3 3 3"
+        },
+        {
+          "id": "javascript-typescript-q9",
+          "number": 9,
+          "marks": [
+            "decides"
+          ],
+          "text": "What does each line log?",
+          "points": [
+            "Destructured method → the <strong>dot is gone</strong> → <code>this</code> is <code>undefined</code> in a module",
+            "Arrow as a method → takes the <strong>module's</strong> <code>this</code>, not <code>user</code>",
+            "Arrow as a callback inside a method → the method's <code>this</code>: correct use",
+            "Fixes: <code>() =&gt; user.regular()</code> · <code>bind</code> · arrow class field"
+          ],
+          "links": [
+            {
+              "label": "this binding",
+              "target": "13-js/06-Object-model/this-binding"
+            },
+            {
+              "label": "Arrow Functions",
+              "target": "13-js/02-Functions/Arrow-Functions"
+            }
+          ],
+          "prompt": "<pre><code class=\"language-js\">const user = {\n  name: 'ana',\n  regular() { return this?.name },\n  arrow: () =&gt; typeof this,\n  later() { return [1].map(() =&gt; this.name)[0] },\n}\nconst { regular } = user\nconsole.log(user.regular(), regular())\nconsole.log(user.arrow(), user.later())\n</code></pre>",
+          "flow": "find the call → is there a dot? → arrow? go outward",
+          "trap": "an object literal creates no <code>this</code> scope"
+        },
+        {
+          "id": "javascript-typescript-q10",
+          "number": 10,
+          "marks": [],
+          "text": "What is logged, and in what order?",
+          "points": [
+            "Braces without <strong><code>return</code></strong> → the callback returns <code>undefined</code>",
+            "The chain never knew about <code>save</code> → goes on at once",
+            "A failing <code>save</code> → <strong>unhandled rejection</strong>, past every <code>catch</code> here",
+            "Lint rule: <code>no-floating-promises</code> (typescript-eslint)"
+          ],
+          "links": [
+            {
+              "label": "Promises",
+              "target": "13-js/04-Asynchronous-Javascript/Promises"
+            }
+          ],
+          "prompt": "<pre><code class=\"language-js\">const save = (x) =&gt; new Promise((r) =&gt; setTimeout(() =&gt; { console.log('saved', x); r(x) }, 5))\nPromise.resolve('row')\n  .then((x) =&gt; { save(x) })\n  .then((x) =&gt; console.log('next got', x))\n</code></pre>",
+          "flow": "callback returns a value? pass on · a promise? wait · nothing? <code>undefined</code>",
+          "trap": "\"<code>then</code> waits for whatever I started\""
+        },
+        {
+          "id": "javascript-typescript-q11",
+          "number": 11,
+          "marks": [],
+          "text": "Which of these two catches the error?",
+          "points": [
+            "<code>return fail()</code> → hands over a pending promise, <strong>leaves the <code>try</code></strong>",
+            "<code>return await</code> → the rejection is thrown <strong>here</strong>",
+            "Outside a <code>try</code> the extra <code>await</code> changes nothing important"
+          ],
+          "links": [
+            {
+              "label": "Async Await",
+              "target": "13-js/04-Asynchronous-Javascript/Async-Await"
+            }
+          ],
+          "prompt": "<pre><code class=\"language-js\">const fail = async () =&gt; { throw new Error('down') }\nconst a = async () =&gt; { try { return fail() } catch { return 'handled' } }\nconst b = async () =&gt; { try { return await fail() } catch { return 'handled' } }\nconsole.log(await a().catch((e) =&gt; `escaped: ${e.message}`))\nconsole.log(await b())\n</code></pre>",
+          "flow": "await inside try → rejection becomes a throw → catch sees it",
+          "trap": "deleting <code>await</code> as \"redundant\" in a review"
+        },
+        {
+          "id": "javascript-typescript-q12",
+          "number": 12,
+          "marks": [],
+          "text": "What has been saved when each function returns?",
+          "points": [
+            "<code>forEach</code> <strong>ignores the returned promises</strong> → nobody waits, errors unhandled",
+            "<code>for…of</code> + <code>await</code> → one by one, stops at the first failure",
+            "<code>Promise.all(map)</code> → all at once; a failure doesn't stop the others",
+            "Many items → neither: a <strong>concurrency limit</strong> (Q19)"
+          ],
+          "links": [
+            {
+              "label": "Array methods",
+              "target": "13-js/03-Arrays-and-Collections/Array-methods"
+            }
+          ],
+          "prompt": "<pre><code class=\"language-js\">const wait = (ms) =&gt; new Promise((r) =&gt; setTimeout(r, ms))\nasync function run(name, loop) {\n  const saved = []\n  await loop(async (id) =&gt; { await wait(5); saved.push(id) })\n  console.log(name, saved.length)\n}\nawait run('forEach', async (save) =&gt; { [1, 2, 3].forEach((id) =&gt; save(id)) })\nawait run('for of ', async (save) =&gt; { for (const id of [1, 2, 3]) await save(id) })\nawait run('all    ', async (save) =&gt; { await Promise.all([1, 2, 3].map(save)) })\n</code></pre>",
+          "flow": "order matters? <code>for…of</code> · independent? <code>all</code> · many? limit",
+          "trap": "<code>await items.forEach(async …)</code>"
+        },
+        {
+          "id": "javascript-typescript-q13",
+          "number": 13,
+          "marks": [],
+          "text": "One cart is changed. What does the other one see?",
+          "points": [
+            "<code>count++</code> reads from the prototype, <strong>writes to <code>a</code></strong> → shadowing",
+            "<code>push</code> writes no property; it changes the <strong>one shared array</strong>",
+            "Same bug as Python's mutable class attribute",
+            "Fix: per-instance data in the constructor or a class field"
+          ],
+          "links": [
+            {
+              "label": "Prototypes",
+              "target": "13-js/06-Object-model/Prototypes"
+            }
+          ],
+          "prompt": "<pre><code class=\"language-js\">function Cart() {}\nCart.prototype.count = 0\nCart.prototype.items = []\nconst a = new Cart(), b = new Cart()\na.count++\na.items.push('book')\nconsole.log(b.count, b.items)\n</code></pre>",
+          "flow": "read or write? → write makes an own property → mutation reaches the shared object",
+          "trap": "\"both shared\" or \"both separate\""
+        },
+        {
+          "id": "javascript-typescript-q14",
+          "number": 14,
+          "marks": [],
+          "text": "Four coercion classics. What does each line print?",
+          "points": [
+            "<code>+</code> with a string concatenates; <code>-</code> converts to numbers",
+            "<code>==</code> treats <code>null</code> and <code>undefined</code> as equal <strong>only to each other</strong>; <code>&gt;=</code> converts to number",
+            "<code>sort()</code> compares <strong>as strings</strong> → pass <code>(a, b) =&gt; a - b</code>",
+            "<code>map</code> passes the <strong>index</strong> as <code>parseInt</code>'s radix",
+            "<code>NaN</code> → <code>Number.isNaN</code>, never <code>=== NaN</code>"
+          ],
+          "links": [
+            {
+              "label": "Data types",
+              "target": "13-js/01-language-fundamentals/Data-types"
+            }
+          ],
+          "prompt": "<pre><code class=\"language-js\">console.log(typeof null, typeof NaN, NaN === NaN)\nconsole.log(1 + '2', '3' - 1, [] + {})\nconsole.log(null == 0, null &gt;= 0, null == undefined)\nconsole.log([1, 10, 9].sort(), ['1', '2', '3'].map(parseInt))\n</code></pre>",
+          "flow": "same type? compare → string <code>+</code>? join → otherwise numbers",
+          "trap": "reciting the table instead of \"<code>===</code>, and convert at the edge\""
+        },
+        {
+          "id": "javascript-typescript-q15",
+          "number": 15,
+          "marks": [],
+          "text": "Which writes get through?",
+          "points": [
+            "Spread copies <strong>one level</strong>: <code>limits</code> is the same object",
+            "<code>freeze</code> is one level too → the nested write passes",
+            "Writing to a frozen property <strong>throws in modules</strong>, silent in sloppy code",
+            "The copy isn't frozen"
+          ],
+          "links": [
+            {
+              "label": "Mutable vs Immutable",
+              "target": "13-js/01-language-fundamentals/Mutable-vs-Immutable"
+            },
+            {
+              "label": "Deep vs Shallow Copy",
+              "target": "13-js/03-Arrays-and-Collections/Deep-vs-Shallow-Copy"
+            }
+          ],
+          "prompt": "<pre><code class=\"language-js\">const base = Object.freeze({ mode: 'prod', limits: { rps: 10 } })\nconst copy = { ...base }\ncopy.mode = 'dev'\ncopy.limits.rps = 999\nconsole.log(base.mode, base.limits.rps)\ntry { base.mode = 'dev' } catch (e) { console.log(e.name) }\n</code></pre>",
+          "flow": "copy the outer object → nested reference shared → write reaches both",
+          "trap": "\"it's frozen, so it's immutable\""
+        },
+        {
+          "id": "javascript-typescript-q16",
+          "number": 16,
+          "marks": [],
+          "text": "The base constructor calls a method that the subclass overrides. What is printed?",
+          "points": [
+            "Order: parent fields → parent constructor → <strong>child fields</strong> → child constructor",
+            "<code>init</code> runs before <code>cache</code> exists",
+            "Then the field initialiser <strong>overwrites</strong> what <code>init</code> stored",
+            "Same rule in Java: don't call overridable methods in a constructor"
+          ],
+          "links": [
+            {
+              "label": "Classes Object Model",
+              "target": "13-js/06-Object-model/Classes-Object-Model"
+            }
+          ],
+          "prompt": "<pre><code class=\"language-js\">class Base { constructor() { this.init() } init() {} }\nclass Repo extends Base {\n  cache = 'ready'\n  init() { console.log('init sees', this.cache); this.cache = 'from init' }\n}\nconsole.log(new Repo().cache)\n</code></pre>",
+          "flow": "super() first → child fields after → last writer wins",
+          "trap": "assuming fields are ready before any constructor"
+        }
+      ]
+    },
+    {
+      "id": "javascript-typescript-c",
+      "letter": "C",
+      "name": "Write it",
+      "questions": [
+        {
+          "id": "javascript-typescript-q17",
+          "number": 17,
+          "marks": [
+            "decides"
+          ],
+          "text": "Write debounce. Now change it into throttle. When do you use which?",
+          "points": [
+            "<strong>Debounce</strong> = after a pause: search box, autosave · <strong>throttle</strong> = steady rate: scroll, drag",
+            "Timer id lives in the <strong>closure</strong> → create the wrapper <strong>once</strong>",
+            "Throttle without the trailing call loses the final position",
+            "Follow-ups: <code>cancel</code>, <code>maxWait</code>, leading edge"
+          ],
+          "links": [
+            {
+              "label": "Debounce vs Throttle",
+              "target": "13-js/02-Functions/Debounce-vs-Throttle"
+            }
+          ],
+          "flow": "reset the timer → versus → window open? run : remember the latest",
+          "trap": "creating the wrapper inside the handler or render"
+        },
+        {
+          "id": "javascript-typescript-q18",
+          "number": 18,
+          "marks": [],
+          "text": "Implement Promise.all.",
+          "points": [
+            "Edge cases: <strong>empty input</strong> · plain values · <strong>order by index</strong>, not by arrival",
+            "<strong>Count</strong> down; <code>out.length</code> lies when a late index settles first",
+            "First rejection wins; the others <strong>keep running</strong>",
+            "Follow-up: <code>allSettled</code> = same, but never rejects"
+          ],
+          "links": [
+            {
+              "label": "Promises",
+              "target": "13-js/04-Asynchronous-Javascript/Promises"
+            }
+          ],
+          "flow": "empty? → wrap each → store by index → count to zero → resolve",
+          "trap": "<code>out.push(v)</code>"
+        },
+        {
+          "id": "javascript-typescript-q19",
+          "number": 19,
+          "marks": [
+            "decides"
+          ],
+          "text": "Call an API for 1,000 ids, at most 5 at a time, results in order.",
+          "points": [
+            "N <strong>workers pull</strong> from one shared index; <code>next++</code> is safe: one thread",
+            "Better than chunks: a slow item doesn't hold up its batch",
+            "One failure rejects at once, but the other workers <strong>go on</strong> → add a stop flag or <code>signal</code>",
+            "Real API: + retry with jitter, honour <code>Retry-After</code>"
+          ],
+          "links": [
+            {
+              "label": "Async Await",
+              "target": "13-js/04-Asynchronous-Javascript/Async-Await"
+            }
+          ],
+          "flow": "shared cursor → N workers loop → store by index → await all workers",
+          "trap": "<code>Promise.all(ids.map(call))</code>: 1,000 requests at once"
+        },
+        {
+          "id": "javascript-typescript-q20",
+          "number": 20,
+          "marks": [],
+          "text": "Write a retry helper with backoff that can be cancelled.",
+          "points": [
+            "<strong><code>return await</code></strong>, or the <code>catch</code> never sees the failure",
+            "<strong>Jitter</strong>, so clients don't retry in step",
+            "Retry only what is <strong>transient and idempotent</strong>: 429, 503, network; not 400",
+            "Gap to name: the sleep itself doesn't listen to <code>signal</code> here"
+          ],
+          "links": [
+            {
+              "label": "Async Await",
+              "target": "13-js/04-Asynchronous-Javascript/Async-Await"
+            }
+          ],
+          "flow": "aborted? → try → last attempt? throw → sleep with jitter → again",
+          "trap": "retrying a POST without an idempotency key"
+        },
+        {
+          "id": "javascript-typescript-q21",
+          "number": 21,
+          "marks": [],
+          "text": "Write a deep clone. What does yours not handle?",
+          "points": [
+            "The hard case is <strong>cycles</strong>: remember visited objects <em>before</em> recursing",
+            "Missing here: <code>Map</code>, <code>Set</code>, typed arrays, <code>#private</code> fields, accessors",
+            "In production: <strong><code>structuredClone</code></strong> (throws on functions, drops prototypes)",
+            "JSON trick: loses <code>undefined</code>, turns dates into strings, throws on cycles"
+          ],
+          "links": [
+            {
+              "label": "Deep vs Shallow Copy",
+              "target": "13-js/03-Arrays-and-Collections/Deep-vs-Shallow-Copy"
+            }
+          ],
+          "flow": "primitive? return → seen? return the copy → create → register → recurse",
+          "trap": "deep-cloning at all: usually you copy only the changed path"
+        },
+        {
+          "id": "javascript-typescript-q22",
+          "number": 22,
+          "marks": [],
+          "text": "Write a small event emitter with unsubscribe.",
+          "points": [
+            "<code>on</code> <strong>returns the unsubscribe function</strong> → no need to keep the reference",
+            "<code>Set</code> → no duplicates, cheap delete · emit over a <strong>copy</strong>: listeners may change the set",
+            "Decide aloud: should one throwing listener stop the rest?",
+            "Forgotten unsubscribe = the classic <strong>leak</strong>"
+          ],
+          "links": [
+            {
+              "label": "Map Set WeakMap",
+              "target": "13-js/03-Arrays-and-Collections/Map-Set-WeakMap"
+            }
+          ],
+          "flow": "Map of Sets → on adds, returns off → emit over a snapshot",
+          "trap": "iterating the live collection while listeners change it"
+        },
+        {
+          "id": "javascript-typescript-q23",
+          "number": 23,
+          "marks": [],
+          "text": "In TypeScript: write Partial and ReturnType yourself, then a safe get(obj, key).",
+          "points": [
+            "<strong>Mapped type</strong> = a loop over keys · <strong>conditional</strong> = an <code>if</code> · <strong><code>infer</code></strong> = a variable in the pattern",
+            "<code>K extends keyof T</code> + <code>T[K]</code> links key and result",
+            "A union is tested <strong>member by member</strong> (distributive)"
+          ],
+          "links": [
+            {
+              "label": "Utility Mapped Conditional Types",
+              "target": "13-js/08-TypeScript/Utility-Mapped-Conditional-Types"
+            },
+            {
+              "label": "Generics",
+              "target": "13-js/08-TypeScript/Generics"
+            }
+          ],
+          "flow": "loop over keys → test the pattern → infer the part → link key to value",
+          "trap": "<code>get(obj: any, key: string): any</code>"
+        }
+      ]
+    },
+    {
+      "id": "javascript-typescript-d",
+      "letter": "D",
+      "name": "JavaScript trade-offs",
+      "questions": [
+        {
+          "id": "javascript-typescript-q24",
+          "number": 24,
+          "marks": [],
+          "text": "Promise.all, allSettled, race or any: pick one for four situations.",
+          "points": [
+            "Page needs <strong>every</strong> part → <code>all</code>: fails fast",
+            "Dashboard with independent widgets → <strong><code>allSettled</code></strong>",
+            "First <strong>good</strong> mirror → <code>any</code> · first to <em>settle</em>, good or bad → <code>race</code>",
+            "Timeout → <code>AbortSignal.timeout(ms)</code> rather than <code>race</code>: it <strong>stops</strong> the request",
+            "None of the four <strong>cancels</strong> the losers"
+          ],
+          "links": [
+            {
+              "label": "Promises",
+              "target": "13-js/04-Asynchronous-Javascript/Promises"
+            }
+          ],
+          "flow": "need all? → tolerate failures? → first success? → first anything",
+          "trap": "<code>race</code> for a timeout, with the request still running"
+        },
+        {
+          "id": "javascript-typescript-q25",
+          "number": 25,
+          "marks": [],
+          "text": "Plain object, Map or WeakMap?",
+          "points": [
+            "Known fields, JSON → <strong>object</strong>",
+            "Keys from <strong>data</strong>, frequent add and delete → <strong><code>Map</code></strong>: any key type, <code>size</code>, insertion order",
+            "<code>{}</code> with user keys → <code>constructor</code> is already there; integer keys jump first",
+            "Data <em>about</em> an object you don't own → <strong><code>WeakMap</code></strong>: entry goes when the object does",
+            "<code>WeakMap</code>: no iteration, no size"
+          ],
+          "links": [
+            {
+              "label": "Map Set WeakMap",
+              "target": "13-js/03-Arrays-and-Collections/Map-Set-WeakMap"
+            }
+          ],
+          "flow": "fixed fields? object → dynamic keys? Map → tied to an object's life? WeakMap",
+          "trap": "<code>WeakMap</code> as a cache with string keys"
+        },
+        {
+          "id": "javascript-typescript-q26",
+          "number": 26,
+          "marks": [],
+          "text": "ES modules or CommonJS: what really differs?",
+          "points": [
+            "ESM: static graph, <strong>linked before running</strong> → tree shaking, early errors",
+            "Imports are <strong>live, read-only bindings</strong>; destructured <code>require</code> copies the value",
+            "<code>require</code> = a function call, any time, synchronous",
+            "Both run a module <strong>once</strong> and cache it",
+            "Node 22.12+ can <code>require</code> ESM, unless it uses top-level <code>await</code>"
+          ],
+          "links": [
+            {
+              "label": "Module",
+              "target": "13-js/07-ES6-and-Modern-JS/Module"
+            }
+          ],
+          "flow": "parse → load the graph → link → run dependencies first",
+          "trap": "a <strong>cycle</strong> read at top level → dead-zone error"
+        },
+        {
+          "id": "javascript-typescript-q27",
+          "number": 27,
+          "marks": [],
+          "text": "Where do you keep a session token, a theme and an offline draft?",
+          "points": [
+            "Token → <strong><code>HttpOnly</code>, <code>Secure</code>, <code>SameSite</code> cookie</strong>: scripts can't read it",
+            "Theme → <code>localStorage</code>: strings only, synchronous, <code>try</code> / <code>catch</code> for the quota",
+            "One tab only → <code>sessionStorage</code>",
+            "Large or structured draft → <strong>IndexedDB</strong>",
+            "Cookie price: sent on every request, needs CSRF care"
+          ],
+          "links": [
+            {
+              "label": "Browser Storage",
+              "target": "13-js/05-Browser-and-DOM/Browser-Storage"
+            }
+          ],
+          "flow": "server needs it? cookie → large? IndexedDB → one tab? session → else local",
+          "trap": "JWT in <code>localStorage</code>: one XSS and it's gone"
+        },
+        {
+          "id": "javascript-typescript-q28",
+          "number": 28,
+          "marks": [],
+          "text": "A list of 5,000 rows, each with a delete button. How do you attach the handlers?",
+          "points": [
+            "<strong>Delegation</strong>: one listener on the list; events <strong>bubble</strong> up",
+            "<code>e.target.closest('[data-action]')</code>: the target may be the icon inside",
+            "New rows work without registering anything",
+            "<code>target</code> = where it started · <code>currentTarget</code> = whose listener runs",
+            "<code>focus</code>, <code>blur</code>, <code>mouseenter</code> don't bubble → <code>focusin</code> or capture"
+          ],
+          "links": [
+            {
+              "label": "Event Delegation",
+              "target": "13-js/05-Browser-and-DOM/Event-Delegation"
+            },
+            {
+              "label": "Event Propagation",
+              "target": "13-js/05-Browser-and-DOM/Event-Propagation"
+            }
+          ],
+          "flow": "click → bubbles to the list → closest → inside the list? → act",
+          "trap": "<code>stopPropagation</code> in a child silently breaks it"
+        },
+        {
+          "id": "javascript-typescript-q29",
+          "number": 29,
+          "marks": [],
+          "text": "async, defer or type=\"module\" on a script tag?",
+          "points": [
+            "Plain: parser <strong>stops</strong> for download <em>and</em> run",
+            "<strong><code>defer</code></strong>: parallel download, runs after parsing, <strong>in order</strong>",
+            "<strong><code>async</code></strong>: runs on arrival, any order → independent scripts, analytics",
+            "<code>module</code> = deferred by default",
+            "<code>DOMContentLoaded</code> waits for <code>defer</code>, not for <code>async</code>"
+          ],
+          "links": [
+            {
+              "label": "async vs defer",
+              "target": "13-js/05-Browser-and-DOM/async-vs-defer"
+            }
+          ],
+          "flow": "depends on the DOM or another file? defer → independent? async",
+          "trap": "<code>async</code> on two files that depend on each other"
+        }
+      ]
+    },
+    {
+      "id": "javascript-typescript-e",
+      "letter": "E",
+      "name": "TypeScript",
+      "questions": [
+        {
+          "id": "javascript-typescript-q30",
+          "number": 30,
+          "marks": [],
+          "text": "any, unknown, never: one use for each.",
+          "points": [
+            "<strong><code>any</code></strong> = checks off, both directions, and it <strong>spreads</strong>",
+            "<strong><code>unknown</code></strong> = accepts all, allows nothing until you check → input from outside",
+            "<strong><code>never</code></strong> = no values → proof that a <code>switch</code> is complete",
+            "<code>JSON.parse</code> returns <code>any</code> → annotate as <code>unknown</code> at once",
+            "<code>catch (e)</code> is <code>unknown</code> under <code>strict</code>"
+          ],
+          "links": [
+            {
+              "label": "Any Unknown Never",
+              "target": "13-js/08-TypeScript/Any-Unknown-Never"
+            }
+          ],
+          "flow": "outside data → unknown → narrow → typed → nothing left = never",
+          "trap": "\"<code>unknown</code> is a safer <code>any</code>, so I cast it\""
+        },
+        {
+          "id": "javascript-typescript-q31",
+          "number": 31,
+          "marks": [
+            "decides"
+          ],
+          "text": "Model a request that is loading, failed or done. Why not three optional fields?",
+          "points": [
+            "<strong>Discriminated union</strong>: a literal tag; each state has only its own fields",
+            "Optional fields allow \"loading <em>with</em> an error\": impossible states compile",
+            "Checking the tag <strong>narrows</strong> → <code>data</code> exists only in <code>done</code>",
+            "<code>never</code> in <code>default</code> → a new state <strong>breaks the build</strong> where it's forgotten"
+          ],
+          "links": [
+            {
+              "label": "Unions and Narrowing",
+              "target": "13-js/08-TypeScript/Unions-and-Narrowing"
+            }
+          ],
+          "prompt": "<pre><code class=\"language-ts\">// check\ntype State =\n  | { status: 'loading' }\n  | { status: 'failed'; error: string }\n  | { status: 'done'; data: string[] }\nfunction view(s: State): string {\n  switch (s.status) {\n    case 'loading': return '…'\n    case 'done': return s.data.join()\n    default: { const missing: never = s; return missing }\n  }\n}\n</code></pre>",
+          "flow": "list the real states → tag each → switch → never in default",
+          "trap": "<code>isLoading</code>, <code>isError</code>, <code>data?</code> plus <code>!</code>"
+        },
+        {
+          "id": "javascript-typescript-q32",
+          "number": 32,
+          "marks": [],
+          "text": "interface or type?",
+          "points": [
+            "Object shape: <strong>interchangeable</strong>; follow the team",
+            "<code>interface</code>: declarations <strong>merge</strong>; <code>extends</code> reports conflicts",
+            "<code>type</code>: names <em>anything</em>: unions, tuples, mapped, conditional",
+            "<code>&amp;</code> with a conflicting property → silently <code>never</code>",
+            "Merging = how you augment a library's types, and how accidents happen"
+          ],
+          "links": [
+            {
+              "label": "Interfaces vs Types",
+              "target": "13-js/08-TypeScript/Interfaces-vs-Types"
+            }
+          ],
+          "flow": "not an object? type → to be augmented? interface → else team habit",
+          "trap": "\"interfaces are faster / classes need them\""
+        },
+        {
+          "id": "javascript-typescript-q33",
+          "number": 33,
+          "marks": [],
+          "text": "Which lines does the compiler refuse?",
+          "points": [
+            "<strong>Structural</strong>: enough members → fits; names don't matter",
+            "Extra keys refused only in a <strong>fresh object literal</strong>: a typo check",
+            "<code>OrderId</code> passes as <code>UserId</code>: same shape",
+            "Fix: a <strong>brand</strong>, <code>string &amp; { readonly __brand: 'UserId' }</code>"
+          ],
+          "links": [
+            {
+              "label": "Structural Typing",
+              "target": "13-js/08-TypeScript/Structural-Typing"
+            }
+          ],
+          "prompt": "<pre><code class=\"language-ts\">// check\ninterface Named { name: string }\nconst greet = (n: Named) =&gt; n.name\nconst user = { name: 'Ana', age: 30 }\ngreet(user)\ngreet({ name: 'Ana', age: 30 })\nclass UserId { constructor(readonly v: string) {} }\nclass OrderId { constructor(readonly v: string) {} }\nconst load = (id: UserId) =&gt; id.v\nload(new OrderId('o-1'))\n</code></pre>",
+          "flow": "compare members → fresh literal? refuse extras → same shape = same type",
+          "trap": "expecting Java's nominal types"
+        },
+        {
+          "id": "javascript-typescript-q34",
+          "number": 34,
+          "marks": [
+            "decides"
+          ],
+          "text": "What's wrong with async function load<T>(url): Promise<T>?",
+          "points": [
+            "<code>T</code> occurs <strong>once</strong>, in the result → the caller just claims it",
+            "= <code>as T</code> in disguise: nothing checks the response",
+            "Rule: a type parameter must <strong>link two positions</strong>",
+            "Fix: pass the checker, <code>load(url, schema)</code> → <code>T</code> comes from the schema",
+            "<code>K extends keyof T</code>, <code>T[K]</code> = a parameter that earns its place"
+          ],
+          "links": [
+            {
+              "label": "Generics",
+              "target": "13-js/08-TypeScript/Generics"
+            }
+          ],
+          "flow": "where does T come from? → only the result? it's a cast → link it to an argument",
+          "trap": "\"it's generic, so it's type-safe\""
+        },
+        {
+          "id": "javascript-typescript-q35",
+          "number": 35,
+          "marks": [],
+          "text": ": T, as T, satisfies T: what does each do?",
+          "points": [
+            "<strong><code>: T</code></strong> checks, then remembers only <code>T</code>",
+            "<strong><code>as T</code></strong> barely checks: you are believed",
+            "<strong><code>satisfies T</code></strong> checks <strong>and keeps the precise type</strong>",
+            "Config objects: <code>as const satisfies Config</code>",
+            "<code>{ method: 'GET' }</code> widens to <code>string</code> → <code>as const</code> keeps the literal"
+          ],
+          "links": [
+            {
+              "label": "Literals Enums Satisfies",
+              "target": "13-js/08-TypeScript/Literals-Enums-Satisfies"
+            }
+          ],
+          "flow": "want the check? → want the detail too? satisfies → no check? as (justify it)",
+          "trap": "<code>as</code> to silence an error in an object literal: it hides the typo"
+        },
+        {
+          "id": "javascript-typescript-q36",
+          "number": 36,
+          "marks": [],
+          "text": "Do you use enum?",
+          "points": [
+            "Default: <strong>literal union</strong>, or an <code>as const</code> object when values are needed at run time",
+            "<code>enum</code> <strong>emits code</strong> → Node's type stripping refuses it",
+            "Numeric enum: reverse entries, so <code>Object.values</code> holds names <em>and</em> numbers",
+            "<code>(typeof X)[keyof typeof X]</code> = the union from the object",
+            "Existing enums: leave them; don't migrate for style"
+          ],
+          "links": [
+            {
+              "label": "Literals Enums Satisfies",
+              "target": "13-js/08-TypeScript/Literals-Enums-Satisfies"
+            }
+          ],
+          "flow": "only a type? union → values too? const object → legacy? keep",
+          "trap": "\"enums are just types\""
+        },
+        {
+          "id": "javascript-typescript-q37",
+          "number": 37,
+          "marks": [],
+          "text": "This compiles under strict and crashes. Why?",
+          "points": [
+            "<code>x is User</code> is <strong>believed, not verified</strong>: a cast with a function around it",
+            "The body tested one field, by presence only",
+            "Same family: <code>as</code>, <code>!</code>, <code>any</code>, a wrong <code>.d.ts</code>",
+            "Fix: derive the guard from a <strong>schema</strong> (Zod, Valibot), one source for both"
+          ],
+          "links": [
+            {
+              "label": "Unions and Narrowing",
+              "target": "13-js/08-TypeScript/Unions-and-Narrowing"
+            }
+          ],
+          "prompt": "<pre><code class=\"language-ts\">type User = { id: string; email: string }\nconst isUser = (x: unknown): x is User =&gt;\n  typeof x === 'object' &amp;&amp; x !== null &amp;&amp; 'id' in x\nconst data: unknown = JSON.parse('{\"id\": 7}')\nif (isUser(data)) {\n  try { data.email.toLowerCase() } catch (e) { console.log((e as Error).name) }\n}\n</code></pre>",
+          "flow": "predicate = a promise by you → body must test every field → or generate it",
+          "trap": "\"the compiler checks that the body proves it\""
+        },
+        {
+          "id": "javascript-typescript-q38",
+          "number": 38,
+          "marks": [],
+          "text": "Which utility types bite?",
+          "points": [
+            "<strong><code>Omit&lt;User, 'phnoe'&gt;</code></strong>: the typo is accepted, nothing is removed",
+            "<code>Omit</code> on a <strong>union</strong> keeps only the common keys → write a distributive version",
+            "<code>Partial</code> for a patch: is <code>undefined</code> allowed? → <code>exactOptionalPropertyTypes</code>",
+            "<code>Record&lt;string, T&gt;</code>: a missing key is typed <code>T</code> → <code>noUncheckedIndexedAccess</code>",
+            "Useful pair: <code>Awaited&lt;ReturnType&lt;typeof fn&gt;&gt;</code>"
+          ],
+          "links": [
+            {
+              "label": "Utility Mapped Conditional Types",
+              "target": "13-js/08-TypeScript/Utility-Mapped-Conditional-Types"
+            }
+          ],
+          "flow": "derive from one source → check the keys → test it on a union",
+          "trap": "three nested conditional types where an interface would do"
+        }
+      ]
+    },
+    {
+      "id": "javascript-typescript-f",
+      "letter": "F",
+      "name": "Production, architecture & your story",
+      "questions": [
+        {
+          "id": "javascript-typescript-q39",
+          "number": 39,
+          "marks": [],
+          "text": "CI is green, but a plain type error reached production. How?",
+          "points": [
+            "Vite, esbuild, SWC and Node only <strong>strip</strong> types; they don't check",
+            "Three jobs: <strong>check</strong> (<code>tsc</code>, editor) · <strong>strip</strong> (bundler) · <strong>resolve</strong> (must match the runtime)",
+            "Fix: <code>tsc --noEmit</code> as its own CI step",
+            "Then look for <code>any</code>, <code>as</code>, <code>@ts-ignore</code>, <code>skipLibCheck</code> hiding it",
+            "<code>words[3].toUpperCase()</code> passes <code>strict</code> → <code>noUncheckedIndexedAccess</code>"
+          ],
+          "links": [
+            {
+              "label": "Tsconfig and Strict",
+              "target": "13-js/08-TypeScript/Tsconfig-and-Strict"
+            }
+          ],
+          "flow": "who checked? → add tsc to CI → stricter flags → lint <code>any</code>",
+          "trap": "\"it built, so it type-checks\""
+        },
+        {
+          "id": "javascript-typescript-q40",
+          "number": 40,
+          "marks": [
+            "decides"
+          ],
+          "text": "A click freezes the page for two seconds. Diagnose and fix it.",
+          "points": [
+            "<strong>Performance panel</strong> → the long task → whose function?",
+            "One long task blocks input <strong>and</strong> paint; <code>await</code> alone gives no paint: microtasks",
+            "Fixes in order: do less → <strong>split</strong> into tasks (<code>scheduler.yield()</code> or <code>setTimeout</code>) → <strong>Web Worker</strong>",
+            "Show feedback first: paint, <em>then</em> work",
+            "Track <strong>INP</strong> from real users, not only your laptop"
+          ],
+          "links": [
+            {
+              "label": "Event Loop",
+              "target": "13-js/04-Asynchronous-Javascript/Event-Loop"
+            },
+            {
+              "label": "REACT",
+              "target": "18-REACT"
+            }
+          ],
+          "flow": "record → find the long task → less work → yield → worker → measure INP",
+          "trap": "wrapping the loop in a promise"
+        },
+        {
+          "id": "javascript-typescript-q41",
+          "number": 41,
+          "marks": [],
+          "text": "A Node service's memory grows until it is killed. Where do you look?",
+          "points": [
+            "<strong>Two heap snapshots</strong> under the same load → compare → who <strong>retains</strong> the growth?",
+            "Usual suspects: module-level <code>Map</code> cache without a limit · listeners never removed · timers · closures holding a request",
+            "Heap flat but RSS grows → <strong>Buffers</strong> or native memory",
+            "Fix: LRU + TTL, <code>off()</code> / <code>{ signal }</code>, <code>WeakMap</code> for per-object data"
+          ],
+          "links": [
+            {
+              "label": "scope_and_closures",
+              "target": "13-js/01-language-fundamentals/scope_and_closures"
+            },
+            {
+              "label": "Map Set WeakMap",
+              "target": "13-js/03-Arrays-and-Collections/Map-Set-WeakMap"
+            }
+          ],
+          "flow": "confirm it's a leak → snapshot diff → retainer path → bound or release → watch",
+          "trap": "raising <code>--max-old-space-size</code> and closing the ticket"
+        },
+        {
+          "id": "javascript-typescript-q42",
+          "number": 42,
+          "marks": [],
+          "text": "One failed background call took the whole Node process down. Why, and what now?",
+          "points": [
+            "Rejection with no handler when microtasks drain → <strong>Node exits</strong> by default",
+            "Source: a <strong>floating promise</strong>: no <code>await</code>, no <code>catch</code>",
+            "Fire and forget on purpose → <code>void job().catch(report)</code>",
+            "Global handler: log, drain, <strong>exit</strong>; the state is unknown",
+            "Prevent: <code>no-floating-promises</code>; durable work goes to a <strong>queue</strong>"
+          ],
+          "links": [
+            {
+              "label": "Promises",
+              "target": "13-js/04-Asynchronous-Javascript/Promises"
+            }
+          ],
+          "flow": "find the floating promise → handle or await → lint → queue if it matters",
+          "trap": "<code>process.on('unhandledRejection', () =&gt; {})</code>"
+        },
+        {
+          "id": "javascript-typescript-q43",
+          "number": 43,
+          "marks": [],
+          "text": "The API sends one id, the page shows another. What happened?",
+          "points": [
+            "<code>number</code> = 64-bit float: exact integers only to <strong>2^53 − 1</strong>",
+            "Lost while <strong>parsing</strong>; no arithmetic needed",
+            "Typical source: a Java <code>long</code>, a Postgres <code>bigint</code>, Snowflake-style ids",
+            "Fix: send ids as <strong>strings</strong>; they are names, not quantities",
+            "Can't change the API → a <code>JSON.parse</code> reviver with <code>ctx.source</code> → <code>BigInt</code>"
+          ],
+          "links": [
+            {
+              "label": "Data types",
+              "target": "13-js/01-language-fundamentals/Data-types"
+            }
+          ],
+          "prompt": "<pre><code class=\"language-js\">const { id } = JSON.parse('{\"id\": 9007199254740993}')\nconsole.log(id, Number.isSafeInteger(id))\n</code></pre>",
+          "flow": "compare raw JSON with the parsed value → over 2^53? → string ids",
+          "trap": "<code>BigInt(id)</code> <em>after</em> parsing: already wrong"
+        },
+        {
+          "id": "javascript-typescript-q44",
+          "number": 44,
+          "marks": [
+            "decides"
+          ],
+          "text": "You own a 200,000-line JavaScript codebase. Move it to TypeScript without stopping the team.",
+          "points": [
+            "<code>allowJs</code> first: both languages in one build, <code>tsc --noEmit</code> in CI from day one",
+            "Order: <strong>shared types and API edges</strong> → leaf modules → hot, bug-prone files; new files in TS only",
+            "<strong>Ratchet</strong>: count of errors and <code>any</code> may only fall; <code>strict</code> per package",
+            "API types <strong>generated</strong> from OpenAPI or a schema; validated at the boundary",
+            "Success = fewer <code>undefined</code> errors in production, not \"% converted\""
+          ],
+          "links": [
+            {
+              "label": "Tsconfig and Strict",
+              "target": "13-js/08-TypeScript/Tsconfig-and-Strict"
+            },
+            {
+              "label": "Any Unknown Never",
+              "target": "13-js/08-TypeScript/Any-Unknown-Never"
+            }
+          ],
+          "flow": "build accepts both → edges → leaves → ratchet strictness → stop at good enough",
+          "trap": "a big-bang rename with <code>any</code> everywhere"
+        },
+        {
+          "id": "javascript-typescript-q45",
+          "number": 45,
+          "marks": [],
+          "text": "Tell me about a JavaScript or TypeScript bug you'll never write again.",
+          "points": [
+            "<strong>Situation:</strong> <code>&lt;fill: product, your role&gt;</code>",
+            "<strong>Symptom:</strong> <code>&lt;fill: what users or monitoring saw&gt;</code>",
+            "<strong>Cause, in one mechanism:</strong> <code>&lt;fill: floating promise · stale closure · lost this · unchecked JSON · leak&gt;</code>",
+            "<strong>Fix, then prevention:</strong> <code>&lt;fill: the change&gt;</code> → <code>&lt;fill: lint rule, type or test&gt;</code>",
+            "<strong>Result:</strong> <code>&lt;fill: a real number&gt;</code>"
+          ],
+          "links": [
+            {
+              "label": "War Stories",
+              "target": "War-Stories"
+            },
+            {
+              "label": "PROJECT STORIES",
+              "target": "16-PROJECT-STORIES"
+            }
+          ],
+          "flow": "symptom → how you narrowed it → mechanism → fix → the guard you added",
+          "trap": "a story without the prevention step"
+        }
+      ]
+    }
+  ]
+}

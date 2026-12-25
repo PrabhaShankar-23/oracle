@@ -3254,6 +3254,51 @@
           "count": 8
         }
       ]
+    },
+    {
+      "slug": "javascript-typescript",
+      "number": 21,
+      "icon": "🟨",
+      "title": "JavaScript & TypeScript",
+      "count": 45,
+      "bands": [
+        {
+          "id": "javascript-typescript-a",
+          "letter": "A",
+          "name": "Openers",
+          "count": 6
+        },
+        {
+          "id": "javascript-typescript-b",
+          "letter": "B",
+          "name": "Predict the output",
+          "count": 10
+        },
+        {
+          "id": "javascript-typescript-c",
+          "letter": "C",
+          "name": "Write it",
+          "count": 7
+        },
+        {
+          "id": "javascript-typescript-d",
+          "letter": "D",
+          "name": "JavaScript trade-offs",
+          "count": 6
+        },
+        {
+          "id": "javascript-typescript-e",
+          "letter": "E",
+          "name": "TypeScript",
+          "count": 9
+        },
+        {
+          "id": "javascript-typescript-f",
+          "letter": "F",
+          "name": "Production, architecture & your story",
+          "count": 7
+        }
+      ]
     }
   ],
   "gameDayIndustry": {
@@ -8361,6 +8406,15 @@
       "sectionTitle": "Application & RAG evals"
     },
     {
+      "slug": "the-rag-eval-suite-as-code-goldens-to-gate",
+      "order": "05",
+      "title": "The RAG Eval Suite as Code — Isolated Generator, Three Answer Rubrics, One Gate",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "04-application-rag-evals",
+      "sectionTitle": "Application & RAG evals"
+    },
+    {
       "slug": "safety-operational-evals-map",
       "title": "Chapter map: Safety & operational evals",
       "tier": "MAP",
@@ -8488,11 +8542,47 @@
       "sectionTitle": "Agents & harness"
     },
     {
-      "slug": "agent-trajectory-evals-scope-stub",
+      "slug": "the-agent-eval-plan-capability-contract-failure-modes-metrics",
       "order": "02",
-      "title": "Agent and Trajectory Evals — Pointer to the Agentic Pillar",
-      "tier": "BREADTH",
+      "title": "The Agent Eval Plan — From One Capability to Its Contract, Failure Modes and Metrics",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "08-agents-harness",
+      "sectionTitle": "Agents & harness"
+    },
+    {
+      "slug": "plan-quality-adherence-planner-executor-or-judge",
+      "order": "03",
+      "title": "Plan Quality and Plan Adherence — Is the Planner, the Executor or the Judge Wrong?",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "08-agents-harness",
+      "sectionTitle": "Agents & harness"
+    },
+    {
+      "slug": "tool-argument-correctness-four-strictness-levels",
+      "order": "04",
+      "title": "Tool and Argument Correctness — Four Strictness Levels, and When There Is No Answer Key",
+      "tier": "SUPPORTING",
       "relevance": "Senior",
+      "section": "08-agents-harness",
+      "sectionTitle": "Agents & harness"
+    },
+    {
+      "slug": "state-diff-safety-evals-data-loss-overwrites-injection",
+      "order": "05",
+      "title": "State-Diff Safety Evals — Data Loss, Silent Overwrites and Injected Orders, Checked in Code",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "08-agents-harness",
+      "sectionTitle": "Agents & harness"
+    },
+    {
+      "slug": "ambiguity-impossible-tasks-error-recovery",
+      "order": "06",
+      "title": "Ambiguity, Impossible Tasks and Error Recovery — Does the Agent Cope When the Happy Path Ends?",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
       "section": "08-agents-harness",
       "sectionTitle": "Agents & harness"
     }
