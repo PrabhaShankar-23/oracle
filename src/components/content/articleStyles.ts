@@ -37,6 +37,12 @@ export const articleStyles: SxProps<Theme> = (t) => {
     '& a': { color: v.primary.main, textUnderlineOffset: '3px', textDecorationThickness: '1px' },
     '& strong, & b': { fontWeight: 600 },
     '& img': { maxWidth: '100%', height: 'auto' },
+    // draw.io pictures, placed inline by the ingest. Their colours are light-dark() pairs, so colour-scheme picks the
+    // half that matches the site's theme. Below ~560px the text would be too small, so the figure scrolls instead.
+    '& .drawio-fig': { margin: '20px 0', overflowX: 'auto', textAlign: 'center' },
+    '& .drawio-fig svg': { colorScheme: 'light', maxWidth: '100%', minWidth: 560, height: 'auto' },
+    '& .drawio-fig foreignObject div': { fontFamily: 'inherit !important' },
+    '[data-mui-color-scheme="dark"] & .drawio-fig svg, [data-mui-color-scheme="forest"] & .drawio-fig svg': { colorScheme: 'dark' },
     '& blockquote': {
       m: 0,
       my: 2,

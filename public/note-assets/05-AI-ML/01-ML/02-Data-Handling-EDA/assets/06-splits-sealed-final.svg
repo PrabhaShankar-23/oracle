@@ -1,0 +1,64 @@
+<svg viewBox="0 0 880 500" xmlns="http://www.w3.org/2000/svg" role="img" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif">
+<title>Memory hook for train, validation and test splits</title>
+<desc>Three panels: a textbook you study repeatedly is the training set, a stack of retakeable mock exams is the validation set, and a wax-sealed envelope opened exactly once is the test set. A crossed-out red arrow shows the final's answer key being copied into the textbook, which is leakage. A timeline underneath shows training data always comes from before the data it is evaluated on.</desc>
+<rect x="0" y="0" width="880" height="500" fill="#FFFFFF"/>
+<text x="440" y="34" text-anchor="middle" font-size="19" font-weight="700" fill="#111827">Textbook · Mock exams · One sealed final</text>
+<text x="440" y="56" text-anchor="middle" font-size="13" fill="#6B7280">Each set answers a different question — and only one of them is sealed</text>
+
+<rect x="30" y="74" width="250" height="228" rx="10" fill="#FFFFFF" stroke="#34D399" stroke-width="2.5"/>
+<rect x="30" y="74" width="250" height="30" rx="10" fill="#6EE7B7"/><rect x="30" y="94" width="250" height="10" fill="#6EE7B7"/>
+<text x="155" y="95" text-anchor="middle" font-size="14" font-weight="700" fill="#000000">TRAIN — the textbook</text>
+<path d="M 60 210 Q 105 194 152 210 L 152 136 Q 105 120 60 136 Z" fill="#FFFFFF" stroke="#111827" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M 158 210 Q 205 194 250 210 L 250 136 Q 205 120 158 136 Z" fill="#FFFFFF" stroke="#111827" stroke-width="2.5" stroke-linejoin="round"/>
+<line x1="155" y1="132" x2="155" y2="208" stroke="#111827" stroke-width="2.5"/>
+<g stroke="#9CA3AF" stroke-width="2" stroke-linecap="round">
+<line x1="74" y1="150" x2="140" y2="150"/><line x1="74" y1="164" x2="140" y2="164"/><line x1="74" y1="178" x2="126" y2="178"/>
+<line x1="170" y1="150" x2="236" y2="150"/><line x1="170" y1="164" x2="236" y2="164"/><line x1="170" y1="178" x2="222" y2="178"/>
+</g>
+<path d="M 96 234 A 42 22 0 1 1 214 234" fill="none" stroke="#059669" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M 214 234 l -11 -8 l 2 12 z" fill="#059669"/>
+<text x="155" y="266" text-anchor="middle" font-size="12.5" font-weight="600" fill="#065F46">study it again and again</text>
+<text x="155" y="286" text-anchor="middle" font-size="12" fill="#4B5563">fits the parameters</text>
+
+<rect x="315" y="74" width="250" height="228" rx="10" fill="#FFFFFF" stroke="#F59E0B" stroke-width="2.5"/>
+<rect x="315" y="74" width="250" height="30" rx="10" fill="#FCD34D"/><rect x="315" y="94" width="250" height="10" fill="#FCD34D"/>
+<text x="440" y="95" text-anchor="middle" font-size="14" font-weight="700" fill="#000000">VALIDATION — mock exams</text>
+<g transform="translate(0,4)">
+<rect x="352" y="128" width="132" height="92" rx="4" fill="#FFFFFF" stroke="#111827" stroke-width="2.5" transform="rotate(-7 418 174)"/>
+<rect x="366" y="134" width="132" height="92" rx="4" fill="#FFFFFF" stroke="#111827" stroke-width="2.5" transform="rotate(-1 432 180)"/>
+<rect x="380" y="140" width="132" height="92" rx="4" fill="#FFFFFF" stroke="#111827" stroke-width="2.5" transform="rotate(5 446 186)"/>
+<g stroke="#9CA3AF" stroke-width="2" stroke-linecap="round" transform="rotate(5 446 186)">
+<line x1="394" y1="160" x2="470" y2="160"/><line x1="394" y1="176" x2="470" y2="176"/><line x1="394" y1="192" x2="446" y2="192"/>
+</g>
+<g stroke="#DC2626" stroke-width="3" stroke-linecap="round" fill="none" transform="rotate(5 446 186)">
+<path d="M 478 155 l 6 7 l 12 -15"/><path d="M 478 187 l 16 16 M 494 187 l -16 16"/>
+</g>
+</g>
+<path d="M 384 244 A 40 20 0 1 0 496 244" fill="none" stroke="#B45309" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M 384 244 l 11 -8 l -2 12 z" fill="#B45309"/>
+<text x="440" y="266" text-anchor="middle" font-size="12.5" font-weight="600" fill="#92400E">retake, change strategy</text>
+<text x="440" y="286" text-anchor="middle" font-size="12" fill="#4B5563">tunes and selects — so its score is optimistic</text>
+
+<rect x="600" y="74" width="250" height="228" rx="10" fill="#FFFFFF" stroke="#60A5FA" stroke-width="2.5"/>
+<rect x="600" y="74" width="250" height="30" rx="10" fill="#93C5FD"/><rect x="600" y="94" width="250" height="10" fill="#93C5FD"/>
+<text x="725" y="95" text-anchor="middle" font-size="14" font-weight="700" fill="#000000">TEST — sealed final</text>
+<rect x="648" y="136" width="154" height="102" rx="5" fill="#FFFFFF" stroke="#111827" stroke-width="2.5"/>
+<path d="M 648 136 L 725 196 L 802 136" fill="#EFF6FF" stroke="#111827" stroke-width="2.5" stroke-linejoin="round"/>
+<circle cx="725" cy="192" r="17" fill="#FCA5A5" stroke="#B91C1C" stroke-width="2.5"/>
+<text x="725" y="198" text-anchor="middle" font-size="15" font-weight="700" fill="#7F1D1D">1</text>
+<text x="725" y="266" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1E3A8A">open exactly once</text>
+<text x="725" y="286" text-anchor="middle" font-size="12" fill="#4B5563">unbiased — because nothing was tuned on it</text>
+
+<path d="M 700 330 C 560 372, 300 372, 168 336" fill="none" stroke="#DC2626" stroke-width="3" stroke-dasharray="9 6" stroke-linecap="round"/>
+<path d="M 168 336 l 15 -3 l -9 -9 z" fill="#DC2626"/>
+<g stroke="#DC2626" stroke-width="4.5" stroke-linecap="round">
+<line x1="418" y1="343" x2="450" y2="375"/><line x1="450" y1="343" x2="418" y2="375"/>
+</g>
+<rect x="316" y="386" width="256" height="26" rx="6" fill="#FEF2F2" stroke="#EF4444" stroke-width="1.5"/>
+<text x="444" y="404" text-anchor="middle" font-size="12.5" font-weight="700" fill="#991B1B">answer key copied into the textbook = LEAKAGE</text>
+
+<line x1="60" y1="452" x2="810" y2="452" stroke="#6B7280" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M 810 452 l -13 -6 l 0 12 z" fill="#6B7280"/>
+<circle cx="155" cy="452" r="5" fill="#059669"/><circle cx="440" cy="452" r="5" fill="#B45309"/><circle cx="725" cy="452" r="5" fill="#2563EB"/>
+<text x="440" y="478" text-anchor="middle" font-size="12.5" fill="#374151">time → you may never study next year's papers: train always comes from <tspan font-weight="700" fill="#111827">before</tspan> what it is judged on</text>
+</svg>

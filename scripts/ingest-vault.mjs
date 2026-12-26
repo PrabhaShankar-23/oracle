@@ -1600,6 +1600,33 @@ const NETWORKING_CHAPTERS = {
 const escapeRefStars = (md) =>
   md.replace(/\[\[([^\]|\n]*)(\|[^\]\n]*)?\]\]/g, (_, target, alias = '') => `[[${target.replace(/\*/g, '\\*')}${alias}]]`)
 
+/** Pictures a note keeps beside it (`![…](assets/x.svg)`) are copied to `public/note-assets/<vault path>` and served from there. */
+async function copyNoteImages($, body, noteDir) {
+  const { mkdir: mk, copyFile } = await import('node:fs/promises')
+  for (const node of body.find('img[src]').toArray()) {
+    const src = $(node).attr('src') ?? ''
+    if (/^[a-z]+:/i.test(src) || src.startsWith('/')) continue
+    const from = path.join(VAULT, noteDir, decodeURIComponent(src))
+    // A draw.io picture (its `.drawio` source sits beside the SVG) goes inline: its light-dark() colours
+    // then follow the site's theme button; inside an <img> they would follow the operating system.
+    if (from.endsWith('.svg') && existsSync(from.replace(/\.svg$/, '.drawio'))) {
+      const svg = $((await readFile(from, 'utf8')).replace(/^[\s\S]*?(?=<svg)/, ''))
+      svg.removeAttr('style').attr({ role: 'img', 'aria-label': $(node).attr('alt') ?? '' })
+      const figure = $('<figure class="drawio-fig"></figure>').append(svg)
+      const p = $(node).parent('p')
+      if (p.length > 0 && p.contents().length === 1) p.replaceWith(figure)
+      else $(node).replaceWith(figure)
+      continue
+    }
+    // A URL-safe path: vault folders hold spaces, `&` and `(*****)`.
+    const rel = path.relative(VAULT, from).split(path.sep).map((x) => x.replace(/[^\w.-]+/g, '-')).join('/')
+    const dest = path.resolve(import.meta.dirname, '../public/note-assets', rel)
+    await mk(path.dirname(dest), { recursive: true })
+    await copyFile(from, dest)
+    $(node).attr('src', `/note-assets/${rel}`)
+  }
+}
+
 /** A vault series is one folder of chapters, each holding notes that share a header prefix. */
 async function ingestNoteSeries({
   dir, chapters, route, header, prefix, mapHeader, chapterId = (d) => d, strictRefs = false, demote = false, extraResolve = () => null,
@@ -1742,6 +1769,7 @@ async function ingestNoteSeries({
       if (target) a.attr('href', `${route}/${target}`)
       else if (other) a.attr('href', other)
     })
+    await copyNoteImages($, body, path.join(dir, note.dir))
     rewriteLinks($, body)
     promoteMermaidFences($, body)
     // Wikilinks to a published note in this series (`[[03-iterators-…/15-generators…|generators]]`) become routes too.
@@ -2339,6 +2367,69 @@ const ingestRag = (extraResolve) =>
     extraResolve,
   })
 
+/* ---------------- ML and DL (05-AI-ML/01-ML, 02-DL; template ml_dl_notes_prompt_v1) ---------------- */
+
+const ML_DIR = '05-AI-ML/01-ML'
+const ML_ROUTE = '/ai-ml/machine-learning'
+const ML_CHAPTERS = {
+  '01-Foundations': 'Foundations',
+  '02-Data Handling & EDA': 'Data handling & EDA',
+  '03-Feature-engineering': 'Feature engineering',
+  '04-Missing Data & Outliers': 'Missing data & outliers',
+  '05-Dimensionality Reduction': 'Dimensionality reduction',
+  '06-Regression Models': 'Regression models',
+  '07-Loss Functions': 'Loss functions',
+  '08-Classification Models': 'Classification models',
+  '09-Ensemble Methods': 'Ensemble methods',
+  '10-Unsupervised Learning': 'Unsupervised learning',
+  '11-Model Selection, Validation & Tuning': 'Model selection, validation & tuning',
+  '12-Interpretability & Responsible ML': 'Interpretability & responsible ML',
+  '13-Time Series': 'Time series',
+  '14-Recommender Systems (Classical)': 'Recommender systems (classical)',
+  '15-System & Architecture': 'System & architecture',
+}
+
+const ingestMl = (extraResolve) =>
+  ingestNoteSeries({
+    dir: ML_DIR,
+    chapters: ML_CHAPTERS,
+    route: ML_ROUTE,
+    header: 'AI Topic',
+    prefix: 'ml',
+    mapHeader: 'Chapter Map',
+    chapterId: slugify,
+    strictRefs: true,
+    extraResolve,
+  })
+
+const DL_DIR = '05-AI-ML/02-DL'
+const DL_ROUTE = '/ai-ml/deep-learning'
+const DL_CHAPTERS = {
+  '01-Foundations': 'Foundations',
+  '02-why transformers won': 'Why transformers won',
+  '03-Transformer Architecture Core': 'Transformer architecture core',
+  '04-Modern transformer variants': 'Modern transformer variants',
+  '05-Training Mechanics that make transformers work': 'Training mechanics that make transformers work',
+  '06-Training at scale': 'Training at scale',
+  '07-Inference Optimization': 'Inference optimization',
+  '08-AI systems & serving Architecture': 'AI systems & serving architecture',
+  '09-diagnostics & engineering Judgement': 'Diagnostics & engineering judgement',
+  '10-Adjacent coverage': 'Adjacent coverage',
+}
+
+const ingestDl = (extraResolve) =>
+  ingestNoteSeries({
+    dir: DL_DIR,
+    chapters: DL_CHAPTERS,
+    route: DL_ROUTE,
+    header: 'AI Topic',
+    prefix: 'dl',
+    mapHeader: 'Chapter Map',
+    chapterId: slugify,
+    strictRefs: true,
+    extraResolve,
+  })
+
 /* ---------------- Agentic AI (05-AI-ML/03-Agentic-AI; template agentic_notes_prompt_v1) ---------------- */
 
 // Files are `agents-*.json`: `agentic-*.json` belongs to the design decisions in 06-ai-systems.
@@ -2585,6 +2676,8 @@ async function jvmRoutes() {
     [JS_DIR, JS_CHAPTERS, JS_ROUTE, slugify, jsFileKey],
     [AGENTS_DIR, AGENTS_CHAPTERS, AGENTS_ROUTE, slugify],
     [RAG_DIR, RAG_CHAPTERS, RAG_ROUTE, slugify],
+    [ML_DIR, ML_CHAPTERS, ML_ROUTE, slugify],
+    [DL_DIR, DL_CHAPTERS, DL_ROUTE, slugify],
     [EVALS_DIR, EVALS_CHAPTERS, EVALS_ROUTE, slugify],
     [LLM_DIR, LLM_CHAPTERS, LLM_ROUTE, slugify],
     [PROMPT_DIR, PROMPT_CHAPTERS, PROMPT_ROUTE, slugify],
@@ -2721,7 +2814,7 @@ async function ingestAgenticDecisions() {
 
 /* ---------------- Manifest (nav + search, kept small for the main bundle) ---------------- */
 
-async function writeManifest(dsa, caseStudies, webrtc, utils, aiSystems, gameDay, agentic, networking, voice, python, prompt, llm, practice, aiCoding, pythonDocs, javaDocs, jvm, springDocs, lld, sdDocs, pagers, projectDocs, evals, nlp, fastapiDocs, reactDocs, dbmsDocs, cloudDocs, javascriptDocs, agents, rag) {
+async function writeManifest(dsa, caseStudies, webrtc, utils, aiSystems, gameDay, agentic, networking, voice, python, prompt, llm, practice, aiCoding, pythonDocs, javaDocs, jvm, springDocs, lld, sdDocs, pagers, projectDocs, evals, nlp, fastapiDocs, reactDocs, dbmsDocs, cloudDocs, javascriptDocs, agents, rag, ml, dl) {
   const practiceProblems = practice.families.flatMap((f) => f.groups.flatMap((g) => g.problems))
   await write('manifest.json', {
     dsaPractice: { total: practiceProblems.length, l1: practiceProblems.filter((p) => p.l1).length },
@@ -2820,6 +2913,28 @@ async function writeManifest(dsa, caseStudies, webrtc, utils, aiSystems, gameDay
       })),
     ),
     agentNotes: agents.flatMap((ch) =>
+      ch.notes.map((n) => ({
+        slug: n.slug,
+        order: n.order,
+        title: n.title,
+        tier: n.tier,
+        relevance: n.relevance,
+        section: ch.id,
+        sectionTitle: ch.title,
+      })),
+    ),
+    mlNotes: ml.flatMap((ch) =>
+      ch.notes.map((n) => ({
+        slug: n.slug,
+        order: n.order,
+        title: n.title,
+        tier: n.tier,
+        relevance: n.relevance,
+        section: ch.id,
+        sectionTitle: ch.title,
+      })),
+    ),
+    dlNotes: dl.flatMap((ch) =>
       ch.notes.map((n) => ({
         slug: n.slug,
         order: n.order,
@@ -3008,6 +3123,8 @@ const evals = await ingestEvals(resolveAi)
 const nlp = await ingestNlp(resolveAi)
 const agents = await ingestAgents(resolveAi)
 const rag = await ingestRag(resolveAi)
+const ml = await ingestMl(resolveAi)
+const dl = await ingestDl(resolveAi)
 const jvm = await ingestJvm()
 const dsa = await ingestColdRecall()
 await writeManifest(
@@ -3042,4 +3159,6 @@ await writeManifest(
   await ingestSnippetDocs(JS_DOCS, 'javascript-docs.json', jvm.resolve),
   agents,
   rag,
+  ml,
+  dl,
 )

@@ -1,0 +1,51 @@
+<svg viewBox="0 0 800 470" xmlns="http://www.w3.org/2000/svg" role="img" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif">
+<title>Bias and variance as four dartboards</title>
+<desc>Four dartboards arranged in a grid. Low bias low variance is a tight cluster on the bullseye. Low bias high variance is scattered around the bullseye. High bias low variance is a tight cluster far off centre. High bias high variance is scattered and off centre. Bias is distance from the bullseye, variance is the spread of the darts.</desc>
+<rect width="800" height="470" fill="#FFFFFF"/>
+<text x="400" y="28" text-anchor="middle" font-size="18" font-weight="700" fill="#111827">Bias is where the cluster sits. Variance is how tight it is.</text>
+
+<text x="42" y="120" font-size="13" font-weight="700" fill="#374151" transform="rotate(-90 42 120)" text-anchor="middle">LOW variance</text>
+<text x="42" y="320" font-size="13" font-weight="700" fill="#374151" transform="rotate(-90 42 320)" text-anchor="middle">HIGH variance</text>
+<text x="220" y="62" text-anchor="middle" font-size="13" font-weight="700" fill="#374151">LOW bias</text>
+<text x="560" y="62" text-anchor="middle" font-size="13" font-weight="700" fill="#374151">HIGH bias</text>
+
+<g stroke="#9CA3AF" stroke-width="1.8" fill="none">
+<circle cx="220" cy="160" r="72"/><circle cx="220" cy="160" r="48"/><circle cx="220" cy="160" r="24"/>
+<circle cx="560" cy="160" r="72"/><circle cx="560" cy="160" r="48"/><circle cx="560" cy="160" r="24"/>
+<circle cx="220" cy="352" r="72"/><circle cx="220" cy="352" r="48"/><circle cx="220" cy="352" r="24"/>
+<circle cx="560" cy="352" r="72"/><circle cx="560" cy="352" r="48"/><circle cx="560" cy="352" r="24"/>
+</g>
+<g fill="#FCA5A5" stroke="#B91C1C" stroke-width="1.2">
+<circle cx="220" cy="160" r="7"/><circle cx="560" cy="160" r="7"/><circle cx="220" cy="352" r="7"/><circle cx="560" cy="352" r="7"/>
+</g>
+
+<g fill="#1D4ED8">
+<circle cx="214" cy="154" r="5"/><circle cx="226" cy="158" r="5"/><circle cx="218" cy="168" r="5"/><circle cx="228" cy="148" r="5"/><circle cx="210" cy="164" r="5"/>
+</g>
+<g fill="#B45309">
+<circle cx="596" cy="128" r="5"/><circle cx="606" cy="134" r="5"/><circle cx="598" cy="140" r="5"/><circle cx="608" cy="122" r="5"/><circle cx="590" cy="134" r="5"/>
+</g>
+<g fill="#1D4ED8">
+<circle cx="188" cy="316" r="5"/><circle cx="252" cy="330" r="5"/><circle cx="206" cy="392" r="5"/><circle cx="260" cy="374" r="5"/><circle cx="222" cy="340" r="5"/><circle cx="172" cy="368" r="5"/>
+</g>
+<g fill="#B91C1C">
+<circle cx="512" cy="306" r="5"/><circle cx="596" cy="322" r="5"/><circle cx="524" cy="392" r="5"/><circle cx="612" cy="300" r="5"/><circle cx="566" cy="398" r="5"/><circle cx="500" cy="356" r="5"/>
+</g>
+
+<rect x="150" y="240" width="140" height="24" rx="6" fill="#DBEAFE" stroke="#60A5FA" stroke-width="1.4"/>
+<text x="220" y="257" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1E3A8A">what you want</text>
+<rect x="472" y="240" width="176" height="24" rx="6" fill="#FEF3C7" stroke="#F59E0B" stroke-width="1.4"/>
+<text x="560" y="257" text-anchor="middle" font-size="11.5" font-weight="700" fill="#92400E">underfit — wrong-shape model</text>
+<rect x="140" y="432" width="160" height="24" rx="6" fill="#DBEAFE" stroke="#60A5FA" stroke-width="1.4"/>
+<text x="220" y="449" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1E3A8A">overfit — wobbly model</text>
+<rect x="480" y="432" width="160" height="24" rx="6" fill="#FEE2E2" stroke="#EF4444" stroke-width="1.4"/>
+<text x="560" y="449" text-anchor="middle" font-size="11.5" font-weight="700" fill="#991B1B">worst of both</text>
+
+<rect x="676" y="96" width="112" height="128" rx="8" fill="#F9FAFB" stroke="#6B7280" stroke-width="1.5"/>
+<text x="732" y="118" text-anchor="middle" font-size="11.5" font-weight="700" fill="#111827">Read three</text>
+<text x="732" y="134" text-anchor="middle" font-size="11.5" font-weight="700" fill="#111827">numbers</text>
+<text x="732" y="158" text-anchor="middle" font-size="11" fill="#374151">train error</text>
+<text x="732" y="176" text-anchor="middle" font-size="11" fill="#374151">val error</text>
+<text x="732" y="194" text-anchor="middle" font-size="11" fill="#374151">the gap</text>
+<text x="732" y="214" text-anchor="middle" font-size="10.5" font-style="italic" fill="#6B7280">then it writes itself</text>
+</svg>

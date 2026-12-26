@@ -9865,6 +9865,1616 @@
       "sectionTitle": "Agent platforms & runtime architecture"
     }
   ],
+  "mlNotes": [
+    {
+      "slug": "foundations-map",
+      "title": "Chapter map: Foundations",
+      "tier": "MAP",
+      "section": "01-foundations",
+      "sectionTitle": "Foundations"
+    },
+    {
+      "slug": "ml-vs-traditional-programming-vs-ai-the-five-learning-paradigms",
+      "order": "01",
+      "title": "ML vs Traditional Programming vs AI — and the Five Learning Paradigms",
+      "tier": "CORE",
+      "relevance": "Senior",
+      "section": "01-foundations",
+      "sectionTitle": "Foundations"
+    },
+    {
+      "slug": "learning-taxonomy-batch-vs-online-instance-vs-model-based-parametric-vs-non-parametric",
+      "order": "02",
+      "title": "Learning Taxonomy — Batch vs Online (+ Out-of-Core), Instance- vs Model-Based, Parametric vs Non-Parametric",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "01-foundations",
+      "sectionTitle": "Foundations"
+    },
+    {
+      "slug": "ml-development-lifecycle",
+      "order": "03",
+      "title": "The ML Development Lifecycle",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "01-foundations",
+      "sectionTitle": "Foundations"
+    },
+    {
+      "slug": "ml-problem-framing",
+      "order": "04",
+      "title": "ML Problem Framing — Translating Business KPIs into ML Objectives & Metrics",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "01-foundations",
+      "sectionTitle": "Foundations"
+    },
+    {
+      "slug": "bias-variance-tradeoff",
+      "order": "05",
+      "title": "Bias–Variance Tradeoff",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "01-foundations",
+      "sectionTitle": "Foundations"
+    },
+    {
+      "slug": "overfitting-underfitting-generalization",
+      "order": "06",
+      "title": "Overfitting, Underfitting & Generalization",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "01-foundations",
+      "sectionTitle": "Foundations"
+    },
+    {
+      "slug": "no-free-lunch-theorem",
+      "order": "07",
+      "title": "No Free Lunch Theorem",
+      "tier": "BREADTH",
+      "relevance": "Senior",
+      "section": "01-foundations",
+      "sectionTitle": "Foundations"
+    },
+    {
+      "slug": "data-handling-eda-map",
+      "title": "Chapter map: Data handling & EDA",
+      "tier": "MAP",
+      "section": "02-data-handling-eda",
+      "sectionTitle": "Data handling & EDA"
+    },
+    {
+      "slug": "data-sources",
+      "order": "01",
+      "title": "Data Sources — CSV, JSON, SQL, APIs, Web Scraping, Parquet",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "02-data-handling-eda",
+      "sectionTitle": "Data handling & EDA"
+    },
+    {
+      "slug": "data-profiling-structure-univariate-bivariate-multivariate",
+      "order": "02",
+      "title": "Data Profiling — Structure, Univariate, Bivariate & Multivariate",
+      "tier": "CORE",
+      "relevance": "Senior",
+      "section": "02-data-handling-eda",
+      "sectionTitle": "Data handling & EDA"
+    },
+    {
+      "slug": "visualization-choices-automated-eda",
+      "order": "03",
+      "title": "Visualization Choices & Automated EDA Tools",
+      "tier": "BREADTH",
+      "relevance": "Senior",
+      "section": "02-data-handling-eda",
+      "sectionTitle": "Data handling & EDA"
+    },
+    {
+      "slug": "data-quality-contracts",
+      "order": "04",
+      "title": "Data Quality & Validation — Schema Checks, Contracts, Great Expectations",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "02-data-handling-eda",
+      "sectionTitle": "Data handling & EDA"
+    },
+    {
+      "slug": "sampling-strategies",
+      "order": "05",
+      "title": "Sampling Strategies — Random, Stratified, Cluster, Reservoir",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "02-data-handling-eda",
+      "sectionTitle": "Data handling & EDA"
+    },
+    {
+      "slug": "train-validation-test-splits",
+      "order": "06",
+      "title": "Train/Validation/Test Splits — Leakage Prevention, Temporal Splits",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "02-data-handling-eda",
+      "sectionTitle": "Data handling & EDA"
+    },
+    {
+      "slug": "feature-engineering-map",
+      "title": "Chapter map: Feature engineering",
+      "tier": "MAP",
+      "section": "03-feature-engineering",
+      "sectionTitle": "Feature engineering"
+    },
+    {
+      "slug": "scaling-standardization-minmax-maxabs-robust-when-it-matters-vs-trees",
+      "order": "01",
+      "title": "Scaling — Standardization, MinMax/MaxAbs/Robust; When It Matters vs Trees",
+      "tier": "CORE",
+      "relevance": "Senior",
+      "section": "03-feature-engineering",
+      "sectionTitle": "Feature engineering"
+    },
+    {
+      "slug": "categorical-encoding-ordinal-label-one-hot-target-frequency-hashing",
+      "order": "02",
+      "title": "Categorical Encoding — Ordinal, Label, One-Hot (Dummy Trap), Target/Mean, Frequency/Count, Hashing",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "03-feature-engineering",
+      "sectionTitle": "Feature engineering"
+    },
+    {
+      "slug": "columntransformer-sklearn-pipelines",
+      "order": "03",
+      "title": "ColumnTransformer & sklearn Pipelines",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "03-feature-engineering",
+      "sectionTitle": "Feature engineering"
+    },
+    {
+      "slug": "transforms-functiontransformer-powertransformer-binning-binarization",
+      "order": "04",
+      "title": "Transforms — FunctionTransformer (Log, Reciprocal), PowerTransformer (Box-Cox, Yeo-Johnson), Binning & Binarization",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "03-feature-engineering",
+      "sectionTitle": "Feature engineering"
+    },
+    {
+      "slug": "date-time-handling-extraction-cyclical-sin-cos-encoding",
+      "order": "05",
+      "title": "Date-Time Handling — Extraction, Cyclical sin/cos Encoding",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "03-feature-engineering",
+      "sectionTitle": "Feature engineering"
+    },
+    {
+      "slug": "feature-construction-interactions-polynomials-domain-features-splitting-mixed-columns",
+      "order": "06",
+      "title": "Feature Construction — Interactions, Polynomials, Domain Features; Splitting; Mixed-Type Columns",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "03-feature-engineering",
+      "sectionTitle": "Feature engineering"
+    },
+    {
+      "slug": "missing-data-outliers-map",
+      "title": "Chapter map: Missing data & outliers",
+      "tier": "MAP",
+      "section": "04-missing-data-outliers",
+      "sectionTitle": "Missing data & outliers"
+    },
+    {
+      "slug": "missingness-types-mcar-mar-mnar",
+      "order": "01",
+      "title": "Missingness Types — MCAR, MAR, MNAR",
+      "tier": "CORE",
+      "relevance": "Senior",
+      "section": "04-missing-data-outliers",
+      "sectionTitle": "Missing data & outliers"
+    },
+    {
+      "slug": "imputation-cca-mean-median-mode-random-sample-end-of-distribution",
+      "order": "02",
+      "title": "Imputation — Complete-Case Analysis, Mean/Median, Mode, Random Sample, End-of-Distribution",
+      "tier": "CORE",
+      "relevance": "Senior",
+      "section": "04-missing-data-outliers",
+      "sectionTitle": "Missing data & outliers"
+    },
+    {
+      "slug": "multivariate-imputation-knn-imputer-mice",
+      "order": "03",
+      "title": "Multivariate Imputation — KNN Imputer & MICE",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "04-missing-data-outliers",
+      "sectionTitle": "Missing data & outliers"
+    },
+    {
+      "slug": "outlier-detection-z-score-iqr-percentile-winsorization",
+      "order": "04",
+      "title": "Outlier Detection — Z-score, IQR, Percentile, Winsorization",
+      "tier": "CORE",
+      "relevance": "Senior",
+      "section": "04-missing-data-outliers",
+      "sectionTitle": "Missing data & outliers"
+    },
+    {
+      "slug": "model-based-outliers-isolation-forest-lof-one-class-svm",
+      "order": "05",
+      "title": "Model-Based Outliers — Isolation Forest, LOF, One-Class SVM",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "04-missing-data-outliers",
+      "sectionTitle": "Missing data & outliers"
+    },
+    {
+      "slug": "judgment-remove-vs-cap-vs-keep",
+      "order": "06",
+      "title": "Outlier Judgment — Remove vs Cap vs Keep",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "04-missing-data-outliers",
+      "sectionTitle": "Missing data & outliers"
+    },
+    {
+      "slug": "dimensionality-reduction-map",
+      "title": "Chapter map: Dimensionality reduction",
+      "tier": "MAP",
+      "section": "05-dimensionality-reduction",
+      "sectionTitle": "Dimensionality reduction"
+    },
+    {
+      "slug": "curse-of-dimensionality",
+      "order": "01",
+      "title": "Curse of Dimensionality",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "05-dimensionality-reduction",
+      "sectionTitle": "Dimensionality reduction"
+    },
+    {
+      "slug": "feature-selection-filter-wrapper-embedded",
+      "order": "02",
+      "title": "Feature Selection — Filter, Wrapper & Embedded",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "05-dimensionality-reduction",
+      "sectionTitle": "Dimensionality reduction"
+    },
+    {
+      "slug": "pca-intuition-math-explained-variance-limitations",
+      "order": "03",
+      "title": "PCA — Intuition, Math, Explained Variance & Limitations",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "05-dimensionality-reduction",
+      "sectionTitle": "Dimensionality reduction"
+    },
+    {
+      "slug": "kernel-pca-lda",
+      "order": "04",
+      "title": "Kernel PCA & LDA",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "05-dimensionality-reduction",
+      "sectionTitle": "Dimensionality reduction"
+    },
+    {
+      "slug": "t-sne-vs-umap",
+      "order": "05",
+      "title": "t-SNE vs UMAP",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "05-dimensionality-reduction",
+      "sectionTitle": "Dimensionality reduction"
+    },
+    {
+      "slug": "regression-models-map",
+      "title": "Chapter map: Regression models",
+      "tier": "MAP",
+      "section": "06-regression-models",
+      "sectionTitle": "Regression models"
+    },
+    {
+      "slug": "linear-regression-ols-closed-form-matrix-formulation",
+      "order": "01",
+      "title": "Linear Regression — OLS Closed Form & Matrix Formulation",
+      "tier": "CORE",
+      "relevance": "Senior",
+      "section": "06-regression-models",
+      "sectionTitle": "Regression models"
+    },
+    {
+      "slug": "linear-regression-assumptions-diagnostics",
+      "order": "02",
+      "title": "Linear Regression Assumptions & Diagnostics",
+      "tier": "CORE",
+      "relevance": "Senior",
+      "section": "06-regression-models",
+      "sectionTitle": "Regression models"
+    },
+    {
+      "slug": "regression-metrics",
+      "order": "03",
+      "title": "Regression Metrics — MAE, MSE, RMSE, R², Adjusted R², MAPE/sMAPE",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "06-regression-models",
+      "sectionTitle": "Regression models"
+    },
+    {
+      "slug": "gradient-descent-batch-stochastic-mini-batch",
+      "order": "04",
+      "title": "Gradient Descent — Batch, Stochastic & Mini-batch",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "06-regression-models",
+      "sectionTitle": "Regression models"
+    },
+    {
+      "slug": "polynomial-regression",
+      "order": "05",
+      "title": "Polynomial Regression",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "06-regression-models",
+      "sectionTitle": "Regression models"
+    },
+    {
+      "slug": "regularization-ridge-lasso-elasticnet",
+      "order": "06",
+      "title": "Regularization — Ridge (L2), Lasso (L1) & ElasticNet",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "06-regression-models",
+      "sectionTitle": "Regression models"
+    },
+    {
+      "slug": "quantile-robust-regression",
+      "order": "07",
+      "title": "Quantile & Robust Regression",
+      "tier": "BREADTH",
+      "relevance": "Senior",
+      "section": "06-regression-models",
+      "sectionTitle": "Regression models"
+    },
+    {
+      "slug": "loss-functions-map",
+      "title": "Chapter map: Loss functions",
+      "tier": "MAP",
+      "section": "07-loss-functions",
+      "sectionTitle": "Loss functions"
+    },
+    {
+      "slug": "mse-l2-vs-mae-l1-the-mean-median-fork",
+      "order": "01",
+      "title": "MSE (L2) vs MAE (L1) — The Mean/Median Fork",
+      "tier": "CORE",
+      "relevance": "Senior",
+      "section": "07-loss-functions",
+      "sectionTitle": "Loss functions"
+    },
+    {
+      "slug": "robust-quantile-losses-huber-log-cosh-pinball",
+      "order": "02",
+      "title": "Robust & Quantile Losses — Huber, Log-Cosh, Pinball",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "07-loss-functions",
+      "sectionTitle": "Loss functions"
+    },
+    {
+      "slug": "cross-entropy-binary-categorical",
+      "order": "03",
+      "title": "Cross-Entropy — Binary & Categorical",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "07-loss-functions",
+      "sectionTitle": "Loss functions"
+    },
+    {
+      "slug": "margin-imbalance-losses-hinge-and-focal",
+      "order": "04",
+      "title": "Margin & Imbalance Losses — Hinge and Focal",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "07-loss-functions",
+      "sectionTitle": "Loss functions"
+    },
+    {
+      "slug": "kl-divergence",
+      "order": "05",
+      "title": "KL Divergence (as a Loss)",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "07-loss-functions",
+      "sectionTitle": "Loss functions"
+    },
+    {
+      "slug": "classification-models-map",
+      "title": "Chapter map: Classification models",
+      "tier": "MAP",
+      "section": "08-classification-models",
+      "sectionTitle": "Classification models"
+    },
+    {
+      "slug": "logistic-regression",
+      "order": "01",
+      "title": "Logistic Regression",
+      "tier": "CORE",
+      "relevance": "Senior",
+      "section": "08-classification-models",
+      "sectionTitle": "Classification models"
+    },
+    {
+      "slug": "multiclass-classification-ovr-ovo-softmax",
+      "order": "02",
+      "title": "Multiclass Classification — OvR, OvO, Softmax",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "08-classification-models",
+      "sectionTitle": "Classification models"
+    },
+    {
+      "slug": "classification-metrics",
+      "order": "03",
+      "title": "Classification Metrics — Confusion Matrix, Precision/Recall/F-beta, ROC-AUC, PR-AUC, Log Loss",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "08-classification-models",
+      "sectionTitle": "Classification models"
+    },
+    {
+      "slug": "metric-selection-threshold-tuning",
+      "order": "04",
+      "title": "Metric Selection & Threshold Tuning",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "08-classification-models",
+      "sectionTitle": "Classification models"
+    },
+    {
+      "slug": "probability-calibration",
+      "order": "05",
+      "title": "Probability Calibration — Platt Scaling, Isotonic Regression",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "08-classification-models",
+      "sectionTitle": "Classification models"
+    },
+    {
+      "slug": "decision-trees",
+      "order": "06",
+      "title": "Decision Trees — Gini, Entropy, Information Gain, Pruning",
+      "tier": "CORE",
+      "relevance": "Senior",
+      "section": "08-classification-models",
+      "sectionTitle": "Classification models"
+    },
+    {
+      "slug": "k-nearest-neighbors",
+      "order": "07",
+      "title": "K-Nearest Neighbors (KNN)",
+      "tier": "CORE",
+      "relevance": "Senior",
+      "section": "08-classification-models",
+      "sectionTitle": "Classification models"
+    },
+    {
+      "slug": "naive-bayes",
+      "order": "08",
+      "title": "Naive Bayes",
+      "tier": "CORE",
+      "relevance": "Senior",
+      "section": "08-classification-models",
+      "sectionTitle": "Classification models"
+    },
+    {
+      "slug": "support-vector-machines",
+      "order": "09",
+      "title": "Support Vector Machines (SVM)",
+      "tier": "CORE",
+      "relevance": "Senior",
+      "section": "08-classification-models",
+      "sectionTitle": "Classification models"
+    },
+    {
+      "slug": "ensemble-methods-map",
+      "title": "Chapter map: Ensemble methods",
+      "tier": "MAP",
+      "section": "09-ensemble-methods",
+      "sectionTitle": "Ensemble methods"
+    },
+    {
+      "slug": "ensemble-taxonomy-voting",
+      "order": "01",
+      "title": "Ensemble Taxonomy — Bagging vs Boosting vs Stacking vs Voting (Hard & Soft)",
+      "tier": "CORE",
+      "relevance": "Senior",
+      "section": "09-ensemble-methods",
+      "sectionTitle": "Ensemble methods"
+    },
+    {
+      "slug": "bagging-family-bagging-pasting-random-subspaces-random-patches",
+      "order": "02",
+      "title": "Bagging Family — Bagging, Pasting, Random Subspaces & Random Patches",
+      "tier": "CORE",
+      "relevance": "Senior",
+      "section": "09-ensemble-methods",
+      "sectionTitle": "Ensemble methods"
+    },
+    {
+      "slug": "random-forest",
+      "order": "03",
+      "title": "Random Forest — OOB Score, Feature Importance & Tuning",
+      "tier": "CORE",
+      "relevance": "Senior",
+      "section": "09-ensemble-methods",
+      "sectionTitle": "Ensemble methods"
+    },
+    {
+      "slug": "boosting-adaboost-gradient-boosting",
+      "order": "04",
+      "title": "Boosting — AdaBoost Math & Gradient Boosting (Regression + Classification)",
+      "tier": "CORE",
+      "relevance": "Senior",
+      "section": "09-ensemble-methods",
+      "sectionTitle": "Ensemble methods"
+    },
+    {
+      "slug": "xgboost",
+      "order": "05",
+      "title": "XGBoost — Regularization, Sparsity Handling, Early Stopping & System-Level Optimizations",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "09-ensemble-methods",
+      "sectionTitle": "Ensemble methods"
+    },
+    {
+      "slug": "lightgbm-catboost",
+      "order": "06",
+      "title": "LightGBM (Leaf-wise, GOSS, EFB) & CatBoost (Ordered Boosting, Native Categoricals)",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "09-ensemble-methods",
+      "sectionTitle": "Ensemble methods"
+    },
+    {
+      "slug": "stacking-blending-when-ensembles-arent-worth-it",
+      "order": "07",
+      "title": "Stacking & Blending — and When Ensembles Aren't Worth the Cost",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "09-ensemble-methods",
+      "sectionTitle": "Ensemble methods"
+    },
+    {
+      "slug": "unsupervised-learning-map",
+      "title": "Chapter map: Unsupervised learning",
+      "tier": "MAP",
+      "section": "10-unsupervised-learning",
+      "sectionTitle": "Unsupervised learning"
+    },
+    {
+      "slug": "k-means",
+      "order": "01",
+      "title": "K-Means — Algorithm, K-Means++, Elbow & Silhouette, Mini-Batch for Scale",
+      "tier": "CORE",
+      "relevance": "Senior",
+      "section": "10-unsupervised-learning",
+      "sectionTitle": "Unsupervised learning"
+    },
+    {
+      "slug": "hierarchical-clustering",
+      "order": "02",
+      "title": "Hierarchical Clustering — Agglomerative, Linkage Types & Dendrograms",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "10-unsupervised-learning",
+      "sectionTitle": "Unsupervised learning"
+    },
+    {
+      "slug": "dbscan-hdbscan",
+      "order": "03",
+      "title": "DBSCAN & HDBSCAN — Density-Based Clustering, Noise Handling, and When One eps Isn't Enough",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "10-unsupervised-learning",
+      "sectionTitle": "Unsupervised learning"
+    },
+    {
+      "slug": "gaussian-mixture-models-em",
+      "order": "04",
+      "title": "Gaussian Mixture Models & the EM Algorithm",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "10-unsupervised-learning",
+      "sectionTitle": "Unsupervised learning"
+    },
+    {
+      "slug": "cluster-evaluation",
+      "order": "05",
+      "title": "Cluster Evaluation — Silhouette, Davies-Bouldin & Calinski-Harabasz",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "10-unsupervised-learning",
+      "sectionTitle": "Unsupervised learning"
+    },
+    {
+      "slug": "anomaly-detection-taxonomy",
+      "order": "06",
+      "title": "Anomaly Detection Taxonomy — Statistical, Distance, Density & Model-Based",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "10-unsupervised-learning",
+      "sectionTitle": "Unsupervised learning"
+    },
+    {
+      "slug": "association-rules-apriori-fp-growth",
+      "order": "07",
+      "title": "Association Rules — Apriori & FP-Growth",
+      "tier": "BREADTH",
+      "relevance": "Senior",
+      "section": "10-unsupervised-learning",
+      "sectionTitle": "Unsupervised learning"
+    },
+    {
+      "slug": "clustering-vs-density-estimation",
+      "order": "08",
+      "title": "Clustering vs Density Estimation",
+      "tier": "BREADTH",
+      "relevance": "Senior",
+      "section": "10-unsupervised-learning",
+      "sectionTitle": "Unsupervised learning"
+    },
+    {
+      "slug": "model-selection-validation-tuning-map",
+      "title": "Chapter map: Model selection, validation & tuning",
+      "tier": "MAP",
+      "section": "11-model-selection-validation-tuning",
+      "sectionTitle": "Model selection, validation & tuning"
+    },
+    {
+      "slug": "cross-validation-k-fold-stratified-loo-lpo-group-k-fold",
+      "order": "01",
+      "title": "Cross-Validation — K-Fold, Stratified, LOO/LPO, Group K-Fold",
+      "tier": "CORE",
+      "relevance": "Senior",
+      "section": "11-model-selection-validation-tuning",
+      "sectionTitle": "Model selection, validation & tuning"
+    },
+    {
+      "slug": "time-series-cross-validation-walk-forward-expanding-rolling",
+      "order": "02",
+      "title": "Time-Series Cross-Validation — Walk-Forward, Expanding, Rolling",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "11-model-selection-validation-tuning",
+      "sectionTitle": "Model selection, validation & tuning"
+    },
+    {
+      "slug": "nested-cross-validation",
+      "order": "03",
+      "title": "Nested Cross-Validation",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "11-model-selection-validation-tuning",
+      "sectionTitle": "Model selection, validation & tuning"
+    },
+    {
+      "slug": "hyperparameter-tuning-gridsearchcv-and-randomizedsearchcv",
+      "order": "04",
+      "title": "Hyperparameter Tuning — GridSearchCV & RandomizedSearchCV",
+      "tier": "CORE",
+      "relevance": "Senior",
+      "section": "11-model-selection-validation-tuning",
+      "sectionTitle": "Model selection, validation & tuning"
+    },
+    {
+      "slug": "bayesian-optimization-optuna-hyperopt",
+      "order": "05",
+      "title": "Bayesian Optimization — Optuna, Hyperopt",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "11-model-selection-validation-tuning",
+      "sectionTitle": "Model selection, validation & tuning"
+    },
+    {
+      "slug": "multi-fidelity-optimization-hyperband-bohb",
+      "order": "06",
+      "title": "Multi-Fidelity Optimization — Hyperband, BOHB",
+      "tier": "BREADTH",
+      "relevance": "Senior",
+      "section": "11-model-selection-validation-tuning",
+      "sectionTitle": "Model selection, validation & tuning"
+    },
+    {
+      "slug": "imbalanced-data-class-weights-smote-adasyn-undersampling-cost-sensitive-learning",
+      "order": "07",
+      "title": "Imbalanced Data — Class Weights, SMOTE/ADASYN, Undersampling, Cost-Sensitive Learning",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "11-model-selection-validation-tuning",
+      "sectionTitle": "Model selection, validation & tuning"
+    },
+    {
+      "slug": "model-comparison-significance-mcnemar-paired-t-test-5x2-cv",
+      "order": "08",
+      "title": "Model Comparison Significance — McNemar, Paired t-test, 5×2 CV",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "11-model-selection-validation-tuning",
+      "sectionTitle": "Model selection, validation & tuning"
+    },
+    {
+      "slug": "learning-curves-bias-vs-variance-vs-more-data",
+      "order": "09",
+      "title": "Learning Curves — Bias vs Variance vs \"Need More Data\"",
+      "tier": "CORE",
+      "relevance": "Senior",
+      "section": "11-model-selection-validation-tuning",
+      "sectionTitle": "Model selection, validation & tuning"
+    },
+    {
+      "slug": "interpretability-responsible-ml-map",
+      "title": "Chapter map: Interpretability & responsible ML",
+      "tier": "MAP",
+      "section": "12-interpretability-responsible-ml",
+      "sectionTitle": "Interpretability & responsible ML"
+    },
+    {
+      "slug": "global-vs-local-interpretability",
+      "order": "01",
+      "title": "Global vs Local Interpretability",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "12-interpretability-responsible-ml",
+      "sectionTitle": "Interpretability & responsible ML"
+    },
+    {
+      "slug": "feature-importance-permutation-vs-impurity-based",
+      "order": "02",
+      "title": "Feature Importance — Permutation vs Impurity-based",
+      "tier": "CORE",
+      "relevance": "Senior",
+      "section": "12-interpretability-responsible-ml",
+      "sectionTitle": "Interpretability & responsible ML"
+    },
+    {
+      "slug": "pdp-ice-plots",
+      "order": "03",
+      "title": "PDP & ICE Plots",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "12-interpretability-responsible-ml",
+      "sectionTitle": "Interpretability & responsible ML"
+    },
+    {
+      "slug": "shap-values-math-intuition-plots",
+      "order": "04",
+      "title": "SHAP — Values, Math Intuition & Plots",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "12-interpretability-responsible-ml",
+      "sectionTitle": "Interpretability & responsible ML"
+    },
+    {
+      "slug": "lime-counterfactual-explanations",
+      "order": "05",
+      "title": "LIME & Counterfactual Explanations",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "12-interpretability-responsible-ml",
+      "sectionTitle": "Interpretability & responsible ML"
+    },
+    {
+      "slug": "fairness-demographic-parity-equalized-odds-equal-opportunity",
+      "order": "06",
+      "title": "Fairness — Demographic Parity, Equalized Odds, Equal Opportunity",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "12-interpretability-responsible-ml",
+      "sectionTitle": "Interpretability & responsible ML"
+    },
+    {
+      "slug": "model-cards-datasheets",
+      "order": "07",
+      "title": "Model Cards & Datasheets",
+      "tier": "BREADTH",
+      "relevance": "Senior",
+      "section": "12-interpretability-responsible-ml",
+      "sectionTitle": "Interpretability & responsible ML"
+    },
+    {
+      "slug": "time-series-map",
+      "title": "Chapter map: Time series",
+      "tier": "MAP",
+      "section": "13-time-series",
+      "sectionTitle": "Time series"
+    },
+    {
+      "slug": "time-series-components-trend-seasonality-cyclic-residual",
+      "order": "01",
+      "title": "Time Series Components — Trend, Seasonality, Cyclic, Residual",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "13-time-series",
+      "sectionTitle": "Time series"
+    },
+    {
+      "slug": "stationarity-adf-test-differencing",
+      "order": "02",
+      "title": "Stationarity, ADF Test, Differencing",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "13-time-series",
+      "sectionTitle": "Time series"
+    },
+    {
+      "slug": "autocorrelation-pacf-lag-features",
+      "order": "03",
+      "title": "Autocorrelation, PACF, Lag Features",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "13-time-series",
+      "sectionTitle": "Time series"
+    },
+    {
+      "slug": "classical-models-ar-ma-arma-arima-sarima",
+      "order": "04",
+      "title": "Classical Models — AR, MA, ARMA, ARIMA, SARIMA",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "13-time-series",
+      "sectionTitle": "Time series"
+    },
+    {
+      "slug": "exponential-smoothing-holt-holt-winters",
+      "order": "05",
+      "title": "Exponential Smoothing — Holt, Holt-Winters",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "13-time-series",
+      "sectionTitle": "Time series"
+    },
+    {
+      "slug": "prophet-when-it-works-when-it-doesnt",
+      "order": "06",
+      "title": "Prophet — When It Works, When It Doesn't",
+      "tier": "BREADTH",
+      "relevance": "Senior",
+      "section": "13-time-series",
+      "sectionTitle": "Time series"
+    },
+    {
+      "slug": "time-series-feature-engineering-lags-rolling-stats-expanding-stats",
+      "order": "07",
+      "title": "Time Series Feature Engineering — Lags, Rolling Stats, Expanding Stats",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "13-time-series",
+      "sectionTitle": "Time series"
+    },
+    {
+      "slug": "recommender-systems-classical-map",
+      "title": "Chapter map: Recommender systems (classical)",
+      "tier": "MAP",
+      "section": "14-recommender-systems-classical",
+      "sectionTitle": "Recommender systems (classical)"
+    },
+    {
+      "slug": "content-based-filtering",
+      "order": "01",
+      "title": "Content-Based Filtering",
+      "tier": "BREADTH",
+      "relevance": "Senior",
+      "section": "14-recommender-systems-classical",
+      "sectionTitle": "Recommender systems (classical)"
+    },
+    {
+      "slug": "collaborative-filtering-user-based-item-based",
+      "order": "02",
+      "title": "Collaborative Filtering — User-Based, Item-Based",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "14-recommender-systems-classical",
+      "sectionTitle": "Recommender systems (classical)"
+    },
+    {
+      "slug": "matrix-factorization-svd-als-implicit-vs-explicit-feedback",
+      "order": "03",
+      "title": "Matrix Factorization — SVD, ALS; Implicit vs Explicit Feedback",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "14-recommender-systems-classical",
+      "sectionTitle": "Recommender systems (classical)"
+    },
+    {
+      "slug": "cold-start-problem-mitigations",
+      "order": "04",
+      "title": "Cold Start Problem & Mitigations",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "14-recommender-systems-classical",
+      "sectionTitle": "Recommender systems (classical)"
+    },
+    {
+      "slug": "metrics-precisionk-recallk-ndcg-map-hit-rate",
+      "order": "05",
+      "title": "Metrics — Precision@K, Recall@K, NDCG, MAP, Hit Rate",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "14-recommender-systems-classical",
+      "sectionTitle": "Recommender systems (classical)"
+    },
+    {
+      "slug": "system-architecture-map",
+      "title": "Chapter map: System & architecture",
+      "tier": "MAP",
+      "section": "15-system-architecture",
+      "sectionTitle": "System & architecture"
+    },
+    {
+      "slug": "ml-system-design-framework",
+      "order": "01",
+      "title": "ML System Design Framework",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "15-system-architecture",
+      "sectionTitle": "System & architecture"
+    },
+    {
+      "slug": "train-serve-skew",
+      "order": "02",
+      "title": "Train/Serve Skew",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "15-system-architecture",
+      "sectionTitle": "System & architecture"
+    },
+    {
+      "slug": "feature-stores-feast-tecton",
+      "order": "03",
+      "title": "Feature Stores — Feast / Tecton, Online vs Offline",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "15-system-architecture",
+      "sectionTitle": "System & architecture"
+    },
+    {
+      "slug": "online-vs-batch-vs-streaming-inference",
+      "order": "04",
+      "title": "Online vs Batch vs Streaming Inference",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "15-system-architecture",
+      "sectionTitle": "System & architecture"
+    },
+    {
+      "slug": "cost-of-error-analysis",
+      "order": "05",
+      "title": "Cost-of-Error Analysis",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "15-system-architecture",
+      "sectionTitle": "System & architecture"
+    },
+    {
+      "slug": "build-vs-buy-vs-fine-tune",
+      "order": "06",
+      "title": "Build vs Buy vs Fine-tune — Decision Framework",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "15-system-architecture",
+      "sectionTitle": "System & architecture"
+    },
+    {
+      "slug": "data-versioning-reproducibility",
+      "order": "07",
+      "title": "Data Versioning & Reproducibility — DVC, lakeFS, Seeds, Env Pinning, Determinism",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "15-system-architecture",
+      "sectionTitle": "System & architecture"
+    }
+  ],
+  "dlNotes": [
+    {
+      "slug": "foundations-map",
+      "title": "Chapter map: Foundations",
+      "tier": "MAP",
+      "section": "01-foundations",
+      "sectionTitle": "Foundations"
+    },
+    {
+      "slug": "history-of-deep-learning",
+      "order": "01",
+      "title": "History of Deep Learning — Two Stalls and What Broke Them",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "01-foundations",
+      "sectionTitle": "Foundations"
+    },
+    {
+      "slug": "perceptron-loss-trick-training",
+      "order": "02",
+      "title": "Perceptron — Loss, Trick & Training",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "01-foundations",
+      "sectionTitle": "Foundations"
+    },
+    {
+      "slug": "sigmoid-function",
+      "order": "03",
+      "title": "Sigmoid Function",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "01-foundations",
+      "sectionTitle": "Foundations"
+    },
+    {
+      "slug": "artificial-neural-networks-ann",
+      "order": "04",
+      "title": "Artificial Neural Networks (ANN) — Linear Layers and the Bend Between Them",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "01-foundations",
+      "sectionTitle": "Foundations"
+    },
+    {
+      "slug": "tensors-broadcasting",
+      "order": "05",
+      "title": "Tensors & Broadcasting — Shapes, Strides and the Silent (n, n) Bug",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "01-foundations",
+      "sectionTitle": "Foundations"
+    },
+    {
+      "slug": "matrix-multiplication-einsum",
+      "order": "06",
+      "title": "Matrix Multiplication & einsum",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "01-foundations",
+      "sectionTitle": "Foundations"
+    },
+    {
+      "slug": "softmax-log-sum-exp",
+      "order": "07",
+      "title": "Softmax & the Log-Sum-Exp Trick",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "01-foundations",
+      "sectionTitle": "Foundations"
+    },
+    {
+      "slug": "forward-propagation-inference-mode",
+      "order": "08",
+      "title": "Forward Propagation & Inference Mode",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "01-foundations",
+      "sectionTitle": "Foundations"
+    },
+    {
+      "slug": "backpropagation",
+      "order": "09",
+      "title": "Backpropagation",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "01-foundations",
+      "sectionTitle": "Foundations"
+    },
+    {
+      "slug": "vanishing-exploding-gradients",
+      "order": "10",
+      "title": "Vanishing & Exploding Gradients",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "01-foundations",
+      "sectionTitle": "Foundations"
+    },
+    {
+      "slug": "universal-approximation-theorem",
+      "order": "11",
+      "title": "Universal Approximation Theorem",
+      "tier": "BREADTH",
+      "relevance": "Senior",
+      "section": "01-foundations",
+      "sectionTitle": "Foundations"
+    },
+    {
+      "slug": "inductive-bias",
+      "order": "12",
+      "title": "Inductive Bias — What an Architecture Assumes Before It Sees Data",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "01-foundations",
+      "sectionTitle": "Foundations"
+    },
+    {
+      "slug": "embeddings",
+      "order": "13",
+      "title": "Embeddings — The Embedding Layer",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "01-foundations",
+      "sectionTitle": "Foundations"
+    },
+    {
+      "slug": "early-stopping",
+      "order": "14",
+      "title": "Early Stopping",
+      "tier": "BREADTH",
+      "relevance": "Senior",
+      "section": "01-foundations",
+      "sectionTitle": "Foundations"
+    },
+    {
+      "slug": "why-transformers-won-map",
+      "title": "Chapter map: Why transformers won",
+      "tier": "MAP",
+      "section": "02-why-transformers-won",
+      "sectionTitle": "Why transformers won"
+    },
+    {
+      "slug": "rnn-bptt-failure-modes",
+      "order": "01",
+      "title": "RNN, BPTT & Failure Modes",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "02-why-transformers-won",
+      "sectionTitle": "Why transformers won"
+    },
+    {
+      "slug": "lstm",
+      "order": "02",
+      "title": "LSTM (Long Short-Term Memory)",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "02-why-transformers-won",
+      "sectionTitle": "Why transformers won"
+    },
+    {
+      "slug": "gru-bilstm",
+      "order": "03",
+      "title": "GRU & BiLSTM",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "02-why-transformers-won",
+      "sectionTitle": "Why transformers won"
+    },
+    {
+      "slug": "bahdanau-luong-attention",
+      "order": "04",
+      "title": "Bahdanau & Luong Attention — From One Vector to Q, K, V",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "02-why-transformers-won",
+      "sectionTitle": "Why transformers won"
+    },
+    {
+      "slug": "transformer-architecture-core-map",
+      "title": "Chapter map: Transformer architecture core",
+      "tier": "MAP",
+      "section": "03-transformer-architecture-core",
+      "sectionTitle": "Transformer architecture core"
+    },
+    {
+      "slug": "encoder-only-vs-decoder-only-vs-encoder-decoder",
+      "order": "01",
+      "title": "Encoder-only vs Decoder-only vs Encoder-Decoder (BERT vs GPT vs T5)",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "03-transformer-architecture-core",
+      "sectionTitle": "Transformer architecture core"
+    },
+    {
+      "slug": "inductive-biases-pretraining-objectives",
+      "order": "02",
+      "title": "Pretraining Objectives — What Each Mask Forces the Model to Learn",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "03-transformer-architecture-core",
+      "sectionTitle": "Transformer architecture core"
+    },
+    {
+      "slug": "why-attention-beats-recurrence-at-scale",
+      "order": "03",
+      "title": "Why Attention Beats Recurrence at Scale",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "03-transformer-architecture-core",
+      "sectionTitle": "Transformer architecture core"
+    },
+    {
+      "slug": "self-attention",
+      "order": "04",
+      "title": "Self-Attention — Queries, Keys and Values",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "03-transformer-architecture-core",
+      "sectionTitle": "Transformer architecture core"
+    },
+    {
+      "slug": "positional-encodings-family",
+      "order": "05",
+      "title": "Positional Encodings Family (Sinusoidal → Learned → RoPE → ALiBi)",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "03-transformer-architecture-core",
+      "sectionTitle": "Transformer architecture core"
+    },
+    {
+      "slug": "attention-numerics-at-long-context",
+      "order": "06",
+      "title": "Attention Numerics at Long Context",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "03-transformer-architecture-core",
+      "sectionTitle": "Transformer architecture core"
+    },
+    {
+      "slug": "normalization-in-transformers",
+      "order": "07",
+      "title": "Normalization in Transformers (LayerNorm, RMSNorm, Pre-LN vs Post-LN)",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "03-transformer-architecture-core",
+      "sectionTitle": "Transformer architecture core"
+    },
+    {
+      "slug": "the-transformer-block-end-to-end",
+      "order": "08",
+      "title": "The Transformer Block, End-to-End",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "03-transformer-architecture-core",
+      "sectionTitle": "Transformer architecture core"
+    },
+    {
+      "slug": "kv-cache-its-mitigations",
+      "order": "09",
+      "title": "KV Cache & Its Mitigations",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "03-transformer-architecture-core",
+      "sectionTitle": "Transformer architecture core"
+    },
+    {
+      "slug": "flashattention",
+      "order": "10",
+      "title": "FlashAttention",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "03-transformer-architecture-core",
+      "sectionTitle": "Transformer architecture core"
+    },
+    {
+      "slug": "mlps-as-memory-ffn-key-value-stores",
+      "order": "11",
+      "title": "MLPs as Memory — Feed-Forward Layers as Key-Value Stores",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "03-transformer-architecture-core",
+      "sectionTitle": "Transformer architecture core"
+    },
+    {
+      "slug": "modern-transformer-variants-map",
+      "title": "Chapter map: Modern transformer variants",
+      "tier": "MAP",
+      "section": "04-modern-transformer-variants",
+      "sectionTitle": "Modern transformer variants"
+    },
+    {
+      "slug": "restricted-attention-patterns",
+      "order": "01",
+      "title": "Restricted Attention Patterns (Sliding Window, Sparse and Global Tokens)",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "04-modern-transformer-variants",
+      "sectionTitle": "Modern transformer variants"
+    },
+    {
+      "slug": "mixture-of-experts-moe",
+      "order": "02",
+      "title": "Mixture of Experts (MoE)",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "04-modern-transformer-variants",
+      "sectionTitle": "Modern transformer variants"
+    },
+    {
+      "slug": "training-mechanics-that-make-transformers-work-map",
+      "title": "Chapter map: Training mechanics that make transformers work",
+      "tier": "MAP",
+      "section": "05-training-mechanics-that-make-transformers-work",
+      "sectionTitle": "Training mechanics that make transformers work"
+    },
+    {
+      "slug": "weight-initialization-techniques",
+      "order": "01",
+      "title": "Weight Initialization Techniques — Symmetry First, Then Scale",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "05-training-mechanics-that-make-transformers-work",
+      "sectionTitle": "Training mechanics that make transformers work"
+    },
+    {
+      "slug": "he-vs-xavier-initialization",
+      "order": "02",
+      "title": "He vs Xavier Initialization — The Factor of Two",
+      "tier": "CORE",
+      "relevance": "Senior",
+      "section": "05-training-mechanics-that-make-transformers-work",
+      "sectionTitle": "Training mechanics that make transformers work"
+    },
+    {
+      "slug": "relu-variants",
+      "order": "03",
+      "title": "ReLU & Variants — Leaky ReLU, PReLU, ELU",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "05-training-mechanics-that-make-transformers-work",
+      "sectionTitle": "Training mechanics that make transformers work"
+    },
+    {
+      "slug": "activation-family",
+      "order": "04",
+      "title": "Activation Family (ReLU → GELU → SwiGLU)",
+      "tier": "CORE",
+      "relevance": "Senior",
+      "section": "05-training-mechanics-that-make-transformers-work",
+      "sectionTitle": "Training mechanics that make transformers work"
+    },
+    {
+      "slug": "batch-normalization",
+      "order": "05",
+      "title": "Batch Normalization — Batch Statistics in Training, Stored Ones at Inference",
+      "tier": "CORE",
+      "relevance": "Senior",
+      "section": "05-training-mechanics-that-make-transformers-work",
+      "sectionTitle": "Training mechanics that make transformers work"
+    },
+    {
+      "slug": "dropout",
+      "order": "06",
+      "title": "Dropout — Inverted Scaling and the Train/Eval Split",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "05-training-mechanics-that-make-transformers-work",
+      "sectionTitle": "Training mechanics that make transformers work"
+    },
+    {
+      "slug": "regularization-l1-l2-weight-decay",
+      "order": "07",
+      "title": "Regularization in Deep Learning — L1, L2 and Weight Decay",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "05-training-mechanics-that-make-transformers-work",
+      "sectionTitle": "Training mechanics that make transformers work"
+    },
+    {
+      "slug": "optimizer-family",
+      "order": "08",
+      "title": "Optimizer Family (SGD → Momentum → RMSProp → Adam → AdamW)",
+      "tier": "CORE",
+      "relevance": "Senior",
+      "section": "05-training-mechanics-that-make-transformers-work",
+      "sectionTitle": "Training mechanics that make transformers work"
+    },
+    {
+      "slug": "lr-schedules-the-loss-landscape",
+      "order": "09",
+      "title": "LR Schedules & the Loss Landscape (Warm-up, Cosine, One-Cycle)",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "05-training-mechanics-that-make-transformers-work",
+      "sectionTitle": "Training mechanics that make transformers work"
+    },
+    {
+      "slug": "training-at-scale-map",
+      "title": "Chapter map: Training at scale",
+      "tier": "MAP",
+      "section": "06-training-at-scale",
+      "sectionTitle": "Training at scale"
+    },
+    {
+      "slug": "gpu-memory-budget-the-levers",
+      "order": "01",
+      "title": "GPU Memory Budget & the Levers (Mixed Precision, Gradient Checkpointing)",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "06-training-at-scale",
+      "sectionTitle": "Training at scale"
+    },
+    {
+      "slug": "parallelism-strategies",
+      "order": "02",
+      "title": "Parallelism Strategies — Data, Sharded, Tensor and Pipeline",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "06-training-at-scale",
+      "sectionTitle": "Training at scale"
+    },
+    {
+      "slug": "chinchilla-compute-optimal-training",
+      "order": "03",
+      "title": "Chinchilla — Compute-Optimal Training",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "06-training-at-scale",
+      "sectionTitle": "Training at scale"
+    },
+    {
+      "slug": "inference-optimization-map",
+      "title": "Chapter map: Inference optimization",
+      "tier": "MAP",
+      "section": "07-inference-optimization",
+      "sectionTitle": "Inference optimization"
+    },
+    {
+      "slug": "serving-schedulers",
+      "order": "01",
+      "title": "Serving Schedulers (Continuous Batching · PagedAttention · Prefix Caching)",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "07-inference-optimization",
+      "sectionTitle": "Inference optimization"
+    },
+    {
+      "slug": "quantization",
+      "order": "02",
+      "title": "Quantization — INT8, INT4, PTQ and QAT",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "07-inference-optimization",
+      "sectionTitle": "Inference optimization"
+    },
+    {
+      "slug": "knowledge-distillation",
+      "order": "03",
+      "title": "Knowledge Distillation — Soft Targets, Temperature and the Student's Limits",
+      "tier": "CORE",
+      "relevance": "Senior",
+      "section": "07-inference-optimization",
+      "sectionTitle": "Inference optimization"
+    },
+    {
+      "slug": "speculative-decoding",
+      "order": "04",
+      "title": "Speculative Decoding — Draft, Verify, Keep What Matches",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "07-inference-optimization",
+      "sectionTitle": "Inference optimization"
+    },
+    {
+      "slug": "inference-ecosystem-flashcards",
+      "order": "05",
+      "title": "Inference Ecosystem Flashcards (Pruning · Compilers · Serving Runtimes)",
+      "tier": "BREADTH",
+      "relevance": "Senior",
+      "section": "07-inference-optimization",
+      "sectionTitle": "Inference optimization"
+    },
+    {
+      "slug": "ai-systems-serving-architecture-map",
+      "title": "Chapter map: AI systems & serving architecture",
+      "tier": "MAP",
+      "section": "08-ai-systems-serving-architecture",
+      "sectionTitle": "AI systems & serving architecture"
+    },
+    {
+      "slug": "llm-serving-system-end-to-end",
+      "order": "01",
+      "title": "LLM Serving System, End-to-End",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "08-ai-systems-serving-architecture",
+      "sectionTitle": "AI systems & serving architecture"
+    },
+    {
+      "slug": "token-streaming-mechanics",
+      "order": "02",
+      "title": "Token Streaming Mechanics — SSE, Backpressure and Cancellation",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "08-ai-systems-serving-architecture",
+      "sectionTitle": "AI systems & serving architecture"
+    },
+    {
+      "slug": "multi-tenant-serving",
+      "order": "03",
+      "title": "Multi-Tenant Serving — Isolation, Fairness and the Noisy Neighbour",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "08-ai-systems-serving-architecture",
+      "sectionTitle": "AI systems & serving architecture"
+    },
+    {
+      "slug": "diagnostics-engineering-judgement-map",
+      "title": "Chapter map: Diagnostics & engineering judgement",
+      "tier": "MAP",
+      "section": "09-diagnostics-engineering-judgement",
+      "sectionTitle": "Diagnostics & engineering judgement"
+    },
+    {
+      "slug": "diagnosing-a-non-converging-model",
+      "order": "01",
+      "title": "Diagnosing a Non-Converging Model",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "09-diagnostics-engineering-judgement",
+      "sectionTitle": "Diagnostics & engineering judgement"
+    },
+    {
+      "slug": "train-serve-skew-in-dl",
+      "order": "02",
+      "title": "Train/Serve Skew in DL — Tokenisers, Preprocessing and Mode",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "09-diagnostics-engineering-judgement",
+      "sectionTitle": "Diagnostics & engineering judgement"
+    },
+    {
+      "slug": "reproducibility-in-dl",
+      "order": "03",
+      "title": "Reproducibility in DL — Seeds, Determinism and What You Can Promise",
+      "tier": "CORE",
+      "relevance": "Senior",
+      "section": "09-diagnostics-engineering-judgement",
+      "sectionTitle": "Diagnostics & engineering judgement"
+    },
+    {
+      "slug": "transfer-learning",
+      "order": "04",
+      "title": "Transfer Learning — Freeze, Fine-Tune or Start Again",
+      "tier": "CORE",
+      "relevance": "Senior",
+      "section": "09-diagnostics-engineering-judgement",
+      "sectionTitle": "Diagnostics & engineering judgement"
+    },
+    {
+      "slug": "when-dl-is-the-wrong-choice",
+      "order": "05",
+      "title": "When DL is the Wrong Choice — Use a Tree First",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "09-diagnostics-engineering-judgement",
+      "sectionTitle": "Diagnostics & engineering judgement"
+    },
+    {
+      "slug": "adjacent-coverage-map",
+      "title": "Chapter map: Adjacent coverage",
+      "tier": "MAP",
+      "section": "10-adjacent-coverage",
+      "sectionTitle": "Adjacent coverage"
+    },
+    {
+      "slug": "generative-lineage-flashcards",
+      "order": "01",
+      "title": "Generative Lineage Flashcards (VAE → GAN → Diffusion)",
+      "tier": "BREADTH",
+      "relevance": "Senior",
+      "section": "10-adjacent-coverage",
+      "sectionTitle": "Adjacent coverage"
+    },
+    {
+      "slug": "cnn-vision-lineage-flashcards",
+      "order": "02",
+      "title": "CNN / Vision Lineage Flashcards",
+      "tier": "BREADTH",
+      "relevance": "Senior",
+      "section": "10-adjacent-coverage",
+      "sectionTitle": "Adjacent coverage"
+    }
+  ],
   "ragNotes": [
     {
       "slug": "foundations-map",
