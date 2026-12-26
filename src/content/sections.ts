@@ -332,6 +332,14 @@ export const sections: Section[] = [
         subgroup: numbered(n.section, n.sectionTitle),
         order: n.order,
       })),
+      ...manifest.ragNotes.map((n) => ({
+        title: n.title,
+        path: `/ai-ml/rag/${n.slug}`,
+        description: n.tier === 'MAP' ? 'Concept map, reading order and how the notes connect.' : `${n.tier} · ${n.relevance ?? 'Senior'} level.`,
+        group: 'RAG',
+        subgroup: numbered(n.section, n.sectionTitle),
+        order: n.order,
+      })),
       ...manifest.nlpClassical.map((n) => ({
         title: n.title,
         path: `/ai-ml/nlp-classical/${n.slug}`,
@@ -679,6 +687,13 @@ export const searchIndex: SearchItem[] = [
     secondary: `Agentic AI · ${n.sectionTitle} · ${n.tier}`,
     path: `/ai-ml/agentic-ai/${n.slug}`,
     group: 'Agentic AI',
+  })),
+  ...manifest.ragNotes.map((n) => ({
+    key: `rag:${n.slug}`,
+    label: n.title,
+    secondary: `RAG · ${n.sectionTitle} · ${n.tier}`,
+    path: `/ai-ml/rag/${n.slug}`,
+    group: 'RAG',
   })),
   ...manifest.llmEvals.map((n) => ({
     key: `evals:${n.slug}`,

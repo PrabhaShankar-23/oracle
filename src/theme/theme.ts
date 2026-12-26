@@ -188,6 +188,14 @@ export const mermaidThemeVariables = (scheme: SchemeName) => {
     actorTextColor: s.onSurface,
     signalColor: s.onSurface,
     signalTextColor: s.onSurface,
+    // `timeline` boxes: Mermaid darkens its own scale to near-black in dark mode, so set every step.
+    ...Object.fromEntries(
+      Array.from({ length: 12 }, (_, i) => [
+        [`cScale${i}`, s.surfaceContainerHigh],
+        [`cScaleLabel${i}`, s.onSurface],
+        [`cScaleInv${i}`, s.primary],
+      ]).flat(),
+    ),
   }
 }
 

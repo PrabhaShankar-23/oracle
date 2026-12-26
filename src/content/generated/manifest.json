@@ -2615,7 +2615,7 @@
       "number": 6,
       "icon": "🤖",
       "title": "Agentic AI",
-      "count": 67,
+      "count": 73,
       "bands": [
         {
           "id": "agentic-ai-framing",
@@ -2688,6 +2688,12 @@
           "letter": null,
           "name": "Trend scan — Dec 2026",
           "count": 4
+        },
+        {
+          "id": "agentic-ai-agent-platforms-oversight-and-teams-added-26-dec-2026",
+          "letter": null,
+          "name": "Agent platforms, oversight and teams — added 26 Dec 2026",
+          "count": 6
         }
       ]
     },
@@ -9857,6 +9863,1127 @@
       "relevance": "Architect",
       "section": "13-agent-platforms-runtime-architecture",
       "sectionTitle": "Agent platforms & runtime architecture"
+    }
+  ],
+  "ragNotes": [
+    {
+      "slug": "foundations-map",
+      "title": "Chapter map: Foundations",
+      "tier": "MAP",
+      "section": "01-foundations",
+      "sectionTitle": "Foundations"
+    },
+    {
+      "slug": "rag-why-it-exists",
+      "order": "01",
+      "title": "RAG (Retrieval-Augmented Generation) — Why It Exists",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "01-foundations",
+      "sectionTitle": "Foundations"
+    },
+    {
+      "slug": "naive-rag-pipeline",
+      "order": "02",
+      "title": "The Naive RAG Pipeline",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "01-foundations",
+      "sectionTitle": "Foundations"
+    },
+    {
+      "slug": "rag-vs-fine-tuning-vs-long-context-vs-prompting-the-decision-framework",
+      "order": "03",
+      "title": "RAG vs Fine-tuning vs Long Context vs Prompting: the Decision Framework",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "01-foundations",
+      "sectionTitle": "Foundations"
+    },
+    {
+      "slug": "when-rag-is-the-wrong",
+      "order": "04",
+      "title": "When RAG Is the Wrong Tool: Whole-Document Questions",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "01-foundations",
+      "sectionTitle": "Foundations"
+    },
+    {
+      "slug": "rag-failure-taxonomy",
+      "order": "05",
+      "title": "RAG Failure Taxonomy: Retrieval vs Generation Failures",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "01-foundations",
+      "sectionTitle": "Foundations"
+    },
+    {
+      "slug": "rag-maturity-curve",
+      "order": "06",
+      "title": "The RAG Maturity Curve: Naive → Advanced → Modular → Agentic",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "01-foundations",
+      "sectionTitle": "Foundations"
+    },
+    {
+      "slug": "parametric-vs-non-parametric-knowledge",
+      "order": "07",
+      "title": "Parametric vs Non-Parametric Knowledge, and When They Conflict",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "01-foundations",
+      "sectionTitle": "Foundations"
+    },
+    {
+      "slug": "ingestion-parsing-map",
+      "title": "Chapter map: Ingestion & parsing",
+      "tier": "MAP",
+      "section": "02-ingestion-parsing",
+      "sectionTitle": "Ingestion & parsing"
+    },
+    {
+      "slug": "document-loading",
+      "order": "01",
+      "title": "Document Loading — PDF, HTML, DOCX, Tables, Slides & the Messy-Source Reality",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "02-ingestion-parsing",
+      "sectionTitle": "Ingestion & parsing"
+    },
+    {
+      "slug": "pdf-parsing-pitfalls",
+      "order": "02",
+      "title": "PDF Parsing Pitfalls — Layout, Multi-Column, Scanned Docs & OCR",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "02-ingestion-parsing",
+      "sectionTitle": "Ingestion & parsing"
+    },
+    {
+      "slug": "layout-aware-visual-parsing",
+      "order": "03",
+      "title": "Layout-Aware & Visual Parsing — Unstructured, LlamaParse, Docling & Vision Models",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "02-ingestion-parsing",
+      "sectionTitle": "Ingestion & parsing"
+    },
+    {
+      "slug": "table-figure-extraction",
+      "order": "04",
+      "title": "Table & Figure Extraction — Preserving Structure for Retrieval",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "02-ingestion-parsing",
+      "sectionTitle": "Ingestion & parsing"
+    },
+    {
+      "slug": "metadata-extraction",
+      "order": "05",
+      "title": "Metadata Extraction — Source, Date, Section, Author, Page (Powers Filtering Later)",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "02-ingestion-parsing",
+      "sectionTitle": "Ingestion & parsing"
+    },
+    {
+      "slug": "handling-multimodal-documents",
+      "order": "06",
+      "title": "Handling Multimodal Documents — Text + Images + Tables",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "02-ingestion-parsing",
+      "sectionTitle": "Ingestion & parsing"
+    },
+    {
+      "slug": "data-freshness-sync",
+      "order": "07",
+      "title": "Data Freshness & Sync — Incremental Ingestion, Change Detection, Deletes",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "02-ingestion-parsing",
+      "sectionTitle": "Ingestion & parsing"
+    },
+    {
+      "slug": "chunking-map",
+      "title": "Chapter map: Chunking",
+      "tier": "MAP",
+      "section": "03-chunking",
+      "sectionTitle": "Chunking"
+    },
+    {
+      "slug": "why-chunking-matters",
+      "order": "01",
+      "title": "Why Chunking Matters — The Central Lever of RAG Quality",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "03-chunking",
+      "sectionTitle": "Chunking"
+    },
+    {
+      "slug": "fixed-size-chunking",
+      "order": "02",
+      "title": "Fixed-Size Chunking — Token/Char Windows, Overlap, Tradeoffs",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "03-chunking",
+      "sectionTitle": "Chunking"
+    },
+    {
+      "slug": "recursive-character-splitting",
+      "order": "03",
+      "title": "Recursive Character Splitting — Respecting Structure (Paragraphs → Sentences)",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "03-chunking",
+      "sectionTitle": "Chunking"
+    },
+    {
+      "slug": "document-structure-aware-chunking",
+      "order": "04",
+      "title": "Document-Structure-Aware Chunking — Markdown/HTML Headers, Code-Aware",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "03-chunking",
+      "sectionTitle": "Chunking"
+    },
+    {
+      "slug": "semantic-chunking",
+      "order": "05",
+      "title": "Semantic Chunking — Embedding-Based Breakpoints",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "03-chunking",
+      "sectionTitle": "Chunking"
+    },
+    {
+      "slug": "late-chunking-contextual-chunking",
+      "order": "06",
+      "title": "Late Chunking & Contextual Chunking — Embedding with Full-Doc Context",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "03-chunking",
+      "sectionTitle": "Chunking"
+    },
+    {
+      "slug": "propositional-chunking",
+      "order": "07",
+      "title": "Propositional / Atomic Chunking",
+      "tier": "BREADTH",
+      "relevance": "Senior",
+      "section": "03-chunking",
+      "sectionTitle": "Chunking"
+    },
+    {
+      "slug": "chunk-size-vs-retrieval-quality-vs-generation-cost",
+      "order": "08",
+      "title": "Chunk Size vs Retrieval Quality vs Generation Cost — The Tradeoff",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "03-chunking",
+      "sectionTitle": "Chunking"
+    },
+    {
+      "slug": "parent-document-small-to-big-retrieval",
+      "order": "09",
+      "title": "Parent-Document / Small-to-Big — Retrieve Small, Return Large",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "03-chunking",
+      "sectionTitle": "Chunking"
+    },
+    {
+      "slug": "metadata-attachment-chunk-enrichment",
+      "order": "10",
+      "title": "Metadata Attachment & Chunk Enrichment — Summaries, Hypothetical Questions",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "03-chunking",
+      "sectionTitle": "Chunking"
+    },
+    {
+      "slug": "embeddings-map",
+      "title": "Chapter map: Embeddings",
+      "tier": "MAP",
+      "section": "04-embeddings",
+      "sectionTitle": "Embeddings"
+    },
+    {
+      "slug": "what-embeddings-are",
+      "order": "01",
+      "title": "What Embeddings Are — Semantic Vectors & the Geometry of Meaning",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "04-embeddings",
+      "sectionTitle": "Embeddings"
+    },
+    {
+      "slug": "embedding-models-landscape",
+      "order": "02",
+      "title": "Embedding Models Landscape — OpenAI, Cohere, Voyage, BGE, E5, Nomic, Jina",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "04-embeddings",
+      "sectionTitle": "Embeddings"
+    },
+    {
+      "slug": "choosing-an-embedding-model",
+      "order": "03",
+      "title": "Choosing an Embedding Model — MTEB, Domain Fit, Dimensions, Max Tokens, Cost",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "04-embeddings",
+      "sectionTitle": "Embeddings"
+    },
+    {
+      "slug": "symmetric-vs-asymmetric-retrieval",
+      "order": "04",
+      "title": "Symmetric vs Asymmetric Retrieval — Query vs Document Embeddings",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "04-embeddings",
+      "sectionTitle": "Embeddings"
+    },
+    {
+      "slug": "instruction-tuned-task-specific-embeddings",
+      "order": "05",
+      "title": "Instruction-Tuned & Task-Specific Embeddings",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "04-embeddings",
+      "sectionTitle": "Embeddings"
+    },
+    {
+      "slug": "dense-vs-sparse-vs-learned-sparse-embeddings",
+      "order": "06",
+      "title": "Dense vs Sparse vs Learned-Sparse (SPLADE) Embeddings",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "04-embeddings",
+      "sectionTitle": "Embeddings"
+    },
+    {
+      "slug": "matryoshka-embeddings",
+      "order": "07",
+      "title": "Matryoshka Embeddings — Truncatable Dimensions for Cost/Speed",
+      "tier": "BREADTH",
+      "relevance": "Senior",
+      "section": "04-embeddings",
+      "sectionTitle": "Embeddings"
+    },
+    {
+      "slug": "binary-int8-quantized-embeddings",
+      "order": "08",
+      "title": "Binary & Int8 Quantized Embeddings — Memory at Scale",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "04-embeddings",
+      "sectionTitle": "Embeddings"
+    },
+    {
+      "slug": "multi-vector-embeddings-colbert-late-interaction",
+      "order": "09",
+      "title": "Multi-Vector Embeddings — ColBERT & Late Interaction",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "04-embeddings",
+      "sectionTitle": "Embeddings"
+    },
+    {
+      "slug": "fine-tuning-embeddings-on-your-domain",
+      "order": "10",
+      "title": "Fine-Tuning Embeddings on Your Domain — When and How",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "04-embeddings",
+      "sectionTitle": "Embeddings"
+    },
+    {
+      "slug": "embedding-drift-re-embedding-strategy",
+      "order": "11",
+      "title": "Embedding Drift & Re-embedding Strategy on Model Upgrades",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "04-embeddings",
+      "sectionTitle": "Embeddings"
+    },
+    {
+      "slug": "vector-stores-indexing-architect-core-map",
+      "title": "Chapter map: Vector stores & indexing",
+      "tier": "MAP",
+      "section": "05-vector-stores-indexing-architect-core",
+      "sectionTitle": "Vector stores & indexing"
+    },
+    {
+      "slug": "vector-database-landscape",
+      "order": "01",
+      "title": "Vector Database Landscape — Pinecone, Weaviate, Qdrant, Milvus, pgvector, Chroma",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "05-vector-stores-indexing-architect-core",
+      "sectionTitle": "Vector stores & indexing"
+    },
+    {
+      "slug": "dedicated-vector-db-vs-pgvector-vs-faiss",
+      "order": "02",
+      "title": "When You Need a Dedicated Vector DB vs pgvector vs In-Memory FAISS",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "05-vector-stores-indexing-architect-core",
+      "sectionTitle": "Vector stores & indexing"
+    },
+    {
+      "slug": "exact-vs-approximate-nearest-neighbor",
+      "order": "03",
+      "title": "Exact vs Approximate Nearest Neighbor (ANN) — the Recall/Latency Trade-off",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "05-vector-stores-indexing-architect-core",
+      "sectionTitle": "Vector stores & indexing"
+    },
+    {
+      "slug": "hnsw-in-vector-databases",
+      "order": "04",
+      "title": "HNSW in Vector Databases — Why It Dominates, and the M / ef Knobs",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "05-vector-stores-indexing-architect-core",
+      "sectionTitle": "Vector stores & indexing"
+    },
+    {
+      "slug": "ivf-ivf-pq",
+      "order": "05",
+      "title": "IVF / IVF-PQ — Inverted File + Product Quantization for Scale",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "05-vector-stores-indexing-architect-core",
+      "sectionTitle": "Vector stores & indexing"
+    },
+    {
+      "slug": "product-quantization-compression",
+      "order": "06",
+      "title": "Product Quantization & Compression — Memory vs Recall",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "05-vector-stores-indexing-architect-core",
+      "sectionTitle": "Vector stores & indexing"
+    },
+    {
+      "slug": "scann-diskann",
+      "order": "07",
+      "title": "ScaNN & DiskANN — Alternatives and When They Matter",
+      "tier": "BREADTH",
+      "relevance": "Senior",
+      "section": "05-vector-stores-indexing-architect-core",
+      "sectionTitle": "Vector stores & indexing"
+    },
+    {
+      "slug": "distance-metrics",
+      "order": "08",
+      "title": "Distance Metrics — Cosine, Dot Product, Euclidean (and Normalization)",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "05-vector-stores-indexing-architect-core",
+      "sectionTitle": "Vector stores & indexing"
+    },
+    {
+      "slug": "metadata-filtering-the-ann-filter-problem",
+      "order": "09",
+      "title": "Metadata Filtering — Pre-filter vs Post-filter, and the ANN+Filter Problem",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "05-vector-stores-indexing-architect-core",
+      "sectionTitle": "Vector stores & indexing"
+    },
+    {
+      "slug": "index-sizing-capacity-planning",
+      "order": "10",
+      "title": "Index Sizing & Capacity Planning — Vectors × Dimensions × Bytes, RAM Budgeting",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "05-vector-stores-indexing-architect-core",
+      "sectionTitle": "Vector stores & indexing"
+    },
+    {
+      "slug": "sharding-replication-multi-tenancy",
+      "order": "11",
+      "title": "Sharding, Replication & Multi-Tenancy in Vector Stores",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "05-vector-stores-indexing-architect-core",
+      "sectionTitle": "Vector stores & indexing"
+    },
+    {
+      "slug": "hybrid-storage",
+      "order": "12",
+      "title": "Hybrid Storage — Vectors + Payload + Full-Text in One System",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "05-vector-stores-indexing-architect-core",
+      "sectionTitle": "Vector stores & indexing"
+    },
+    {
+      "slug": "retrieval-map",
+      "title": "Chapter map: Retrieval",
+      "tier": "MAP",
+      "section": "06-retrieval",
+      "sectionTitle": "Retrieval"
+    },
+    {
+      "slug": "dense-retrieval-bi-encoder-semantic-search",
+      "order": "01",
+      "title": "Dense Retrieval — Bi-Encoder Semantic Search",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "06-retrieval",
+      "sectionTitle": "Retrieval"
+    },
+    {
+      "slug": "sparse-retrieval-bm25-tf-idf",
+      "order": "02",
+      "title": "Sparse Retrieval — BM25 & TF-IDF",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "06-retrieval",
+      "sectionTitle": "Retrieval"
+    },
+    {
+      "slug": "hybrid-search-dense-sparse-fusion",
+      "order": "03",
+      "title": "Hybrid Search — Dense + Sparse Fusion",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "06-retrieval",
+      "sectionTitle": "Retrieval"
+    },
+    {
+      "slug": "reciprocal-rank-fusion-rrf",
+      "order": "04",
+      "title": "Reciprocal Rank Fusion (RRF)",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "06-retrieval",
+      "sectionTitle": "Retrieval"
+    },
+    {
+      "slug": "top-k-selection",
+      "order": "05",
+      "title": "Top-k Selection — Choosing k",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "06-retrieval",
+      "sectionTitle": "Retrieval"
+    },
+    {
+      "slug": "metadata-self-query-retrieval",
+      "order": "06",
+      "title": "Metadata & Self-Query Retrieval — LLM-Extracted Filters",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "06-retrieval",
+      "sectionTitle": "Retrieval"
+    },
+    {
+      "slug": "maximal-marginal-relevance-mmr",
+      "order": "07",
+      "title": "Maximal Marginal Relevance (MMR) — Diversity vs Relevance",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "06-retrieval",
+      "sectionTitle": "Retrieval"
+    },
+    {
+      "slug": "multi-query-retrieval",
+      "order": "08",
+      "title": "Multi-Query Retrieval — Query Fan-Out & Aggregation",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "06-retrieval",
+      "sectionTitle": "Retrieval"
+    },
+    {
+      "slug": "recursive-iterative-retrieval",
+      "order": "09",
+      "title": "Recursive & Iterative Retrieval — Multi-Hop Questions",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "06-retrieval",
+      "sectionTitle": "Retrieval"
+    },
+    {
+      "slug": "web-search-api-retrieval",
+      "order": "10",
+      "title": "Web & Search-API Retrieval",
+      "tier": "BREADTH",
+      "relevance": "Senior",
+      "section": "06-retrieval",
+      "sectionTitle": "Retrieval"
+    },
+    {
+      "slug": "query-transformation-routing-map",
+      "title": "Chapter map: Query transformation & routing",
+      "tier": "MAP",
+      "section": "07-query-transformation-routing",
+      "sectionTitle": "Query transformation & routing"
+    },
+    {
+      "slug": "query-rewriting-clarification-expansion-decomposition",
+      "order": "01",
+      "title": "Query Rewriting — Clarification, Expansion & Decomposition",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "07-query-transformation-routing",
+      "sectionTitle": "Query transformation & routing"
+    },
+    {
+      "slug": "hyde-hypothetical-document-embeddings",
+      "order": "02",
+      "title": "HyDE — Hypothetical Document Embeddings",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "07-query-transformation-routing",
+      "sectionTitle": "Query transformation & routing"
+    },
+    {
+      "slug": "step-back-prompting",
+      "order": "03",
+      "title": "Step-Back Prompting",
+      "tier": "BREADTH",
+      "relevance": "Senior",
+      "section": "07-query-transformation-routing",
+      "sectionTitle": "Query transformation & routing"
+    },
+    {
+      "slug": "sub-question-decomposition",
+      "order": "04",
+      "title": "Sub-Question Decomposition",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "07-query-transformation-routing",
+      "sectionTitle": "Query transformation & routing"
+    },
+    {
+      "slug": "query-routing-index-datasource-tool-selection",
+      "order": "05",
+      "title": "Query Routing — Index, Datasource & Tool Selection",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "07-query-transformation-routing",
+      "sectionTitle": "Query transformation & routing"
+    },
+    {
+      "slug": "semantic-routing-vs-llm-routing",
+      "order": "06",
+      "title": "Semantic Routing vs LLM Routing",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "07-query-transformation-routing",
+      "sectionTitle": "Query transformation & routing"
+    },
+    {
+      "slug": "conversational-rag-query-contextualization",
+      "order": "07",
+      "title": "Conversational RAG — Query Contextualization",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "07-query-transformation-routing",
+      "sectionTitle": "Query transformation & routing"
+    },
+    {
+      "slug": "reranking-post-retrieval-map",
+      "title": "Chapter map: Reranking & post-retrieval",
+      "tier": "MAP",
+      "section": "08-reranking-post-retrieval",
+      "sectionTitle": "Reranking & post-retrieval"
+    },
+    {
+      "slug": "why-rerank-bi-encoder-recall-vs-cross-encoder-precision",
+      "order": "01",
+      "title": "Why Rerank — Bi-Encoder Recall vs Cross-Encoder Precision",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "08-reranking-post-retrieval",
+      "sectionTitle": "Reranking & post-retrieval"
+    },
+    {
+      "slug": "cross-encoder-rerankers-cohere-bge-jina",
+      "order": "02",
+      "title": "Cross-Encoder Rerankers — Cohere, BGE, Jina",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "08-reranking-post-retrieval",
+      "sectionTitle": "Reranking & post-retrieval"
+    },
+    {
+      "slug": "colbert-late-interaction-reranking",
+      "order": "03",
+      "title": "ColBERT & Late-Interaction Reranking",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "08-reranking-post-retrieval",
+      "sectionTitle": "Reranking & post-retrieval"
+    },
+    {
+      "slug": "llm-based-reranking-listwise-relevance-scoring",
+      "order": "04",
+      "title": "LLM-Based Reranking — Listwise & Relevance Scoring",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "08-reranking-post-retrieval",
+      "sectionTitle": "Reranking & post-retrieval"
+    },
+    {
+      "slug": "the-retrieve-many-rerank-few-pattern",
+      "order": "05",
+      "title": "The Retrieve-Many-Rerank-Few Pattern",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "08-reranking-post-retrieval",
+      "sectionTitle": "Reranking & post-retrieval"
+    },
+    {
+      "slug": "context-compression-filtering",
+      "order": "06",
+      "title": "Context Compression & Filtering",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "08-reranking-post-retrieval",
+      "sectionTitle": "Reranking & post-retrieval"
+    },
+    {
+      "slug": "reordering-for-lost-in-the-middle",
+      "order": "07",
+      "title": "Reordering for Lost in the Middle",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "08-reranking-post-retrieval",
+      "sectionTitle": "Reranking & post-retrieval"
+    },
+    {
+      "slug": "deduplication-redundancy-removal",
+      "order": "08",
+      "title": "Deduplication & Redundancy Removal",
+      "tier": "BREADTH",
+      "relevance": "Senior",
+      "section": "08-reranking-post-retrieval",
+      "sectionTitle": "Reranking & post-retrieval"
+    },
+    {
+      "slug": "generation-augmentation-map",
+      "title": "Chapter map: Generation & augmentation",
+      "tier": "MAP",
+      "section": "09-generation-augmentation",
+      "sectionTitle": "Generation & augmentation"
+    },
+    {
+      "slug": "prompt-construction-context-assembly",
+      "order": "01",
+      "title": "Prompt Construction & Context Assembly",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "09-generation-augmentation",
+      "sectionTitle": "Generation & augmentation"
+    },
+    {
+      "slug": "context-window-budgeting",
+      "order": "02",
+      "title": "Context Window Budgeting",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "09-generation-augmentation",
+      "sectionTitle": "Generation & augmentation"
+    },
+    {
+      "slug": "citation-attribution",
+      "order": "03",
+      "title": "Citation & Attribution",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "09-generation-augmentation",
+      "sectionTitle": "Generation & augmentation"
+    },
+    {
+      "slug": "handling-i-dont-know-abstention",
+      "order": "04",
+      "title": "Handling \"I Don't Know\" — Abstention",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "09-generation-augmentation",
+      "sectionTitle": "Generation & augmentation"
+    },
+    {
+      "slug": "faithfulness-grounded-generation",
+      "order": "05",
+      "title": "Faithfulness — Grounded Generation",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "09-generation-augmentation",
+      "sectionTitle": "Generation & augmentation"
+    },
+    {
+      "slug": "conflicting-sources",
+      "order": "06",
+      "title": "Conflicting Sources",
+      "tier": "BREADTH",
+      "relevance": "Senior",
+      "section": "09-generation-augmentation",
+      "sectionTitle": "Generation & augmentation"
+    },
+    {
+      "slug": "structured-output-from-rag",
+      "order": "07",
+      "title": "Structured Output from RAG — JSON Answers with Sources",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "09-generation-augmentation",
+      "sectionTitle": "Generation & augmentation"
+    },
+    {
+      "slug": "streaming-rag-responses",
+      "order": "08",
+      "title": "Streaming RAG Responses",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "09-generation-augmentation",
+      "sectionTitle": "Generation & augmentation"
+    },
+    {
+      "slug": "advanced-modular-rag-patterns-map",
+      "title": "Chapter map: Advanced & modular RAG patterns",
+      "tier": "MAP",
+      "section": "10-advanced-modular-rag-patterns",
+      "sectionTitle": "Advanced & modular RAG patterns"
+    },
+    {
+      "slug": "self-rag-retrieve-on-demand-self-critique",
+      "order": "01",
+      "title": "Self-RAG — Retrieve-on-Demand & Self-Critique",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "10-advanced-modular-rag-patterns",
+      "sectionTitle": "Advanced & modular RAG patterns"
+    },
+    {
+      "slug": "flare-active-retrieval-mid-generation",
+      "order": "02",
+      "title": "FLARE — Active Retrieval Mid-Generation",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "10-advanced-modular-rag-patterns",
+      "sectionTitle": "Advanced & modular RAG patterns"
+    },
+    {
+      "slug": "corrective-rag-crag-grade-fallback",
+      "order": "03",
+      "title": "Corrective RAG (CRAG) — Grade & Fallback",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "10-advanced-modular-rag-patterns",
+      "sectionTitle": "Advanced & modular RAG patterns"
+    },
+    {
+      "slug": "adaptive-rag-route-by-query-complexity",
+      "order": "04",
+      "title": "Adaptive RAG — Route by Query Complexity",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "10-advanced-modular-rag-patterns",
+      "sectionTitle": "Advanced & modular RAG patterns"
+    },
+    {
+      "slug": "agentic-rag-retrieval-as-a-tool-in-a-loop",
+      "order": "05",
+      "title": "Agentic RAG — Retrieval as a Tool in a Loop",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "10-advanced-modular-rag-patterns",
+      "sectionTitle": "Advanced & modular RAG patterns"
+    },
+    {
+      "slug": "graphrag-knowledge-graphs-community-summaries",
+      "order": "06",
+      "title": "GraphRAG — Knowledge Graphs & Community Summaries",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "10-advanced-modular-rag-patterns",
+      "sectionTitle": "Advanced & modular RAG patterns"
+    },
+    {
+      "slug": "hybrid-graphrag-vector-graph-traversal",
+      "order": "07",
+      "title": "Hybrid GraphRAG — Vector + Graph Traversal",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "10-advanced-modular-rag-patterns",
+      "sectionTitle": "Advanced & modular RAG patterns"
+    },
+    {
+      "slug": "raptor-recursive-summarization-tree",
+      "order": "08",
+      "title": "RAPTOR — Recursive Summarization Tree",
+      "tier": "BREADTH",
+      "relevance": "Senior",
+      "section": "10-advanced-modular-rag-patterns",
+      "sectionTitle": "Advanced & modular RAG patterns"
+    },
+    {
+      "slug": "multimodal-rag-images-tables-charts",
+      "order": "09",
+      "title": "Multimodal RAG — Images, Tables & Charts",
+      "tier": "BREADTH",
+      "relevance": "Senior",
+      "section": "10-advanced-modular-rag-patterns",
+      "sectionTitle": "Advanced & modular RAG patterns"
+    },
+    {
+      "slug": "text-to-sql-structured-data-rag",
+      "order": "10",
+      "title": "Text-to-SQL & Structured-Data RAG",
+      "tier": "BREADTH",
+      "relevance": "Senior",
+      "section": "10-advanced-modular-rag-patterns",
+      "sectionTitle": "Advanced & modular RAG patterns"
+    },
+    {
+      "slug": "long-rag-rag-vs-long-context-models",
+      "order": "11",
+      "title": "Long-RAG — RAG vs Long-Context Models",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "10-advanced-modular-rag-patterns",
+      "sectionTitle": "Advanced & modular RAG patterns"
+    },
+    {
+      "slug": "memory-augmented-generation",
+      "order": "12",
+      "title": "Memory-Augmented Generation",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "10-advanced-modular-rag-patterns",
+      "sectionTitle": "Advanced & modular RAG patterns"
+    },
+    {
+      "slug": "evaluation-map",
+      "title": "Chapter map: Evaluation",
+      "tier": "MAP",
+      "section": "11-evaluation",
+      "sectionTitle": "Evaluation"
+    },
+    {
+      "slug": "why-rag-eval-is-two-problems-retrieval-vs-generation-quality",
+      "order": "01",
+      "title": "Why RAG Eval Is Two Problems — Retrieval vs Generation Quality",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "11-evaluation",
+      "sectionTitle": "Evaluation"
+    },
+    {
+      "slug": "retrieval-metrics-precisionk-recallk-mrr-ndcg-hit-rate",
+      "order": "02",
+      "title": "Retrieval Metrics — Precision@k, Recall@k, MRR, NDCG & Hit Rate",
+      "tier": "CORE",
+      "relevance": "Senior",
+      "section": "11-evaluation",
+      "sectionTitle": "Evaluation"
+    },
+    {
+      "slug": "the-rag-triad-context-relevance-groundedness-answer-relevance",
+      "order": "03",
+      "title": "The RAG Triad — Context Relevance, Groundedness & Answer Relevance",
+      "tier": "CORE",
+      "relevance": "Senior",
+      "section": "11-evaluation",
+      "sectionTitle": "Evaluation"
+    },
+    {
+      "slug": "ragas-automated-rag-metrics-how-theyre-computed",
+      "order": "04",
+      "title": "RAGAS — Automated RAG Metrics & How They're Computed",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "11-evaluation",
+      "sectionTitle": "Evaluation"
+    },
+    {
+      "slug": "llm-as-judge-for-rag-scoring-biases-calibration",
+      "order": "05",
+      "title": "LLM-as-Judge for RAG — Scoring, Biases & Calibration",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "11-evaluation",
+      "sectionTitle": "Evaluation"
+    },
+    {
+      "slug": "golden-datasets-synthetic-qa-generation-human-curation",
+      "order": "06",
+      "title": "Golden Datasets — Synthetic Q&A Generation & Human Curation",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "11-evaluation",
+      "sectionTitle": "Evaluation"
+    },
+    {
+      "slug": "end-to-end-vs-component-level-eval-isolating-where-it-breaks",
+      "order": "07",
+      "title": "End-to-End vs Component-Level Eval — Isolating Where It Breaks",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "11-evaluation",
+      "sectionTitle": "Evaluation"
+    },
+    {
+      "slug": "production-monitoring-drift-retrieval-quality-over-time-feedback-loops",
+      "order": "08",
+      "title": "Production Monitoring — Drift, Retrieval Quality Over Time & Feedback Loops",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "11-evaluation",
+      "sectionTitle": "Evaluation"
+    },
+    {
+      "slug": "a-b-testing-rag-changes-chunking-embeddings-k-rerankers",
+      "order": "09",
+      "title": "A/B Testing RAG Changes — Chunking, Embeddings, k & Rerankers",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "11-evaluation",
+      "sectionTitle": "Evaluation"
+    },
+    {
+      "slug": "production-rag-systems-arch-lens-map",
+      "title": "Chapter map: Production RAG systems",
+      "tier": "MAP",
+      "section": "12-production-rag-systems-arch-lens",
+      "sectionTitle": "Production RAG systems"
+    },
+    {
+      "slug": "rag-reference-architecture-ingestion-vs-serving-separation",
+      "order": "01",
+      "title": "RAG Reference Architecture — Ingestion vs Serving Separation",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "12-production-rag-systems-arch-lens",
+      "sectionTitle": "Production RAG systems"
+    },
+    {
+      "slug": "the-two-pipelines-offline-index-build-vs-online-query-serving",
+      "order": "02",
+      "title": "The Two Pipelines — Offline Index Build vs Online Query Serving",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "12-production-rag-systems-arch-lens",
+      "sectionTitle": "Production RAG systems"
+    },
+    {
+      "slug": "latency-budget-where-time-goes",
+      "order": "03",
+      "title": "Latency Budget — Where Time Goes",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "12-production-rag-systems-arch-lens",
+      "sectionTitle": "Production RAG systems"
+    },
+    {
+      "slug": "caching-layers-embedding-retrieval-semantic-answer-cache",
+      "order": "04",
+      "title": "Caching Layers — Embedding, Retrieval & Semantic Answer Cache",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "12-production-rag-systems-arch-lens",
+      "sectionTitle": "Production RAG systems"
+    },
+    {
+      "slug": "provider-prompt-caching-rag",
+      "order": "05",
+      "title": "Provider Prompt Caching × RAG",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "12-production-rag-systems-arch-lens",
+      "sectionTitle": "Production RAG systems"
+    },
+    {
+      "slug": "cost-modeling-embedding-storage-rerank-generation",
+      "order": "06",
+      "title": "Cost Modeling — Embedding, Storage, Rerank & Generation",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "12-production-rag-systems-arch-lens",
+      "sectionTitle": "Production RAG systems"
+    },
+    {
+      "slug": "incremental-indexing-re-indexing-strategy",
+      "order": "07",
+      "title": "Incremental Indexing & Re-Indexing Strategy",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "12-production-rag-systems-arch-lens",
+      "sectionTitle": "Production RAG systems"
+    },
+    {
+      "slug": "access-control-security-per-tenant-retrieval",
+      "order": "08",
+      "title": "Access Control & Security — Per-Tenant Retrieval",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "12-production-rag-systems-arch-lens",
+      "sectionTitle": "Production RAG systems"
+    },
+    {
+      "slug": "pii-redaction-data-governance-in-the-index",
+      "order": "09",
+      "title": "PII, Redaction & Data Governance in the Index",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "12-production-rag-systems-arch-lens",
+      "sectionTitle": "Production RAG systems"
+    },
+    {
+      "slug": "prompt-injection-via-retrieved-content-indirect-injection",
+      "order": "10",
+      "title": "Prompt Injection via Retrieved Content — Indirect Injection",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "12-production-rag-systems-arch-lens",
+      "sectionTitle": "Production RAG systems"
+    },
+    {
+      "slug": "scaling-index-size-qps-gpu-autoscaling",
+      "order": "11",
+      "title": "Scaling — Index Size, QPS, GPU & Autoscaling",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "12-production-rag-systems-arch-lens",
+      "sectionTitle": "Production RAG systems"
+    },
+    {
+      "slug": "observability-tracing-per-stage-latency-retrieval-logs-failure-attribution",
+      "order": "12",
+      "title": "Observability & Tracing — Per-Stage Latency, Retrieval Logs & Failure Attribution",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "12-production-rag-systems-arch-lens",
+      "sectionTitle": "Production RAG systems"
+    },
+    {
+      "slug": "versioning-embeddings-index-chunking-prompts-as-a-coupled-system",
+      "order": "13",
+      "title": "Versioning — Embeddings, Index, Chunking & Prompts as a Coupled System",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "12-production-rag-systems-arch-lens",
+      "sectionTitle": "Production RAG systems"
+    },
+    {
+      "slug": "build-vs-buy-managed-kb-vs-diy-stack",
+      "order": "14",
+      "title": "Build vs Buy — Managed KB vs DIY Stack",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "12-production-rag-systems-arch-lens",
+      "sectionTitle": "Production RAG systems"
     }
   ],
   "nlpClassical": [

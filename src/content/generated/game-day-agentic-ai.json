@@ -1819,6 +1819,130 @@
           "trap": "trusting the model's own confidence score: use rule failures and field-level agreement checks to route"
         }
       ]
+    },
+    {
+      "id": "agentic-ai-agent-platforms-oversight-and-teams-added-26-dec-2026",
+      "letter": null,
+      "name": "Agent platforms, oversight and teams — added 26 Dec 2026",
+      "questions": [
+        {
+          "id": "agentic-ai-q68",
+          "number": 68,
+          "marks": [
+            "decides"
+          ],
+          "text": "Design the runtime for a cloud coding agent. Where do the loop, the history and the code execution live?",
+          "points": [],
+          "links": [],
+          "modelAnswer": {
+            "type": "design",
+            "spine": [
+              "Clarify",
+              "Constraints and numbers",
+              "Baseline design",
+              "Deep-dive",
+              "Failure modes",
+              "Evolve"
+            ]
+          }
+        },
+        {
+          "id": "agentic-ai-q69",
+          "number": 69,
+          "marks": [],
+          "text": "How would you build this agent on AWS? Now the client says Azure.",
+          "points": [],
+          "links": [],
+          "modelAnswer": {
+            "type": "trade-off",
+            "spine": [
+              "The decision rule",
+              "Rule out by hard limits",
+              "Choose the level of control",
+              "Map the parts",
+              "What I'd pick"
+            ]
+          }
+        },
+        {
+          "id": "agentic-ai-q70",
+          "number": 70,
+          "marks": [
+            "decides"
+          ],
+          "text": "Fifty agents from ten teams can issue refunds. Where do you enforce 'refunds above €500 need approval'?",
+          "points": [],
+          "links": [],
+          "modelAnswer": {
+            "type": "design",
+            "spine": [
+              "Clarify",
+              "Constraints and numbers",
+              "Baseline design",
+              "Deep-dive",
+              "Failure modes",
+              "Evolve"
+            ]
+          }
+        },
+        {
+          "id": "agentic-ai-q71",
+          "number": 71,
+          "marks": [],
+          "text": "Users approve 93% of your agent's permission prompts. What do you replace them with?",
+          "points": [],
+          "links": [],
+          "modelAnswer": {
+            "type": "threat",
+            "spine": [
+              "The asset and the attacker",
+              "The attack path",
+              "Why the model can't be the control",
+              "Layered controls",
+              "Residual risk and what I monitor"
+            ]
+          }
+        },
+        {
+          "id": "agentic-ai-q72",
+          "number": 72,
+          "marks": [
+            "decides"
+          ],
+          "text": "Assume the injection works and your agent is fooled. How do you guarantee it still can't leak a secret?",
+          "points": [],
+          "links": [],
+          "modelAnswer": {
+            "type": "threat",
+            "spine": [
+              "The asset and the attacker",
+              "The attack path",
+              "Why the model can't be the control",
+              "Layered controls",
+              "Residual risk and what I monitor"
+            ]
+          }
+        },
+        {
+          "id": "agentic-ai-q73",
+          "number": 73,
+          "marks": [],
+          "text": "Sixteen agents share a task list. The API limit is gone by 9 a.m. and some jobs run twice. What's wrong?",
+          "points": [],
+          "links": [],
+          "modelAnswer": {
+            "type": "diagnose",
+            "spine": [
+              "Symptom",
+              "Hypotheses",
+              "Evidence",
+              "Root cause",
+              "Fix",
+              "Prevent"
+            ]
+          }
+        }
+      ]
     }
   ]
 }

@@ -2307,6 +2307,38 @@ const ingestEvals = (extraResolve) =>
     extraResolve,
   })
 
+/* ---------------- RAG (05-AI-ML/04-RAG; template rag_notes_prompt_v1) ---------------- */
+
+const RAG_DIR = '05-AI-ML/04-RAG'
+const RAG_ROUTE = '/ai-ml/rag'
+const RAG_CHAPTERS = {
+  '01-foundations': 'Foundations',
+  '02- Ingestion & Parsing': 'Ingestion & parsing',
+  '03-Chunking': 'Chunking',
+  '04-Embeddings': 'Embeddings',
+  '05-Vector Stores & Indexing (architect core)': 'Vector stores & indexing',
+  '06-Retrieval': 'Retrieval',
+  '07-Query Transformation & Routing': 'Query transformation & routing',
+  '08-Reranking & Post-Retrieval': 'Reranking & post-retrieval',
+  '09-Generation & Augmentation': 'Generation & augmentation',
+  '10-Advanced & Modular RAG Patterns': 'Advanced & modular RAG patterns',
+  '11-Evaluation (*****)': 'Evaluation',
+  '12-Production RAG Systems (arch lens)': 'Production RAG systems',
+}
+
+const ingestRag = (extraResolve) =>
+  ingestNoteSeries({
+    dir: RAG_DIR,
+    chapters: RAG_CHAPTERS,
+    route: RAG_ROUTE,
+    header: 'AI Topic',
+    prefix: 'rag',
+    mapHeader: 'Chapter Map',
+    chapterId: slugify,
+    strictRefs: true,
+    extraResolve,
+  })
+
 /* ---------------- Agentic AI (05-AI-ML/03-Agentic-AI; template agentic_notes_prompt_v1) ---------------- */
 
 // Files are `agents-*.json`: `agentic-*.json` belongs to the design decisions in 06-ai-systems.
@@ -2552,6 +2584,7 @@ async function jvmRoutes() {
     [CLOUD_DIR, CLOUD_CHAPTERS, CLOUD_ROUTE, slugify, cloudFileKey],
     [JS_DIR, JS_CHAPTERS, JS_ROUTE, slugify, jsFileKey],
     [AGENTS_DIR, AGENTS_CHAPTERS, AGENTS_ROUTE, slugify],
+    [RAG_DIR, RAG_CHAPTERS, RAG_ROUTE, slugify],
     [EVALS_DIR, EVALS_CHAPTERS, EVALS_ROUTE, slugify],
     [LLM_DIR, LLM_CHAPTERS, LLM_ROUTE, slugify],
     [PROMPT_DIR, PROMPT_CHAPTERS, PROMPT_ROUTE, slugify],
@@ -2688,7 +2721,7 @@ async function ingestAgenticDecisions() {
 
 /* ---------------- Manifest (nav + search, kept small for the main bundle) ---------------- */
 
-async function writeManifest(dsa, caseStudies, webrtc, utils, aiSystems, gameDay, agentic, networking, voice, python, prompt, llm, practice, aiCoding, pythonDocs, javaDocs, jvm, springDocs, lld, sdDocs, pagers, projectDocs, evals, nlp, fastapiDocs, reactDocs, dbmsDocs, cloudDocs, javascriptDocs, agents) {
+async function writeManifest(dsa, caseStudies, webrtc, utils, aiSystems, gameDay, agentic, networking, voice, python, prompt, llm, practice, aiCoding, pythonDocs, javaDocs, jvm, springDocs, lld, sdDocs, pagers, projectDocs, evals, nlp, fastapiDocs, reactDocs, dbmsDocs, cloudDocs, javascriptDocs, agents, rag) {
   const practiceProblems = practice.families.flatMap((f) => f.groups.flatMap((g) => g.problems))
   await write('manifest.json', {
     dsaPractice: { total: practiceProblems.length, l1: practiceProblems.filter((p) => p.l1).length },
@@ -2787,6 +2820,17 @@ async function writeManifest(dsa, caseStudies, webrtc, utils, aiSystems, gameDay
       })),
     ),
     agentNotes: agents.flatMap((ch) =>
+      ch.notes.map((n) => ({
+        slug: n.slug,
+        order: n.order,
+        title: n.title,
+        tier: n.tier,
+        relevance: n.relevance,
+        section: ch.id,
+        sectionTitle: ch.title,
+      })),
+    ),
+    ragNotes: rag.flatMap((ch) =>
       ch.notes.map((n) => ({
         slug: n.slug,
         order: n.order,
@@ -2963,6 +3007,7 @@ const llm = await ingestLlm(resolveAi)
 const evals = await ingestEvals(resolveAi)
 const nlp = await ingestNlp(resolveAi)
 const agents = await ingestAgents(resolveAi)
+const rag = await ingestRag(resolveAi)
 const jvm = await ingestJvm()
 const dsa = await ingestColdRecall()
 await writeManifest(
@@ -2996,4 +3041,5 @@ await writeManifest(
   await ingestSnippetDocs(CLOUD_DOCS, 'devops-docs.json', jvm.resolve),
   await ingestSnippetDocs(JS_DOCS, 'javascript-docs.json', jvm.resolve),
   agents,
+  rag,
 )
