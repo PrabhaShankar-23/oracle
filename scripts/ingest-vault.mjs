@@ -162,8 +162,49 @@ function iconiseDeep(value) {
   return value
 }
 
+/*
+ * draw.io pictures. Notes embed them as `![…](../../diagrams/<pillar>/<section>/<slug>.svg)`. They go inline, whatever
+ * kind of page the note becomes, because their light-dark() colours can then follow the site's theme button; inside an
+ * <img> they would follow the operating system. Done last, on the finished HTML, so no other pass touches their labels.
+ */
+const DRAWIO_IMG = /(<p>\s*)?<img\b([^>]*?\bsrc="(?:\.{1,2}\/)*diagrams\/([^"]+\.svg)"[^>]*)>(\s*<\/p>)?/g
+const drawioCache = new Map()
+function drawioSvg(rel) {
+  if (!drawioCache.has(rel)) {
+    const svg = readFileSync(path.join(VAULT, 'diagrams', rel), 'utf8').replace(/^[\s\S]*?(?=<svg)/, '').trim()
+    const width = Number(/viewBox="[\d.-]+ [\d.-]+ ([\d.]+)/.exec(svg)?.[1] ?? 0)
+    // Below ~0.78 of its drawn size the text is too small to read: the figure scrolls sideways instead.
+    const open = `<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="%ALT%" width="${Math.round(width)}" style="min-width:${Math.round(width * 0.78)}px" ${/viewBox="[^"]*"/.exec(svg)[0]}>`
+    const slim = svg
+      .replace(/^<svg[^>]*>/, open)
+      .replace(/(<\/foreignObject>)<(?:text|image)\b[\s\S]*?(?:<\/text>|\/>)<\/switch>/g, '$1</switch>') // the no-HTML fallback
+      .replace(/<switch><g requiredFeatures=[^>]*\/><a [\s\S]*?<\/a><\/switch>(?=<\/svg>$)/, '') // its "Text is not SVG" notice
+      .replace(/ (?:data-cell-id|pointer-events|requiredFeatures)="[^"]*"/g, '')
+      .replace(/ xmlns="http:\/\/www\.w3\.org\/1999\/xhtml"/g, '')
+      .replace(/pointer-events: all; /g, '')
+      .replace(/<defs\/>/g, '')
+      // The HTML parser doesn't know self-closing tags outside SVG shapes; draw.io writes <br /> and <g/>.
+      .replace(/<g\/>/g, '')
+    drawioCache.set(rel, slim)
+  }
+  return drawioCache.get(rel)
+}
+function inlineDrawio(value) {
+  if (typeof value === 'string') {
+    if (!value.includes('diagrams/')) return value
+    return value.replace(DRAWIO_IMG, (_, open = '', attrs, rel, close = '') => {
+      const alt = /\balt="([^"]*)"/.exec(attrs)?.[1] ?? ''
+      const fig = `<figure class="drawio-fig">${drawioSvg(decodeURIComponent(rel)).replace('%ALT%', () => alt)}</figure>`
+      return open && close ? fig : `${open}${fig}${close}`
+    })
+  }
+  if (Array.isArray(value)) return value.map(inlineDrawio)
+  if (value && typeof value === 'object') return Object.fromEntries(Object.entries(value).map(([k, v]) => [k, inlineDrawio(v)]))
+  return value
+}
+
 async function write(name, data) {
-  await writeFile(path.join(OUT, name), JSON.stringify(iconiseDeep(data), null, 2) + '\n')
+  await writeFile(path.join(OUT, name), JSON.stringify(inlineDrawio(iconiseDeep(data)), null, 2) + '\n')
   console.log(`  wrote ${name}`)
 }
 
@@ -1607,17 +1648,7 @@ async function copyNoteImages($, body, noteDir) {
     const src = $(node).attr('src') ?? ''
     if (/^[a-z]+:/i.test(src) || src.startsWith('/')) continue
     const from = path.join(VAULT, noteDir, decodeURIComponent(src))
-    // A draw.io picture (its `.drawio` source sits beside the SVG) goes inline: its light-dark() colours
-    // then follow the site's theme button; inside an <img> they would follow the operating system.
-    if (from.endsWith('.svg') && existsSync(from.replace(/\.svg$/, '.drawio'))) {
-      const svg = $((await readFile(from, 'utf8')).replace(/^[\s\S]*?(?=<svg)/, ''))
-      svg.removeAttr('style').attr({ role: 'img', 'aria-label': $(node).attr('alt') ?? '' })
-      const figure = $('<figure class="drawio-fig"></figure>').append(svg)
-      const p = $(node).parent('p')
-      if (p.length > 0 && p.contents().length === 1) p.replaceWith(figure)
-      else $(node).replaceWith(figure)
-      continue
-    }
+    if (src.includes('diagrams/')) continue // a draw.io picture: `write` puts it inline
     // A URL-safe path: vault folders hold spaces, `&` and `(*****)`.
     const rel = path.relative(VAULT, from).split(path.sep).map((x) => x.replace(/[^\w.-]+/g, '-')).join('/')
     const dest = path.resolve(import.meta.dirname, '../public/note-assets', rel)
@@ -1913,7 +1944,7 @@ async function ingestDocList({ list, dir, out, resolve, assets }) {
     if (assets) {
       for (const node of body.find('img[src]').toArray()) {
         const src = $(node).attr('src') ?? ''
-        if (/^[a-z]+:\/\//i.test(src) || src.startsWith('/')) continue
+        if (/^[a-z]+:\/\//i.test(src) || src.startsWith('/') || src.includes('diagrams/')) continue
         const rel = path.posix.normalize(path.posix.join(path.posix.dirname(d.file), decodeURIComponent(src)))
         const dest = path.resolve(import.meta.dirname, '../public', assets, rel)
         await mk(path.dirname(dest), { recursive: true })
