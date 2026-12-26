@@ -266,6 +266,8 @@ export type Manifest = {
   promptEngineering: NoteSummary[]
   llmProduction: NoteSummary[]
   llmEvals: NoteSummary[]
+  /** Agentic AI concept notes (vault 05-AI-ML/03-Agentic-AI); `agenticDecisions` are the design decisions. */
+  agentNotes: NoteSummary[]
   nlpClassical: NoteSummary[]
   javaNotes: NoteSummary[]
   springNotes: NoteSummary[]

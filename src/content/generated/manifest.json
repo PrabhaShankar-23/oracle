@@ -8596,6 +8596,1269 @@
       "sectionTitle": "Agents & harness"
     }
   ],
+  "agentNotes": [
+    {
+      "slug": "foundations-map",
+      "title": "Chapter map: Foundations",
+      "tier": "MAP",
+      "section": "01-foundations",
+      "sectionTitle": "Foundations"
+    },
+    {
+      "slug": "what-is-agent",
+      "order": "01",
+      "title": "What Is an Agent — A Model, Tools and Memory Inside a Loop You Own",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "01-foundations",
+      "sectionTitle": "Foundations"
+    },
+    {
+      "slug": "agents-vs-workflows",
+      "order": "03",
+      "title": "Agents vs Workflows — Who Controls the Path",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "01-foundations",
+      "sectionTitle": "Foundations"
+    },
+    {
+      "slug": "core-agent-loop-react",
+      "order": "04",
+      "title": "The Core Agent Loop — Reason, Act, Observe (ReAct)",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "01-foundations",
+      "sectionTitle": "Foundations"
+    },
+    {
+      "slug": "autonomy-levels",
+      "order": "05",
+      "title": "Autonomy Levels — How Much the Agent May Do Unasked",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "01-foundations",
+      "sectionTitle": "Foundations"
+    },
+    {
+      "slug": "when-not-build-agent",
+      "order": "06",
+      "title": "When Not to Build an Agent — The Arithmetic Against It",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "01-foundations",
+      "sectionTitle": "Foundations"
+    },
+    {
+      "slug": "components-of-an-agentic-system",
+      "order": "07",
+      "title": "Components of an Agentic System — The Model and the Harness Around It",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "01-foundations",
+      "sectionTitle": "Foundations"
+    },
+    {
+      "slug": "reliability-problem",
+      "order": "08",
+      "title": "The Reliability Problem — Why Agents Demo Well and Ship Badly",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "01-foundations",
+      "sectionTitle": "Foundations"
+    },
+    {
+      "slug": "harness-loop-context-engineering-the-vocabulary-map",
+      "order": "09",
+      "title": "Harness, Loop & Context Engineering — The Vocabulary Map",
+      "tier": "BREADTH",
+      "relevance": "Senior",
+      "section": "01-foundations",
+      "sectionTitle": "Foundations"
+    },
+    {
+      "slug": "reasoning-planning-map",
+      "title": "Chapter map: Reasoning & planning",
+      "tier": "MAP",
+      "section": "02-reasoning-planning",
+      "sectionTitle": "Reasoning & planning"
+    },
+    {
+      "slug": "chain-of-thought",
+      "order": "01",
+      "title": "Chain-of-Thought in an Agent — Reasoning as the Planning Step",
+      "tier": "BREADTH",
+      "relevance": "Senior",
+      "section": "02-reasoning-planning",
+      "sectionTitle": "Reasoning & planning"
+    },
+    {
+      "slug": "react",
+      "order": "02",
+      "title": "ReAct Among the Planning Patterns — When Is the Plan Made?",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "02-reasoning-planning",
+      "sectionTitle": "Reasoning & planning"
+    },
+    {
+      "slug": "plan-and-execute",
+      "order": "03",
+      "title": "Plan-and-Execute — Plan First, Then Walk the Plan",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "02-reasoning-planning",
+      "sectionTitle": "Reasoning & planning"
+    },
+    {
+      "slug": "rewoo-reasoning-without-observation",
+      "order": "05",
+      "title": "ReWOO — Plan Every Tool Call Before Seeing Any Result",
+      "tier": "BREADTH",
+      "relevance": "Senior",
+      "section": "02-reasoning-planning",
+      "sectionTitle": "Reasoning & planning"
+    },
+    {
+      "slug": "tot",
+      "order": "06",
+      "title": "Tree and Graph of Thoughts — Reasoning as Search",
+      "tier": "BREADTH",
+      "relevance": "Senior",
+      "section": "02-reasoning-planning",
+      "sectionTitle": "Reasoning & planning"
+    },
+    {
+      "slug": "reflexion-self-critique",
+      "order": "08",
+      "title": "Reflexion & Self-Critique — Retry Loops, and Where the Feedback Comes From",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "02-reasoning-planning",
+      "sectionTitle": "Reasoning & planning"
+    },
+    {
+      "slug": "reasoning-models-as-agents",
+      "order": "10",
+      "title": "Reasoning Models as Agents — Planning Built In, Scaffolding Taken Out",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "02-reasoning-planning",
+      "sectionTitle": "Reasoning & planning"
+    },
+    {
+      "slug": "task-decomposition",
+      "order": "11",
+      "title": "Task Decomposition — Breaking a Goal into Steps That Can Be Checked",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "02-reasoning-planning",
+      "sectionTitle": "Reasoning & planning"
+    },
+    {
+      "slug": "planning-failure-modes",
+      "order": "12",
+      "title": "Planning Failure Modes — Looping, Drifting, and Stopping at the Wrong Time",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "02-reasoning-planning",
+      "sectionTitle": "Reasoning & planning"
+    },
+    {
+      "slug": "tool-use-function-calling-map",
+      "title": "Chapter map: Tool use & function calling",
+      "tier": "MAP",
+      "section": "03-tool-use-function-calling",
+      "sectionTitle": "Tool use & function calling"
+    },
+    {
+      "slug": "function-calling",
+      "order": "01",
+      "title": "Function Calling — How a Model Picks a Tool and Your Code Runs It",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "03-tool-use-function-calling",
+      "sectionTitle": "Tool use & function calling"
+    },
+    {
+      "slug": "tool-schemas",
+      "order": "02",
+      "title": "Tool Schemas — The Definition the Model Reads",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "03-tool-use-function-calling",
+      "sectionTitle": "Tool use & function calling"
+    },
+    {
+      "slug": "tool-design-principles",
+      "order": "03",
+      "title": "Tool Design Principles — Tools Shaped for the Agent's Task, Not Your API",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "03-tool-use-function-calling",
+      "sectionTitle": "Tool use & function calling"
+    },
+    {
+      "slug": "structured-output-constrained-decoding",
+      "order": "04",
+      "title": "Structured Output for Tool Calls — Valid Shape, and What It Doesn't Buy",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "03-tool-use-function-calling",
+      "sectionTitle": "Tool use & function calling"
+    },
+    {
+      "slug": "parallel-tool-calling-tool-batching",
+      "order": "05",
+      "title": "Parallel Tool Calling — Several Calls in One Model Turn",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "03-tool-use-function-calling",
+      "sectionTitle": "Tool use & function calling"
+    },
+    {
+      "slug": "tool-error-handling",
+      "order": "06",
+      "title": "Tool Error Handling — Retry, Tell the Model, or Fall Back",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "03-tool-use-function-calling",
+      "sectionTitle": "Tool use & function calling"
+    },
+    {
+      "slug": "codeact",
+      "order": "07",
+      "title": "Code as Actions (CodeAct) — The Agent Writes a Script Instead of One Call",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "03-tool-use-function-calling",
+      "sectionTitle": "Tool use & function calling"
+    },
+    {
+      "slug": "computer-use-or-browser-use",
+      "order": "08",
+      "title": "Computer Use & Browser Use — Driving a Screen When There Is No API",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "03-tool-use-function-calling",
+      "sectionTitle": "Tool use & function calling"
+    },
+    {
+      "slug": "tool-selection-at-scale",
+      "order": "09",
+      "title": "Tool Selection at Scale — Loading Only the Tools This Step Needs",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "03-tool-use-function-calling",
+      "sectionTitle": "Tool use & function calling"
+    },
+    {
+      "slug": "human-as-a-tool",
+      "order": "10",
+      "title": "Human-as-a-Tool — Asking a Person as a Callable Action",
+      "tier": "BREADTH",
+      "relevance": "Senior",
+      "section": "03-tool-use-function-calling",
+      "sectionTitle": "Tool use & function calling"
+    },
+    {
+      "slug": "protocols-interoperability-map",
+      "title": "Chapter map: Protocols & interoperability",
+      "tier": "MAP",
+      "section": "04-protocols-interoperability",
+      "sectionTitle": "Protocols & interoperability"
+    },
+    {
+      "slug": "mcp-model-context-protocol",
+      "order": "01",
+      "title": "MCP (Model Context Protocol) — One Protocol Between AI Apps and Their Tools",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "04-protocols-interoperability",
+      "sectionTitle": "Protocols & interoperability"
+    },
+    {
+      "slug": "mcp-transports-stateless-requests",
+      "order": "02",
+      "title": "MCP Transports — stdio, Streamable HTTP and the Stateless Request",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "04-protocols-interoperability",
+      "sectionTitle": "Protocols & interoperability"
+    },
+    {
+      "slug": "mcp-primitives",
+      "order": "03",
+      "title": "MCP Primitives — Tools, Resources, Prompts and Asking the User",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "04-protocols-interoperability",
+      "sectionTitle": "Protocols & interoperability"
+    },
+    {
+      "slug": "mcp-authorization-oauth-for-remote-servers",
+      "order": "04",
+      "title": "MCP Authorization — OAuth for Remote Servers",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "04-protocols-interoperability",
+      "sectionTitle": "Protocols & interoperability"
+    },
+    {
+      "slug": "a2a-agent-to-agent-delegation",
+      "order": "05",
+      "title": "A2A — Agent-to-Agent Delegation Across Vendors",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "04-protocols-interoperability",
+      "sectionTitle": "Protocols & interoperability"
+    },
+    {
+      "slug": "openapi-tool-spec-standards",
+      "order": "06",
+      "title": "OpenAPI & Tool-Spec Standards — Turning an API Contract into Agent Tools",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "04-protocols-interoperability",
+      "sectionTitle": "Protocols & interoperability"
+    },
+    {
+      "slug": "building-vs-consuming-mcp-servers",
+      "order": "07",
+      "title": "Building vs Consuming MCP Servers",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "04-protocols-interoperability",
+      "sectionTitle": "Protocols & interoperability"
+    },
+    {
+      "slug": "mcp-at-scale-gateways-registries-supply-chain",
+      "order": "08",
+      "title": "MCP at Scale — Gateways, Registries and the Tool Supply Chain",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "04-protocols-interoperability",
+      "sectionTitle": "Protocols & interoperability"
+    },
+    {
+      "slug": "agent-ui-and-commerce-protocols",
+      "order": "09",
+      "title": "Agent UI and Commerce Protocols — Which Name Sits Where",
+      "tier": "BREADTH",
+      "relevance": "Senior",
+      "section": "04-protocols-interoperability",
+      "sectionTitle": "Protocols & interoperability"
+    },
+    {
+      "slug": "memory-map",
+      "title": "Chapter map: Memory",
+      "tier": "MAP",
+      "section": "05-memory",
+      "sectionTitle": "Memory"
+    },
+    {
+      "slug": "why-agents-need-memory",
+      "order": "01",
+      "title": "Why Agents Need Memory — Stateless Models, Stateful Tasks",
+      "tier": "BREADTH",
+      "relevance": "Senior",
+      "section": "05-memory",
+      "sectionTitle": "Memory"
+    },
+    {
+      "slug": "short-term-working-memory",
+      "order": "02",
+      "title": "Working Memory — What One Run Keeps While It Works",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "05-memory",
+      "sectionTitle": "Memory"
+    },
+    {
+      "slug": "conversation-memory",
+      "order": "03",
+      "title": "Conversation Memory — Buffer, Window and Summary in a Multi-turn Agent",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "05-memory",
+      "sectionTitle": "Memory"
+    },
+    {
+      "slug": "long-term-memory-taxonomy",
+      "order": "04",
+      "title": "Long-term Memory — Episodic, Semantic & Procedural",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "05-memory",
+      "sectionTitle": "Memory"
+    },
+    {
+      "slug": "memory-backends",
+      "order": "05",
+      "title": "Memory Backends — Key-Value, Vector, Graph, Log and Files",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "05-memory",
+      "sectionTitle": "Memory"
+    },
+    {
+      "slug": "memory-write",
+      "order": "06",
+      "title": "Memory Write — What to Store, When to Extract, How to Consolidate",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "05-memory",
+      "sectionTitle": "Memory"
+    },
+    {
+      "slug": "memory-read",
+      "order": "07",
+      "title": "Memory Read — When to Recall, How to Rank, When to Forget",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "05-memory",
+      "sectionTitle": "Memory"
+    },
+    {
+      "slug": "memory-frameworks",
+      "order": "08",
+      "title": "Memory Frameworks — Mem0, Zep, Letta, LangMem and Provider Memory Tools",
+      "tier": "BREADTH",
+      "relevance": "Senior",
+      "section": "05-memory",
+      "sectionTitle": "Memory"
+    },
+    {
+      "slug": "state-management",
+      "order": "09",
+      "title": "State Management — Checkpoints Are Not Memory",
+      "tier": "BREADTH",
+      "relevance": "Senior",
+      "section": "05-memory",
+      "sectionTitle": "Memory"
+    },
+    {
+      "slug": "context-engineering",
+      "order": "10",
+      "title": "Context Engineering — Write, Select, Compress, Isolate",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "05-memory",
+      "sectionTitle": "Memory"
+    },
+    {
+      "slug": "context-rot",
+      "order": "11",
+      "title": "Context Rot in Agent Loops — Poisoning, Distraction, Confusion, Clash",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "05-memory",
+      "sectionTitle": "Memory"
+    },
+    {
+      "slug": "multi-agent-systems-map",
+      "title": "Chapter map: Multi-agent systems",
+      "tier": "MAP",
+      "section": "06-multi-agent-systems",
+      "sectionTitle": "Multi-agent systems"
+    },
+    {
+      "slug": "single-agent-vs-multi-agent",
+      "order": "01",
+      "title": "Single-agent vs Multi-agent — When a Second Agent Pays, and When It Hurts",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "06-multi-agent-systems",
+      "sectionTitle": "Multi-agent systems"
+    },
+    {
+      "slug": "orchestration-topologies",
+      "order": "02",
+      "title": "Orchestration Topologies — Pipeline, Supervisor, Hierarchy, Network",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "06-multi-agent-systems",
+      "sectionTitle": "Multi-agent systems"
+    },
+    {
+      "slug": "orchestrator-worker-pattern",
+      "order": "03",
+      "title": "Orchestrator-Worker — A Lead That Plans, Workers That Read, One Synthesis",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "06-multi-agent-systems",
+      "sectionTitle": "Multi-agent systems"
+    },
+    {
+      "slug": "manager-sub-agent-delegation",
+      "order": "04",
+      "title": "Delegation — The Hand-off Contract and Context Isolation",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "06-multi-agent-systems",
+      "sectionTitle": "Multi-agent systems"
+    },
+    {
+      "slug": "role-specialization",
+      "order": "05",
+      "title": "Role Specialisation — Personas, Tool Sets and When Roles Help",
+      "tier": "BREADTH",
+      "relevance": "Senior",
+      "section": "06-multi-agent-systems",
+      "sectionTitle": "Multi-agent systems"
+    },
+    {
+      "slug": "agent-communication",
+      "order": "06",
+      "title": "Agent Communication — Messages, Shared State and Artefacts",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "06-multi-agent-systems",
+      "sectionTitle": "Multi-agent systems"
+    },
+    {
+      "slug": "debate-and-critique-patterns",
+      "order": "07",
+      "title": "Debate and Critique — Several Answers, One Judgement",
+      "tier": "BREADTH",
+      "relevance": "Senior",
+      "section": "06-multi-agent-systems",
+      "sectionTitle": "Multi-agent systems"
+    },
+    {
+      "slug": "coordination-problems",
+      "order": "08",
+      "title": "Coordination Problems — How Multi-Agent Systems Fail",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "06-multi-agent-systems",
+      "sectionTitle": "Multi-agent systems"
+    },
+    {
+      "slug": "group-chat-round-robin",
+      "order": "10",
+      "title": "Group Chat — Round-robin, Selector and Why Hand-offs Replaced It",
+      "tier": "BREADTH",
+      "relevance": "Senior",
+      "section": "06-multi-agent-systems",
+      "sectionTitle": "Multi-agent systems"
+    },
+    {
+      "slug": "agent-teams-and-shared-resources",
+      "order": "11",
+      "title": "Agent Teams and Shared Resources — When Sensible Agents Fail as a Group",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "06-multi-agent-systems",
+      "sectionTitle": "Multi-agent systems"
+    },
+    {
+      "slug": "frameworks-orchestration-map",
+      "title": "Chapter map: Frameworks & orchestration",
+      "tier": "MAP",
+      "section": "07-frameworks-orchestration",
+      "sectionTitle": "Frameworks & orchestration"
+    },
+    {
+      "slug": "framework-landscape",
+      "order": "01",
+      "title": "Framework Landscape — Which Agent Framework Does What (Oct 2026)",
+      "tier": "BREADTH",
+      "relevance": "Senior",
+      "section": "07-frameworks-orchestration",
+      "sectionTitle": "Frameworks & orchestration"
+    },
+    {
+      "slug": "langgraph-graph-as-state-machine",
+      "order": "02",
+      "title": "LangGraph — The Agent as a State Machine You Can Read",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "07-frameworks-orchestration",
+      "sectionTitle": "Frameworks & orchestration"
+    },
+    {
+      "slug": "langchain-createagent-middleware-and-the-langgraph-boundary",
+      "order": "03",
+      "title": "LangChain create_agent — The Standard Loop, Shaped by Middleware",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "07-frameworks-orchestration",
+      "sectionTitle": "Frameworks & orchestration"
+    },
+    {
+      "slug": "graph-based-vs-role-based-vs-code-first-orchestration",
+      "order": "04",
+      "title": "Graph-based vs Role-based vs Code-first Orchestration — Where the Control Flow Lives",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "07-frameworks-orchestration",
+      "sectionTitle": "Frameworks & orchestration"
+    },
+    {
+      "slug": "durable-execution-checkpointing-hitl-interrupts-time-travel",
+      "order": "05",
+      "title": "Durable Execution — Checkpoints, Interrupts and Time Travel in LangGraph",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "07-frameworks-orchestration",
+      "sectionTitle": "Frameworks & orchestration"
+    },
+    {
+      "slug": "framework-vs-no-framework",
+      "order": "06",
+      "title": "Framework vs No Framework — How Much Abstraction Between You and the API",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "07-frameworks-orchestration",
+      "sectionTitle": "Frameworks & orchestration"
+    },
+    {
+      "slug": "state-machines-explicit-control-flow-for-reliability",
+      "order": "07",
+      "title": "State Machines and Explicit Control Flow — Take the Path Out of the Model",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "07-frameworks-orchestration",
+      "sectionTitle": "Frameworks & orchestration"
+    },
+    {
+      "slug": "streaming-agent-output",
+      "order": "08",
+      "title": "Streaming Agent Output in LangGraph — Stream Modes and Custom Progress Events",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "07-frameworks-orchestration",
+      "sectionTitle": "Frameworks & orchestration"
+    },
+    {
+      "slug": "lcel",
+      "order": "09",
+      "title": "LCEL and the Runnable Interface — Composing Model Pipelines With |",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "07-frameworks-orchestration",
+      "sectionTitle": "Frameworks & orchestration"
+    },
+    {
+      "slug": "prompt-templates",
+      "order": "11",
+      "title": "Prompt Templates in LangChain — ChatPromptTemplate and Placeholders",
+      "tier": "BREADTH",
+      "relevance": "Senior",
+      "section": "07-frameworks-orchestration",
+      "sectionTitle": "Frameworks & orchestration"
+    },
+    {
+      "slug": "langchain-chat-models-vs-legacy-llms",
+      "order": "12",
+      "title": "Chat Models in LangChain — init_chat_model and One Interface for Providers",
+      "tier": "BREADTH",
+      "relevance": "Senior",
+      "section": "07-frameworks-orchestration",
+      "sectionTitle": "Frameworks & orchestration"
+    },
+    {
+      "slug": "output-parsers-structured-output",
+      "order": "13",
+      "title": "Structured Output in LangChain — with_structured_output Over Parsers",
+      "tier": "BREADTH",
+      "relevance": "Senior",
+      "section": "07-frameworks-orchestration",
+      "sectionTitle": "Frameworks & orchestration"
+    },
+    {
+      "slug": "langchain-rag-components",
+      "order": "14",
+      "title": "LangChain RAG Components — Loaders, Splitters, Embeddings, Vector Stores, Retrievers",
+      "tier": "BREADTH",
+      "relevance": "Senior",
+      "section": "07-frameworks-orchestration",
+      "sectionTitle": "Frameworks & orchestration"
+    },
+    {
+      "slug": "tool-calling",
+      "order": "18",
+      "title": "Tool Calling in LangChain — @tool, Schemas and bind_tools",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "07-frameworks-orchestration",
+      "sectionTitle": "Frameworks & orchestration"
+    },
+    {
+      "slug": "checkpointersthread-based-memory",
+      "order": "21",
+      "title": "Checkpointers and Threads — The Saver API Behind Conversation Memory",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "07-frameworks-orchestration",
+      "sectionTitle": "Frameworks & orchestration"
+    },
+    {
+      "slug": "langsmith",
+      "order": "23",
+      "title": "LangSmith — Tracing and Evaluation for LangChain and LangGraph Runs",
+      "tier": "BREADTH",
+      "relevance": "Senior",
+      "section": "07-frameworks-orchestration",
+      "sectionTitle": "Frameworks & orchestration"
+    },
+    {
+      "slug": "multi-agent-in-langgraph-supervisor-and-swarm",
+      "order": "25",
+      "title": "Multi-agent in LangGraph — Supervisor, Swarm and Hand-offs With Command",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "07-frameworks-orchestration",
+      "sectionTitle": "Frameworks & orchestration"
+    },
+    {
+      "slug": "subgraphs",
+      "order": "27",
+      "title": "Subgraphs — A Graph as a Node, and the State Keys It Shares",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "07-frameworks-orchestration",
+      "sectionTitle": "Frameworks & orchestration"
+    },
+    {
+      "slug": "human-in-the-loop-hitl",
+      "order": "28",
+      "title": "interrupt() in LangGraph — The Approval API, and Why Order Matters",
+      "tier": "SUPPORTING",
+      "relevance": "Senior",
+      "section": "07-frameworks-orchestration",
+      "sectionTitle": "Frameworks & orchestration"
+    },
+    {
+      "slug": "provider-agent-sdks",
+      "order": "29",
+      "title": "Provider Agent SDKs — OpenAI Agents SDK and Claude Agent SDK: What the Runtime Owns",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "07-frameworks-orchestration",
+      "sectionTitle": "Frameworks & orchestration"
+    },
+    {
+      "slug": "agentic-rag-knowledge-map",
+      "title": "Chapter map: Agentic RAG & knowledge",
+      "tier": "MAP",
+      "section": "08-agentic-rag-knowledge",
+      "sectionTitle": "Agentic RAG & knowledge"
+    },
+    {
+      "slug": "agentic-rag-retrieval-as-an-agent-controlled-tool",
+      "order": "01",
+      "title": "Agentic RAG — Who Decides to Retrieve Again, and What Stops It",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "08-agentic-rag-knowledge",
+      "sectionTitle": "Agentic RAG & knowledge"
+    },
+    {
+      "slug": "query-planning-decomposition-for-retrieval",
+      "order": "03",
+      "title": "Query Planning and Decomposition — Pointer to the RAG Pillar",
+      "tier": "BREADTH",
+      "relevance": "Senior",
+      "section": "08-agentic-rag-knowledge",
+      "sectionTitle": "Agentic RAG & knowledge"
+    },
+    {
+      "slug": "knowledge-graph-agents-traversal-as-actions",
+      "order": "04",
+      "title": "Knowledge-Graph Agents — Traversal as Actions",
+      "tier": "BREADTH",
+      "relevance": "Senior",
+      "section": "08-agentic-rag-knowledge",
+      "sectionTitle": "Agentic RAG & knowledge"
+    },
+    {
+      "slug": "evaluation-observability-map",
+      "title": "Chapter map: Evaluation & observability",
+      "tier": "MAP",
+      "section": "09-evaluation-observability",
+      "sectionTitle": "Evaluation & observability"
+    },
+    {
+      "slug": "why-agent-eval-is-hard",
+      "order": "01",
+      "title": "Why Agent Evaluation Is Hard — Runs, Not Answers",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "09-evaluation-observability",
+      "sectionTitle": "Evaluation & observability"
+    },
+    {
+      "slug": "trajectory-evaluation",
+      "order": "02",
+      "title": "Trajectory Evaluation — Grading the Outcome and the Path That Reached It",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "09-evaluation-observability",
+      "sectionTitle": "Evaluation & observability"
+    },
+    {
+      "slug": "component-vs-end-to-end-eval",
+      "order": "03",
+      "title": "Component vs End-to-End Evaluation — Cheap Coverage Below, Real Success Above",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "09-evaluation-observability",
+      "sectionTitle": "Evaluation & observability"
+    },
+    {
+      "slug": "llm-as-judge-for-trajectories",
+      "order": "04",
+      "title": "LLM-as-Judge for Trajectories — A Rubric Per Path Property, Calibrated Against People",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "09-evaluation-observability",
+      "sectionTitle": "Evaluation & observability"
+    },
+    {
+      "slug": "agent-benchmarks",
+      "order": "05",
+      "title": "Agent Benchmarks — What Each One Measures, and Why Your Own Suite Still Decides",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "09-evaluation-observability",
+      "sectionTitle": "Evaluation & observability"
+    },
+    {
+      "slug": "tracing-and-observability",
+      "order": "06",
+      "title": "Tracing and Observability — One Run as a Tree of Spans",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "09-evaluation-observability",
+      "sectionTitle": "Evaluation & observability"
+    },
+    {
+      "slug": "the-demo-to-production-gap",
+      "order": "07",
+      "title": "The Demo-to-Production Gap — Why an Agent That Demos Well Fails Live",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "09-evaluation-observability",
+      "sectionTitle": "Evaluation & observability"
+    },
+    {
+      "slug": "simulation-and-replay",
+      "order": "08",
+      "title": "Simulation and Replay — Simulated Users and Tools, Recorded Runs Re-run",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "09-evaluation-observability",
+      "sectionTitle": "Evaluation & observability"
+    },
+    {
+      "slug": "human-feedback-and-online-eval",
+      "order": "09",
+      "title": "Human Feedback and Online Evaluation — Grading Live Runs and Closing the Loop",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "09-evaluation-observability",
+      "sectionTitle": "Evaluation & observability"
+    },
+    {
+      "slug": "memory-evaluation",
+      "order": "10",
+      "title": "Memory Evaluation — Grading Write, Read and Answer Across Sessions",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "09-evaluation-observability",
+      "sectionTitle": "Evaluation & observability"
+    },
+    {
+      "slug": "safety-security-guardrails-map",
+      "title": "Chapter map: Safety, security & guardrails",
+      "tier": "MAP",
+      "section": "10-safety-security-guardrails",
+      "sectionTitle": "Safety, security & guardrails"
+    },
+    {
+      "slug": "the-expanded-attack-surface",
+      "order": "01",
+      "title": "The Expanded Attack Surface — Where Text Gets In and Actions Get Out",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "10-safety-security-guardrails",
+      "sectionTitle": "Safety, security & guardrails"
+    },
+    {
+      "slug": "prompt-injection-in-agents",
+      "order": "02",
+      "title": "Prompt Injection in Agents — When Text the Agent Reads Becomes Actions",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "10-safety-security-guardrails",
+      "sectionTitle": "Safety, security & guardrails"
+    },
+    {
+      "slug": "excessive-agency",
+      "order": "03",
+      "title": "Excessive Agency — More Functionality, Permission or Autonomy Than the Task Needs",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "10-safety-security-guardrails",
+      "sectionTitle": "Safety, security & guardrails"
+    },
+    {
+      "slug": "sandboxing-and-isolation",
+      "order": "04",
+      "title": "Sandboxing and Isolation — Containing What a Permitted Action Can Reach",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "10-safety-security-guardrails",
+      "sectionTitle": "Safety, security & guardrails"
+    },
+    {
+      "slug": "permissions-and-least-privilege",
+      "order": "05",
+      "title": "Permissions and Least Privilege — What the Agent May Do, Checked Outside the Model",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "10-safety-security-guardrails",
+      "sectionTitle": "Safety, security & guardrails"
+    },
+    {
+      "slug": "agent-identity-and-delegated-authorisation",
+      "order": "06",
+      "title": "Agent Identity and Delegated Authorisation — Whose Permissions Does the Agent Run With?",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "10-safety-security-guardrails",
+      "sectionTitle": "Safety, security & guardrails"
+    },
+    {
+      "slug": "human-in-the-loop",
+      "order": "07",
+      "title": "Human-in-the-Loop — Approval Gates That Actually Stop Things",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "10-safety-security-guardrails",
+      "sectionTitle": "Safety, security & guardrails"
+    },
+    {
+      "slug": "human-agent-interaction",
+      "order": "08",
+      "title": "Human–Agent Interaction — Progress, Steering and Approval Fatigue",
+      "tier": "BREADTH",
+      "relevance": "Senior",
+      "section": "10-safety-security-guardrails",
+      "sectionTitle": "Safety, security & guardrails"
+    },
+    {
+      "slug": "guardrails",
+      "order": "09",
+      "title": "Guardrails in an Agent — Action Rails and Where Each Check Sits",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "10-safety-security-guardrails",
+      "sectionTitle": "Safety, security & guardrails"
+    },
+    {
+      "slug": "spend-and-rate-limits",
+      "order": "10",
+      "title": "Spend and Rate Limits — Budgets That Stop a Run, Not Just Report It",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "10-safety-security-guardrails",
+      "sectionTitle": "Safety, security & guardrails"
+    },
+    {
+      "slug": "auditability-and-traceability",
+      "order": "11",
+      "title": "Auditability — Evidence of Who Did What, for Whom, and Why",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "10-safety-security-guardrails",
+      "sectionTitle": "Safety, security & guardrails"
+    },
+    {
+      "slug": "owasp-and-agentic-threat-modelling",
+      "order": "12",
+      "title": "OWASP Agentic Top 10 and Threat Modelling an Agent",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "10-safety-security-guardrails",
+      "sectionTitle": "Safety, security & guardrails"
+    },
+    {
+      "slug": "action-oversight",
+      "order": "13",
+      "title": "Action Oversight — A Second Model That Can Veto the First",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "10-safety-security-guardrails",
+      "sectionTitle": "Safety, security & guardrails"
+    },
+    {
+      "slug": "information-flow-control",
+      "order": "14",
+      "title": "Information-Flow Control — Labels That Decide Which Tools May Run",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "10-safety-security-guardrails",
+      "sectionTitle": "Safety, security & guardrails"
+    },
+    {
+      "slug": "production-agentic-systems-architect-lens-map",
+      "title": "Chapter map: Production agentic systems",
+      "tier": "MAP",
+      "section": "11-production-agentic-systems-architect-lens",
+      "sectionTitle": "Production agentic systems"
+    },
+    {
+      "slug": "reference-architecture",
+      "order": "01",
+      "title": "Agentic Reference Architecture — The Layers Around the Loop",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "11-production-agentic-systems-architect-lens",
+      "sectionTitle": "Production agentic systems"
+    },
+    {
+      "slug": "reliability-engineering",
+      "order": "02",
+      "title": "Reliability Engineering — Idempotency First, Then Retries, Timeouts and Breakers",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "11-production-agentic-systems-architect-lens",
+      "sectionTitle": "Production agentic systems"
+    },
+    {
+      "slug": "latency",
+      "order": "03",
+      "title": "Latency in Agentic Systems — Steps Add Up, Tails Multiply",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "11-production-agentic-systems-architect-lens",
+      "sectionTitle": "Production agentic systems"
+    },
+    {
+      "slug": "cost-modelling",
+      "order": "04",
+      "title": "Cost Modelling — Tokens × Steps, and Why Input Grows Faster Than You Think",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "11-production-agentic-systems-architect-lens",
+      "sectionTitle": "Production agentic systems"
+    },
+    {
+      "slug": "caching",
+      "order": "05",
+      "title": "Caching in Agentic Systems — Prefix, Tool Results, and Whole Plans",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "11-production-agentic-systems-architect-lens",
+      "sectionTitle": "Production agentic systems"
+    },
+    {
+      "slug": "concurrency-and-parallelism",
+      "order": "06",
+      "title": "Concurrency and Parallelism — Parallel Calls Inside a Run, Many Runs at Once",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "11-production-agentic-systems-architect-lens",
+      "sectionTitle": "Production agentic systems"
+    },
+    {
+      "slug": "statefulness-and-persistence",
+      "order": "07",
+      "title": "Statefulness and Persistence — What a Run Must Survive, and What It Means to Resume",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "11-production-agentic-systems-architect-lens",
+      "sectionTitle": "Production agentic systems"
+    },
+    {
+      "slug": "long-horizon-runs",
+      "order": "08",
+      "title": "Long-Horizon Runs — Work That Outlives One Context Window",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "11-production-agentic-systems-architect-lens",
+      "sectionTitle": "Production agentic systems"
+    },
+    {
+      "slug": "deployment-and-scaling",
+      "order": "09",
+      "title": "Deployment and Scaling — Queues, Stateless Workers, and Runs Nobody Is Waiting On",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "11-production-agentic-systems-architect-lens",
+      "sectionTitle": "Production agentic systems"
+    },
+    {
+      "slug": "streaming-and-real-time",
+      "order": "10",
+      "title": "Streaming and Real-Time Agents — Transport, Progress Events, and Barge-In",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "11-production-agentic-systems-architect-lens",
+      "sectionTitle": "Production agentic systems"
+    },
+    {
+      "slug": "model-choice-for-agents",
+      "order": "11",
+      "title": "Model Choice for Agents — Routing by Step, Not by Request",
+      "tier": "BREADTH",
+      "relevance": "Senior",
+      "section": "11-production-agentic-systems-architect-lens",
+      "sectionTitle": "Production agentic systems"
+    },
+    {
+      "slug": "versioning-and-rollout",
+      "order": "12",
+      "title": "Versioning and Rollout — The Agent as One Versioned Unit",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "11-production-agentic-systems-architect-lens",
+      "sectionTitle": "Production agentic systems"
+    },
+    {
+      "slug": "build-vs-buy",
+      "order": "13",
+      "title": "Build vs Buy — Own Harness, Framework, Provider SDK, or Managed Runtime",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "11-production-agentic-systems-architect-lens",
+      "sectionTitle": "Production agentic systems"
+    },
+    {
+      "slug": "the-architects-framing",
+      "order": "14",
+      "title": "The Architect's Framing — Autonomy Is a Dial, Each Notch Has a Price",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "11-production-agentic-systems-architect-lens",
+      "sectionTitle": "Production agentic systems"
+    },
+    {
+      "slug": "decision-models",
+      "order": "15",
+      "title": "Decision Models — Jev and Typed, Calibrated Choices at the Agent's Gates",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "11-production-agentic-systems-architect-lens",
+      "sectionTitle": "Production agentic systems"
+    },
+    {
+      "slug": "applied-domain-patterns-map",
+      "title": "Chapter map: Applied & domain patterns",
+      "tier": "MAP",
+      "section": "12-applied-domain-patterns",
+      "sectionTitle": "Applied & domain patterns"
+    },
+    {
+      "slug": "coding-agents",
+      "order": "01",
+      "title": "Coding Agents — Tests as the Verifier, the Repository as the Environment",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "12-applied-domain-patterns",
+      "sectionTitle": "Applied & domain patterns"
+    },
+    {
+      "slug": "coding-agent-harness-mechanics",
+      "order": "02",
+      "title": "Coding-Agent Harness Mechanics — Hooks, Permission Modes, Sub-agents, Skills, Worktrees",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "12-applied-domain-patterns",
+      "sectionTitle": "Applied & domain patterns"
+    },
+    {
+      "slug": "customer-support-agents",
+      "order": "03",
+      "title": "Customer-Support Agents — Policy-Bound Actions on Real Accounts",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "12-applied-domain-patterns",
+      "sectionTitle": "Applied & domain patterns"
+    },
+    {
+      "slug": "research-and-analysis-agents",
+      "order": "04",
+      "title": "Research and Analysis Agents — Gathering From Many Sources, Claims Backed by Citations",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "12-applied-domain-patterns",
+      "sectionTitle": "Applied & domain patterns"
+    },
+    {
+      "slug": "voice-agents",
+      "order": "05",
+      "title": "Voice Agents — An Agent Under a Turn-Latency Budget",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "12-applied-domain-patterns",
+      "sectionTitle": "Applied & domain patterns"
+    },
+    {
+      "slug": "conversational-and-interview-agents",
+      "order": "06",
+      "title": "Conversational and Interview Agents — The Agent Owns the Agenda",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "12-applied-domain-patterns",
+      "sectionTitle": "Applied & domain patterns"
+    },
+    {
+      "slug": "data-and-sql-analyst-agents",
+      "order": "07",
+      "title": "Data and SQL Analyst Agents — A Partial Verifier: Queries Run, Answers May Still Be Wrong",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "12-applied-domain-patterns",
+      "sectionTitle": "Applied & domain patterns"
+    },
+    {
+      "slug": "workflow-automation-and-the-rpa-boundary",
+      "order": "08",
+      "title": "Workflow Automation and the RPA Boundary — Where an Agent Replaces a Script, and Where It Shouldn't",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "12-applied-domain-patterns",
+      "sectionTitle": "Applied & domain patterns"
+    },
+    {
+      "slug": "agent-platforms-runtime-architecture-map",
+      "title": "Chapter map: Agent platforms & runtime architecture",
+      "tier": "MAP",
+      "section": "13-agent-platforms-runtime-architecture",
+      "sectionTitle": "Agent platforms & runtime architecture"
+    },
+    {
+      "slug": "session-harness-sandbox",
+      "order": "01",
+      "title": "Session, Harness, Sandbox — Splitting an Agent So Each Part Can Fail Alone",
+      "tier": "CORE",
+      "relevance": "Architect",
+      "section": "13-agent-platforms-runtime-architecture",
+      "sectionTitle": "Agent platforms & runtime architecture"
+    },
+    {
+      "slug": "agent-platforms-compared",
+      "order": "02",
+      "title": "Agent Platforms Compared — The Same Parts Under Five Vendors' Names",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "13-agent-platforms-runtime-architecture",
+      "sectionTitle": "Agent platforms & runtime architecture"
+    },
+    {
+      "slug": "policy-at-the-gateway",
+      "order": "03",
+      "title": "Policy at the Gateway — One Place That Every Agent's Tool Calls Must Pass",
+      "tier": "SUPPORTING",
+      "relevance": "Architect",
+      "section": "13-agent-platforms-runtime-architecture",
+      "sectionTitle": "Agent platforms & runtime architecture"
+    }
+  ],
   "nlpClassical": [
     {
       "slug": "foundations-map",

@@ -324,6 +324,14 @@ export const sections: Section[] = [
     description: 'ML, deep learning, classical NLP, RAG, agents, LLM production and evals.',
     icon: PsychologyOutlined,
     pages: [
+      ...manifest.agentNotes.map((n) => ({
+        title: n.title,
+        path: `/ai-ml/agentic-ai/${n.slug}`,
+        description: n.tier === 'MAP' ? 'Concept map, reading order and how the notes connect.' : `${n.tier} · ${n.relevance ?? 'Senior'} level.`,
+        group: 'Agentic AI',
+        subgroup: numbered(n.section, n.sectionTitle),
+        order: n.order,
+      })),
       ...manifest.nlpClassical.map((n) => ({
         title: n.title,
         path: `/ai-ml/nlp-classical/${n.slug}`,
@@ -664,6 +672,13 @@ export const searchIndex: SearchItem[] = [
     secondary: `LLM production · ${n.sectionTitle} · ${n.tier}`,
     path: `/ai-ml/llm-production/${n.slug}`,
     group: 'LLM production',
+  })),
+  ...manifest.agentNotes.map((n) => ({
+    key: `agents:${n.slug}`,
+    label: n.title,
+    secondary: `Agentic AI · ${n.sectionTitle} · ${n.tier}`,
+    path: `/ai-ml/agentic-ai/${n.slug}`,
+    group: 'Agentic AI',
   })),
   ...manifest.llmEvals.map((n) => ({
     key: `evals:${n.slug}`,

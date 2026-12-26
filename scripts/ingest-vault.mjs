@@ -2234,7 +2234,7 @@ const PROMPT_CHAPTERS = {
   '12-Production Prompt Systems': 'Production prompt systems',
 }
 
-const ingestPrompt = () =>
+const ingestPrompt = (extraResolve) =>
   ingestNoteSeries({
     dir: PROMPT_DIR,
     chapters: PROMPT_CHAPTERS,
@@ -2244,6 +2244,7 @@ const ingestPrompt = () =>
     mapHeader: 'Chapter Map',
     chapterId: slugify, // these folders hold capitals, spaces and `&`, which don't belong in a URL or a file name
     strictRefs: true,
+    extraResolve,
   })
 
 /* ---------------- LLM production (05-AI-ML/05-LLM-Production) ---------------- */
@@ -2264,7 +2265,7 @@ const LLM_CHAPTERS = {
   '12-LLMops & Production Systems (architect lens)': 'LLMOps & production systems',
 }
 
-const ingestLlm = () =>
+const ingestLlm = (extraResolve) =>
   ingestNoteSeries({
     dir: LLM_DIR,
     chapters: LLM_CHAPTERS,
@@ -2274,6 +2275,7 @@ const ingestLlm = () =>
     mapHeader: 'Chapter Map',
     chapterId: slugify,
     strictRefs: true,
+    extraResolve,
   })
 
 /* ---------------- LLM evals (05-AI-ML/09-LLM-Evals; template evals_notes_prompt_v1) ---------------- */
@@ -2292,7 +2294,7 @@ const EVALS_CHAPTERS = {
   '08-Agents & Harness': 'Agents & harness',
 }
 
-const ingestEvals = () =>
+const ingestEvals = (extraResolve) =>
   ingestNoteSeries({
     dir: EVALS_DIR,
     chapters: EVALS_CHAPTERS,
@@ -2302,6 +2304,41 @@ const ingestEvals = () =>
     mapHeader: 'Chapter Map',
     chapterId: slugify,
     strictRefs: true,
+    extraResolve,
+  })
+
+/* ---------------- Agentic AI (05-AI-ML/03-Agentic-AI; template agentic_notes_prompt_v1) ---------------- */
+
+// Files are `agents-*.json`: `agentic-*.json` belongs to the design decisions in 06-ai-systems.
+const AGENTS_DIR = '05-AI-ML/03-Agentic-AI'
+const AGENTS_ROUTE = '/ai-ml/agentic-ai'
+const AGENTS_CHAPTERS = {
+  '01-Foundations': 'Foundations',
+  '02-Reasoning-planning': 'Reasoning & planning',
+  '03-Tool use-Function calling': 'Tool use & function calling',
+  '04-Protocols&-Interoperability': 'Protocols & interoperability',
+  '05-Memory': 'Memory',
+  '06-Multi-Agent Systems': 'Multi-agent systems',
+  '07-Frameworks & Orchestration': 'Frameworks & orchestration',
+  '08-Agentic RAG & Knowledge': 'Agentic RAG & knowledge',
+  '09-Evaluation & Observability': 'Evaluation & observability',
+  '10-Safety, Security & Guardrails': 'Safety, security & guardrails',
+  '11-Production Agentic Systems (architect lens)': 'Production agentic systems',
+  '12-Applied & Domain Patterns': 'Applied & domain patterns',
+  '13-Agent Platforms & Runtime Architecture': 'Agent platforms & runtime architecture',
+}
+
+const ingestAgents = (extraResolve) =>
+  ingestNoteSeries({
+    dir: AGENTS_DIR,
+    chapters: AGENTS_CHAPTERS,
+    route: AGENTS_ROUTE,
+    header: 'AI Topic',
+    prefix: 'agents',
+    mapHeader: 'Chapter Map',
+    chapterId: slugify,
+    strictRefs: true,
+    extraResolve,
   })
 
 /* ---------------- Classical NLP (05-AI-ML/06-NLP-Classical; template nlp_notes_prompt_v1) ---------------- */
@@ -2325,7 +2362,7 @@ const NLP_CHAPTERS = {
   '14-System-Architecture-Lens': 'System architecture lens',
 }
 
-const ingestNlp = () =>
+const ingestNlp = (extraResolve) =>
   ingestNoteSeries({
     dir: NLP_DIR,
     chapters: NLP_CHAPTERS,
@@ -2335,6 +2372,7 @@ const ingestNlp = () =>
     mapHeader: 'Chapter Map',
     chapterId: slugify,
     strictRefs: true,
+    extraResolve,
   })
 
 /* ---------------- Java & Spring (08-java, 09-spring; template java_notes_prompt_v3) ---------------- */
@@ -2513,6 +2551,13 @@ async function jvmRoutes() {
     [DBMS_DIR, DBMS_CHAPTERS, DBMS_ROUTE, slugify, dbmsFileKey],
     [CLOUD_DIR, CLOUD_CHAPTERS, CLOUD_ROUTE, slugify, cloudFileKey],
     [JS_DIR, JS_CHAPTERS, JS_ROUTE, slugify, jsFileKey],
+    [AGENTS_DIR, AGENTS_CHAPTERS, AGENTS_ROUTE, slugify],
+    [EVALS_DIR, EVALS_CHAPTERS, EVALS_ROUTE, slugify],
+    [LLM_DIR, LLM_CHAPTERS, LLM_ROUTE, slugify],
+    [PROMPT_DIR, PROMPT_CHAPTERS, PROMPT_ROUTE, slugify],
+    [NLP_DIR, NLP_CHAPTERS, NLP_ROUTE, slugify],
+    [AGENTIC_DIR, AGENTIC_SECTIONS, AGENTIC_ROUTE, slugify],
+    [VOICE_DIR, VOICE_CHAPTERS, VOICE_ROUTE, (d) => d],
   ]) {
     for (const chapterDir of Object.keys(chapters)) {
       let files = []
@@ -2536,7 +2581,7 @@ async function jvmRoutes() {
     const hit = routes.get(parts.slice(-3).join('/')) ?? (parts.length === 2 ? short2.get(key) : null)
     if (hit) return hit
     // Game Day: a recall file is its recall page; a model answer opens that page at its question.
-    const gd = /(?:^|\/)02-Game-Day\/(?:model-answers\/)?(\d+-[A-Z0-9-]+)(?:\/(\d+)-[^/]*)?$/.exec(parts.join('/'))
+    const gd = /(?:^|\/)(?:02-Game-Day\/(?:model-answers\/)?|model-answers\/)(\d+-[A-Z0-9-]+)(?:\/(\d+)-[^/]*)?$/.exec(parts.join('/'))
     if (gd && existsSync(path.join(VAULT, '02-Game-Day', `${gd[1]}.md`))) {
       const slug = gd[1].replace(/^\d+-/, '').toLowerCase()
       return `/game-day/recall/${slug}${gd[2] ? `#${slug}-q${Number(gd[2])}` : ''}`
@@ -2643,7 +2688,7 @@ async function ingestAgenticDecisions() {
 
 /* ---------------- Manifest (nav + search, kept small for the main bundle) ---------------- */
 
-async function writeManifest(dsa, caseStudies, webrtc, utils, aiSystems, gameDay, agentic, networking, voice, python, prompt, llm, practice, aiCoding, pythonDocs, javaDocs, jvm, springDocs, lld, sdDocs, pagers, projectDocs, evals, nlp, fastapiDocs, reactDocs, dbmsDocs, cloudDocs, javascriptDocs) {
+async function writeManifest(dsa, caseStudies, webrtc, utils, aiSystems, gameDay, agentic, networking, voice, python, prompt, llm, practice, aiCoding, pythonDocs, javaDocs, jvm, springDocs, lld, sdDocs, pagers, projectDocs, evals, nlp, fastapiDocs, reactDocs, dbmsDocs, cloudDocs, javascriptDocs, agents) {
   const practiceProblems = practice.families.flatMap((f) => f.groups.flatMap((g) => g.problems))
   await write('manifest.json', {
     dsaPractice: { total: practiceProblems.length, l1: practiceProblems.filter((p) => p.l1).length },
@@ -2731,6 +2776,17 @@ async function writeManifest(dsa, caseStudies, webrtc, utils, aiSystems, gameDay
       })),
     ),
     llmEvals: evals.flatMap((ch) =>
+      ch.notes.map((n) => ({
+        slug: n.slug,
+        order: n.order,
+        title: n.title,
+        tier: n.tier,
+        relevance: n.relevance,
+        section: ch.id,
+        sectionTitle: ch.title,
+      })),
+    ),
+    agentNotes: agents.flatMap((ch) =>
       ch.notes.map((n) => ({
         slug: n.slug,
         order: n.order,
@@ -2899,10 +2955,14 @@ const projectDocs = await ingestProjectDocs()
 const networking = await ingestNetworking()
 const voice = await ingestVoice()
 const python = await ingestPython()
-const prompt = await ingestPrompt()
-const llm = await ingestLlm()
-const evals = await ingestEvals()
-const nlp = await ingestNlp()
+// The AI pillars link to each other and to System Design, so they share one resolver.
+const resolveRoute = await jvmRoutes()
+const resolveAi = (ref) => resolveRoute(ref) ?? resolveSdDoc(ref)
+const prompt = await ingestPrompt(resolveAi)
+const llm = await ingestLlm(resolveAi)
+const evals = await ingestEvals(resolveAi)
+const nlp = await ingestNlp(resolveAi)
+const agents = await ingestAgents(resolveAi)
 const jvm = await ingestJvm()
 const dsa = await ingestColdRecall()
 await writeManifest(
@@ -2935,4 +2995,5 @@ await writeManifest(
   await ingestSnippetDocs(DBMS_DOCS, 'dbms-docs.json', jvm.resolve),
   await ingestSnippetDocs(CLOUD_DOCS, 'devops-docs.json', jvm.resolve),
   await ingestSnippetDocs(JS_DOCS, 'javascript-docs.json', jvm.resolve),
+  agents,
 )
